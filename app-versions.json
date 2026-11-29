@@ -496,7 +496,7 @@
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX-full.zip": {
-        "fecha": "2026-11-16T00:19:41Z",
+        "fecha": "2026-11-29T00:25:02Z",
         "version": "latest",
         "nros": [
             {
@@ -504,19 +504,23 @@
                 "version": "1.2.0"
             },
             {
-                "ruta": "/switch/SwitchU/bin/cardsnx.nro",
-                "version": "1.2.0"
-            },
-            {
                 "ruta": "/switch/SwitchU/bin/sphaira.nro",
                 "version": "1.0.8"
+            },
+            {
+                "ruta": "/switch/SwitchU/bin/homenx-toggle.nro",
+                "version": "1.2.0"
             },
             {
                 "ruta": "/switch/SwitchU/bin/homebrew-manager.nro",
                 "version": "1.2.0"
             },
             {
-                "ruta": "/switch/SwitchU/bin/homenx-toggle.nro",
+                "ruta": "/switch/SwitchU/bin/cardsnx.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/homenx-video/homenx-video.nro",
                 "version": "1.2.0"
             }
         ],
@@ -524,21 +528,21 @@
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/NXToggle.nro": {
-        "fecha": "2026-11-16T00:09:52Z",
+        "fecha": "2026-11-29T00:07:52Z",
         "version": "latest",
         "nro_version": "1.2.0",
         "icono": "f3788b786bcc.jpg",
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/cardsnx/CardsNX.nro": {
-        "fecha": "2026-11-16T00:09:56Z",
+        "fecha": "2026-11-29T00:07:57Z",
         "version": "cardsnx",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX.nro": {
-        "fecha": "2026-11-16T00:09:53Z",
+        "fecha": "2026-11-29T00:07:53Z",
         "version": "latest",
         "nro_version": "1.2.0",
         "icono": "99aaaad6a52c.jpg",
