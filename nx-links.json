@@ -93,7 +93,8 @@
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
-        "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip"
+        "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip",
+        "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_emuladores": {
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
@@ -165,7 +166,8 @@
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
-        "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro"
+        "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
+        "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
@@ -449,8 +451,17 @@
         "sys-con (mandos con cable) (2.1.0)": "Para usar mandos de Xbox, PlayStation y otros conectados por cable USB a la consola. Trae su app para configurarlos. Versión mantenida por o0Zz.",
         "NXDock (0.9.0-beta.15)": "Instalador de NSP, NSZ, XCI y XCZ en beta: instala tus copias desde la red (Switch Library Manager Web), la SD, un disco USB, MTP o NS-USBloader, y revisa cada parte antes de registrarla.",
         "ReverseNX-RT (2.2.1+r1)": "Overlay para cambiar en cada juego entre el modo portátil y el de TV mientras juegas: más resolución o más FPS según el modo. Versión de ppkantorski para Ultrahand. Necesita SaltyNX.",
-        "SaltyNX-Tool": "Ajustes de SaltyNX desde una app: por ejemplo, quitar el logo de SaltyNX que sale al abrir cada juego. Se abre en modo applet (desde el Álbum)."
+        "SaltyNX-Tool": "Ajustes de SaltyNX desde una app: por ejemplo, quitar el logo de SaltyNX que sale al abrir cada juego. Se abre en modo applet (desde el Álbum).",
+        "Greeny (logros)": "Logros para tus juegos de Switch: te avisa en pleno juego cuando consigues uno, con medallas, puntos, nivel y rankings con amigos. Instala un servicio en segundo plano; reinicia la consola después de instalarlo y ábrelo desde el menú Homebrew. Proyecto nuevo de JhondyDario."
     },
+    "bacan_sugeridas": [
+        "JKSV BACAN",
+        "SimpleModDownloader",
+        "SimpleModManager",
+        "SaltyNX",
+        "ARCropolis y Skyline",
+        "Greeny (logros)"
+    ],
     "apps_grupos": {
         "apps_emuladores": [
             {
@@ -609,6 +620,12 @@
                 "apps": [
                     "Chromium NX (navegador)",
                     "Brewser (apps y juegos web)"
+                ]
+            },
+            {
+                "titulo": "Logros",
+                "apps": [
+                    "Greeny (logros)"
                 ]
             }
         ]
