@@ -659,6 +659,18 @@
         "icono": "60aaf99b5cf5.jpg",
         "revisado": 4
     },
+    "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip": {
+        "fecha": "2026-11-29T22:08:48Z",
+        "version": "v1.0.3",
+        "nros": [
+            {
+                "ruta": "/switch/greeny.nro",
+                "version": "1.0.3"
+            }
+        ],
+        "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": {
         "fecha": "2026-11-24T04:57:39Z",
         "version": "new",
