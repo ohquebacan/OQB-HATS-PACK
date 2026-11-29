@@ -124,9 +124,9 @@
         "revisado": 4
     },
     "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro": {
-        "fecha": "2026-11-25T06:53:03Z",
-        "version": "2.28",
-        "nro_version": "2.28",
+        "fecha": "2026-11-29T12:24:40Z",
+        "version": "2.29",
+        "nro_version": "2.29",
         "icono": "8ee50788cdee.jpg",
         "revisado": 4
     },
@@ -496,27 +496,27 @@
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX-full.zip": {
-        "fecha": "2026-11-29T00:25:02Z",
+        "fecha": "2026-11-29T19:44:18Z",
         "version": "latest",
         "nros": [
             {
-                "ruta": "/switch/SwitchU/bin/homenx-loader.nro",
+                "ruta": "/switch/CardsNX/bin/homenx-loader.nro",
                 "version": "1.2.0"
             },
             {
-                "ruta": "/switch/SwitchU/bin/sphaira.nro",
+                "ruta": "/switch/CardsNX/bin/sphaira.nro",
                 "version": "1.0.8"
             },
             {
-                "ruta": "/switch/SwitchU/bin/homenx-toggle.nro",
+                "ruta": "/switch/CardsNX/bin/homenx-toggle.nro",
                 "version": "1.2.0"
             },
             {
-                "ruta": "/switch/SwitchU/bin/homebrew-manager.nro",
+                "ruta": "/switch/CardsNX/bin/homebrew-manager.nro",
                 "version": "1.2.0"
             },
             {
-                "ruta": "/switch/SwitchU/bin/cardsnx.nro",
+                "ruta": "/switch/CardsNX/bin/cardsnx.nro",
                 "version": "1.2.0"
             },
             {
@@ -524,25 +524,25 @@
                 "version": "1.2.0"
             }
         ],
-        "icono": "f3788b786bcc.jpg",
+        "icono": "36ac927e25b1.jpg",
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/NXToggle.nro": {
-        "fecha": "2026-11-29T00:07:52Z",
+        "fecha": "2026-11-29T19:22:44Z",
         "version": "latest",
         "nro_version": "1.2.0",
-        "icono": "f3788b786bcc.jpg",
+        "icono": "36ac927e25b1.jpg",
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/cardsnx/CardsNX.nro": {
-        "fecha": "2026-11-29T00:07:57Z",
+        "fecha": "2026-11-29T19:22:48Z",
         "version": "cardsnx",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
         "revisado": 4
     },
     "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX.nro": {
-        "fecha": "2026-11-29T00:07:53Z",
+        "fecha": "2026-11-29T19:22:45Z",
         "version": "latest",
         "nro_version": "1.2.0",
         "icono": "99aaaad6a52c.jpg",
@@ -3252,6 +3252,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fcd8221175f4.jpg",
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/l4d.png"
+    },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod1.zip": {
+        "fecha": "2026-11-29T20:25:10Z",
+        "version": "",
+        "marcas": [
+            "/switch/cod1.nro",
+            "/switch/cod1/cod1.log",
+            "/switch/cod1/pc/cgamex86.dll"
+        ],
+        "bytes": 2226844240,
+        "descomprimido": 2226833298,
+        "icono": "ea21e8fc1f40.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod1.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e2381f473332.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw41.zip": {
         "fecha": "2026-10-18T19:46:49Z",
