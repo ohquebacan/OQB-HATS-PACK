@@ -99,6 +99,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png"
   },
+  "Harvest Moon: Magical Melody": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png"
+  },
   "Gran Turismo 2": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt2.png"
@@ -107,6 +111,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png"
   },
+  "Max Payne 2": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png"
+  },
   "Yu-Gi-Oh: Forbidden Memories": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/yugi.png"
@@ -114,6 +122,10 @@
   "Pepsiman": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png"
+  },
+  "F.E.A.R": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fear.png"
   },
   "Medievil": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip",
@@ -130,6 +142,10 @@
   "Downhill Domination": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/downh.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/downh.png"
+  },
+  "Jet Set Radio Future": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jet.png"
   },
   "Sonic All Stars Racing Transformed": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip",
@@ -183,6 +199,10 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/revc.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revc.png"
   },
+  "Resident Evil: Outbreak": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/reo.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/reo.png"
+  },
   "Tekken 3": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tek3.png"
@@ -190,6 +210,10 @@
   "Super Metroid": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spm.png"
+  },
+  "NBA Street Vol 2": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nbas.png"
   },
   "Black": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bl4ck.zip",
@@ -202,6 +226,10 @@
   "Castlevania: Symphony of the Night": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png"
+  },
+  "Star Wars Rogue Squadron": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rogue.png"
   },
   "Soul Calibur 2": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soulc.zip",
@@ -235,9 +263,17 @@
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png"
   },
+  "Ultrakill": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultra.png"
+  },
   "Def Jam: Fight For NY": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dfj.png"
+  },
+  "Ultimate Spider Man": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spider.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spider.png"
   },
   "PES 2021": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip",
@@ -415,6 +451,34 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simp.png"
   },
+  "Sonic Adventure 2": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicad2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicad2.png"
+  },
+  "Sonic Jump": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jump.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jump.png"
+  },
+  "Sonic and Sega All Stars Racing": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicall.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicall.png"
+  },
+  "Sonic the Hedgehog 4: Episode II": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic4.png"
+  },
+  "Sonic Triple Trouble 16-Bit": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stt.png"
+  },
+  "Sonic The Hedgehog (PARTE 1)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png"
+  },
+  "Sonic The Hedgehog (PARTE 2)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png"
+  },
   "Mass Effect (PARTE 1)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png"
@@ -514,6 +578,14 @@
   "Dishonored (PARTE 2)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png"
+  },
+  "Gears of War 1 (PARTE 1)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png"
+  },
+  "Gears of War 1 (PARTE 2)": {
+    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png"
   },
   "Gears of War 2 (PARTE 1)": {
     "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip",
