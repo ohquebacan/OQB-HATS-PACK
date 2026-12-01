@@ -138,7 +138,8 @@
         "sys-con (mandos con cable) (2.1.0)": "https://github.com/o0Zz/sys-con/releases/download/2.1.0/sys-con-2.1.0.zip",
         "Switch Frame Tap (jugar en la PC) (0.7.23-beta3)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23-beta3/switch-frame-tap-0.7.23-beta3-switch.zip",
         "CyberFoil": "https://github.com/luketanti/CyberFoil/releases/latest/download/cyberfoil.zip",
-        "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro"
+        "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
+        "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_instaladores": {
         "PipenSX (1.7.1)": "https://gitlab.com/api/v4/projects/88330126/packages/generic/pipensx/1.7.1/pipensx.nro",
@@ -575,7 +576,8 @@
                 "titulo": "Otros",
                 "apps": [
                     "CyberFoil",
-                    "NX-MCP (control con IA)"
+                    "NX-MCP (control con IA)",
+                    "Greeny (logros)"
                 ]
             }
         ],
