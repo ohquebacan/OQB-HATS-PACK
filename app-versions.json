@@ -166,21 +166,21 @@
         "revisado": 4
     },
     "https://github.com/PoloNX/SwitchU/releases/latest/download/SwitchU.zip": {
-        "fecha": "2026-11-20T05:19:02Z",
-        "version": "1.4.2",
+        "fecha": "2026-11-30T22:37:33Z",
+        "version": "1.5.0",
         "nros": [
             {
                 "ruta": "/switch/SwitchU-Manager/SwitchU-Manager.nro",
-                "version": "1.4.2"
+                "version": "1.5.0"
             }
         ],
         "icono": "e12edc01e094.jpg",
         "revisado": 4
     },
     "https://github.com/xlanor/akira/releases/latest/download/akira.nro": {
-        "fecha": "2026-11-28T12:06:29Z",
-        "version": "v1.0.5",
-        "nro_version": "1.0.5",
+        "fecha": "2026-12-01T00:31:20Z",
+        "version": "v1.0.6",
+        "nro_version": "1.0.6",
         "icono": "f280a4bed424.jpg",
         "revisado": 4
     },
@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-11-26T21:24:40Z",
-        "version": "v1.4.1",
-        "nro_version": "1.4.1",
+        "fecha": "2026-11-30T17:08:59Z",
+        "version": "v1.4.2",
+        "nro_version": "1.4.2",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
