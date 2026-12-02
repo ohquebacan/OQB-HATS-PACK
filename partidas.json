@@ -142,6 +142,26 @@
    "autor": "Comunidad"
   },
   {
+   "id": "010073401175E000",
+   "juego": "Crash Bandicoot 4: It's About Time",
+   "titulo": "106%: todo recogido",
+   "descripcion": "Todo recogido, incluso todas las reliquias moradas, en los cuatro espacios de partida. Su autor la hizo para la versión de Switch.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/crash4-106.zip",
+   "fuente": "https://www.speedrun.com/crash4/resources/lfq5c",
+   "autor": "HomeModder (speedrun.com)"
+  },
+  {
+   "id": "0100D1B006744000",
+   "juego": "Crash Bandicoot N. Sane Trilogy",
+   "titulo": "100%: los tres juegos",
+   "descripcion": "Todo recogido en los tres juegos: cristales, gemas, llaves, reliquias de platino y los niveles extra.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/crash-nst-100.zip",
+   "fuente": "https://www.speedrun.com/crashnst/resources/am7gq",
+   "autor": "HomeModder (speedrun.com)"
+  },
+  {
    "id": "0100F9F00C696000",
    "juego": "Crash Team Racing Nitro-Fueled",
    "titulo": "100% con todo desbloqueado",
@@ -443,6 +463,16 @@
    "autor": "ZeldaNohansen (GBAtemp)"
   },
   {
+   "id": "0100633007D48000",
+   "juego": "Hollow Knight",
+   "titulo": "107%: listo para Godhome",
+   "descripcion": "Todo hecho menos los panteones de Godhome, en la primera ranura. Es una partida de PC pasada al formato de Switch: si el juego no la muestra, probablemente no la reconoce y hay que restaurar tu respaldo.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/hollow-knight-107.zip",
+   "fuente": "https://www.speedrun.com/hollowknight/resources/qofom",
+   "autor": "MonStahLer (speedrun.com), partida de PC"
+  },
+  {
    "id": "010013C00E930000",
    "juego": "Hollow Knight: Silksong",
    "titulo": "100%",
@@ -664,6 +694,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/mk8dx-100-bcp.zip",
    "fuente": "https://gbatemp.net/posts/10286279/",
    "autor": "JonJaded (GBAtemp)"
+  },
+  {
+   "id": "01006FE013472000",
+   "juego": "Mario Party Superstars",
+   "titulo": "Nivel 99: todo desbloqueado",
+   "descripcion": "Partida completa con el nivel 99 y todo desbloqueado.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/mario-party-superstars-lv99.zip",
+   "fuente": "Comunidad",
+   "autor": "Comunidad de Mario Party"
   },
   {
    "id": "0100BDE00862A000",
@@ -1671,16 +1711,6 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/yugioh-link-evolution.zip",
    "fuente": "https://gbatemp.net/posts/9572456/",
    "autor": "Hayato213 (GBAtemp)"
-  },
-  {
-   "id": "01006FE013472000",
-   "juego": "Mario Party Superstars",
-   "titulo": "Nivel 99: todo desbloqueado",
-   "descripcion": "Partida completa con el nivel 99 y todo desbloqueado.",
-   "raiz": "",
-   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/mario-party-superstars-lv99.zip",
-   "fuente": "Comunidad",
-   "autor": "Comunidad de Mario Party"
   }
  ]
 }
