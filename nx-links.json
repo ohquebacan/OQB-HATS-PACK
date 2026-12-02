@@ -231,6 +231,7 @@
         "Pepsiman": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
         "F.E.A.R": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip",
         "Cold Fear": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip",
+        "Pokemon X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip",
         "Medievil": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip",
         "Disney Hercules": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip",
         "Project Zomboid": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip",
@@ -1579,6 +1580,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fear.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coldf.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/med.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/herc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz.png",
@@ -2041,6 +2043,11 @@
         "Cold Fear": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip"
+            ]
+        },
+        "Pokemon X": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip"
             ]
         },
         "Medievil": {

@@ -1620,6 +1620,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3e525ba35238.jpg",
         "revisado": 4
     },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip": {
+        "fecha": "2026-12-02T19:25:25Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon-x/Pokemon X.nro",
+            "/switch/pokemon-x/data/dksh/shaders.pack",
+            "/switch/pokemon-x/game.3ds"
+        ],
+        "bytes": 1999929825,
+        "descomprimido": 1999927209,
+        "icono": "feaeedf8b952.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5fbabbdfbe53.jpg",
+        "revisado": 4
+    },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": {
         "fecha": "2026-11-02T06:04:34Z",
         "version": "",
@@ -3460,15 +3476,15 @@
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png"
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip": {
-        "fecha": "2026-11-30T01:01:53Z",
+        "fecha": "2026-12-02T19:37:34Z",
         "version": "",
         "marcas": [
             "/switch/gears-nx/gears-nx.nro",
             "/switch/gears-nx/deko3d_glsl.bin",
             "/switch/gears-nx/deko3d_shaders.bin"
         ],
-        "bytes": 3249195891,
-        "descomprimido": 3249010723,
+        "bytes": 3250649971,
+        "descomprimido": 3250464803,
         "icono": "5d6f3f529e19.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png",
