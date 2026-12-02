@@ -230,6 +230,7 @@
         "Yu-Gi-Oh: Forbidden Memories": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip",
         "Pepsiman": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
         "F.E.A.R": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip",
+        "Cold Fear": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip",
         "Medievil": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip",
         "Disney Hercules": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip",
         "Project Zomboid": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip",
@@ -239,6 +240,7 @@
         "Twisted Metal": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip",
         "Fifa Street": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip",
         "Fifa Street 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip",
+        "TLOZ: Majoras Mask (3DS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip",
         "TLOZ: Ocarina of Time (3DS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip",
         "TLOZ: Wind Waker (GAMECUBE)": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/wkr.zip",
         "TLOZ: Wind Waker (HD WII U)": "https://github.com/erobles546/apps/releases/download/new/SW.zip",
@@ -317,6 +319,8 @@
         "Sonic Triple Trouble 16-Bit": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip",
         "Sonic The Hedgehog (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
         "Sonic The Hedgehog (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip",
+        "Mortal Kombat 9 Komplete Edition (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip",
+        "Mortal Kombat 9 Komplete Edition (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip",
         "Mass Effect (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
         "Mass Effect (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip",
         "Blur (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip",
@@ -1574,6 +1578,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/yugi.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fear.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coldf.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/med.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/herc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz.png",
@@ -1583,6 +1588,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tw.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street2.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mask.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zoot.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/wkr.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-gc.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/re1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/re1.png",
@@ -1661,6 +1667,8 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png",
@@ -2030,6 +2038,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip"
             ]
         },
+        "Cold Fear": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip"
+            ]
+        },
         "Medievil": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip"
@@ -2073,6 +2086,11 @@
         "Fifa Street 2": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip"
+            ]
+        },
+        "TLOZ: Majoras Mask (3DS)": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip"
             ]
         },
         "TLOZ: Ocarina of Time (3DS)": {
@@ -2459,6 +2477,12 @@
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip"
+            ]
+        },
+        "Mortal Kombat 9 Komplete Edition": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip",
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip"
             ]
         },
         "Mass Effect": {

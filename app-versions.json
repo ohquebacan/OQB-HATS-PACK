@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-01T18:09:34Z",
-        "version": "v1.4.3",
-        "nro_version": "1.4.3",
+        "fecha": "2026-12-01T23:38:48Z",
+        "version": "v1.4.4",
+        "nro_version": "1.4.4",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -1604,6 +1604,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849dac9ef5c0.jpg",
         "revisado": 4
     },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": {
+        "fecha": "2026-12-02T01:52:10Z",
+        "version": "",
+        "marcas": [
+            "/switch/coldfear/coldfear.nro",
+            "/switch/coldfear/game/bigfile.bin",
+            "/switch/coldfear/game/data/movie/Bonus/Bonus01.xmv"
+        ],
+        "bytes": 2932573892,
+        "descomprimido": 2932550396,
+        "icono": "ecf2d0ac5e56.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coldf.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3e525ba35238.jpg",
+        "revisado": 4
+    },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": {
         "fecha": "2026-11-02T06:04:34Z",
         "version": "",
@@ -1746,6 +1762,22 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street2.png",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/527d00dc7b3e.jpg",
+        "revisado": 4
+    },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip": {
+        "fecha": "2026-12-02T01:22:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/mm3dre/mm3d_native_game.nro",
+            "/switch/mm3dre/config/deko3d_present_mailbox",
+            "/switch/mm3dre/config/deko3d_present_thread"
+        ],
+        "bytes": 1697548399,
+        "descomprimido": 1697543323,
+        "icono": "81a3c6b1e79d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mask.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79e8b7e8f6e6.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip": {
@@ -2993,6 +3025,38 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/53b85069fff8.jpg",
+        "revisado": 4
+    },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip": {
+        "fecha": "2026-12-02T01:18:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/mk9-nx/mk9.nro",
+            "/switch/mk9-nx/cache/vfs_index_game_root.bin",
+            "/switch/mk9-nx/deko3d.log"
+        ],
+        "bytes": 3859527080,
+        "descomprimido": 3859502044,
+        "icono": "fb711727d06b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/908100c99fb4.jpg",
+        "revisado": 4
+    },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip": {
+        "fecha": "2026-12-02T01:19:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/mk9-nx/game_root/Asset/BGND_PitDay.xxx",
+            "/switch/mk9-nx/game_root/Asset/BGND_RooftopDawn.xxx",
+            "/switch/mk9-nx/game_root/Asset/BGND_RooftopDay.xxx"
+        ],
+        "bytes": 3721477834,
+        "descomprimido": 3721232384,
+        "icono": "fb711727d06b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/908100c99fb4.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": {
