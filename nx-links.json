@@ -36,7 +36,7 @@
         "Prelude (Nextendo Network)": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases/download/latest/nextendo.nro",
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
         "Tico + Cores/Bios": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/tico-0.8.0-cores.zip",
-        "PipenSX (1.7.1)": "https://gitlab.com/api/v4/projects/88330126/packages/generic/pipensx/1.7.1/pipensx.nro",
+        "PipenSX": "https://gitlab.com/pipensx-group/pipensx/-/releases/permalink/latest/downloads/pipensx.nro",
         "TorrentShopNX": "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro",
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
         "FreeShop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/freeshop-client.nro",
@@ -44,7 +44,7 @@
         "Checkpoint": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro",
         "VITA 3K": "https://github.com/NaGaa95/Vita3K-nx/releases/latest/download/Vita3K.nro",
         "Switch U": "https://github.com/PoloNX/SwitchU/releases/latest/download/SwitchU.zip",
-        "Akira": "https://github.com/xlanor/akira/releases/latest/download/akira.nro",
+        "Akira": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro",
         "Chiaki": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/chiaki.nro",
         "SimpleModDownloader": "https://github.com/ohquebacan/SimpleModDownloader/releases/latest/download/SimpleModDownloader.nro",
         "SimpleModManager": "https://github.com/ohquebacan/SimpleModManager-OQB/releases/latest/download/SimpleModManager.nro",
@@ -53,7 +53,7 @@
         "ReverseNX-RT (2.2.1+r1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ReverseNX-RT.zip",
         "SaltyNX-Tool": "https://github.com/masagrator/SaltyNX-Tool/releases/latest/download/SaltyNX-Tool.nro",
         "SysDVR": "https://github.com/exelix11/SysDVR/releases/latest/download/SysDVR.zip",
-        "sys-con (mandos con cable) (2.1.0)": "https://github.com/o0Zz/sys-con/releases/download/2.1.0/sys-con-2.1.0.zip",
+        "sys-con (mandos con cable) (2.1.2)": "https://github.com/o0Zz/sys-con/releases/download/2.1.2/sys-con-2.1.2.zip",
         "sys-icon": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/sys-icon.zip",
         "IconGrabber OQB": "https://github.com/ohquebacan/IconGrabber-OQB/releases/latest/download/IconGrabber-OQB.nro",
         "CyberFoil": "https://github.com/luketanti/CyberFoil/releases/latest/download/cyberfoil.zip",
@@ -74,7 +74,7 @@
         "PKHeX-NX (0.9.5 beta)": "https://github.com/cbreezy210/PKHeX-NX/releases/download/v0.9.5-beta/PKHeX-NX-Beta-v0.9.5.zip",
         "Switch Hero": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/switch-hero.zip",
         "Scene eShop (5.8.1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/scene-eshop.zip",
-        "NXDock (0.9.0-beta.15)": "https://github.com/DeLFuS77/NXDock/releases/download/0.9.0-beta.15/NXDock-0.9.0-beta.15-sd.zip",
+        "NXDock (1.0.0-rc.7)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0-rc.7/NXDock-1.0.0-rc.7-sd.zip",
         "SwitchStream (Stremio)": "https://github.com/senkuObito/switchStream/releases/latest/download/switchstream.nro",
         "XUPER TV SWITCH": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OPEN-TV-SWITCH.zip",
         "CardsNX (nuevo menú HOME)": "https://github.com/ad3333m/CardsNX/releases/download/latest/HomeNX-full.zip",
@@ -83,7 +83,7 @@
         "HomeNX estilo Wii U (como app, ya no se actualiza)": "https://github.com/ad3333m/HomeNX-Legacy/releases/download/final/HomeNX.nro",
         "PlayGuard (control parental)": "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro",
         "Porpoise (GameCube/Wii)": "https://github.com/PalindromicBreadLoaf/nezumiiruka/releases/latest/download/nezumiiruka.nro",
-        "Switch Frame Tap (jugar en la PC) (0.7.23-beta3)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23-beta3/switch-frame-tap-0.7.23-beta3-switch.zip",
+        "Switch Frame Tap (jugar en la PC) (0.7.23)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23/switch-frame-tap-0.7.23-switch.zip",
         "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
         "Nexvyn OS (escritorio, como app)": "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro",
         "LunarNX (Xbox y PlayStation a distancia)": "https://github.com/thinkzhou/LunarNX/releases/latest/download/LunarNX.nro",
@@ -135,19 +135,19 @@
         "Horizon-OC": "https://github.com/Horizon-OC/Horizon-OC/releases/latest/download/dist_ext.zip",
         "Fizeau (2.8.3)": "https://github.com/averne/Fizeau/releases/download/v2.8.3/Fizeau-2.8.3-5bf3f0d.zip",
         "SysDVR": "https://github.com/exelix11/SysDVR/releases/latest/download/SysDVR.zip",
-        "sys-con (mandos con cable) (2.1.0)": "https://github.com/o0Zz/sys-con/releases/download/2.1.0/sys-con-2.1.0.zip",
-        "Switch Frame Tap (jugar en la PC) (0.7.23-beta3)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23-beta3/switch-frame-tap-0.7.23-beta3-switch.zip",
+        "sys-con (mandos con cable) (2.1.2)": "https://github.com/o0Zz/sys-con/releases/download/2.1.2/sys-con-2.1.2.zip",
+        "Switch Frame Tap (jugar en la PC) (0.7.23)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23/switch-frame-tap-0.7.23-switch.zip",
         "CyberFoil": "https://github.com/luketanti/CyberFoil/releases/latest/download/cyberfoil.zip",
         "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_instaladores": {
-        "PipenSX (1.7.1)": "https://gitlab.com/api/v4/projects/88330126/packages/generic/pipensx/1.7.1/pipensx.nro",
+        "PipenSX": "https://gitlab.com/pipensx-group/pipensx/-/releases/permalink/latest/downloads/pipensx.nro",
         "TorrentShopNX": "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro",
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
         "FreeShop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/freeshop-client.nro",
         "Scene eShop (5.8.1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/scene-eshop.zip",
-        "NXDock (0.9.0-beta.15)": "https://github.com/DeLFuS77/NXDock/releases/download/0.9.0-beta.15/NXDock-0.9.0-beta.15-sd.zip",
+        "NXDock (1.0.0-rc.7)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0-rc.7/NXDock-1.0.0-rc.7-sd.zip",
         "JKSV BACAN": "https://github.com/ohquebacan/JKSV-BACAN/releases/latest/download/JKSV.nro",
         "Checkpoint": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro",
         "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip"
@@ -155,7 +155,7 @@
     "apps_sistema": {
         "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro",
         "Prelude (Nextendo Network)": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases/download/latest/nextendo.nro",
-        "Akira": "https://github.com/xlanor/akira/releases/latest/download/akira.nro",
+        "Akira": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro",
         "Chiaki": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/chiaki.nro",
         "Green (Xbox Cloud Gaming)": "https://github.com/rmrf404/green-nx/releases/latest/download/green-nx.nro",
         "LunarNX (Xbox y PlayStation a distancia)": "https://github.com/thinkzhou/LunarNX/releases/latest/download/LunarNX.nro",
@@ -453,12 +453,12 @@
         "CardsNX (nuevo menú HOME)": "Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a Switch U ni sLaunch.",
         "PlayGuard (control parental)": "Control parental en la consola: límite de tiempo diario, PIN y restricciones, sin app del teléfono.",
         "Porpoise (GameCube/Wii)": "Otra versión de Dolphin, el emulador de GameCube y Wii.",
-        "Switch Frame Tap (jugar en la PC) (0.7.23-beta3)": "Juega con tu Switch en la PC hasta en 1080p a 60 FPS y con sonido, por USB-C o por red, sin dock ni capturadora.",
+        "Switch Frame Tap (jugar en la PC) (0.7.23)": "Juega con tu Switch en la PC hasta en 1080p a 60 FPS y con sonido, por USB-C o por red, sin dock ni capturadora.",
         "NX-MCP (control con IA)": "Permite que un asistente de inteligencia artificial controle la consola.",
         "NXToggle (CardsNX)": "Activa o desactiva CardsNX, elige su estilo y lo actualiza. Si CardsNX no está en la SD, lo instala.",
         "CardsNX (como app)": "CardsNX como app normal, para probarlo sin cambiar el menú HOME.",
         "HomeNX estilo Wii U (como app, ya no se actualiza)": "La última versión del menú estilo Wii U de HomeNX como app normal. Su autor lo dejó de actualizar y siguió con CardsNX.",
-        "PipenSX (1.7.1)": "Gestor de descargas por BitTorrent e instalador de paquetes, directo en la consola.",
+        "PipenSX": "Gestor de descargas por BitTorrent e instalador de paquetes, directo en la consola.",
         "TorrentShopNX": "Cliente de BitTorrent con instalador por streaming, directo en la consola.",
         "Bacán Shop": "Nuestra tienda de juegos por torrent, con instalación directa en la consola.",
         "Nexvyn OS (escritorio, como app)": "Un escritorio al estilo de una computadora, con tienda de apps, juegos y temas. Se abre como app normal y no cambia el menú HOME.",
@@ -470,8 +470,8 @@
         "RadioNX (radio por internet)": "Escucha radio por internet con emisoras de todo el mundo.",
         "PortNX (2.2.0)": "Descarga e instala ports de juegos de PC para Switch desde su catálogo, con ficha de cada port antes de instalarlo.",
         "Chromium NX (navegador)": "Navegador Chromium completo: pestañas, YouTube, descargas a la SD y teclado USB. Experimental. Cuando la app pregunte, crea su acceso directo del menú HOME: se abre desde ahí, no desde el menú Homebrew. La primera vez baja su imagen de unos 411 MB.",
-        "sys-con (mandos con cable) (2.1.0)": "Para usar mandos de Xbox, PlayStation y otros conectados por cable USB a la consola. Trae su app para configurarlos. Versión mantenida por o0Zz.",
-        "NXDock (0.9.0-beta.15)": "Instalador de NSP, NSZ, XCI y XCZ en beta: instala tus copias desde la red (Switch Library Manager Web), la SD, un disco USB, MTP o NS-USBloader, y revisa cada parte antes de registrarla.",
+        "sys-con (mandos con cable) (2.1.2)": "Para usar mandos de Xbox, PlayStation y otros conectados por cable USB a la consola. Trae su app para configurarlos. Versión mantenida por o0Zz.",
+        "NXDock (1.0.0-rc.7)": "Instalador de NSP, NSZ, XCI y XCZ en beta: instala tus copias desde la red (Switch Library Manager Web), la SD, un disco USB, MTP o NS-USBloader, y revisa cada parte antes de registrarla.",
         "ReverseNX-RT (2.2.1+r1)": "Overlay para cambiar en cada juego entre el modo portátil y el de TV mientras juegas: más resolución o más FPS según el modo. Versión de ppkantorski para Ultrahand. Necesita SaltyNX.",
         "SaltyNX-Tool": "Ajustes de SaltyNX desde una app: por ejemplo, quitar el logo de SaltyNX que sale al abrir cada juego. Se abre en modo applet (desde el Álbum).",
         "Greeny (logros)": "Logros para tus juegos de Switch: te avisa en pleno juego cuando consigues uno, con medallas, puntos, nivel y rankings con amigos. Instala un servicio en segundo plano; reinicia la consola después de instalarlo y ábrelo desde el menú Homebrew. Proyecto nuevo de JhondyDario."
@@ -572,7 +572,7 @@
                 "titulo": "Jugar o transmitir en la PC",
                 "apps": [
                     "SysDVR",
-                    "Switch Frame Tap (jugar en la PC) (0.7.23-beta3)"
+                    "Switch Frame Tap (jugar en la PC) (0.7.23)"
                 ]
             },
             {
@@ -588,12 +588,12 @@
             {
                 "titulo": "Tiendas e instaladores",
                 "apps": [
-                    "PipenSX (1.7.1)",
+                    "PipenSX",
                     "TorrentShopNX",
                     "Bacán Shop",
                     "FreeShop",
                     "Scene eShop (5.8.1)",
-                    "NXDock (0.9.0-beta.15)"
+                    "NXDock (1.0.0-rc.7)"
                 ]
             },
             {
