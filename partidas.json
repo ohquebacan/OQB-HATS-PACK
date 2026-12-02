@@ -11,6 +11,26 @@
    "autor": "ali_the-pro345 (GBAtemp)"
   },
   {
+   "id": "0100EB60159E4000",
+   "juego": "Aeterna Noctis",
+   "titulo": "107%: juego y DLC",
+   "descripcion": "Juego principal y DLC Virtuoso casi completos. Faltan el desafío final de jefes del DLC y dos brechas de la Matriz.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/aeterna-noctis-107.zip",
+   "fuente": "https://gbatemp.net/download/aeterna-noctis-107-complete-save-file-nintendo-switch-version.39923/",
+   "autor": "Zerok1 (GBAtemp)"
+  },
+  {
+   "id": "0100623017A58000",
+   "juego": "Alan Wake Remastered",
+   "titulo": "100%",
+   "descripcion": "Todo recogido en dificultad difícil.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/alan-wake-100.zip",
+   "fuente": "https://gbatemp.net/download/alan-wake-switch-100-unlock-save.38512/",
+   "autor": "sh2dc (GBAtemp)"
+  },
+  {
    "id": "01006F8002326000",
    "juego": "Animal Crossing: New Horizons",
    "titulo": "Isla vacía con todo desbloqueado",
@@ -19,6 +39,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/acnh-isla-vacia-todo.7z",
    "fuente": "https://gbatemp.net/download/animal-crossing-new-horizons-post-game-dlc-empty-flat-island-empty-critterpedia-all-unlocked.39784/",
    "autor": "Anrei (GBAtemp)"
+  },
+  {
+   "id": "01007B000C834000",
+   "juego": "Asphalt 9: Legends",
+   "titulo": "Completa sin conexión",
+   "descripcion": "Más de 65 coches, los mejores de clase S al máximo. Solo funciona sin conexión (modo avión) y pide la actualización 3.1.2b.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/asphalt-9-completa.zip",
+   "fuente": "https://gbatemp.net/download/asphalt-9-legends-english-offline-complete-save.37805/",
+   "autor": "ABDULSALAM-ALGHAMDI (GBAtemp)"
   },
   {
    "id": "0100ACD0163D0000",
@@ -81,6 +111,16 @@
    "autor": "LDK77 (GBAtemp)"
   },
   {
+   "id": "01008C2019598000",
+   "juego": "Bluey: The Videogame",
+   "titulo": "Casi 100%",
+   "descripcion": "Todos los episodios, coleccionables y calcomanías. Faltan algunos disfraces y estrellas de los minijuegos.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/bluey-casi-100.zip",
+   "fuente": "https://gbatemp.net/download/bluey-the-videogame-save-game.40047/",
+   "autor": "michawn2003 (GBAtemp)"
+  },
+  {
    "id": "0100DBF01000A000",
    "juego": "Burnout Paradise Remastered",
    "titulo": "Casi todos los autos",
@@ -110,6 +150,26 @@
    "fuente": "https://gamebanana.com/mods/596687",
    "autor": "MegaMarble (GameBanana)",
    "licencia": "CC BY-NC-ND 4.0"
+  },
+  {
+   "id": "0100744001588000",
+   "juego": "Cars 3: Driven to Win",
+   "titulo": "100%",
+   "descripcion": "Todas las pistas, vehículos y modos desbloqueados. Es de la versión europea.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/cars-3-100.zip",
+   "fuente": "https://gbatemp.net/download/cars-3-driven-to-win-eur-v1-0-2-100-save.37333/",
+   "autor": "cheesypr09 (GBAtemp)"
+  },
+  {
+   "id": "01008D1001512000",
+   "juego": "Cars 3: Driven to Win",
+   "titulo": "100%",
+   "descripcion": "Todas las pistas, vehículos y modos desbloqueados. Viene de la versión europea: si el juego no la muestra, probablemente no la reconoce y hay que restaurar tu respaldo.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/cars-3-100.zip",
+   "fuente": "https://gbatemp.net/download/cars-3-driven-to-win-eur-v1-0-2-100-save.37333/",
+   "autor": "cheesypr09 (GBAtemp)"
   },
   {
    "id": "010066F01A0E0000",
@@ -173,6 +233,26 @@
    "trucos": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/ctr-nitro-fueled-trucos.zip"
   },
   {
+   "id": "0100FB2021B0E000",
+   "juego": "Croc: Legend of the Gobbos",
+   "titulo": "100%",
+   "descripcion": "Todos los Gobbos, logros, medallas de platino y niveles.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/croc-hd-100.zip",
+   "fuente": "https://gbatemp.net/download/croc-legend-of-the-gobbos-hd-100-save-file.39902/",
+   "autor": "championgamer (GBAtemp)"
+  },
+  {
+   "id": "0100E66010ADE000",
+   "juego": "Crysis Remastered",
+   "titulo": "100%",
+   "descripcion": "Partida al 100% (en Switch no existe la misión «Ascension»).",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/crysis-remastered-100.zip",
+   "fuente": "https://gbatemp.net/download/nsw-save-100-1-8-0-crysis-remastered.39127/",
+   "autor": "ZeldaNohansen (GBAtemp)"
+  },
+  {
    "id": "01002E7016C46000",
    "juego": "Cult of the Lamb",
    "titulo": "100%",
@@ -191,6 +271,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/cuphead-300.zip",
    "fuente": "Reddit",
    "autor": "Comunidad de Cuphead, partida de PC"
+  },
+  {
+   "id": "01004AB00A260000",
+   "juego": "Dark Souls: Remastered",
+   "titulo": "Nivel 99 antes del jefe final",
+   "descripcion": "Personaje al nivel 99 con todo al máximo, justo antes del jefe final.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/dark-souls-nivel-99.zip",
+   "fuente": "https://gbatemp.net/download/dark-souls-switch-level99-save.38623/",
+   "autor": "sh2dc (GBAtemp)"
   },
   {
    "id": "0100646009FBE000",
@@ -243,6 +333,16 @@
    "autor": "kikisland (GBAtemp)"
   },
   {
+   "id": "010086901543E000",
+   "juego": "Doki Doki Literature Club Plus!",
+   "titulo": "100%",
+   "descripcion": "Todo desbloqueado.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/ddlc-plus-100.zip",
+   "fuente": "https://gbatemp.net/download/doki-doki-literature-club-plus-100-save-file.39056/",
+   "autor": "Lt. Lynx (GBAtemp)"
+  },
+  {
    "id": "01009D901BC56000",
    "juego": "Donkey Kong Country Returns HD",
    "titulo": "100%",
@@ -293,6 +393,16 @@
    "autor": "Comunidad"
   },
   {
+   "id": "010051C0134F8000",
+   "juego": "Dragon Ball Z: Kakarot",
+   "titulo": "Historia al 100% con DLC",
+   "descripcion": "Historia principal y las partes 1 y 2 de «A New Power Awakens» al 100%, Goku al nivel máximo. Los otros DLC no están jugados.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/dbz-kakarot-historia-100.zip",
+   "fuente": "https://gbatemp.net/download/dragon-ball-z-kakarot-a-new-power-awakens-set-100-main-story-max-level-goku.39155/",
+   "autor": "daicahuyoi (GBAtemp)"
+  },
+  {
    "id": "010035F022078000",
    "juego": "Dragon Ball: Sparking! Zero",
    "titulo": "100%: historia y personajes",
@@ -333,6 +443,16 @@
    "autor": "iSharingan (GBAtemp)"
   },
   {
+   "id": "01008C8012920000",
+   "juego": "Dying Light: Definitive Edition",
+   "titulo": "Nueva partida+ con todo al máximo",
+   "descripcion": "Nueva partida+ en dificultad pesadilla desde el primer refugio, con todas las habilidades al máximo y equipo, ropa, recursos y dinero modificados.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/dying-light-ng-plus.zip",
+   "fuente": "https://gbatemp.net/download/dying-light-platinum-edition-new-game-all-skills-max-modified-weapons-gear.37293/",
+   "autor": "ClericJay (GBAtemp)"
+  },
+  {
    "id": "01002E2014158000",
    "juego": "Final Fantasy III",
    "titulo": "Antes de la mazmorra final",
@@ -351,6 +471,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/ff4-terminado.zip",
    "fuente": "https://gbatemp.net/posts/10633993/",
    "autor": "Moe87 (GBAtemp)"
+  },
+  {
+   "id": "010038B015560000",
+   "juego": "Final Fantasy Tactics: The Ivalice Chronicles",
+   "titulo": "100%: lista para nueva partida+",
+   "descripcion": "Juego completo al 100%, lista para empezar la nueva partida+.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/fft-ivalice-100-ng.zip",
+   "fuente": "https://gbatemp.net/download/final-fantasy-tactics-the-ivalice-chronicles.39976/",
+   "autor": "Unknown27 (GBAtemp)"
   },
   {
    "id": "0100AA201415C000",
@@ -433,6 +563,16 @@
    "autor": "Zanemato (GBAtemp)"
   },
   {
+   "id": "01001CC01B2D4000",
+   "juego": "Goat Simulator 3",
+   "titulo": "100%",
+   "descripcion": "Partida al 100%.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/goat-simulator-3-100.zip",
+   "fuente": "https://gbatemp.net/download/goat-simulator-3-save-game-100-switch.40045/",
+   "autor": "rtapia (GBAtemp)"
+  },
+  {
    "id": "0100C3C012718000",
    "juego": "Grand Theft Auto III – The Definitive Edition",
    "titulo": "100%: todo desbloqueado",
@@ -461,6 +601,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/gta-trilogy-de-100.zip",
    "fuente": "https://gbatemp.net/download/nsw-save-1-0-8-gta-trilogy-de-iii-vice-city-san-andreas.38211/",
    "autor": "ZeldaNohansen (GBAtemp)"
+  },
+  {
+   "id": "0100F7E00C70E000",
+   "juego": "Hogwarts Legacy",
+   "titulo": "Partida completa",
+   "descripcion": "Partida completa. Pide la última versión del juego.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/hogwarts-legacy-completa.zip",
+   "fuente": "https://gbatemp.net/download/howgarts-legacy-complete-savegame.38402/",
+   "autor": "impeeza / JeepX87 (GBAtemp)"
   },
   {
    "id": "0100633007D48000",
@@ -512,6 +662,26 @@
    "fuente": "https://gamebanana.com/mods/596221",
    "autor": "MegaMarble (GameBanana)",
    "licencia": "CC BY-NC-ND 4.0"
+  },
+  {
+   "id": "010027F017B12000",
+   "juego": "Inscryption",
+   "titulo": "Campaña terminada",
+   "descripcion": "Los tres actos terminados y el modo de Kaycee desbloqueado.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/inscryption-completo.zip",
+   "fuente": "https://gbatemp.net/download/inscryption-completed-kaycees-mod-unlocked.38268/",
+   "autor": "Upholstery (GBAtemp)"
+  },
+  {
+   "id": "010092A0172E4000",
+   "juego": "It Takes Two",
+   "titulo": "100% (de PC)",
+   "descripcion": "Partida al 100% pasada de PC al formato de Switch: si el juego no la muestra, probablemente no la reconoce y hay que restaurar tu respaldo.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/it-takes-two-100-pc.zip",
+   "fuente": "https://gbatemp.net/download/it-takes-two.37846/",
+   "autor": "PeterRothman (GBAtemp)"
   },
   {
    "id": "010075600AE96000",
@@ -899,6 +1069,26 @@
    "autor": "bibliomon (GBAtemp)"
   },
   {
+   "id": "0100853015E86000",
+   "juego": "No Man's Sky",
+   "titulo": "Recompensas de expediciones",
+   "descripcion": "Recompensas de las expediciones 1 a 23 y de Twitch desbloqueadas; se reclaman en la Anomalía Espacial incluso con una partida nueva. Pide la versión 7.3.0 o más nueva.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/no-mans-sky-recompensas.zip",
+   "fuente": "https://gbatemp.net/download/no-mans-sky-all-expedition-reward-twich-drop-reward-unlock.40046/",
+   "autor": "daicahuyoi (GBAtemp)"
+  },
+  {
+   "id": "01007C600EB42000",
+   "juego": "No More Heroes 3",
+   "titulo": "Todos los coleccionables",
+   "descripcion": "Todas las misiones de defensa y voluntario, camisetas, árboles, conchas, escorpiones, cartas, figuras y nueva partida+ desbloqueada.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/no-more-heroes-3-coleccionables.zip",
+   "fuente": "https://gbatemp.net/download/no-more-heroes-iii.37272/",
+   "autor": "cucholix (GBAtemp)"
+  },
+  {
    "id": "010057D006492000",
    "juego": "Octopath Traveler",
    "titulo": "Partida avanzada",
@@ -949,6 +1139,26 @@
    "autor": "S-G-D (GBAtemp)"
   },
   {
+   "id": "0100A91015274000",
+   "juego": "Pac-Man Museum+",
+   "titulo": "100%",
+   "descripcion": "Todas las canciones, figuras, decoraciones, fondos, juegos y misiones, el pase dorado y 99.999 fichas.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/pac-man-museum-100.zip",
+   "fuente": "https://gbatemp.net/download/pac-man-museum-100-save.39032/",
+   "autor": "championgamer (GBAtemp)"
+  },
+  {
+   "id": "0100C2801CFB8000",
+   "juego": "Pac-Man World 2 Re-Pac",
+   "titulo": "100%",
+   "descripcion": "Todas las frutas, figuras, coronas de oro, misiones, medallas de oro contrarreloj y trajes, con el DLC de Sonic.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/pac-man-world-2-repac-100.zip",
+   "fuente": "https://gbatemp.net/download/pac-man-world-2-re-pac-100-save.39804/",
+   "autor": "championgamer (GBAtemp)"
+  },
+  {
    "id": "0100A3900C3E2000",
    "juego": "Paper Mario: The Origami King",
    "titulo": "Historia completa",
@@ -970,6 +1180,26 @@
    "autor": "FRKN4O, jugada sin trucos (GBAtemp)"
   },
   {
+   "id": "0100273018D70000",
+   "juego": "PAW Patrol World",
+   "titulo": "100%",
+   "descripcion": "Todas las misiones, pedidos de ayuda, misiones de recuerdo, golosinas, placas y postales, y todo desbloqueado.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/paw-patrol-world-100.zip",
+   "fuente": "https://gbatemp.net/download/paw-patrol-world-100-save.39985/",
+   "autor": "michawn2003 (GBAtemp)"
+  },
+  {
+   "id": "0100DCD01525A000",
+   "juego": "Persona 3 Portable",
+   "titulo": "Final del juego y nueva partida+",
+   "descripcion": "Ranura 9: último día antes del jefe final. Ranura 10: justo antes del último jefe. Ranura 11: después del final con los vínculos sociales al máximo. Ranura 13: nueva partida+.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/persona-3-portable-final-ng.zip",
+   "fuente": "https://gbatemp.net/download/persona-3-portable-femc-final-day-save-final-boss-save-and-ng-save.37845/",
+   "autor": "Lotus06 (GBAtemp)"
+  },
+  {
    "id": "010062B01525C000",
    "juego": "Persona 4 Golden",
    "titulo": "Partida para Nueva partida+",
@@ -988,6 +1218,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/p5r-ng.zip",
    "fuente": "https://gbatemp.net/download/persona-5-royal-ng-switch-save-file.39822/",
    "autor": "Sokkes (GBAtemp)"
+  },
+  {
+   "id": "0100CB000A142000",
+   "juego": "Phoenix Wright: Ace Attorney Trilogy",
+   "titulo": "100%",
+   "descripcion": "Los tres juegos al 100%.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/phoenix-wright-trilogy-100.zip",
+   "fuente": "https://gbatemp.net/download/phoenix-wright-ace-attorney-trilogy-0x0100cb000a142000-100-complete.38800/",
+   "autor": "HammytheHamHam (GBAtemp)"
   },
   {
    "id": "0100AA80194B0000",
@@ -1157,6 +1397,16 @@
    "autor": "FRKN4O, jugada sin trucos (GBAtemp)"
   },
   {
+   "id": "0100210019428000",
+   "juego": "Prince of Persia: The Lost Crown",
+   "titulo": "100%: lista para el DLC",
+   "descripcion": "Juego al 100%, listo para empezar el DLC «Mask of Darkness». Está en la ranura 2.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/pop-lost-crown-100.zip",
+   "fuente": "https://gbatemp.net/download/prince-of-persia-lost-crown-100-complete-prepared-for-begin-dlc.38934/",
+   "autor": "Joseleitorman (GBAtemp)"
+  },
+  {
    "id": "01007A3009184000",
    "juego": "Princess Peach: Showtime!",
    "titulo": "100%",
@@ -1165,6 +1415,26 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/princess-peach-100.zip",
    "fuente": "https://gbatemp.net/posts/10634242/",
    "autor": "FRKN4O, jugada sin trucos (GBAtemp)"
+  },
+  {
+   "id": "0100BA5012E54000",
+   "juego": "QUAKE",
+   "titulo": "100%",
+   "descripcion": "Todo desbloqueado y completado, con una partida en el último nivel de cada campaña en difícil.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/quake-100.zip",
+   "fuente": "https://gbatemp.net/download/quake-remastered-100-save-file-switch.37284/",
+   "autor": "ShadowOne333 (GBAtemp)"
+  },
+  {
+   "id": "01005FF002E2A000",
+   "juego": "Rayman Legends: Definitive Edition",
+   "titulo": "100%",
+   "descripcion": "Todos los Teensies rescatados y 1.000.000 de lums.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/rayman-legends-100.zip",
+   "fuente": "https://gbatemp.net/download/100-save-file-rayman-legends-de-switch.39727/",
+   "autor": "Akira896 (GBAtemp)"
   },
   {
    "id": "01007820196A6000",
@@ -1257,6 +1527,26 @@
    "autor": "ultrabub563 (GBAtemp)"
   },
   {
+   "id": "010076D00E4BA000",
+   "juego": "Risk of Rain 2",
+   "titulo": "100% (de PC)",
+   "descripcion": "Todo desbloqueado. Es una partida de PC pasada al formato de Switch: si el juego no la muestra, probablemente no la reconoce y hay que restaurar tu respaldo.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/risk-of-rain-2-100-pc.zip",
+   "fuente": "https://gbatemp.net/download/risk-of-rain-2-100-save-file.36513/",
+   "autor": "cucholix (GBAtemp)"
+  },
+  {
+   "id": "01002F7013224000",
+   "juego": "Rune Factory 5",
+   "titulo": "Partida avanzada",
+   "descripcion": "Todos los personajes y tiendas, bono de Rune Factory 4 Special, relación al nivel 95 con todos, habilidades al 99 y casi el dinero máximo. Personaje masculino.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/rune-factory-5-avanzada.zip",
+   "fuente": "https://gbatemp.net/download/rune-factory-5.37211/",
+   "autor": "rikimtasu (GBAtemp)"
+  },
+  {
    "id": "01008C0016544000",
    "juego": "Sea of Stars",
    "titulo": "Partida completa",
@@ -1265,6 +1555,36 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/sea-of-stars-completa.zip",
    "fuente": "https://gbatemp.net/posts/10695595/",
    "autor": "wnrsanto85 (GBAtemp)"
+  },
+  {
+   "id": "010069C01AB82000",
+   "juego": "Shin Megami Tensei V: Vengeance",
+   "titulo": "Nueva partida+ con compendio al 100%",
+   "descripcion": "Compendio al 100% y todos los finales de ambas rutas. Ranura 1: nueva partida+; ranura 2: antes de la última batalla. Incluye DLC.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/smt5-vengeance-ng.zip",
+   "fuente": "https://gbatemp.net/download/shin-megami-tensei-v-vengeance-ng-save-include-dlc.38702/",
+   "autor": "Pengu3 (GBAtemp)"
+  },
+  {
+   "id": "010046B00DE62000",
+   "juego": "Skullgirls 2nd Encore",
+   "titulo": "100%",
+   "descripcion": "Todo el arte y los colores alternativos desbloqueados.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/skullgirls-100.zip",
+   "fuente": "https://gbatemp.net/download/skullgirls-2nd-encore-100-save-file.36514/",
+   "autor": "cucholix (GBAtemp)"
+  },
+  {
+   "id": "0100CCC0002E6000",
+   "juego": "Skylanders Imaginators",
+   "titulo": "Casi completa",
+   "descripcion": "Todos los personajes menos el Chompy Mage original, y todas las piezas de Imaginators menos un set que pide terminar en pesadilla.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/skylanders-imaginators-casi.zip",
+   "fuente": "https://gbatemp.net/download/skylanders-imaginators-save.35017/",
+   "autor": "DarkCrudus (GBAtemp)"
   },
   {
    "id": "01001270012B6000",
@@ -1337,6 +1657,16 @@
    "autor": "legendness12 (GBAtemp)"
   },
   {
+   "id": "01008F2005154000",
+   "juego": "South Park: The Fractured but Whole",
+   "titulo": "Historia principal terminada",
+   "descripcion": "Historia principal y los DLC «From Dusk Till Casa Bonita» y «Bring the Crunch» terminados, 835 de poder. Falta Danger Deck. Pide la versión 1.05 y los 6 DLC instalados.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/south-park-tfbw-historia.zip",
+   "fuente": "https://gbatemp.net/download/south-park-the-fractured-but-whole-100-main-story-some-complete-dlc-835-might.39982/",
+   "autor": "daicahuyoi (GBAtemp)"
+  },
+  {
    "id": "01003BC0000A0000",
    "juego": "Splatoon 2",
    "titulo": "100% sin conexión",
@@ -1355,6 +1685,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/splatoon3-100.zip",
    "fuente": "https://gbatemp.net/posts/10507133/",
    "autor": "FRKN4O, jugada sin trucos (GBAtemp)"
+  },
+  {
+   "id": "010077B00E046000",
+   "juego": "Spyro Reignited Trilogy",
+   "titulo": "112%: los tres juegos",
+   "descripcion": "Todo en los tres juegos: gemas, dragones, orbes, huevos, puntos de habilidad y finales (Spyro 1 al 120%, Spyro 2 al 100% y Spyro 3 al 117%).",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/spyro-reignited-112.zip",
+   "fuente": "https://gbatemp.net/download/spyro-reingited-trilogy-112-save-file.39905/",
+   "autor": "championgamer (GBAtemp)"
   },
   {
    "id": "0100E65002BB8000",
@@ -1395,6 +1735,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/sdbh-world-mission-100.zip",
    "fuente": "Colección de partidas de la comunidad",
    "autor": "Comunidad"
+  },
+  {
+   "id": "01003FB00C5A8000",
+   "juego": "Super Kirby Clash",
+   "titulo": "100%",
+   "descripcion": "Nivel 100, todas las mejoras y misiones en platino. Si quedan las misiones «conectarse a la eShop» e «ingresar una contraseña», se completan al hacerlas.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/super-kirby-clash-100.zip",
+   "fuente": "https://gbatemp.net/download/super-kirby-clash-100-save-file.36143/",
+   "autor": "GameSystem (GBAtemp)"
   },
   {
    "id": "010049900F546000",
@@ -1521,6 +1871,16 @@
    "licencia": "CC BY-NC-ND 4.0"
   },
   {
+   "id": "0100B2E01D166000",
+   "juego": "Tales of Graces f Remastered",
+   "titulo": "100%",
+   "descripcion": "Todo desbloqueado: misiones, libros, objetos, títulos, compendio, pruebas y escenas (versión 1.0.3 con todos los DLC). Trae además dos partidas de inicio.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/tales-of-graces-f-100.zip",
+   "fuente": "https://gbatemp.net/download/tales-of-graces-f-remastered.39224/",
+   "autor": "mohana (GBAtemp)"
+  },
+  {
    "id": "01002C0008E52000",
    "juego": "Tales of Vesperia: Definitive Edition",
    "titulo": "Partida avanzada",
@@ -1642,6 +2002,66 @@
    "autor": "Comunidad"
   },
   {
+   "id": "0100A9400C9C2000",
+   "juego": "Tokyo Mirage Sessions #FE Encore",
+   "titulo": "Lista para nueva partida+",
+   "descripcion": "Historia y mazmorra EX terminadas, lista para la nueva partida+ (jefe secreto y trajes exclusivos). Trae también partidas en los capítulos 5 y 6, antes del jefe final y en el epílogo.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/tms-encore-ng.zip",
+   "fuente": "https://gbatemp.net/download/tokyo-mirage-sessions-fe-encore-ng-completed-ng-ready.36309/",
+   "autor": "coldhunter77 (GBAtemp)"
+  },
+  {
+   "id": "010024601BB16000",
+   "juego": "Tomb Raider I-III Remastered",
+   "titulo": "Los tres juegos terminados",
+   "descripcion": "Los tres juegos terminados con trajes alternativos y el nivel secreto «All Hallows». Faltan el selector de niveles del DLC y las armas doradas.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/tomb-raider-1-3-completos.zip",
+   "fuente": "https://gbatemp.net/download/nsw-saves-1-0-7-tomb-raider-i-ii-iii-remastered.39128/",
+   "autor": "ZeldaNohansen (GBAtemp)"
+  },
+  {
+   "id": "0100CC00102B4000",
+   "juego": "Tony Hawk's Pro Skater 1 + 2",
+   "titulo": "Casi 100%",
+   "descripcion": "Los dos juegos terminados, casi toda la ropa y personalización, Roswell desbloqueado. Faltan Jack Black, algunas tablas, letras y grafitis.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/thps12-casi-100.zip",
+   "fuente": "https://gbatemp.net/download/tony-hawk-1-2-sudo-100-save-download.37196/",
+   "autor": "NightTimeNoctis (GBAtemp)"
+  },
+  {
+   "id": "01000AD01F94A000",
+   "juego": "Tony Hawk's Pro Skater 3 + 4",
+   "titulo": "Modo normal terminado",
+   "descripcion": "Todas las misiones del modo normal, todos los puntos de estadística y logos. Desafíos pro desbloqueados pero sin terminar, y faltan algunas tablas ocultas.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/thps34-modo-normal.zip",
+   "fuente": "https://gbatemp.net/download/tony-hawks-pro-skater-3-4-normal-mode-beat.39219/",
+   "autor": "Whitefright (GBAtemp)"
+  },
+  {
+   "id": "0100CC80140F8000",
+   "juego": "Triangle Strategy",
+   "titulo": "Casi completa",
+   "descripcion": "Partida avanzada. Falta un personaje y probablemente algunas rutas secundarias.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/triangle-strategy-casi.zip",
+   "fuente": "https://gbatemp.net/download/triangle-strategy-0100cc80140f8000.37405/",
+   "autor": "Fyrus (GBAtemp)"
+  },
+  {
+   "id": "010099700B01A000",
+   "juego": "Valiant Hearts: The Great War",
+   "titulo": "100%",
+   "descripcion": "Todo desbloqueado.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/valiant-hearts-100.zip",
+   "fuente": "https://gbatemp.net/download/valiant-hearts-the-great-war-100-save-file.39057/",
+   "autor": "Lt. Lynx (GBAtemp)"
+  },
+  {
    "id": "0100563010E0C000",
    "juego": "WarioWare: Get It Together!",
    "titulo": "100%",
@@ -1690,6 +2110,16 @@
    "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/xenoblade-de-historia.zip",
    "fuente": "https://gbatemp.net/posts/9085243/",
    "autor": "Moe87 (GBAtemp)"
+  },
+  {
+   "id": "010022F00DA66000",
+   "juego": "Yooka-Laylee and the Impossible Lair",
+   "titulo": "100%",
+   "descripcion": "Todas las monedas, tónicos, guardias abeja, logros y niveles, con la Guarida Imposible terminada.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/yooka-laylee-il-100.zip",
+   "fuente": "https://gbatemp.net/download/yooka-laylee-and-the-impossible-lair-100-save.39015/",
+   "autor": "championgamer (GBAtemp)"
   },
   {
    "id": "01006000040C2000",
