@@ -117,9 +117,9 @@
         "revisado": 4
     },
     "https://gitlab.com/pipensx-group/pipensx/-/releases/permalink/latest/downloads/pipensx.nro": {
-        "fecha": "2026-11-12T20:17:28Z",
+        "fecha": "2026-12-02T19:07:13Z",
         "version": "",
-        "nro_version": "1.7.1",
+        "nro_version": "1.8.0",
         "icono": "f62236170201.jpg",
         "revisado": 4
     },
@@ -177,7 +177,7 @@
         "icono": "e12edc01e094.jpg",
         "revisado": 4
     },
-    "https://github.com/xlanor/akira/releases/latest/download/akira.nro": {
+    "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro": {
         "fecha": "2026-12-01T00:31:20Z",
         "version": "v1.0.6",
         "nro_version": "1.0.6",
@@ -254,9 +254,9 @@
         "icono": "6f7d6fcfb236.jpg",
         "revisado": 4
     },
-    "https://github.com/o0Zz/sys-con/releases/download/2.1.0/sys-con-2.1.0.zip": {
-        "fecha": "2026-11-06T07:07:22Z",
-        "version": "2.1.0",
+    "https://github.com/o0Zz/sys-con/releases/download/2.1.2/sys-con-2.1.2.zip": {
+        "fecha": "2026-11-26T06:17:06Z",
+        "version": "2.1.2",
         "nros": [
             {
                 "ruta": "/switch/sys-con.nro",
@@ -464,13 +464,13 @@
         "icono": "c6b646e9caa7.jpg",
         "revisado": 4
     },
-    "https://github.com/DeLFuS77/NXDock/releases/download/0.9.0-beta.15/NXDock-0.9.0-beta.15-sd.zip": {
-        "fecha": "2026-11-25T14:40:57Z",
-        "version": "0.9.0-beta.15",
+    "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0-rc.7/NXDock-1.0.0-rc.7-sd.zip": {
+        "fecha": "2026-12-02T10:13:19Z",
+        "version": "1.0.0-rc.7",
         "nros": [
             {
                 "ruta": "/switch/NXDock/NXDock.nro",
-                "version": "0.9.0-beta.15"
+                "version": "1.0.0-rc.7"
             }
         ],
         "icono": "46598751f988.jpg",
@@ -562,9 +562,9 @@
         "icono": "aad4343ca7da.jpg",
         "revisado": 4
     },
-    "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23-beta3/switch-frame-tap-0.7.23-beta3-switch.zip": {
-        "fecha": "2026-11-17T20:57:49Z",
-        "version": "v0.7.23-beta3",
+    "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23/switch-frame-tap-0.7.23-switch.zip": {
+        "fecha": "2026-11-20T00:41:20Z",
+        "version": "v0.7.23",
         "nros": [
             {
                 "ruta": "/switch/switch-frame-tap/switch-frame-tap.nro",
