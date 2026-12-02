@@ -199,7 +199,6 @@
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) [Actualización 0.4.2] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip",
         "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
-        "Crash Twinsanity": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/twin.zip",
         "God of War Collection (1 + 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip",
         "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
         "Shadow of the Colossus": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip",
@@ -268,7 +267,6 @@
         "Skate 3 (Tarda en arrancar)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
         "Ultrakill": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip",
         "Def Jam: Fight For NY": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip",
-        "Ultimate Spider Man": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spider.zip",
         "PES 2021": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip",
         "Conker's Bad Fur Day": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conker.zip",
         "Driver 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip",
@@ -1356,7 +1354,10 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
+            "reemplaza": [
+                "Crash Twinsanity"
+            ]
         },
         "Asura's Wrath": {
             "partes": [
@@ -1443,7 +1444,10 @@
                     "grupo": "Idioma"
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
+            "reemplaza": [
+                "Ultimate Spider Man"
+            ]
         },
         "Call of Duty: Black Ops II Online (Multijugador y Zombies)": {
             "partes": [
@@ -1889,11 +1893,6 @@
             ],
             "actualizacion": true
         },
-        "Crash Twinsanity": {
-            "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/twin.zip"
-            ]
-        },
         "God of War Collection (1 + 2)": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip"
@@ -2228,11 +2227,6 @@
         "Def Jam: Fight For NY": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip"
-            ]
-        },
-        "Ultimate Spider Man": {
-            "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spider.zip"
             ]
         },
         "PES 2021": {

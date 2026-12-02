@@ -30,6 +30,9 @@ Los ports propios van en "ports_propios" (nombre -> {"partes": [url, ...],
 "icono": url}) y nadie los toca: se suman primero a "apps_ports", "iconos_ports"
 y "ports" en cada pasada.
 
+Un propio puede llevar "reemplaza": [nombre, ...] con los ports de
+alucardiio-yt que son el mismo juego con otro nombre: esos salen de la lista.
+
 Los cambios a ports de alucardiio-yt van en "ports_cambios" (nombre tal como
 está en ports.json -> {"url": nueva, "icono": nuevo}): se aplican en su lugar
 de la lista en cada pasada. Si el nombre ya no existe, se avisa y no pasa nada.
@@ -200,12 +203,20 @@ def main():
 
     # Un propio con el mismo nombre que uno de alucardiio-yt lo reemplaza: si
     # su link cambia, el nuestro no se entera solo. Que quede a la vista.
-    for nombre in (catalogo.get("ports_propios") or {}):
-        de_ellos = [u for n, u in ports.items() if n == nombre or PARTE.match(n) and PARTE.match(n).group(1).strip() == nombre]
-        if de_ellos:
-            print(f"aviso: «{nombre}» es propio y reemplaza al de alucardiio-yt ({', '.join(de_ellos)})")
+    # "reemplaza": nombres de alucardiio-yt que son el mismo juego con otro
+    # nombre (p. ej. «Ultimate Spider Man» para nuestro «Ultimate Spider-Man»):
+    # el suyo sale de la lista y queda solo el nuestro.
+    nombres_propios = set()
+    for nombre, datos in (catalogo.get("ports_propios") or {}).items():
+        otros = datos.get("reemplaza", []) if isinstance(datos, dict) else []
+        for propio in [nombre] + [o for o in otros if isinstance(o, str)]:
+            nombres_propios.add(propio)
+            de_ellos = [u for n, u in ports.items() if n == propio or PARTE.match(n) and PARTE.match(n).group(1).strip() == propio]
+            if de_ellos:
+                print(f"aviso: «{nombre}» es propio y reemplaza al de alucardiio-yt «{propio}» ({', '.join(de_ellos)})")
+            elif propio != nombre:
+                print(f"aviso: «{nombre}» reemplaza a «{propio}», que ya no está en ports.json")
     # Los propios primero, después los de alucardiio-yt.
-    nombres_propios = set(catalogo.get("ports_propios") or {})
 
     def es_propio(n):
         m = PARTE.match(n)
