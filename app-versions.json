@@ -495,7 +495,7 @@
         "icono": "c0e7ab524d45.jpg",
         "revisado": 4
     },
-    "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX-full.zip": {
+    "https://github.com/ad3333m/CardsNX/releases/download/latest/HomeNX-full.zip": {
         "fecha": "2026-11-29T19:44:18Z",
         "version": "latest",
         "nros": [
@@ -527,21 +527,21 @@
         "icono": "36ac927e25b1.jpg",
         "revisado": 4
     },
-    "https://github.com/ad3333m/homenx/releases/download/latest/NXToggle.nro": {
+    "https://github.com/ad3333m/CardsNX/releases/download/latest/NXToggle.nro": {
         "fecha": "2026-11-29T19:22:44Z",
         "version": "latest",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 4
     },
-    "https://github.com/ad3333m/homenx/releases/download/cardsnx/CardsNX.nro": {
+    "https://github.com/ad3333m/CardsNX/releases/download/cardsnx/CardsNX.nro": {
         "fecha": "2026-11-29T19:22:48Z",
         "version": "cardsnx",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
         "revisado": 4
     },
-    "https://github.com/ad3333m/homenx/releases/download/latest/HomeNX.nro": {
+    "https://github.com/ad3333m/HomeNX-Legacy/releases/download/final/HomeNX.nro": {
         "fecha": "2026-11-29T19:22:45Z",
         "version": "latest",
         "nro_version": "1.2.0",
