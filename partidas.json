@@ -101,6 +101,16 @@
    "autor": "FRKN4O, jugada sin trucos (GBAtemp)"
   },
   {
+   "id": "0100698009C6E000",
+   "juego": "Blasphemous",
+   "titulo": "144%: nueva partida+",
+   "descripcion": "Juego completo al 144% con todos los DLC, lista en nueva partida+, en la primera ranura. Es una partida de PC pasada al formato de Switch y probada en consola. Los aspectos y logros de tu consola se quedan como estaban.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/blasphemous-144-ng.zip",
+   "fuente": "",
+   "autor": "Comunidad (partida de PC)"
+  },
+  {
    "id": "0100BF500207C000",
    "juego": "Bloodstained: Ritual of the Night",
    "titulo": "100%",
