@@ -111,6 +111,16 @@
    "autor": "Comunidad (partida de PC)"
   },
   {
+   "id": "010040801A4C8000",
+   "juego": "Blasphemous 2",
+   "titulo": "100%",
+   "descripcion": "Juego al 100% en la primera ranura. Es una partida de PC pasada al formato de Switch y probada en consola con la última versión y el DLC Mea Culpa.",
+   "raiz": "",
+   "url": "https://github.com/ohquebacan/Partidas/releases/download/gbatemp/blasphemous2-100.zip",
+   "fuente": "",
+   "autor": "Comunidad (partida de PC)"
+  },
+  {
    "id": "0100BF500207C000",
    "juego": "Bloodstained: Ritual of the Night",
    "titulo": "100%",
