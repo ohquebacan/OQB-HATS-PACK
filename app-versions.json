@@ -131,9 +131,9 @@
         "revisado": 4
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro": {
-        "fecha": "2026-11-24T06:36:34Z",
+        "fecha": "2026-12-03T05:11:52Z",
         "version": "1.0",
-        "nro_version": "3.3.2",
+        "nro_version": "3.4.2",
         "icono": "876cfd6d6846.jpg",
         "revisado": 4
     },
@@ -1619,6 +1619,22 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5fbabbdfbe53.jpg",
+        "revisado": 4
+    },
+    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip": {
+        "fecha": "2026-12-03T00:01:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon-ds-wide/pokemon-ds-wide.nro",
+            "/switch/pokemon-ds-wide/FONT-LICENSES.txt",
+            "/switch/pokemon-ds-wide/HOW-TO.txt"
+        ],
+        "bytes": 2145234307,
+        "descomprimido": 2145229709,
+        "icono": "0b53955be825.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokdex.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed2963cb3b65.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": {
