@@ -60,8 +60,15 @@ ACTUALIZACION = re.compile(r"^\(\s*SOLO\s+ACTUALIZACI[OÓ]N\s*\)\s*", re.IGNOREC
 
 def leer_origen():
     pedido = urllib.request.Request(ORIGEN, headers={"User-Agent": AGENTE})
-    with urllib.request.urlopen(pedido, timeout=60) as r:
-        datos = json.loads(r.read().decode("utf-8"), object_pairs_hook=OrderedDict)
+    try:
+        with urllib.request.urlopen(pedido, timeout=60) as r:
+            datos = json.loads(r.read().decode("utf-8"), object_pairs_hook=OrderedDict)
+    except Exception as error:
+        # Sin el original se sigue con la última copia buena: los ports propios
+        # se suman igual y la lista de alucardiio-yt queda como estaba.
+        print(f"aviso: no se pudo leer ports.json ({error}); se usa {RESPALDO}")
+        with open(RESPALDO, encoding="utf-8") as fichero:
+            datos = json.load(fichero, object_pairs_hook=OrderedDict)
     if not isinstance(datos, dict):
         raise ValueError("ports.json no es un objeto")
     leer_origen.crudo = datos

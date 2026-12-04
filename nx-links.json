@@ -198,6 +198,7 @@
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-6.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) [Actualización 0.4.2] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip",
+        "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
         "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
         "God of War Collection (1 + 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip",
         "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
@@ -1513,6 +1514,12 @@
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
             ]
+        },
+        "Minecraft Java (Horizon)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg"
         }
     },
     "ports_cambios": {
@@ -1572,6 +1579,7 @@
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
+        "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/twin.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/twin.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png",
@@ -1927,6 +1935,11 @@
                     "nro": "/switch/t6game/t6zm.nro",
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
+            ]
+        },
+        "Minecraft Java (Horizon)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ]
         },
         "9th SEP: Grand Theft Auto V": {
