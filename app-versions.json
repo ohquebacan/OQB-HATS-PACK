@@ -1096,6 +1096,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/20b7aef76de6.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/mnho.zip": {
+        "fecha": "2026-12-04T22:43:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/horizon/horizon.nro",
+            "/switch/horizon/resources/worldgen/blocks/survival-rules.json",
+            "/switch/horizon/resources/worldgen/blocks/survival-extra-definitions.json"
+        ],
+        "bytes": 834937031,
+        "descomprimido": 1264549681,
+        "icono": "b194be9805d0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e7d85f44d22.jpg",
+        "revisado": 4
+    },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": {
         "fecha": "2026-09-15T20:15:52Z",
         "version": "21.2.0",
