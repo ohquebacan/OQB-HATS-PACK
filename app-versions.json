@@ -1097,15 +1097,15 @@
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/mnho.zip": {
-        "fecha": "2026-12-04T22:43:20Z",
+        "fecha": "2026-12-04T23:19:29Z",
         "version": "new",
         "marcas": [
             "/switch/horizon/horizon.nro",
-            "/switch/horizon/resources/worldgen/blocks/survival-rules.json",
-            "/switch/horizon/resources/worldgen/blocks/survival-extra-definitions.json"
+            "/switch/horizon/client.txt",
+            "/switch/horizon/resources.hzpak"
         ],
-        "bytes": 834937031,
-        "descomprimido": 1264549681,
+        "bytes": 651644784,
+        "descomprimido": 755009007,
         "icono": "b194be9805d0.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg",
