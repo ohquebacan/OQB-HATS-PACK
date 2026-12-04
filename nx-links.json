@@ -208,6 +208,7 @@
         "Metroid Fusion": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip",
         "Metroid: Zero Mission": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip",
         "GoldenEye 007": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
+        "StarCraft 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/craft64.zip",
         "Mortal Kombat: Shaolin Monks": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip",
         "Need For Speed: Hot Pursuit 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip",
         "Need For Speed: Carbon": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip",
@@ -221,8 +222,12 @@
         "Condemned Criminal Origins": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip",
         "Bloody Roar Extreme": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blodext.zip",
         "Jak 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip",
+        "Guitar Hero 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip",
         "The Godfather: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
+        "Sheep Dog Wolf Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip",
         "Harvest Moon: Magical Melody": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
+        "Fallout 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip",
+        "Fallout 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip",
         "Gran Turismo 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip",
         "Gran Turismo 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip",
         "Max Payne 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip",
@@ -259,12 +264,14 @@
         "Castlevania: Harmony of Despair": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip",
         "Castlevania: Symphony of the Night": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip",
         "Star Wars Rogue Squadron": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip",
+        "Fear And Hunger": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hunger.zip",
         "Soul Calibur 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soulc.zip",
         "Luigi's Mansion": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/luigi.zip",
         "Starfox Adventures": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sfa.zip",
         "Super Paper Mario": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spmw.zip",
         "Super Mario Strikers": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip",
         "Mario Party 4": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip",
+        "MegaMan X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip",
         "Skate 3 (Tarda en arrancar)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
         "Ultrakill": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip",
         "Def Jam: Fight For NY": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip",
@@ -279,6 +286,7 @@
         "Halo: Combat Evolved": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hce.zip",
         "Super Smash Bros Remix": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip",
         "Super Smash Bros 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip",
+        "Super Smash Bros Melee": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip",
         "FlatOut 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip",
         "Midnight Club 3: DUB EDITION": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip",
         "Shank 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip",
@@ -288,15 +296,21 @@
         "Bully": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip",
         "Super Mario World Remastered": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip",
         "Super Mario Bros Remastered": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip",
-        "Grand Theft Auto: San Andreas": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/g54.zip",
+        "Grand Theft Auto: San Andreas": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
         "Grand Theft Auto: Chinatown Wars": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip",
         "Grand Theft Auto: Liberty City Stories": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip",
+        "Grand Theft Auto: Vice City Stories": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip",
+        "Animal Crossing (Gamecube)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip",
         "Animal Crossing: Pocket Camp": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip",
         "After Burner Climax": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip",
         "Crazy Taxi": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip",
         "Crazy Taxi (Dreamcast)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip",
+        "Dead Space Sabotage": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip",
+        "Ducktales Remastered": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip",
         "Celeste 64": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip",
+        "Donkey Kong 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip",
         "Dr. Mario Mania": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip",
+        "Dan The Man": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/danman.zip",
         "Final Fantasy III: 3D Remake": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip",
         "TLOZ: Twilight Princess": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Dusk.zip",
         "TLOZ: Majoras Mask": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip",
@@ -305,9 +319,13 @@
         "Final Fantasy: Dimensions II": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd2.zip",
         "Final Fantasy IV: 3D Remake": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip",
         "Final Fantasy IV: The After Years": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip",
+        "Battleblock Theater": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip",
+        "Asphalt Airborne 8": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip",
         "Angry Birds 1": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip",
         "Angry Birds Journey": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip",
         "Angry Birds 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip",
+        "Angry Birds Space": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip",
+        "Angry Birds Star Wars 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip",
         "Castle of Illusion": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip",
         "Bad Piggies": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip",
         "The Simpsons: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip",
@@ -319,6 +337,8 @@
         "Sonic Triple Trouble 16-Bit": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip",
         "Sonic The Hedgehog (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
         "Sonic The Hedgehog (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip",
+        "Conker Live and Reloaded (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive1.zip",
+        "Conker Live and Reloaded (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive2.zip",
         "Mortal Kombat 9 Komplete Edition (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip",
         "Mortal Kombat 9 Komplete Edition (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip",
         "Mass Effect (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
@@ -1563,6 +1583,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/craft64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/craft64.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshot.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
@@ -1576,8 +1597,12 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conded.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blodext.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blodext.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jak2.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gh3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sheep.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout1.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png",
@@ -1613,6 +1638,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cashd.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rogue.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hunger.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hunger.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soulc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soulc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/luigi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/luigi.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sfa.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sfa.png",
@@ -1620,6 +1646,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skrs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mp4.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/b3x.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/b3x.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/megax.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultra.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dfj.png",
@@ -1635,6 +1662,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hce.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hce.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smashr.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank1.png",
@@ -1644,15 +1672,21 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bull.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smw.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/g54.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtacw.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtavcs.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animalgc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sabotage.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drm.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/danman.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/danman.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff3d.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Dusk.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldatp.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldamm.png",
@@ -1661,9 +1695,13 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffd2.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4d.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battleb.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/airbone.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang1.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bp.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simpg.png",
@@ -1675,6 +1713,8 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conkerlive.png",
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conkerlive.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
@@ -1940,6 +1980,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip"
             ]
         },
+        "StarCraft 64": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/craft64.zip"
+            ]
+        },
         "Mortal Kombat: Shaolin Monks": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip"
@@ -2001,14 +2046,34 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip"
             ]
         },
+        "Guitar Hero 3": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip"
+            ]
+        },
         "The Godfather: The Game": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip"
             ]
         },
+        "Sheep Dog Wolf Game": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip"
+            ]
+        },
         "Harvest Moon: Magical Melody": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip"
+            ]
+        },
+        "Fallout 1": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip"
+            ]
+        },
+        "Fallout 2": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip"
             ]
         },
         "Gran Turismo 2": {
@@ -2191,6 +2256,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip"
             ]
         },
+        "Fear And Hunger": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hunger.zip"
+            ]
+        },
         "Soul Calibur 2": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soulc.zip"
@@ -2219,6 +2289,11 @@
         "Mario Party 4": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip"
+            ]
+        },
+        "MegaMan X": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip"
             ]
         },
         "Skate 3 (Tarda en arrancar)": {
@@ -2291,6 +2366,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip"
             ]
         },
+        "Super Smash Bros Melee": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip"
+            ]
+        },
         "FlatOut 2": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip"
@@ -2338,7 +2418,7 @@
         },
         "Grand Theft Auto: San Andreas": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/g54.zip"
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip"
             ]
         },
         "Grand Theft Auto: Chinatown Wars": {
@@ -2349,6 +2429,16 @@
         "Grand Theft Auto: Liberty City Stories": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip"
+            ]
+        },
+        "Grand Theft Auto: Vice City Stories": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip"
+            ]
+        },
+        "Animal Crossing (Gamecube)": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip"
             ]
         },
         "Animal Crossing: Pocket Camp": {
@@ -2371,14 +2461,34 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip"
             ]
         },
+        "Dead Space Sabotage": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip"
+            ]
+        },
+        "Ducktales Remastered": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip"
+            ]
+        },
         "Celeste 64": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip"
             ]
         },
+        "Donkey Kong 64": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip"
+            ]
+        },
         "Dr. Mario Mania": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip"
+            ]
+        },
+        "Dan The Man": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/danman.zip"
             ]
         },
         "Final Fantasy III: 3D Remake": {
@@ -2421,6 +2531,16 @@
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip"
             ]
         },
+        "Battleblock Theater": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip"
+            ]
+        },
+        "Asphalt Airborne 8": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip"
+            ]
+        },
         "Angry Birds 1": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip"
@@ -2434,6 +2554,16 @@
         "Angry Birds 2": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip"
+            ]
+        },
+        "Angry Birds Space": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip"
+            ]
+        },
+        "Angry Birds Star Wars 2": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip"
             ]
         },
         "Castle of Illusion": {
@@ -2485,6 +2615,12 @@
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth2.zip"
+            ]
+        },
+        "Conker Live and Reloaded": {
+            "partes": [
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive1.zip",
+                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive2.zip"
             ]
         },
         "Mortal Kombat 9 Komplete Edition": {
