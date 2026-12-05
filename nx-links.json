@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Half-Life 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
+        "Half-Life 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip",
+        "Half-Life 2 [Episode One] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip",
+        "Half-Life 2 [Episode Two] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip",
         "Prototype 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip",
         "Geometry Dash Meltdown": "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip",
         "Geometry Dash SubZero": "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip",
@@ -328,12 +332,12 @@
         "Hitman Go": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip",
         "Bully": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip",
         "Super Mario World Remastered": "https://github.com/erobles546/apps/releases/download/new/SWM.zip",
-        "Super Mario Bros Remastered": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip",
+        "Super Mario Bros Remastered": "https://github.com/erobles546/apps/releases/download/new/SMBR.zip",
         "Grand Theft Auto: San Andreas": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
-        "Grand Theft Auto: Chinatown Wars": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip",
+        "Grand Theft Auto: Chinatown Wars": "https://github.com/erobles546/apps/releases/download/new/CTW.zip",
         "Grand Theft Auto: Liberty City Stories": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip",
         "Grand Theft Auto: Vice City Stories": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip",
-        "Animal Crossing (Gamecube)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip",
+        "Animal Crossing (Gamecube)": "https://github.com/erobles546/apps/releases/download/new/ACGC.zip",
         "Animal Crossing: Pocket Camp": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip",
         "After Burner Climax": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip",
         "Crazy Taxi": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip",
@@ -356,12 +360,12 @@
         "Final Fantasy IV: The After Years": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip",
         "Battleblock Theater": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip",
         "Asphalt 8: Airborne": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip",
-        "Angry Birds 1": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip",
+        "Angry Birds 1": "https://github.com/erobles546/apps/releases/download/new/AB1.zip",
         "Angry Birds Journey": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip",
-        "Angry Birds 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip",
+        "Angry Birds 2": "https://github.com/erobles546/apps/releases/download/new/AB2.zip",
         "Angry Birds Space": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip",
         "Angry Birds Star Wars 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip",
-        "Castle of Illusion": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip",
+        "Castle of Illusion": "https://github.com/erobles546/apps/releases/download/new/COI.zip",
         "Bad Piggies": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip",
         "The Simpsons: The Game (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
         "The Simpsons: The Game (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
@@ -2222,25 +2226,108 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg",
+            "creditos": "naga"
         },
         "Geometry Dash Meltdown": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg",
+            "creditos": "naga"
         },
         "Geometry Dash SubZero": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
+            "creditos": "naga"
         },
         "Geometry Dash World": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-WORLD.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-world.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-world.jpg",
+            "creditos": "naga"
+        },
+        "Animal Crossing (Gamecube)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ACGC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-gc-portada.jpg",
+            "creditos": "ACreTeam, FlyingMeta"
+        },
+        "Castle of Illusion": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/COI.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castle-of-illusion-portada.jpg",
+            "creditos": "naga"
+        },
+        "Grand Theft Auto: Chinatown Wars": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CTW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-chinatown-wars-portada.jpg",
+            "creditos": "naga"
+        },
+        "Angry Birds 1": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AB1.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-classic-portada.jpg",
+            "creditos": "ChanseyIsTheBest"
+        },
+        "Angry Birds 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AB2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-2-portada.jpg",
+            "creditos": "naga"
+        },
+        "Super Mario Bros Remastered": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SMBR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-bros-remastered-portada.jpg",
+            "creditos": "delson"
+        },
+        "Half-Life 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Half-Life 2",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip"
+                    ],
+                    "grupo": "Juego"
+                },
+                {
+                    "nombre": "Episode One",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip"
+                    ],
+                    "grupo": "Juego"
+                },
+                {
+                    "nombre": "Episode Two",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip"
+                    ],
+                    "grupo": "Juego"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+            "creditos": "naga"
         }
     },
     "ports_cambios": {
@@ -2284,9 +2371,19 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg"
+        },
+        "Super Mario 64": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg"
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
@@ -2444,12 +2541,12 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hitmango.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bull.png",
         "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png",
+        "https://github.com/erobles546/apps/releases/download/new/SMBR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-bros-remastered-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtacw.png",
+        "https://github.com/erobles546/apps/releases/download/new/CTW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-chinatown-wars-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtavcs.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animalgc.png",
+        "https://github.com/erobles546/apps/releases/download/new/ACGC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-gc-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png",
@@ -2472,12 +2569,12 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battleb.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asphalt-8-airborne-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang1.png",
+        "https://github.com/erobles546/apps/releases/download/new/AB1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-classic-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png",
+        "https://github.com/erobles546/apps/releases/download/new/AB2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-2-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png",
+        "https://github.com/erobles546/apps/releases/download/new/COI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castle-of-illusion-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bp.png",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
@@ -2568,9 +2665,46 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh23.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SAINTSEIYA.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/saint-seiya-soldiers-soul-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg"
     },
     "ports": {
+        "Half-Life 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Half-Life 2",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip"
+                    ],
+                    "grupo": "Juego"
+                },
+                {
+                    "nombre": "Episode One",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip"
+                    ],
+                    "grupo": "Juego"
+                },
+                {
+                    "nombre": "Episode Two",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip"
+                    ],
+                    "grupo": "Juego"
+                }
+            ],
+            "creditos": "naga"
+        },
         "Prototype 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip"
@@ -2580,17 +2714,20 @@
         "Geometry Dash Meltdown": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip"
-            ]
+            ],
+            "creditos": "naga"
         },
         "Geometry Dash SubZero": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip"
-            ]
+            ],
+            "creditos": "naga"
         },
         "Geometry Dash World": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH-WORLD.zip"
-            ]
+            ],
+            "creditos": "naga"
         },
         "Dead Space 2": {
             "partes": [
@@ -3422,7 +3559,8 @@
         "Geometry Dash": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GDASH.zip"
-            ]
+            ],
+            "creditos": "naga"
         },
         "Hitman Go": {
             "partes": [
@@ -3442,8 +3580,9 @@
         },
         "Super Mario Bros Remastered": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/SMBR.zip"
+            ],
+            "creditos": "delson"
         },
         "Grand Theft Auto: San Andreas": {
             "partes": [
@@ -3452,8 +3591,9 @@
         },
         "Grand Theft Auto: Chinatown Wars": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/CTW.zip"
+            ],
+            "creditos": "naga"
         },
         "Grand Theft Auto: Liberty City Stories": {
             "partes": [
@@ -3467,8 +3607,9 @@
         },
         "Animal Crossing (Gamecube)": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/ACGC.zip"
+            ],
+            "creditos": "ACreTeam, FlyingMeta"
         },
         "Animal Crossing: Pocket Camp": {
             "partes": [
@@ -3607,8 +3748,9 @@
         },
         "Angry Birds 1": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/AB1.zip"
+            ],
+            "creditos": "ChanseyIsTheBest"
         },
         "Angry Birds Journey": {
             "partes": [
@@ -3617,8 +3759,9 @@
         },
         "Angry Birds 2": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/AB2.zip"
+            ],
+            "creditos": "naga"
         },
         "Angry Birds Space": {
             "partes": [
@@ -3632,8 +3775,9 @@
         },
         "Castle of Illusion": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/COI.zip"
+            ],
+            "creditos": "naga"
         },
         "Bad Piggies": {
             "partes": [
