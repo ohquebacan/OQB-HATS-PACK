@@ -351,8 +351,9 @@
         "Mortal Kombat 9 Komplete Edition (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip",
         "Mass Effect (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
         "Mass Effect (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip",
-        "Blur (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip",
-        "Blur (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip",
+        "Blur (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
+        "Blur (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
+        "Blur (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip",
         "Ultimate Marvel vs Capcom 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
         "Ultimate Marvel vs Capcom 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip",
         "DmC: Devil May Cry (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip",
@@ -1378,6 +1379,14 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Blur": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg"
+        },
         "Deadpool": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
@@ -1907,8 +1916,9 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png",
+        "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
@@ -2875,8 +2885,9 @@
         },
         "Blur": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip"
             ]
         },
         "Ultimate Marvel vs Capcom 3": {
