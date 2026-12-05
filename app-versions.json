@@ -3533,37 +3533,53 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f4f21cdf1b90.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip": {
-        "fecha": "2026-11-23T07:27:11Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip": {
+        "fecha": "2026-12-05T07:21:47Z",
+        "version": "new",
         "marcas": [
             "/switch/blur-nx/blur-nx.nro",
-            "/switch/blur-nx/deko3d_glsl.bin",
-            "/switch/blur-nx/deko3d_shaders.bin"
+            "/switch/blur-nx/README.txt",
+            "/switch/blur-nx/deko3d_glsl.bin"
         ],
-        "bytes": 3241202442,
-        "descomprimido": 3420309761,
-        "icono": "89a5ad221d76.jpg",
+        "bytes": 2017044254,
+        "descomprimido": 2132328584,
+        "icono": "10e279fea585.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17f7ef23fe93.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da20beb18560.jpg",
+        "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip": {
-        "fecha": "2026-11-23T07:29:28Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip": {
+        "fecha": "2026-12-05T07:21:46Z",
+        "version": "new",
         "marcas": [
-            "/switch/blur-nx/game_root/layer1/cache/root_streaming.pak",
-            "/switch/blur-nx/game_root/layer1/levels/jpn_mharuna/Level.level.lz4b",
-            "/switch/blur-nx/game_root/layer1/levels/jpn_mharuna/Level.levelphysics.lz4b"
+            "/switch/blur-nx/game_root/cache/root_streaming.pak",
+            "/switch/blur-nx/game_root/cache/shaders-speed.pak",
+            "/switch/blur-nx/game_root/default.xex"
         ],
-        "bytes": 2313767730,
-        "descomprimido": 2313750668,
-        "icono": "89a5ad221d76.jpg",
+        "bytes": 1970341718,
+        "descomprimido": 2035510784,
+        "icono": "10e279fea585.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17f7ef23fe93.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da20beb18560.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip": {
+        "fecha": "2026-12-05T07:20:53Z",
+        "version": "new",
+        "marcas": [
+            "/switch/blur-nx/game_root/layer1/levels/usa_sanfran_russianhill/Level.levelstream",
+            "/switch/blur-nx/game_root/layer1/levels/usa_sanfran_sausalito/Level.level.lz4b",
+            "/switch/blur-nx/game_root/layer1/levels/usa_sanfran_sausalito/Level.levelphysics.lz4b"
+        ],
+        "bytes": 1496039626,
+        "descomprimido": 1566229444,
+        "icono": "10e279fea585.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da20beb18560.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip": {
         "fecha": "2026-12-05T03:49:35Z",
