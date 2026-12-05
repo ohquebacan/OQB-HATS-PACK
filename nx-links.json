@@ -222,8 +222,7 @@
         "Need For Speed 4: High Stakes": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshs.zip",
         "Need For Speed 5: Porsche Unleashed": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfspu.zip",
         "Need For Speed: Underground 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip",
-        "Need For Speed: Most Wanted (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp1.zip",
-        "Need For Speed: Most Wanted (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip",
+        "Need For Speed: Most Wanted": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip",
         "Dragon Ball: Budokai Tenkaichi 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip",
         "Condemned Criminal Origins": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip",
         "Bloody Roar Extreme": "https://github.com/erobles546/apps/releases/download/new/BRE.zip",
@@ -1388,6 +1387,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Need For Speed: Most Wanted": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-most-wanted-portada.jpg"
+        },
         "Call of Duty 4: Modern Warfare": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip"
@@ -2009,8 +2014,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfspu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfspu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfu2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsmw-nx.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsmw-nx.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-most-wanted-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/db3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conded.png",
         "https://github.com/erobles546/apps/releases/download/new/BRE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bloody-roar-extreme.jpg",
@@ -2471,8 +2475,7 @@
         },
         "Need For Speed: Most Wanted": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip"
             ]
         },
         "Dragon Ball: Budokai Tenkaichi 3": {
