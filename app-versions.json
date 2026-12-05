@@ -671,6 +671,21 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip": {
+        "fecha": "2026-12-05T23:10:38Z",
+        "version": "new",
+        "marcas": [
+            "/switch/angrybirdas_nx/angrybirdas_nx.nro",
+            "/switch/angrybirdas_nx/game.apk"
+        ],
+        "bytes": 259947651,
+        "descomprimido": 290075928,
+        "icono": "defce8144a70.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-epic-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0fc1ec10ebbe.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip": {
         "fecha": "2026-12-05T22:42:01Z",
         "version": "",
@@ -4001,36 +4016,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/908100c99fb4.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": {
-        "fecha": "2026-11-26T00:42:55Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip": {
+        "fecha": "2026-12-05T23:15:32Z",
         "version": "",
         "marcas": [
             "/switch/masseffect-nx/masseffect-nx.nro",
-            "/switch/masseffect-nx/cache/masseffect_native_pipelines.bin",
-            "/switch/masseffect-nx/cache/vfs_index_game_root.bin"
+            "/switch/masseffect-nx/masseffect.toml",
+            "/switch/masseffect-nx/masseffect_prewarm_list.bin"
         ],
-        "bytes": 3640143692,
-        "descomprimido": 4583526482,
-        "icono": "92c5b98822f2.jpg",
+        "bytes": 7135789945,
+        "descomprimido": 8392738514,
+        "icono": "5210b94838d9.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f4f21cdf1b90.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip": {
-        "fecha": "2026-11-26T00:48:46Z",
-        "version": "",
-        "marcas": [
-            "/switch/masseffect-nx/game_root/Layer0/ISACT/music_bunker.isb",
-            "/switch/masseffect-nx/game_root/Layer0/ISACT/music_bunker.xxx",
-            "/switch/masseffect-nx/game_root/Layer0/ISACT/music_knossos.isb"
-        ],
-        "bytes": 3306462078,
-        "descomprimido": 3306106940,
-        "icono": "92c5b98822f2.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f4f21cdf1b90.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/12eec4dd12d6.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip": {
@@ -4755,21 +4754,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cb5d5f74615e.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip": {
-        "fecha": "2026-10-19T01:06:10Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/BOZ.zip": {
+        "fecha": "2026-12-05T23:10:36Z",
+        "version": "new",
         "marcas": [
-            "/switch/boz/codboz.nro",
-            "/switch/boz/atlas56.bin",
-            "/switch/boz/atlas56.hdr"
+            "/switch/boz/boz.nro",
+            "/switch/boz/assets/app.icf",
+            "/switch/boz/assets/blackops_gles1.dz"
         ],
-        "bytes": 544799357,
-        "descomprimido": 544791033,
-        "icono": "5f80471e99c7.jpg",
+        "bytes": 225830618,
+        "descomprimido": 235220188,
+        "icono": "a63e98998cdd.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3b56682fdcf5.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/boz.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-zombies-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/42ddcd6aaf4e.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip": {
         "fecha": "2026-11-28T04:12:21Z",
