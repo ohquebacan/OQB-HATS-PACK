@@ -671,6 +671,66 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": {
+        "fecha": "2026-12-05T09:29:40Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fnv-nx/fnv.nro",
+            "/switch/fnv-nx/game_root/Data/CreditsWacky.txt",
+            "/switch/fnv-nx/game_root/Data/Fallout - Meshes.bsa"
+        ],
+        "bytes": 1341209257,
+        "descomprimido": 1390663306,
+        "icono": "bcfbbc5f22dd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e2208c682bf.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip": {
+        "fecha": "2026-12-05T09:29:49Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fnv-nx/game_root/Data/Fallout - Textures.bsa"
+        ],
+        "bytes": 1373844648,
+        "descomprimido": 1373844448,
+        "icono": "bcfbbc5f22dd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e2208c682bf.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip": {
+        "fecha": "2026-12-05T09:30:24Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fnv-nx/game_root/Data/Fallout - Voices1.bsa"
+        ],
+        "bytes": 1885800672,
+        "descomprimido": 1885800474,
+        "icono": "bcfbbc5f22dd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e2208c682bf.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip": {
+        "fecha": "2026-12-05T09:28:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fnv-nx/game_root/default.xexp",
+            "/switch/fnv-nx/update/Update.bsa",
+            "/switch/fnv-nx/update/Update.esm"
+        ],
+        "bytes": 988222002,
+        "descomprimido": 988183092,
+        "icono": "bcfbbc5f22dd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e2208c682bf.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/BEN.zip": {
         "fecha": "2026-12-05T08:28:09Z",
         "version": "new",
