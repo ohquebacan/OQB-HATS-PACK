@@ -2488,20 +2488,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip": {
-        "fecha": "2026-11-30T03:09:33Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": {
+        "fecha": "2026-12-05T16:45:18Z",
         "version": "",
         "marcas": [
             "/switch/ultrakill/ultrakill_nx.nro",
-            "/switch/ultrakill/assets/aa/AddressablesLink/link.xml",
-            "/switch/ultrakill/assets/aa/catalog.json"
+            "/switch/ultrakill/Preferences/LocalPrefs.json",
+            "/switch/ultrakill/assets/NxPort/nx_fsr.bundle"
         ],
-        "bytes": 3796534935,
-        "descomprimido": 3796487529,
-        "icono": "8b6e4e1dbbc1.jpg",
+        "bytes": 3381411184,
+        "descomprimido": 3796321164,
+        "icono": "f52dec7e1ed7.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultra.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e2db4f51e54c.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": {
