@@ -671,6 +671,70 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": {
+        "fecha": "2026-12-05T22:26:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/Prototype2/prototype2.nro",
+            "/switch/Prototype2/VERSION",
+            "/switch/Prototype2/prototype2.toml"
+        ],
+        "bytes": 7274493543,
+        "descomprimido": 7919746976,
+        "icono": "d69f007ceb6a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0bb91998bb69.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip": {
+        "fecha": "2026-12-05T22:30:28Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gdash-mlt/gdash-mlt.nro",
+            "/switch/gdash-mlt/libcocos2dcpp.so",
+            "/switch/gdash-mlt/libfmod.so"
+        ],
+        "bytes": 94372461,
+        "descomprimido": 137246247,
+        "icono": "4e5fbe878230.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/692ce4404f4e.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip": {
+        "fecha": "2026-12-05T22:30:29Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gdash-subz/gdash-subz.nro",
+            "/switch/gdash-subz/libcocos2dcpp.so",
+            "/switch/gdash-subz/libfmod.so"
+        ],
+        "bytes": 95798176,
+        "descomprimido": 138742423,
+        "icono": "08c02b71b82f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/435a878167b8.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GDASH-WORLD.zip": {
+        "fecha": "2026-12-05T22:30:33Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gdash-world/gdash-world.nro",
+            "/switch/gdash-world/libcocos2dcpp.so",
+            "/switch/gdash-world/libfmod.so"
+        ],
+        "bytes": 127420753,
+        "descomprimido": 170958921,
+        "icono": "e9264d51424c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-world.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a86587676501.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DS2.zip": {
         "fecha": "2026-12-05T22:03:14Z",
         "version": "",
@@ -1556,21 +1620,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshot.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip": {
-        "fecha": "2026-10-26T03:18:14Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSCARBON.zip": {
+        "fecha": "2026-12-05T22:28:09Z",
         "version": "",
         "marcas": [
             "/switch/nfscx/nfscx.nro",
             "/switch/nfscx/game/default.xbe",
-            "/switch/nfscx/game/NFS/ZDIR.BIN"
+            "/switch/nfscx/game/nfs/zdir.bin"
         ],
-        "bytes": 3085513275,
-        "descomprimido": 3085506035,
-        "icono": "3d9f34cc4830.jpg",
+        "bytes": 2481540457,
+        "descomprimido": 3317234046,
+        "icono": "0682362756d5.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4a96488e0065.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-carbon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fdb64d48e74e.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfs3.zip": {
         "fecha": "2026-11-02T05:14:58Z",
@@ -2828,21 +2892,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3fe901371a1f.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk64.zip": {
-        "fecha": "2026-10-19T00:35:47Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/MK64SK.zip": {
+        "fecha": "2026-12-05T22:30:05Z",
+        "version": "new",
         "marcas": [
             "/switch/mk64_spaghetti/Spaghettify.nro",
             "/switch/mk64_spaghetti/mk64.o2r",
             "/switch/mk64_spaghetti/spaghetti.o2r"
         ],
-        "bytes": 46818705,
-        "descomprimido": 46817861,
-        "icono": "eadb106e1e1b.jpg",
+        "bytes": 23425391,
+        "descomprimido": 46801617,
+        "icono": "293937803b5f.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b74d7c2a70d5.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk64.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-64-spaghetti.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5082fabd0a42.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip": {
         "fecha": "2026-10-19T00:56:22Z",
@@ -3019,21 +3083,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank2.png"
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip": {
-        "fecha": "2026-08-08T09:27:00Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/GDASH.zip": {
+        "fecha": "2026-12-05T22:30:37Z",
+        "version": "new",
         "marcas": [
-            "/switch/gdash/gdash_nx.nro",
-            "/switch/gdash/assets/achievement_01.ogg",
-            "/switch/gdash/assets/BackOnTrack.mp3"
+            "/switch/gdash/gdash.nro",
+            "/switch/gdash/libcocos2dcpp.so",
+            "/switch/gdash/libfmod.so"
         ],
-        "bytes": 195929749,
-        "descomprimido": 194738047,
-        "icono": "1fd341007cdf.jpg",
+        "bytes": 154321492,
+        "descomprimido": 194742060,
+        "icono": "31dc8e06a21a.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/256d0a09599d.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gdash.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15b477adc2ea.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": {
         "fecha": "2026-08-08T09:29:41Z",
@@ -3353,21 +3417,36 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff3d.png"
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Dusk.zip": {
-        "fecha": "2026-06-22T06:02:57Z",
-        "version": "21.2.0",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip": {
+        "fecha": "2026-12-05T22:30:12Z",
+        "version": "",
         "marcas": [
             "/switch/Dusk/dusk.nro",
-            "/dusk/achievements.json",
-            "/dusk/config.json"
+            "/dusk/game.rvz"
         ],
-        "bytes": 983385343,
-        "descomprimido": 983383619,
-        "icono": "813085717256.jpg",
+        "bytes": 953811063,
+        "descomprimido": 983228499,
+        "icono": "0e28dcb36017.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f99ded74b82a.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldatp.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e507341fe81.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": {
+        "fecha": "2026-12-05T22:30:54Z",
+        "version": "",
+        "marcas": [
+            "/texture_replacements/CREATURE/tex1_128x128_0445691327ab19f4_14.dds",
+            "/texture_replacements/CREATURE/tex1_128x128_0445691327ab19f4_14_mip1.dds",
+            "/texture_replacements/CREATURE/tex1_128x128_0445691327ab19f4_14_mip2.dds"
+        ],
+        "bytes": 2182617806,
+        "descomprimido": 2178842124,
+        "icono": "0e28dcb36017.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e507341fe81.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": {
         "fecha": "2026-05-25T04:29:06Z",
@@ -3385,21 +3464,35 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldamm.png"
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/soh.zip": {
-        "fecha": "2026-05-31T01:24:12Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/SOH.zip": {
+        "fecha": "2026-12-05T22:30:14Z",
+        "version": "new",
         "marcas": [
-            "/switch/soh/soh.nro",
-            "/switch/soh/mods/Reloaded_v10.4.2_HD.otr",
-            "/switch/soh/mods/Reloaded_v10.4.2_HD_LButton.otr"
+            "/switch/soh_debug/soh.nro",
+            "/switch/soh_debug/soh.o2r",
+            "/switch/soh_debug/oot.o2r"
         ],
-        "bytes": 1483785792,
-        "descomprimido": 3919379247,
-        "icono": "ae05aa793be7.jpg",
+        "bytes": 46515479,
+        "descomprimido": 88433040,
+        "icono": "4482374b2151.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9b09f1db8ab.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldaott.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ship-of-harkinian.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f5e19cad9a57.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SOH-HD.zip": {
+        "fecha": "2026-12-05T22:31:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/soh_debug/mods/OoT_Reloaded_v11.0.0_HD.o2r"
+        ],
+        "bytes": 1396847873,
+        "descomprimido": 4062463848,
+        "icono": "4482374b2151.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ship-of-harkinian.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f5e19cad9a57.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd.zip": {
         "fecha": "2026-08-08T07:13:30Z",
