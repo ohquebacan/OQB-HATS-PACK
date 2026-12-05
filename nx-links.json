@@ -289,7 +289,9 @@
         "PES 2021": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip",
         "Conker's Bad Fur Day": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conker.zip",
         "Driver 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip",
-        "Mario Kart Double Dash": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mkdd.zip",
+        "Mario Kart Double Dash (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip",
+        "Mario Kart Double Dash (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip",
+        "Mario Kart Double Dash (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip",
         "Mario Kart 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk64.zip",
         "Jackie Chan Stuntmaster": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip",
         "Splinter Cell Pandora Tomorrow": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip",
@@ -364,8 +366,7 @@
         "DmC: Devil May Cry (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip",
         "DmC: Devil May Cry (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip",
         "DmC: Devil May Cry (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip",
-        "Forza Horizon 1 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh11.zip",
-        "Forza Horizon 1 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh12.zip",
+        "Forza Horizon 1": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip",
         "X-Men Origins: Wolverine (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
         "X-Men Origins: Wolverine (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
         "X-Men Origins: Wolverine (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
@@ -393,8 +394,10 @@
         "Gears of War 1 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip",
         "Gears of War 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip",
         "Gears of War 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip",
-        "Metal Gear Rising (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising1.zip",
-        "Metal Gear Rising (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising2.zip",
+        "Metal Gear Rising (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip",
+        "Metal Gear Rising (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip",
+        "Metal Gear Rising (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
+        "Metal Gear Rising (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip",
         "Dante's Inferno": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DI.zip",
         "Left 4 Dead (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d11.zip",
         "Left 4 Dead (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d12.zip",
@@ -1385,6 +1388,29 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Mario Kart Double Dash": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg"
+        },
+        "Metal Gear Rising": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg"
+        },
+        "Forza Horizon 1": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg"
+        },
         "Gears of War 1": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip",
@@ -1646,7 +1672,6 @@
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
-            "fijo": 1,
             "destacado": true
         },
         "Sheep, Dog 'n' Wolf": {
@@ -1814,7 +1839,6 @@
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
-            "fijo": 2,
             "destacado": true
         },
         "StarCraft 64": {
@@ -1972,7 +1996,9 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes21.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conker.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conker.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/d2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mkdd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mkdd.png",
+        "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk64.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jack.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/scpt.png",
@@ -2047,8 +2073,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fh1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fh1.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
@@ -2076,8 +2101,10 @@
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rising.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rising.png",
+        "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dantes-inferno-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/l4d.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/l4d.png",
@@ -2126,14 +2153,12 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
             ],
-            "fijo": 1,
             "destacado": true
         },
         "Minecraft Java (Horizon)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
-            "fijo": 2,
             "destacado": true
         },
         "Mario Kart Wii (KartPadNX)": {
@@ -2733,7 +2758,9 @@
         },
         "Mario Kart Double Dash": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mkdd.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip"
             ]
         },
         "Mario Kart 64": {
@@ -3064,8 +3091,7 @@
         },
         "Forza Horizon 1": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh11.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh12.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip"
             ]
         },
         "X-Men Origins: Wolverine": {
@@ -3175,8 +3201,10 @@
         },
         "Metal Gear Rising": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip"
             ]
         },
         "Dante's Inferno": {
