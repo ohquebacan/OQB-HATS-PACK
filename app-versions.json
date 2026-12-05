@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-03T15:53:06Z",
-        "version": "v1.4.5",
-        "nro_version": "1.4.5",
+        "fecha": "2026-12-05T21:48:54Z",
+        "version": "v1.4.6",
+        "nro_version": "1.4.6",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -669,6 +669,22 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DS2.zip": {
+        "fecha": "2026-12-05T22:03:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/ds2-nx/ds2-nx.nro",
+            "/switch/ds2-nx/ds2_shaders.dslib",
+            "/switch/ds2-nx/shadercache_dksh.bin"
+        ],
+        "bytes": 13649735713,
+        "descomprimido": 13649732339,
+        "icono": "344308740849.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5c3ffeae5ccf.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip": {
