@@ -325,7 +325,7 @@
         "Super Smash Bros Remix": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip",
         "Super Smash Bros 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip",
         "Super Smash Bros Melee": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip",
-        "FlatOut 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip",
+        "FlatOut 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip",
         "Midnight Club 3: DUB Edition": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip",
         "Shank 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip",
         "Shank 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip",
@@ -2415,6 +2415,13 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-epic-portada.jpg",
             "creditos": "xFlippy",
             "version": "1.0.4"
+        },
+        "FlatOut 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
+            "version": "0.1.1"
         }
     },
     "ports_cambios": {
@@ -2622,7 +2629,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smashr.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank2.png",
@@ -3673,8 +3680,9 @@
         },
         "FlatOut 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip"
+            ],
+            "version": "0.1.1"
         },
         "Midnight Club 3: DUB Edition": {
             "partes": [
