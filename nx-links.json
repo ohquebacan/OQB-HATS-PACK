@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Angry Birds Epic": "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip",
         "Half-Life 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
         "Half-Life 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip",
         "Half-Life 2 [Episode One] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip",
@@ -382,8 +383,7 @@
         "Conker Live and Reloaded (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive2.zip",
         "Mortal Kombat 9 Komplete Edition (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip",
         "Mortal Kombat 9 Komplete Edition (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip",
-        "Mass Effect (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
-        "Mass Effect (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip",
+        "Mass Effect": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip",
         "Blur (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
         "Blur (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
         "Blur (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip",
@@ -430,7 +430,7 @@
         "Call of Duty 4: Modern Warfare": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip",
         "Call of Duty: World at War (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip",
         "Call of Duty: World at War (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip",
-        "Call of Duty: Black Ops Zombies": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip",
+        "Call of Duty: Black Ops Zombies": "https://github.com/erobles546/apps/releases/download/new/BOZ.zip",
         "Call of Duty: Black Ops 1 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip",
         "Call of Duty: Black Ops 1 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo12.zip",
         "Call of Duty: Black Ops 1 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip",
@@ -2390,6 +2390,30 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
             "creditos": "naga",
             "version": "1.0.3"
+        },
+        "Mass Effect": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-portada.jpg",
+            "creditos": "NebadasSwifty",
+            "version": "1.0.0"
+        },
+        "Call of Duty: Black Ops Zombies": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BOZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-zombies-portada.jpg",
+            "creditos": "Seamus McGrath",
+            "version": "0.1.0"
+        },
+        "Angry Birds Epic": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-epic-portada.jpg",
+            "creditos": "xFlippy",
+            "version": "1.0.4"
         }
     },
     "ports_cambios": {
@@ -2443,6 +2467,7 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-epic-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
@@ -2654,8 +2679,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conkerlive2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conkerlive.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk91.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mk92.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mk9.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
@@ -2702,7 +2726,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-4-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/boz.png",
+        "https://github.com/erobles546/apps/releases/download/new/BOZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-zombies-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
@@ -2732,6 +2756,13 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg"
     },
     "ports": {
+        "Angry Birds Epic": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip"
+            ],
+            "creditos": "xFlippy",
+            "version": "1.0.4"
+        },
         "Half-Life 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
@@ -3960,9 +3991,10 @@
         },
         "Mass Effect": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip"
+            ],
+            "creditos": "NebadasSwifty",
+            "version": "1.0.0"
         },
         "Blur": {
             "partes": [
@@ -4167,8 +4199,10 @@
         },
         "Call of Duty: Black Ops Zombies": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/BOZ.zip"
+            ],
+            "creditos": "Seamus McGrath",
+            "version": "0.1.0"
         },
         "Call of Duty: Black Ops 1": {
             "partes": [
