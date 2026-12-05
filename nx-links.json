@@ -195,7 +195,11 @@
         "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
         "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
         "Crash Twinsanity (reNsanity)": "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip",
-        "God of War Collection (1 + 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip",
+        "God of War Collection (1 + 2) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
+        "God of War Collection (1 + 2) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip",
+        "God of War Collection (1 + 2) [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip",
+        "God of War Collection (1 + 2) [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip",
+        "God of War Collection (1 + 2) [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip",
         "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
         "Shadow of the Colossus": "https://github.com/erobles546/apps/releases/download/new/SH.zip",
         "Manhunt 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip",
@@ -1368,6 +1372,42 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "God of War Collection (1 + 2)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg"
+        },
         "The Simpsons: The Game": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
@@ -1652,7 +1692,11 @@
         "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png",
         "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png",
+        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kof2.png",
         "https://github.com/erobles546/apps/releases/download/new/SH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png",
@@ -1982,7 +2026,39 @@
         },
         "God of War Collection (1 + 2)": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip"
+                "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ]
         },
         "The King of Fighters 2002: Ultimate Match": {
