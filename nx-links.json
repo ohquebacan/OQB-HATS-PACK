@@ -197,7 +197,7 @@
         "Crash Twinsanity (reNsanity)": "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip",
         "God of War Collection (1 + 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip",
         "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
-        "Shadow of the Colossus": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip",
+        "Shadow of the Colossus": "https://github.com/erobles546/apps/releases/download/new/SH.zip",
         "Manhunt 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip",
         "Metroid Prime 2: Echoes": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip",
         "Metroid: Samus Returns": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mts.zip",
@@ -347,16 +347,17 @@
         "Mass Effect (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip",
         "Blur (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip",
         "Blur (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip",
-        "Ultimate Marvel vs Capcom 3 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc31.zip",
-        "Ultimate Marvel vs Capcom 3 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc32.zip",
-        "Ultimate Marvel vs Capcom 3 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc33.zip",
+        "Ultimate Marvel vs Capcom 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
+        "Ultimate Marvel vs Capcom 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip",
         "DmC: Devil May Cry (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip",
         "DmC: Devil May Cry (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip",
         "DmC: Devil May Cry (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip",
         "Forza Horizon 1 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh11.zip",
         "Forza Horizon 1 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh12.zip",
-        "X-Men Origins: Wolverine (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen1.zip",
-        "X-Men Origins: Wolverine (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen2.zip",
+        "X-Men Origins: Wolverine (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
+        "X-Men Origins: Wolverine (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
+        "X-Men Origins: Wolverine (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
+        "X-Men Origins: Wolverine (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip",
         "Banjo Kazooie Nuts and bolts (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts1.zip",
         "Banjo Kazooie Nuts and bolts (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts2.zip",
         "Deadpool (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip",
@@ -1365,6 +1366,28 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "X-Men Origins: Wolverine": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg"
+        },
+        "Ultimate Marvel vs Capcom 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg"
+        },
+        "Shadow of the Colossus": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg"
+        },
         "Dead Space: Sabotage": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DSS.zip"
@@ -1609,7 +1632,7 @@
         "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kof2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coloso.png",
+        "https://github.com/erobles546/apps/releases/download/new/SH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metp2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mts.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mts.png",
@@ -1759,16 +1782,17 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mass2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mass.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blur2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc31.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc32.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc33.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png",
+        "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fh1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fh12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fh1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xmen.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xmen.png",
+        "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nuts.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nuts.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deadp.png",
@@ -1944,7 +1968,7 @@
         },
         "Shadow of the Colossus": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip"
+                "https://github.com/erobles546/apps/releases/download/new/SH.zip"
             ]
         },
         "Manhunt 1": {
@@ -2690,9 +2714,8 @@
         },
         "Ultimate Marvel vs Capcom 3": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc31.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc32.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc33.zip"
+                "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip"
             ]
         },
         "DmC: Devil May Cry": {
@@ -2710,8 +2733,10 @@
         },
         "X-Men Origins: Wolverine": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip"
             ]
         },
         "Banjo Kazooie Nuts and bolts": {
