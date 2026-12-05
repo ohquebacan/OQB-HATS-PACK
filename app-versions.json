@@ -687,6 +687,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7a9b0a1c0281.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/mnho.zip": {
+        "fecha": "2026-12-04T23:19:29Z",
+        "version": "new",
+        "marcas": [
+            "/switch/horizon/horizon.nro",
+            "/switch/horizon/client.txt",
+            "/switch/horizon/resources.hzpak"
+        ],
+        "bytes": 651644784,
+        "descomprimido": 755009007,
+        "icono": "9b0869c43ff2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bf5168481d2.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": {
         "fecha": "2026-11-24T04:57:39Z",
         "version": "new",
@@ -999,22 +1015,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/20b7aef76de6.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/mnho.zip": {
-        "fecha": "2026-12-04T23:19:29Z",
-        "version": "new",
-        "marcas": [
-            "/switch/horizon/horizon.nro",
-            "/switch/horizon/client.txt",
-            "/switch/horizon/resources.hzpak"
-        ],
-        "bytes": 651644784,
-        "descomprimido": 755009007,
-        "icono": "9b0869c43ff2.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bf5168481d2.jpg",
         "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": {
