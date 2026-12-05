@@ -1478,36 +1478,36 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/155f0f6b56d6.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip": {
-        "fecha": "2026-12-04T01:48:00Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/f1s.zip": {
+        "fecha": "2026-12-05T06:35:14Z",
+        "version": "new",
         "marcas": [
             "/switch/fallout1/fallout-ce.nro",
-            "/switch/fallout1/CRITTER.DAT",
-            "/switch/fallout1/DATA/art/intrface/HR_ALLTLK.FRM"
+            "/switch/fallout1/LICENSE.md",
+            "/switch/fallout1/LEEME.txt"
         ],
-        "bytes": 592584822,
-        "descomprimido": 592555240,
-        "icono": "91b2089e5005.jpg",
+        "bytes": 544416635,
+        "descomprimido": 589115530,
+        "icono": "9c0a6be41877.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout1.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed9439e46c36.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b47396ce24ea.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip": {
-        "fecha": "2026-12-04T01:55:02Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/f2s.zip": {
+        "fecha": "2026-12-05T06:35:15Z",
+        "version": "new",
         "marcas": [
             "/switch/fallout2/fallout2-ce.nro",
-            "/switch/fallout2/critter.dat",
-            "/switch/fallout2/ddraw.ini"
+            "/switch/fallout2/LICENSE.md",
+            "/switch/fallout2/LEEME.txt"
         ],
-        "bytes": 592584092,
-        "descomprimido": 592576822,
-        "icono": "c03fe4fa8aeb.jpg",
+        "bytes": 586351270,
+        "descomprimido": 594758254,
+        "icono": "2fbef4061a76.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout2.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ee68c279846b.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b0d23fb2c554.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip": {
