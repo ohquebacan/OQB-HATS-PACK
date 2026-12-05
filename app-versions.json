@@ -671,6 +671,66 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NARUTO.zip": {
+        "fecha": "2026-12-05T17:21:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/naruto-nx/naruto.nro",
+            "/switch/naruto-nx/game/101_Ninja_Chase.bik",
+            "/switch/naruto-nx/game/102_Forest_Scene.bik"
+        ],
+        "bytes": 4461464255,
+        "descomprimido": 4685672000,
+        "icono": "77154b5e78b4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/naruto-rise-of-a-ninja-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f6a3f3133a08.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip": {
+        "fecha": "2026-12-05T17:23:38Z",
+        "version": "",
+        "marcas": [
+            "/switch/pure-nx/pure.nro",
+            "/switch/pure-nx/game_root/$SystemUpdate/su20076000_00000000",
+            "/switch/pure-nx/game_root/Audio/Ambience/Ambience_Streamed.fsb"
+        ],
+        "bytes": 4503704853,
+        "descomprimido": 4741182940,
+        "icono": "9ab13105d317.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9baa69d64527.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip": {
+        "fecha": "2026-12-05T17:19:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pure-nx/pure.toml"
+        ],
+        "bytes": 874,
+        "descomprimido": 1343,
+        "icono": "9ab13105d317.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9baa69d64527.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip": {
+        "fecha": "2026-12-05T17:19:35Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pure-nx/pure.toml"
+        ],
+        "bytes": 874,
+        "descomprimido": 1344,
+        "icono": "9ab13105d317.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9baa69d64527.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip": {
         "fecha": "2026-12-05T09:58:25Z",
         "version": "",
@@ -1901,21 +1961,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/60657e763caa.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip": {
-        "fecha": "2026-11-23T08:06:09Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip": {
+        "fecha": "2026-12-05T17:22:00Z",
         "version": "",
         "marcas": [
             "/switch/sasrt-nx/sasrt.nro",
             "/switch/sasrt-nx/deko3d_glsl.bin",
             "/switch/sasrt-nx/deko3d_shaders.bin"
         ],
-        "bytes": 2646496407,
-        "descomprimido": 2646489187,
-        "icono": "851bc032b878.jpg",
+        "bytes": 2314188029,
+        "descomprimido": 2646519539,
+        "icono": "ce3bf47dc4bc.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/322c23e3f6b2.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-all-stars-racing-transformed-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/846d0fd4628d.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip": {
         "fecha": "2026-11-02T06:30:40Z",
