@@ -1080,20 +1080,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kof2.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip": {
-        "fecha": "2026-11-28T03:09:47Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/SH.zip": {
+        "fecha": "2026-12-05T03:46:29Z",
+        "version": "new",
         "marcas": [
             "/switch/celosia_nx/celosia_nx.nro",
             "/switch/celosia_nx/assets/GAMECORE.XFF",
             "/switch/celosia_nx/assets/IOPRP300.IMG"
         ],
-        "bytes": 3732223660,
-        "descomprimido": 3731579608,
-        "icono": "15c8065bb39c.jpg",
+        "bytes": 1744515219,
+        "descomprimido": 3731496640,
+        "icono": "b660964d829a.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coloso.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/94565cd65036.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e43533549c8.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": {
@@ -3473,53 +3473,37 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blur.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc31.zip": {
-        "fecha": "2026-11-23T04:11:06Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip": {
+        "fecha": "2026-12-05T03:49:35Z",
+        "version": "new",
         "marcas": [
-            "/switch/umvc3-ce.nro",
-            "/switch/umvc3.nro",
-            "/umvc3/ce-data/Characters.ini"
+            "/switch/UMVC3/umvc3.nro",
+            "/switch/UMVC3/README.txt",
+            "/switch/UMVC3/deko3d_glsl.bin"
         ],
-        "bytes": 3929819855,
-        "descomprimido": 4529760973,
-        "icono": "f0e98a12d32c.jpg",
+        "bytes": 2037289333,
+        "descomprimido": 2233421094,
+        "icono": "aaf7d6f27e44.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f5a455608702.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/db2ac20b9d37.jpg",
+        "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc32.zip": {
-        "fecha": "2026-11-23T04:14:52Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip": {
+        "fecha": "2026-12-05T03:48:36Z",
+        "version": "new",
         "marcas": [
-            "/ce/CloneEngine.asi",
-            "/ce/ColorExpansion.asi",
-            "/ce/mag_patch.asi"
+            "/switch/UMVC3/game_root/nativeXenon/sound/bgm/source/bgm_st_008_b.xma",
+            "/switch/UMVC3/game_root/nativeXenon/sound/bgm/source/bgm_st_009.xma",
+            "/switch/UMVC3/game_root/nativeXenon/sound/bgm/source/bgm_st_009_b.xma"
         ],
-        "bytes": 4214847661,
-        "descomprimido": 4462728300,
-        "icono": "f0e98a12d32c.jpg",
+        "bytes": 1148837207,
+        "descomprimido": 1380223676,
+        "icono": "aaf7d6f27e44.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f5a455608702.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png"
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mvc33.zip": {
-        "fecha": "2026-11-23T04:17:50Z",
-        "version": "",
-        "marcas": [
-            "/ce-data/nativePCx64/chr/archive/0001_08.arc",
-            "/ce-data/nativePCx64/chr/archive/0001_09.arc",
-            "/ce-data/nativePCx64/chr/archive/0001_10.arc"
-        ],
-        "bytes": 3681573073,
-        "descomprimido": 3681370257,
-        "icono": "f0e98a12d32c.jpg",
-        "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f5a455608702.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mvc3.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/db2ac20b9d37.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": {
         "fecha": "2026-11-27T01:07:46Z",
@@ -3601,36 +3585,68 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fh1.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen1.zip": {
-        "fecha": "2026-11-27T22:45:13Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": {
+        "fecha": "2026-12-05T03:54:28Z",
+        "version": "new",
         "marcas": [
             "/switch/XMOW/XMOW.nro",
-            "/switch/XMOW/game_root/default.xex",
-            "/switch/XMOW/game_root/WGame/Localization/Xenon/Coalesced_esn.bin"
+            "/switch/XMOW/game_root/WGame/CookedXenon/Bonus_70s.xxx",
+            "/switch/XMOW/game_root/WGame/CookedXenon/Bonus_90s.xxx"
         ],
-        "bytes": 3514462871,
-        "descomprimido": 4313060272,
-        "icono": "89cf3a4d9328.jpg",
+        "bytes": 2035373300,
+        "descomprimido": 2381630253,
+        "icono": "cf9cc8e6b973.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xmen.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5ab5d02633dc.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f454713c9ec.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/xmen2.zip": {
-        "fecha": "2026-11-27T22:46:37Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip": {
+        "fecha": "2026-12-05T03:54:25Z",
+        "version": "new",
         "marcas": [
-            "/switch/XMOW/game_root/WGame/CookedXenon/alk0_audio.xxx",
-            "/switch/XMOW/game_root/WGame/CookedXenon/alk0_kismet01.xxx",
-            "/switch/XMOW/game_root/WGame/CookedXenon/alk0_kismet01_LOC_esn.xxx"
+            "/switch/XMOW/game_root/WGame/CookedXenon/jungle4_zone03.xxx",
+            "/switch/XMOW/game_root/WGame/CookedXenon/jungle_skydive.xxx",
+            "/switch/XMOW/game_root/WGame/CookedXenon/jungle_skydive_LOC_esn.xxx"
         ],
-        "bytes": 3453922281,
-        "descomprimido": 3453743269,
-        "icono": "89cf3a4d9328.jpg",
+        "bytes": 2028153659,
+        "descomprimido": 2050179866,
+        "icono": "cf9cc8e6b973.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xmen.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5ab5d02633dc.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f454713c9ec.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip": {
+        "fecha": "2026-12-05T03:54:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/XMOW/game_root/WGame/Movies/SENT5_7000.bik",
+            "/switch/XMOW/game_root/WGame/Movies/SENT5_9900.bik",
+            "/switch/XMOW/game_root/WGame/Movies/STORE_1000.bik"
+        ],
+        "bytes": 2035843159,
+        "descomprimido": 2064129829,
+        "icono": "cf9cc8e6b973.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f454713c9ec.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip": {
+        "fecha": "2026-12-05T03:51:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/XMOW/game_root/WGame/Movies/sent5_9000.bik",
+            "/switch/XMOW/game_root/WGame/Movies/spillway.bik",
+            "/switch/XMOW/game_root/WGame/Movies/turret_impale.bik"
+        ],
+        "bytes": 559751770,
+        "descomprimido": 1270869619,
+        "icono": "cf9cc8e6b973.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f454713c9ec.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts1.zip": {
