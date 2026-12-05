@@ -286,7 +286,7 @@
         "Burnout 3: Takedown [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip",
         "MegaMan X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip",
         "Skate 3 (Tarda en arrancar)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
-        "Ultrakill": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip",
+        "Ultrakill": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip",
         "Def Jam: Fight For NY": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip",
         "Ultimate Spider-Man": "https://github.com/erobles546/apps/releases/download/new/U-ES.zip",
         "Ultimate Spider-Man [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/U-EN.zip",
@@ -1387,6 +1387,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Ultrakill": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg"
+        },
         "Def Jam: Fight For NY": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip"
@@ -2084,7 +2090,7 @@
         "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/megax.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultra.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
@@ -2815,7 +2821,7 @@
         },
         "Ultrakill": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
             ]
         },
         "Def Jam: Fight For NY": {
