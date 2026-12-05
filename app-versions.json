@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/f.zip": {
+        "fecha": "2026-12-05T02:55:12Z",
+        "version": "new",
+        "marcas": [
+            "/switch/futurama_nx/futurama_nx.nro",
+            "/switch/futurama_nx/game/video/4-2-01-PAL.xmv",
+            "/switch/futurama_nx/game/video/DVDTrailerFrench-PAL.xmv"
+        ],
+        "bytes": 1883931398,
+        "descomprimido": 1883921088,
+        "icono": "f362da796053.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7a9b0a1c0281.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": {
         "fecha": "2026-11-24T04:57:39Z",
         "version": "new",
