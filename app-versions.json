@@ -671,6 +671,64 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip": {
+        "fecha": "2026-12-05T22:42:01Z",
+        "version": "",
+        "marcas": [
+            "/switch/hl2_nx/hl2_nx.nro",
+            "/switch/hl2_nx/assets/extras_dir.vpk",
+            "/switch/hl2_nx/ep2/cfg/chapter1.cfg"
+        ],
+        "bytes": 5194226087,
+        "descomprimido": 8880934353,
+        "icono": "6e3926e55769.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d59d9738a884.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip": {
+        "fecha": "2026-12-05T22:38:10Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hl2_nx/config.txt"
+        ],
+        "bytes": 211,
+        "descomprimido": 70,
+        "icono": "6e3926e55769.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d59d9738a884.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip": {
+        "fecha": "2026-12-05T22:38:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hl2_nx/config.txt"
+        ],
+        "bytes": 216,
+        "descomprimido": 75,
+        "icono": "6e3926e55769.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d59d9738a884.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip": {
+        "fecha": "2026-12-05T22:38:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hl2_nx/config.txt"
+        ],
+        "bytes": 211,
+        "descomprimido": 70,
+        "icono": "6e3926e55769.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d59d9738a884.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": {
         "fecha": "2026-12-05T22:26:12Z",
         "version": "",
@@ -3147,21 +3205,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/161f1f3c3bc6.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip": {
-        "fecha": "2026-08-06T01:22:17Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/SMBR.zip": {
+        "fecha": "2026-12-05T22:38:12Z",
+        "version": "new",
         "marcas": [
             "/switch/smbr_nx/smbr.nro",
             "/switch/smbr_nx/assets/.godot/exported/660892210/export-003c1967ff291712f92c50dfe35fdcc4-LongFirebar.scn",
             "/switch/smbr_nx/assets/.godot/exported/660892210/export-00ba62a006e94e6ae4d89962b3593e85-QuitDialog.scn"
         ],
-        "bytes": 138673707,
-        "descomprimido": 137427847,
-        "icono": "f2e13e3b5e06.jpg",
+        "bytes": 68293888,
+        "descomprimido": 137491215,
+        "icono": "3fe5f37bdc7f.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/49db09f5cc2b.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-bros-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ba390b676498.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip": {
         "fecha": "2026-12-04T02:04:21Z",
@@ -3179,21 +3237,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/30a9808779b8.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip": {
-        "fecha": "2026-07-09T02:49:21Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/CTW.zip": {
+        "fecha": "2026-12-05T22:39:19Z",
+        "version": "new",
         "marcas": [
             "/switch/gtactw/gtactw_nx.nro",
-            "/switch/gtactw/additional.png",
-            "/switch/gtactw/airport_dry.mp3"
+            "/switch/gtactw/LegalScreens_ENG.png",
+            "/switch/gtactw/LegalScreens_FRE.png"
         ],
-        "bytes": 954290847,
-        "descomprimido": 954051029,
-        "icono": "f3207c12048e.jpg",
+        "bytes": 556798892,
+        "descomprimido": 953902942,
+        "icono": "e40ce8acf86f.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/37672de9642e.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtacw.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-chinatown-wars-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9c4604cf121.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip": {
         "fecha": "2026-07-11T04:07:31Z",
@@ -3227,19 +3285,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eea42e6faea5.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/animalgc.zip": {
-        "fecha": "2026-12-04T00:43:42Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/ACGC.zip": {
+        "fecha": "2026-12-05T22:38:04Z",
+        "version": "new",
         "marcas": [
-            "/switch/AnimalCrossing-gcNX/AnimalCrossing-gcNX.nro",
-            "/switch/AnimalCrossing-gcNX/Animal Crossing.iso"
+            "/switch/animalcrossing-gcnx/AnimalCrossing-gcNX.nro",
+            "/switch/animalcrossing-gcnx/Animal Crossing (USA).ciso",
+            "/switch/animalcrossing-gcnx/keybindings.ini"
         ],
-        "bytes": 1475708284,
-        "descomprimido": 1475707554,
-        "icono": "fed0f4bb9a89.jpg",
+        "bytes": 23035021,
+        "descomprimido": 52117303,
+        "icono": "6c9df467d1d1.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animalgc.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4ec815a584ec.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-gc-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b40109d0bd7.jpg",
         "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip": {
@@ -3590,21 +3649,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/93ea3c5153c1.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip": {
-        "fecha": "2026-08-07T01:27:23Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/AB1.zip": {
+        "fecha": "2026-12-05T22:38:10Z",
+        "version": "new",
         "marcas": [
             "/switch/angrybirds/angrybirds_nx.nro",
-            "/switch/angrybirds/angrybirds_nx_stage.txt",
-            "/switch/angrybirds/assets/assets.list"
+            "/switch/angrybirds/assets/assets.list",
+            "/switch/angrybirds/assets/data/audio/music/AB_Xmas_2016.ogg"
         ],
-        "bytes": 238605341,
-        "descomprimido": 237795683,
-        "icono": "4eb10d23873e.jpg",
+        "bytes": 50631547,
+        "descomprimido": 237994756,
+        "icono": "02ed286bca17.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/820be17bc919.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang1.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-classic-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9dd0ad7a5b1a.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": {
         "fecha": "2026-08-20T01:28:35Z",
@@ -3622,21 +3681,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png"
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip": {
-        "fecha": "2026-08-07T01:29:27Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/AB2.zip": {
+        "fecha": "2026-12-05T22:39:23Z",
+        "version": "new",
         "marcas": [
             "/switch/angrybird2_nx/angrybird2_nx.nro",
             "/switch/angrybird2_nx/.synth_dev_random",
             "/switch/angrybird2_nx/.synth_proc_cpuinfo"
         ],
-        "bytes": 997994913,
-        "descomprimido": 997953519,
-        "icono": "935c1b8a9e38.jpg",
+        "bytes": 716100855,
+        "descomprimido": 997953254,
+        "icono": "8e71085735a0.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d755519bc8e7.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6c924db6b7cd.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip": {
         "fecha": "2026-12-04T00:23:19Z",
@@ -3670,21 +3729,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/95c9adc206eb.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip": {
-        "fecha": "2026-08-07T01:30:50Z",
-        "version": "21.2.0",
+    "https://github.com/erobles546/apps/releases/download/new/COI.zip": {
+        "fecha": "2026-12-05T22:39:11Z",
+        "version": "new",
         "marcas": [
             "/switch/coi/coi_nx.nro",
             "/switch/coi/config.txt",
-            "/switch/coi/libfmodex.so"
+            "/switch/coi/libViewer_GP.so"
         ],
-        "bytes": 633070534,
-        "descomprimido": 633069400,
-        "icono": "be1f27f91a09.jpg",
+        "bytes": 538464976,
+        "descomprimido": 633096837,
+        "icono": "5d633da7bf36.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e15f7d761ce2.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castle-of-illusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/59e65f18750b.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": {
         "fecha": "2026-08-07T01:24:53Z",
@@ -5114,6 +5173,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a789bc856f6d.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": {
+        "fecha": "2026-12-05T22:37:57Z",
+        "version": "",
+        "bytes": 208553688,
+        "icono": "6c233f4e2233.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bbc06ba9c43.jpg",
         "revisado": 4
     }
 }
