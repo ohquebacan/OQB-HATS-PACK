@@ -172,6 +172,7 @@
     },
     "apps_ports": {
         "Futurama": "https://github.com/erobles546/apps/releases/download/new/f.zip",
+        "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
@@ -192,7 +193,6 @@
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-6.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) [Actualización 0.4.2] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip",
-        "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
         "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
         "Crash Twinsanity (reNsanity)": "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip",
         "God of War Collection (1 + 2) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
@@ -1775,6 +1775,7 @@
     },
     "iconos_ports": {
         "https://github.com/erobles546/apps/releases/download/new/f.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
@@ -1795,7 +1796,6 @@
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
-        "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png",
         "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
         "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
@@ -2038,6 +2038,11 @@
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
             ]
         },
+        "Minecraft Java (Horizon)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
+            ]
+        },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
@@ -2122,11 +2127,6 @@
                     "nro": "/switch/t6game/t6zm.nro",
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
-            ]
-        },
-        "Minecraft Java (Horizon)": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ]
         },
         "9th SEP: Grand Theft Auto V": {
