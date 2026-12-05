@@ -1369,7 +1369,7 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DSS.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-mobile.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space.jpg",
             "reemplaza": [
                 "Dead Space Sabotage"
             ]
@@ -1719,7 +1719,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png",
-        "https://github.com/erobles546/apps/releases/download/new/DSS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-mobile.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DSS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png",
