@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Fallout: New Vegas (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
+        "Fallout: New Vegas (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
+        "Fallout: New Vegas (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
+        "Fallout: New Vegas (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip",
         "Ben 10: Protector of Earth": "https://github.com/erobles546/apps/releases/download/new/BEN.zip",
         "Futurama": "https://github.com/erobles546/apps/releases/download/new/f.zip",
         "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
@@ -1388,6 +1392,16 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Fallout: New Vegas": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+            "destacado": true
+        },
         "Mario Kart Double Dash": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip",
@@ -1878,6 +1892,10 @@
         "atmosphere": "1.12.2"
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BEN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ben10-protector-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/f.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
         "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
@@ -2143,6 +2161,15 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
     },
     "ports": {
+        "Fallout: New Vegas": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip"
+            ],
+            "destacado": true
+        },
         "Ben 10: Protector of Earth": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BEN.zip"
