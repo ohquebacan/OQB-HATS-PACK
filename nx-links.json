@@ -231,7 +231,7 @@
         "Need For Speed 3: Hot Pursuit": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfs3.zip",
         "Need For Speed 4: High Stakes": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshs.zip",
         "Need For Speed 5: Porsche Unleashed": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfspu.zip",
-        "Need For Speed: Underground 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip",
+        "Need For Speed: Underground 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU2.zip",
         "Need For Speed: Most Wanted": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip",
         "Dragon Ball: Budokai Tenkaichi 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip",
         "Condemned Criminal Origins": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip",
@@ -1398,6 +1398,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Need For Speed: Underground 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-2-portada.jpg"
+        },
         "Need For Speed: Underground": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip"
@@ -2236,7 +2242,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfs3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfs3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfspu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfspu.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfu2.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/db3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conded.png",
@@ -2790,7 +2796,7 @@
         },
         "Need For Speed: Underground 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU2.zip"
             ]
         },
         "Need For Speed: Most Wanted": {
