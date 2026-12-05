@@ -406,8 +406,7 @@
         "Left 4 Dead (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d11.zip",
         "Left 4 Dead (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d12.zip",
         "Call of Duty 1 + United Offensive": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod1.zip",
-        "Call of Duty 4: Modern Warfare (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw41.zip",
-        "Call of Duty 4: Modern Warfare (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw42.zip",
+        "Call of Duty 4: Modern Warfare": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip",
         "Call of Duty: World at War (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip",
         "Call of Duty: World at War (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip",
         "Call of Duty: Black Ops Zombies": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip",
@@ -1389,6 +1388,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Call of Duty 4: Modern Warfare": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-4-portada.jpg"
+        },
         "Gears of War 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
@@ -2188,8 +2193,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/l4d.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/l4d.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw41.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cwm.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw42.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cwm.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-4-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/boz.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/boz.png",
@@ -3336,8 +3340,7 @@
         },
         "Call of Duty 4: Modern Warfare": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw41.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw42.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip"
             ]
         },
         "Call of Duty: World at War": {
