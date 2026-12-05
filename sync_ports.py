@@ -219,6 +219,11 @@ def main(base=None):
             # "creditos": quien hizo el port, debajo de la portada (5.2.2).
             if isinstance(datos.get("creditos"), str) and datos["creditos"].strip():
                 nuevo["ports"][nombre]["creditos"] = datos["creditos"].strip()
+            # "version" y "actualizado" (AAAA-MM-DD): la versión del port en la
+            # ficha y la etiqueta «Actualizado» por 15 días (5.3.0).
+            for campo in ("version", "actualizado"):
+                if isinstance(datos.get(campo), str) and datos[campo].strip():
+                    nuevo["ports"][nombre][campo] = datos[campo].strip()
 
     if nuevo == catalogo:
         print("sin cambios")
