@@ -2835,19 +2835,15 @@
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png"
     },
     "https://github.com/erobles546/apps/releases/download/new/DSS.zip": {
-        "fecha": "2026-12-05T03:23:46Z",
+        "fecha": "2026-12-05T03:29:24Z",
         "version": "new",
         "marcas": [
             "/switch/deadspace_nx/deadspace_nx.nro",
             "/switch/deadspace_nx/deadspace.apk",
             "/switch/deadspace_nx/config.ini"
         ],
-        "bytes": 184564473,
-        "descomprimido": 299999014,
-        "icono": "08eb6f3e96b8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-mobile.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/91135fae1fd5.jpg",
+        "bytes": 184567469,
+        "descomprimido": 300001884,
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip": {
