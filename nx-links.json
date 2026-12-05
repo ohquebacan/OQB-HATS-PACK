@@ -171,7 +171,6 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
-        "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
@@ -220,7 +219,7 @@
         "Jak 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip",
         "Guitar Hero 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip",
         "The Godfather: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
-        "Sheep Dog Wolf Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip",
+        "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
         "Harvest Moon: Magical Melody": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
         "Fallout 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip",
         "Fallout 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip",
@@ -1369,7 +1368,10 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
+            "reemplaza": [
+                "Sheep Dog Wolf Game"
+            ]
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
@@ -1565,7 +1567,6 @@
         "atmosphere": "1.12.2"
     },
     "iconos_ports": {
-        "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
@@ -1614,7 +1615,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jak2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gh3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sheep.png",
+        "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout2.png",
@@ -1807,11 +1808,6 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
     },
     "ports": {
-        "Sheep, Dog 'n' Wolf": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
-            ]
-        },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
@@ -2035,9 +2031,9 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip"
             ]
         },
-        "Sheep Dog Wolf Game": {
+        "Sheep, Dog 'n' Wolf": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip"
+                "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
             ]
         },
         "Harvest Moon: Magical Melody": {
