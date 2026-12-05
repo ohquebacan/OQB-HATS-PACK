@@ -3201,21 +3201,53 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bp.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip": {
-        "fecha": "2026-10-19T05:25:49Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": {
+        "fecha": "2026-12-05T06:57:35Z",
+        "version": "new",
         "marcas": [
             "/switch/the_simpsons_game/the_simpsons_game.nro",
-            "/switch/the_simpsons_game/game/$systemupdate/su20076000_00000000",
-            "/switch/the_simpsons_game/game/audiostreams/80b_crow/amb_80b_crowd_qd_01.exa.snu"
+            "/switch/the_simpsons_game/game/brt/brt.str",
+            "/switch/the_simpsons_game/game/brt/brt/igcs/igc_11_folderstream.str"
         ],
-        "bytes": 4081769352,
-        "descomprimido": 4307663638,
-        "icono": "711291f0141d.jpg",
+        "bytes": 1982417358,
+        "descomprimido": 2032310711,
+        "icono": "bf935cc39ca9.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d46f0f4fffc0.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simpg.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a0c09fb39f6.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": {
+        "fecha": "2026-12-05T06:57:38Z",
+        "version": "new",
+        "marcas": [
+            "/switch/the_simpsons_game/game/colossaldonut/colossaldonut/zone04.str",
+            "/switch/the_simpsons_game/game/colossaldonut/colossaldonut/zone05.str",
+            "/switch/the_simpsons_game/game/colossaldonut/colossaldonut/zone07.str"
+        ],
+        "bytes": 2037489830,
+        "descomprimido": 2037388568,
+        "icono": "bf935cc39ca9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a0c09fb39f6.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip": {
+        "fecha": "2026-12-05T06:55:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/the_simpsons_game/simpsons.toml",
+            "/switch/the_simpsons_game/game/simpsons_chars/globalfolder/chars/homer_fh1_gh1_hh1_h2_moh_drk.str",
+            "/switch/the_simpsons_game/game/simpsons_chars/globalfolder/chars/homer_fh1_gh0_hh1_h2.str"
+        ],
+        "bytes": 386058243,
+        "descomprimido": 386023831,
+        "icono": "bf935cc39ca9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a0c09fb39f6.jpg",
+        "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip": {
         "fecha": "2026-11-30T04:08:24Z",
