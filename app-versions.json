@@ -1189,19 +1189,19 @@
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/MSR.zip": {
-        "fecha": "2026-12-05T08:02:54Z",
+        "fecha": "2026-12-05T08:17:02Z",
         "version": "new",
         "marcas": [
             "/switch/msr/msr.nro",
             "/switch/msr/code.bin",
             "/switch/msr/exheader.bin"
         ],
-        "bytes": 502318913,
-        "descomprimido": 748976466,
-        "icono": "3f5acd45c569.jpg",
+        "bytes": 502334039,
+        "descomprimido": 748991452,
+        "icono": "4aca3ffc6745.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96459c32e681.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6553ce826954.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/MF.zip": {
@@ -2605,19 +2605,19 @@
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvzu.png"
     },
     "https://github.com/erobles546/apps/releases/download/new/HCE.zip": {
-        "fecha": "2026-12-05T08:04:47Z",
+        "fecha": "2026-12-05T08:18:19Z",
         "version": "new",
         "marcas": [
             "/switch/halo/halo.nro",
             "/switch/halo/OpenCE-OFL.txt",
             "/switch/halo/Overpass-OFL.txt"
         ],
-        "bytes": 1827842599,
-        "descomprimido": 1847002388,
-        "icono": "fb94db7489d9.jpg",
+        "bytes": 1827854740,
+        "descomprimido": 1847014500,
+        "icono": "d10716f88a33.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-combat-evolved.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/416a1fb1984f.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7efc9b9a9414.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip": {
