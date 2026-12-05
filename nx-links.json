@@ -205,8 +205,8 @@
         "Manhunt 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip",
         "Metroid Prime 2: Echoes": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip",
         "Metroid: Samus Returns": "https://github.com/erobles546/apps/releases/download/new/MSR.zip",
-        "Metroid Fusion": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip",
-        "Metroid: Zero Mission": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip",
+        "Metroid Fusion": "https://github.com/erobles546/apps/releases/download/new/MF.zip",
+        "Metroid: Zero Mission": "https://github.com/erobles546/apps/releases/download/new/MZ.zip",
         "GoldenEye 007": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
         "StarCraft 64": "https://github.com/erobles546/apps/releases/download/new/SC64.zip",
         "Mortal Kombat: Shaolin Monks": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip",
@@ -1383,6 +1383,18 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Metroid Fusion": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-fusion.jpg"
+        },
+        "Metroid: Zero Mission": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-zero-mission.jpg"
+        },
         "Bloody Roar Extreme": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BRE.zip"
@@ -1846,8 +1858,8 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metp2.png",
         "https://github.com/erobles546/apps/releases/download/new/MSR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png",
+        "https://github.com/erobles546/apps/releases/download/new/MF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-fusion.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-zero-mission.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
         "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png",
@@ -2243,12 +2255,12 @@
         },
         "Metroid Fusion": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MF.zip"
             ]
         },
         "Metroid: Zero Mission": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MZ.zip"
             ]
         },
         "GoldenEye 007": {
