@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
@@ -1364,6 +1365,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Sheep, Dog 'n' Wolf": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg"
+        },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
@@ -1558,6 +1565,7 @@
         "atmosphere": "1.12.2"
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
@@ -1799,6 +1807,11 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
     },
     "ports": {
+        "Sheep, Dog 'n' Wolf": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
+            ]
+        },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
