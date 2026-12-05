@@ -3286,14 +3286,14 @@
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/ACGC.zip": {
-        "fecha": "2026-12-05T22:38:04Z",
+        "fecha": "2026-12-05T22:53:24Z",
         "version": "new",
         "marcas": [
             "/switch/animalcrossing-gcnx/AnimalCrossing-gcNX.nro",
             "/switch/animalcrossing-gcnx/Animal Crossing (USA).ciso",
             "/switch/animalcrossing-gcnx/keybindings.ini"
         ],
-        "bytes": 23035021,
+        "bytes": 22994576,
         "descomprimido": 52117303,
         "icono": "6c9df467d1d1.jpg",
         "icono_v": 3,
