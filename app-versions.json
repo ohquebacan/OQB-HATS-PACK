@@ -1431,15 +1431,15 @@
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png"
     },
     "https://github.com/erobles546/apps/releases/download/new/sdw.zip": {
-        "fecha": "2026-12-05T02:23:06Z",
+        "fecha": "2026-12-05T02:37:17Z",
         "version": "new",
         "marcas": [
             "/switch/sheepdogwolf/sheepdogwolf.nro",
-            "/switch/sheepdogwolf/Bonus/Color.sdw",
-            "/switch/sheepdogwolf/Bonus/Decor.sdw"
+            "/switch/sheepdogwolf/Bonus/Decor.sdw",
+            "/switch/sheepdogwolf/Bonus/Story.sdw"
         ],
-        "bytes": 415459752,
-        "descomprimido": 521706438,
+        "bytes": 415380424,
+        "descomprimido": 521734440,
         "icono": "cac064c4dc01.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
