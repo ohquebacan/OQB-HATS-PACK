@@ -2520,6 +2520,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ddbb8fce109c.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/DEFJAM-Ancha.zip": {
+        "fecha": "2026-12-05T16:45:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/defjamx/defjamx_env.txt"
+        ],
+        "bytes": 940,
+        "descomprimido": 1466,
+        "icono": "fd9c43c34f26.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ddbb8fce109c.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": {
         "fecha": "2026-11-26T04:32:18Z",
         "version": "new",
