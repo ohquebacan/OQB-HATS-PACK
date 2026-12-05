@@ -307,7 +307,7 @@
         "After Burner Climax": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip",
         "Crazy Taxi": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip",
         "Crazy Taxi (Dreamcast)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip",
-        "Dead Space Sabotage": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip",
+        "Dead Space: Sabotage": "https://github.com/erobles546/apps/releases/download/new/DSS.zip",
         "Ducktales Remastered": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip",
         "Celeste 64": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip",
         "Donkey Kong 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip",
@@ -1365,6 +1365,15 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Dead Space: Sabotage": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DSS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-sabotage.jpg",
+            "reemplaza": [
+                "Dead Space Sabotage"
+            ]
+        },
         "Futurama": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
@@ -1710,7 +1719,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sabotage.png",
+        "https://github.com/erobles546/apps/releases/download/new/DSS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-sabotage.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png",
@@ -2499,9 +2508,9 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip"
             ]
         },
-        "Dead Space Sabotage": {
+        "Dead Space: Sabotage": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip"
+                "https://github.com/erobles546/apps/releases/download/new/DSS.zip"
             ]
         },
         "Ducktales Remastered": {
