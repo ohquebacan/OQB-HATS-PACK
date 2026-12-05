@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Naruto: Rise of a Ninja": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NARUTO.zip",
+        "Pure (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip",
+        "Pure (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip",
+        "Pure [1080p] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip",
         "Tekken 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip",
         "Fallout: New Vegas (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
         "Fallout: New Vegas (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
@@ -249,7 +253,7 @@
         "Downhill Domination (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
         "Downhill Domination (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip",
         "Jet Set Radio Future": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip",
-        "Sonic All Stars Racing Transformed": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip",
+        "Sonic All Stars Racing Transformed": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip",
         "Twisted Metal": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip",
         "Fifa Street": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip",
         "Fifa Street 2": "https://github.com/erobles546/apps/releases/download/new/FS2.zip",
@@ -1388,17 +1392,63 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Naruto: Rise of a Ninja": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NARUTO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/naruto-rise-of-a-ninja-portada.jpg",
+            "creditos": "malinkin-s"
+        },
+        "Pure": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip"
+                    ]
+                },
+                {
+                    "nombre": "720p",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip"
+                    ],
+                    "grupo": "Resolución"
+                },
+                {
+                    "nombre": "1080p",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip"
+                    ],
+                    "grupo": "Resolución"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+            "creditos": "pure-nx"
+        },
+        "Sonic All Stars Racing Transformed": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-all-stars-racing-transformed-portada.jpg",
+            "creditos": "ChanseyIsTheBest"
+        },
         "Fifa Street": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg",
+            "creditos": "xsaja"
         },
         "Ultrakill": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+            "creditos": "Dimasick-git"
         },
         "Def Jam: Fight For NY": {
             "partes": [
@@ -1419,13 +1469,15 @@
                     ],
                     "opcional": true
                 }
-            ]
+            ],
+            "creditos": "Rodrigo Ferreira (R-drg)"
         },
         "Need For Speed: Most Wanted": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg",
+            "creditos": "StevensND"
         },
         "Call of Duty 4: Modern Warfare": {
             "partes": [
@@ -1459,7 +1511,8 @@
                     "grupo": "Idioma"
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+            "creditos": "VasilkovND"
         },
         "F.E.A.R.": {
             "partes": [
@@ -1468,7 +1521,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
             "reemplaza": [
                 "F.E.A.R"
-            ]
+            ],
+            "creditos": "fear-nx contributors"
         },
         "Midnight Club 3: DUB Edition": {
             "partes": [
@@ -1477,25 +1531,29 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
             "reemplaza": [
                 "Midnight Club 3: DUB EDITION"
-            ]
+            ],
+            "creditos": "Laure Ladastra"
         },
         "DmC: Devil May Cry": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg",
+            "creditos": "Bánh Mì"
         },
         "Tekken 6": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
+            "creditos": "xsaja"
         },
         "Final Fantasy XIII": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
+            "creditos": "recomp-nx"
         },
         "Fallout: New Vegas": {
             "partes": [
@@ -1505,7 +1563,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
-            "destacado": true
+            "destacado": true,
+            "creditos": "Cyphernoodle"
         },
         "Mario Kart Double Dash": {
             "partes": [
@@ -1513,7 +1572,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
+            "creditos": "digdat0"
         },
         "Metal Gear Rising": {
             "partes": [
@@ -1522,13 +1582,15 @@
                 "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
+            "creditos": "tuancapoo"
         },
         "Forza Horizon 1": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg",
+            "creditos": "KazekiKitten"
         },
         "Gears of War 1": {
             "partes": [
@@ -1538,21 +1600,24 @@
                 "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
-            "destacado": true
+            "destacado": true,
+            "creditos": "StevensND"
         },
         "Ben 10: Protector of Earth": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BEN.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ben10-protector-portada.jpg",
-            "destacado": true
+            "destacado": true,
+            "creditos": "LaLemniscata"
         },
         "Dante's Inferno": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DI.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dantes-inferno-portada.jpg",
-            "destacado": true
+            "destacado": true,
+            "creditos": "VasilkovND"
         },
         "Metroid Fusion": {
             "partes": [
@@ -1570,38 +1635,44 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BRE.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bloody-roar-extreme.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bloody-roar-extreme.jpg",
+            "creditos": "xsaja"
         },
         "Guitar Hero 3": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg",
+            "creditos": "Guillerme Manhaes"
         },
         "Halo: Combat Evolved": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/HCE.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg",
+            "creditos": "thelinkin3000 (SlipstreamCE)"
         },
         "The King of Fighters 2002: Ultimate Match": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KO20.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kof-2002-um.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kof-2002-um.jpg",
+            "creditos": "Codex"
         },
         "Metroid: Samus Returns": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MSR.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg",
+            "creditos": "FurryLilManChild"
         },
         "Super Mario World Remastered": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SWM.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
+            "creditos": "delson"
         },
         "Downhill Domination": {
             "partes": [
@@ -1636,7 +1707,8 @@
                     "grupo": "Idioma"
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+            "creditos": "xsaja"
         },
         "Blur": {
             "partes": [
@@ -1644,7 +1716,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
+            "creditos": "ChanseyIsTheBest"
         },
         "Deadpool": {
             "partes": [
@@ -1733,7 +1806,8 @@
                     "grupo": "Idioma"
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+            "creditos": "Guto Recomp"
         },
         "The Simpsons: The Game": {
             "partes": [
@@ -1741,19 +1815,22 @@
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+            "creditos": "Rodrigo Ferreira (R-drg)"
         },
         "Fallout 1": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f1s.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg",
+            "creditos": "alexbatalov (fallout-ce) y ryandeering"
         },
         "Fallout 2": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f2s.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
+            "creditos": "alexbatalov (fallout2-ce) y ryandeering"
         },
         "X-Men Origins: Wolverine": {
             "partes": [
@@ -1762,20 +1839,23 @@
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
+            "creditos": "Meuprojeto360"
         },
         "Ultimate Marvel vs Capcom 3": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
+            "creditos": "Pixel1243"
         },
         "Shadow of the Colossus": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SH.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
+            "creditos": "Celosia contributors"
         },
         "Dead Space: Sabotage": {
             "partes": [
@@ -1784,7 +1864,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-portada.jpg",
             "reemplaza": [
                 "Dead Space Sabotage"
-            ]
+            ],
+            "creditos": "hazevauks"
         },
         "Futurama": {
             "partes": [
@@ -1800,7 +1881,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
             "reemplaza": [
                 "Sheep Dog Wolf Game"
-            ]
+            ],
+            "creditos": "SDW Community"
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
@@ -1808,7 +1890,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
+            "creditos": "kawaii"
         },
         "Crash Twinsanity (reNsanity)": {
             "partes": [
@@ -1817,7 +1900,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
             "reemplaza": [
                 "Crash Twinsanity"
-            ]
+            ],
+            "creditos": "dampestwriter"
         },
         "Asura's Wrath": {
             "partes": [
@@ -1853,7 +1937,8 @@
                     "opcional": true
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
+            "creditos": "Bánh Mì"
         },
         "Burnout 3: Takedown": {
             "partes": [
@@ -1882,7 +1967,8 @@
                     "opcional": true
                 }
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+            "creditos": "burnout3-xbox"
         },
         "Ultimate Spider-Man": {
             "partes": [
@@ -1907,7 +1993,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
             "reemplaza": [
                 "Ultimate Spider Man"
-            ]
+            ],
+            "creditos": "the_deshpande"
         },
         "Call of Duty: Black Ops II Online (Multijugador y Zombies)": {
             "partes": [
@@ -1951,20 +2038,23 @@
                     "nro": "/switch/t6game/t6zm.nro",
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
-            ]
+            ],
+            "creditos": "HDErick y MestreTM"
         },
         "Minecraft Java (Horizon)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
-            "destacado": true
+            "destacado": true,
+            "creditos": "KoHaku743"
         },
         "StarCraft 64": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SC64.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg",
+            "creditos": "gabryboy12-ai"
         }
     },
     "ports_cambios": {
@@ -2011,6 +2101,10 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NARUTO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/naruto-rise-of-a-ninja-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
@@ -2089,7 +2183,7 @@
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jet.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-all-stars-racing-transformed-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tw.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FS2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
@@ -2278,10 +2372,46 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg"
     },
     "ports": {
+        "Naruto: Rise of a Ninja": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NARUTO.zip"
+            ],
+            "creditos": "malinkin-s"
+        },
+        "Pure": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PURE.zip"
+                    ]
+                },
+                {
+                    "nombre": "720p",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip"
+                    ],
+                    "grupo": "Resolución"
+                },
+                {
+                    "nombre": "1080p",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip"
+                    ],
+                    "grupo": "Resolución"
+                }
+            ],
+            "creditos": "pure-nx"
+        },
         "Tekken 6": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
-            ]
+            ],
+            "creditos": "xsaja"
         },
         "Fallout: New Vegas": {
             "partes": [
@@ -2290,13 +2420,15 @@
                 "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip"
             ],
-            "destacado": true
+            "destacado": true,
+            "creditos": "Cyphernoodle"
         },
         "Ben 10: Protector of Earth": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BEN.zip"
             ],
-            "destacado": true
+            "destacado": true,
+            "creditos": "LaLemniscata"
         },
         "Futurama": {
             "partes": [
@@ -2308,14 +2440,16 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
-            "destacado": true
+            "destacado": true,
+            "creditos": "KoHaku743"
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
-            ]
+            ],
+            "creditos": "kawaii"
         },
         "Asura's Wrath": {
             "partes": [
@@ -2350,7 +2484,8 @@
                     ],
                     "opcional": true
                 }
-            ]
+            ],
+            "creditos": "Bánh Mì"
         },
         "Call of Duty: Black Ops II Online (Multijugador y Zombies)": {
             "partes": [
@@ -2394,7 +2529,8 @@
                     "nro": "/switch/t6game/t6zm.nro",
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
-            ]
+            ],
+            "creditos": "HDErick y MestreTM"
         },
         "9th SEP: Grand Theft Auto V": {
             "partes": [
@@ -2405,7 +2541,8 @@
         "Crash Twinsanity (reNsanity)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip"
-            ]
+            ],
+            "creditos": "dampestwriter"
         },
         "God of War Collection (1 + 2)": {
             "partes": [
@@ -2442,17 +2579,20 @@
                     ],
                     "grupo": "Idioma"
                 }
-            ]
+            ],
+            "creditos": "Guto Recomp"
         },
         "The King of Fighters 2002: Ultimate Match": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/KO20.zip"
-            ]
+            ],
+            "creditos": "Codex"
         },
         "Shadow of the Colossus": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SH.zip"
-            ]
+            ],
+            "creditos": "Celosia contributors"
         },
         "Manhunt 1": {
             "partes": [
@@ -2467,7 +2607,8 @@
         "Metroid: Samus Returns": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MSR.zip"
-            ]
+            ],
+            "creditos": "FurryLilManChild"
         },
         "Metroid Fusion": {
             "partes": [
@@ -2487,7 +2628,8 @@
         "StarCraft 64": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SC64.zip"
-            ]
+            ],
+            "creditos": "gabryboy12-ai"
         },
         "Mortal Kombat: Shaolin Monks": {
             "partes": [
@@ -2527,7 +2669,8 @@
         "Need For Speed: Most Wanted": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip"
-            ]
+            ],
+            "creditos": "StevensND"
         },
         "Dragon Ball: Budokai Tenkaichi 3": {
             "partes": [
@@ -2542,7 +2685,8 @@
         "Bloody Roar Extreme": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BRE.zip"
-            ]
+            ],
+            "creditos": "xsaja"
         },
         "Jak 2": {
             "partes": [
@@ -2553,7 +2697,8 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip"
-            ]
+            ],
+            "creditos": "Guillerme Manhaes"
         },
         "The Godfather: The Game": {
             "partes": [
@@ -2563,7 +2708,8 @@
         "Sheep, Dog 'n' Wolf": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/sdw.zip"
-            ]
+            ],
+            "creditos": "SDW Community"
         },
         "Harvest Moon: Magical Melody": {
             "partes": [
@@ -2573,12 +2719,14 @@
         "Fallout 1": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f1s.zip"
-            ]
+            ],
+            "creditos": "alexbatalov (fallout-ce) y ryandeering"
         },
         "Fallout 2": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f2s.zip"
-            ]
+            ],
+            "creditos": "alexbatalov (fallout2-ce) y ryandeering"
         },
         "Gran Turismo 2": {
             "partes": [
@@ -2608,7 +2756,8 @@
         "F.E.A.R.": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
-            ]
+            ],
+            "creditos": "fear-nx contributors"
         },
         "Cold Fear": {
             "partes": [
@@ -2653,8 +2802,9 @@
         },
         "Sonic All Stars Racing Transformed": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip"
+            ],
+            "creditos": "ChanseyIsTheBest"
         },
         "Twisted Metal": {
             "partes": [
@@ -2664,7 +2814,8 @@
         "Fifa Street": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip"
-            ]
+            ],
+            "creditos": "xsaja"
         },
         "Fifa Street 2": {
             "partes": [
@@ -2692,7 +2843,8 @@
                     ],
                     "grupo": "Idioma"
                 }
-            ]
+            ],
+            "creditos": "xsaja"
         },
         "TLOZ: Majoras Mask (3DS)": {
             "partes": [
@@ -2846,7 +2998,8 @@
                     ],
                     "opcional": true
                 }
-            ]
+            ],
+            "creditos": "burnout3-xbox"
         },
         "MegaMan X": {
             "partes": [
@@ -2861,7 +3014,8 @@
         "Ultrakill": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
-            ]
+            ],
+            "creditos": "Dimasick-git"
         },
         "Def Jam: Fight For NY": {
             "partes": [
@@ -2881,7 +3035,8 @@
                     ],
                     "opcional": true
                 }
-            ]
+            ],
+            "creditos": "Rodrigo Ferreira (R-drg)"
         },
         "Ultimate Spider-Man": {
             "partes": [
@@ -2902,7 +3057,8 @@
                     ],
                     "grupo": "Idioma"
                 }
-            ]
+            ],
+            "creditos": "the_deshpande"
         },
         "PES 2021": {
             "partes": [
@@ -2924,7 +3080,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MKDD-PARTE-3.zip"
-            ]
+            ],
+            "creditos": "digdat0"
         },
         "Mario Kart 64": {
             "partes": [
@@ -2949,7 +3106,8 @@
         "Halo: Combat Evolved": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/HCE.zip"
-            ]
+            ],
+            "creditos": "thelinkin3000 (SlipstreamCE)"
         },
         "Super Smash Bros Remix": {
             "partes": [
@@ -2974,7 +3132,8 @@
         "Midnight Club 3: DUB Edition": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
-            ]
+            ],
+            "creditos": "Laure Ladastra"
         },
         "Shank 1": {
             "partes": [
@@ -3004,7 +3163,8 @@
         "Super Mario World Remastered": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SWM.zip"
-            ]
+            ],
+            "creditos": "delson"
         },
         "Super Mario Bros Remastered": {
             "partes": [
@@ -3059,7 +3219,8 @@
         "Dead Space: Sabotage": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DSS.zip"
-            ]
+            ],
+            "creditos": "hazevauks"
         },
         "Ducktales Remastered": {
             "partes": [
@@ -3176,7 +3337,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
-            ]
+            ],
+            "creditos": "Rodrigo Ferreira (R-drg)"
         },
         "The Simpsons: Hit And Run": {
             "partes": [
@@ -3237,23 +3399,27 @@
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip"
-            ]
+            ],
+            "creditos": "ChanseyIsTheBest"
         },
         "Ultimate Marvel vs Capcom 3": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip"
-            ]
+            ],
+            "creditos": "Pixel1243"
         },
         "DmC: Devil May Cry": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip"
-            ]
+            ],
+            "creditos": "Bánh Mì"
         },
         "Forza Horizon 1": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip"
-            ]
+            ],
+            "creditos": "KazekiKitten"
         },
         "X-Men Origins: Wolverine": {
             "partes": [
@@ -3261,7 +3427,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip"
-            ]
+            ],
+            "creditos": "Meuprojeto360"
         },
         "Banjo Kazooie Nuts and bolts": {
             "partes": [
@@ -3352,7 +3519,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip"
             ],
-            "destacado": true
+            "destacado": true,
+            "creditos": "StevensND"
         },
         "Gears of War 2": {
             "partes": [
@@ -3380,7 +3548,8 @@
                     ],
                     "grupo": "Idioma"
                 }
-            ]
+            ],
+            "creditos": "VasilkovND"
         },
         "Metal Gear Rising": {
             "partes": [
@@ -3388,13 +3557,15 @@
                 "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-4.zip"
-            ]
+            ],
+            "creditos": "tuancapoo"
         },
         "Dante's Inferno": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DI.zip"
             ],
-            "destacado": true
+            "destacado": true,
+            "creditos": "VasilkovND"
         },
         "Left 4 Dead": {
             "partes": [
@@ -3447,7 +3618,8 @@
         "Final Fantasy XIII": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip"
-            ]
+            ],
+            "creditos": "recomp-nx"
         },
         "Castlevania: Lords of Shadow": {
             "partes": [
