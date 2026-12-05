@@ -2834,20 +2834,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sabotage.zip": {
-        "fecha": "2026-12-04T02:25:58Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/DSS.zip": {
+        "fecha": "2026-12-05T03:17:57Z",
+        "version": "new",
         "marcas": [
             "/switch/deadspace_nx/deadspace_nx.nro",
-            "/switch/deadspace_nx/.setup",
-            "/switch/deadspace_nx/classes.txt"
+            "/switch/deadspace_nx/deadspace.apk",
+            "/switch/deadspace_nx/config.ini"
         ],
-        "bytes": 346988341,
-        "descomprimido": 346984909,
-        "icono": "3f9c650914b6.jpg",
+        "bytes": 184563286,
+        "descomprimido": 299997728,
+        "icono": "5b04ca7aa37f.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sabotage.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5746799397e4.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-sabotage.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6943a83a0b35.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip": {
