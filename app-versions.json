@@ -1471,15 +1471,15 @@
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfu2.png"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": {
-        "fecha": "2026-12-05T10:36:07Z",
+        "fecha": "2026-12-05T16:26:04Z",
         "version": "",
         "marcas": [
             "/switch/nfsmw-nx/nfsmw-nx.nro",
             "/switch/nfsmw-nx/game_root/Movies/attract_movie_spanish_pal.wmv",
             "/switch/nfsmw-nx/game_root/Movies/blacklist_01_spanish_pal.wmv"
         ],
-        "bytes": 5595742681,
-        "descomprimido": 7072101983,
+        "bytes": 5595765005,
+        "descomprimido": 7072123988,
         "icono": "4589e8bf8805.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg",
@@ -2504,21 +2504,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e2db4f51e54c.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip": {
-        "fecha": "2026-10-10T05:39:06Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": {
+        "fecha": "2026-12-05T16:40:14Z",
         "version": "",
         "marcas": [
             "/switch/defjamx/defjamx.nro",
-            "/switch/defjamx/defjamx_log.txt",
-            "/switch/defjamx/game/assets/ai/ai.viv"
+            "/switch/defjamx/LICENSES.txt",
+            "/switch/defjamx/defjamx_env.txt"
         ],
-        "bytes": 3047386859,
-        "descomprimido": 3047357063,
-        "icono": "f0ebe39a0d18.jpg",
+        "bytes": 2428656066,
+        "descomprimido": 3062391890,
+        "icono": "fd9c43c34f26.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/53d69e1dbe1d.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dfj.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ddbb8fce109c.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": {
         "fecha": "2026-11-26T04:32:18Z",
