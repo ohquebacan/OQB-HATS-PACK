@@ -2182,7 +2182,8 @@
                 }
             ],
             "creditos": "HDErick y MestreTM",
-            "version": "0.0.1"
+            "version": "0.0.1",
+            "destacado": true
         },
         "Minecraft Java (Horizon)": {
             "partes": [
@@ -3046,6 +3047,7 @@
                     "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
                 }
             ],
+            "destacado": true,
             "creditos": "HDErick y MestreTM",
             "version": "0.0.1"
         },
