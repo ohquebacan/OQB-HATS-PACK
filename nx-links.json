@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Ultra Street Fighter IV": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip",
         "Spec Ops: The Line (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip",
         "Spec Ops: The Line (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SPECOPS-ES.zip",
         "Spec Ops: The Line [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SPECOPS-EN.zip",
@@ -293,7 +294,7 @@
         "Burnout 3: Takedown [Actualización 0.2.4] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip",
         "Burnout 3: Takedown [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip",
         "MegaMan X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip",
-        "Skate 3 (Tarda en arrancar)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
+        "Skate 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip",
         "Ultrakill": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip",
         "Def Jam: Fight For NY": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip",
         "Def Jam: Fight For NY [Pantalla ancha] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DEFJAM-Ancha.zip",
@@ -346,7 +347,7 @@
         "Final Fantasy IV: 3D Remake": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip",
         "Final Fantasy IV: The After Years": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip",
         "Battleblock Theater": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip",
-        "Asphalt Airborne 8": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip",
+        "Asphalt 8: Airborne": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip",
         "Angry Birds 1": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip",
         "Angry Birds Journey": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip",
         "Angry Birds 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip",
@@ -1396,6 +1397,33 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Skate 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/skate-3-portada.jpg",
+            "creditos": "SubterraneanHomesickAyan",
+            "reemplaza": [
+                "Skate 3 (Tarda en arrancar)"
+            ]
+        },
+        "Ultra Street Fighter IV": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultra-street-fighter-iv-portada.jpg",
+            "creditos": "Thorhax"
+        },
+        "Asphalt 8: Airborne": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asphalt-8-airborne-portada.jpg",
+            "creditos": "aks796 y Techboy1997",
+            "reemplaza": [
+                "Asphalt Airborne 8"
+            ]
+        },
         "Spec Ops: The Line": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip",
@@ -2141,6 +2169,7 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultra-street-fighter-iv-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spec-ops-the-line-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SPECOPS-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spec-ops-the-line-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SPECOPS-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spec-ops-the-line-portada.jpg",
@@ -2263,7 +2292,7 @@
         "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/megax.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/skate-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DEFJAM-Ancha.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
@@ -2316,7 +2345,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4d.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battleb.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/airbone.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asphalt-8-airborne-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang1.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/agn2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ang2.png",
@@ -2416,6 +2445,12 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg"
     },
     "ports": {
+        "Ultra Street Fighter IV": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip"
+            ],
+            "creditos": "Thorhax"
+        },
         "Spec Ops: The Line": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip",
@@ -3085,10 +3120,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip"
             ]
         },
-        "Skate 3 (Tarda en arrancar)": {
+        "Skate 3": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip"
+            ],
+            "creditos": "SubterraneanHomesickAyan"
         },
         "Ultrakill": {
             "partes": [
@@ -3371,10 +3407,11 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip"
             ]
         },
-        "Asphalt Airborne 8": {
+        "Asphalt 8: Airborne": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip"
+            ],
+            "creditos": "aks796 y Techboy1997"
         },
         "Angry Birds 1": {
             "partes": [
