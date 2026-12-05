@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Need For Speed: Underground": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip",
         "Ultra Street Fighter IV": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip",
         "Spec Ops: The Line (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip",
         "Spec Ops: The Line (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SPECOPS-ES.zip",
@@ -1397,6 +1398,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Need For Speed: Underground": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-portada.jpg"
+        },
         "Skate 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip"
@@ -2169,6 +2176,7 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultra-street-fighter-iv-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spec-ops-the-line-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SPECOPS-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spec-ops-the-line-portada.jpg",
@@ -2445,6 +2453,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg"
     },
     "ports": {
+        "Need For Speed: Underground": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip"
+            ]
+        },
         "Ultra Street Fighter IV": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip"
