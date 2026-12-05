@@ -251,7 +251,7 @@
         "Jet Set Radio Future": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip",
         "Sonic All Stars Racing Transformed": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip",
         "Twisted Metal": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip",
-        "Fifa Street": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip",
+        "Fifa Street": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip",
         "Fifa Street 2": "https://github.com/erobles546/apps/releases/download/new/FS2.zip",
         "Fifa Street 2 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip",
         "Fifa Street 2 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip",
@@ -1388,6 +1388,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Fifa Street": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg"
+        },
         "Ultrakill": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
@@ -2071,7 +2077,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jet.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tw.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffs.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FS2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
@@ -2641,7 +2647,7 @@
         },
         "Fifa Street": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip"
             ]
         },
         "Fifa Street 2": {
