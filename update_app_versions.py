@@ -65,7 +65,24 @@ def urls_de_apps():
     for clave, seccion in catalogo.items():
         if clave.startswith("apps") and clave != "apps_descripciones" and isinstance(seccion, dict):
             urls += [u for u in seccion.values() if isinstance(u, str) and u not in urls]
+    # Los ports que son un NSP (5.2.1): solo su tamaño y su portada.
+    urls += [u for u in urls_nsp(catalogo) if u not in urls]
     return urls
+
+
+def urls_nsp(catalogo):
+    salida = []
+    for datos in (catalogo.get("ports_nsp") or {}).values():
+        for u in (datos.get("partes") or []) if isinstance(datos, dict) else []:
+            if isinstance(u, str) and u.lower().endswith(".nsp") and u not in salida:
+                salida.append(u)
+    return salida
+
+
+def bytes_por_cabeceras(url):
+    pedido = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "OQB-catalogo"})
+    with urllib.request.urlopen(pedido, timeout=60) as r:
+        return int(r.headers.get("Content-Length") or 0)
 
 
 def version_nacp(nro):
@@ -419,6 +436,7 @@ def main():
         catalogo = json.load(fichero, object_pairs_hook=OrderedDict)
     ports = set((catalogo.get("apps_ports") or {}).values())
     iconos_ports = catalogo.get("iconos_ports") or {}
+    nsps = set(urls_nsp(catalogo))
 
     cache = {}
     nuevo = OrderedDict()
@@ -457,7 +475,11 @@ def main():
                     datos.update(icono_de_port(url, iconos_ports.get(url)))
             else:
                 try:
-                    if url in ports:
+                    if url in nsps:
+                        # Nunca se baja: pesa gigas. Tamaño por cabeceras y la portada.
+                        datos["bytes"] = bytes_por_cabeceras(url)
+                        datos.update(icono_de_port(url, iconos_ports.get(url)))
+                    elif url in ports:
                         datos.update(versiones_de_port(url, iconos_ports.get(url)))
                     else:
                         datos.update(versiones_del_archivo(url, asset_api))

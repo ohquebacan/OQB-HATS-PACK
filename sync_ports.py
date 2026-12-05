@@ -181,6 +181,11 @@ def main(base=None):
             nuevo["apps_ports"] = ports
     if "apps_ports" not in nuevo:
         nuevo["apps_ports"] = ports
+    # Los ports NSP (5.2.1, en "ports_nsp"): su portada también va aquí.
+    for datos in (catalogo.get("ports_nsp") or {}).values():
+        if isinstance(datos, dict) and isinstance(datos.get("icono"), str):
+            for u in datos.get("partes") or []:
+                iconos[u] = datos["icono"]
     nuevo["iconos_ports"] = iconos
     nuevo["ports"] = agrupar(ports)
     # Con secciones: "partes" queda con lo que instala una versión vieja de la
@@ -211,6 +216,9 @@ def main(base=None):
                 nuevo["ports"][nombre]["fijo"] = fijo
             if datos.get("destacado") is True:
                 nuevo["ports"][nombre]["destacado"] = True
+            # "creditos": quien hizo el port, debajo de la portada (5.2.2).
+            if isinstance(datos.get("creditos"), str) and datos["creditos"].strip():
+                nuevo["ports"][nombre]["creditos"] = datos["creditos"].strip()
 
     if nuevo == catalogo:
         print("sin cambios")
