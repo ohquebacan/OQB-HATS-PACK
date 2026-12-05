@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip": {
+        "fecha": "2026-12-05T09:58:25Z",
+        "version": "",
+        "marcas": [
+            "/switch/tekken6-nx/tekken6-nx.nro",
+            "/switch/tekken6-nx/LICENSES.txt",
+            "/switch/tekken6-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 7044948807,
+        "descomprimido": 7249443547,
+        "icono": "8c594a547fc8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54273d67f31e.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": {
         "fecha": "2026-12-05T09:29:40Z",
         "version": "new",
@@ -3781,52 +3797,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/db2ac20b9d37.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": {
-        "fecha": "2026-11-27T01:07:46Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip": {
+        "fecha": "2026-12-05T09:53:56Z",
         "version": "",
         "marcas": [
             "/switch/dmc_devil/dmc_devil.nro",
-            "/switch/dmc_devil/cache/vfs_index_game.bin",
-            "/switch/dmc_devil/cache/vfs_index_Update.bin"
+            "/switch/dmc_devil/Update/Binaries/NTJobCode/xenon/submission/NTJobCode.xexp",
+            "/switch/dmc_devil/Update/DevilGame/CookedXbox360/ConceptArt_Kat_004_SF.xxx"
         ],
-        "bytes": 3262584107,
-        "descomprimido": 3619320048,
-        "icono": "b2e245e1f097.jpg",
+        "bytes": 9207477261,
+        "descomprimido": 9774669956,
+        "icono": "127202d27645.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/430f7b12de6e.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip": {
-        "fecha": "2026-11-27T01:17:40Z",
-        "version": "",
-        "marcas": [
-            "/switch/dmc_devil/game/DevilGame/CookedXbox360/AdvTut_BabyRage_SF.xxx",
-            "/switch/dmc_devil/game/DevilGame/CookedXbox360/AdvTut_BlueRage_SF.xxx",
-            "/switch/dmc_devil/game/DevilGame/CookedXbox360/AdvTut_BlueShield_SF.xxx"
-        ],
-        "bytes": 4140902696,
-        "descomprimido": 4325178037,
-        "icono": "b2e245e1f097.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/430f7b12de6e.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip": {
-        "fecha": "2026-11-27T01:18:51Z",
-        "version": "",
-        "marcas": [
-            "/switch/dmc_devil/game/DevilGame/Movies/cs00_020_OpeningCredits.bik",
-            "/switch/dmc_devil/game/DevilGame/Movies/cs01_010_WakingUp_A_BINK_QT.bik",
-            "/switch/dmc_devil/game/DevilGame/Movies/cs01_050_Coat.bik"
-        ],
-        "bytes": 1830172308,
-        "descomprimido": 1830153576,
-        "icono": "b2e245e1f097.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/430f7b12de6e.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6660a81fd38f.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip": {
