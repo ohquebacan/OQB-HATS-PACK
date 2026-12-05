@@ -420,10 +420,7 @@
         "Team Fortress 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip",
         "Team Fortress 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf22.zip",
         "Team Fortress 2 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf23.zip",
-        "Final Fantasy XIII (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx31.zip",
-        "Final Fantasy XIII (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx32.zip",
-        "Final Fantasy XIII (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx33.zip",
-        "Final Fantasy XIII (PARTE 4)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx34.zip",
+        "Final Fantasy XIII": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip",
         "Castlevania: Lords of Shadow (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los1.zip",
         "Castlevania: Lords of Shadow (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los2.zip",
         "Castlevania: Lords of Shadow (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los3.zip",
@@ -1392,6 +1389,12 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Final Fantasy XIII": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg"
+        },
         "Fallout: New Vegas": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
@@ -2141,10 +2144,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf23.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx31.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx32.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx33.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx34.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png",
@@ -3291,10 +3291,7 @@
         },
         "Final Fantasy XIII": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx31.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx32.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx33.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx34.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip"
             ]
         },
         "Castlevania: Lords of Shadow": {
