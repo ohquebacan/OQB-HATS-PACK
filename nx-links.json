@@ -366,8 +366,14 @@
         "X-Men Origins: Wolverine (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip",
         "Banjo Kazooie Nuts and bolts (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts1.zip",
         "Banjo Kazooie Nuts and bolts (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts2.zip",
-        "Deadpool (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip",
-        "Deadpool (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp2.zip",
+        "Deadpool (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
+        "Deadpool (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+        "Deadpool (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip",
+        "Deadpool [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip",
+        "Deadpool [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip",
+        "Deadpool [Italiano] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip",
+        "Deadpool [Alemán] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip",
+        "Deadpool [Francés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip",
         "Alice: Madness Returns (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic1.zip",
         "Alice: Madness Returns (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic2.zip",
         "American McGees Alice": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ama.zip",
@@ -1372,6 +1378,59 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Deadpool": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Italiano",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Alemán",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Francés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg"
+        },
         "God of War Collection (1 + 2)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip",
@@ -1863,8 +1922,14 @@
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nuts.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nuts.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deadp.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deadp.png",
+        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/alic.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/alic.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ama.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/amc.png",
@@ -2849,8 +2914,55 @@
         },
         "Deadpool": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Italiano",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Alemán",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Francés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ]
         },
         "Alice: Madness Returns": {
