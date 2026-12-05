@@ -3773,37 +3773,123 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7ef59b127fdc.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp1.zip": {
-        "fecha": "2026-11-28T00:58:15Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip": {
+        "fecha": "2026-12-05T07:15:23Z",
+        "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.nro",
             "/switch/deadpool-nx/deadpool.toml",
             "/switch/deadpool-nx/deko3d_glsl.bin"
         ],
-        "bytes": 4171911627,
-        "descomprimido": 4354908836,
-        "icono": "9638dc900a52.jpg",
+        "bytes": 2014818236,
+        "descomprimido": 2288105473,
+        "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deadp.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cb429ce27db4.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/deadp2.zip": {
-        "fecha": "2026-11-23T05:29:33Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip": {
+        "fecha": "2026-12-05T07:15:22Z",
+        "version": "new",
         "marcas": [
-            "/switch/deadpool-nx/game/$SystemUpdate/AvatarEditor.xex",
-            "/switch/deadpool-nx/game/$SystemUpdate/BiometricSetup.xex",
-            "/switch/deadpool-nx/game/$SystemUpdate/dash.ExtraAVCodecs.xex"
+            "/switch/deadpool-nx/game/TransGame/CookedXenon/DENV_CDL_Grounds_p.xxx",
+            "/switch/deadpool-nx/game/TransGame/CookedXenon/DENV_CDL_Lighting_p.xxx",
+            "/switch/deadpool-nx/game/TransGame/CookedXenon/DENV_CDL_Vista_p.xxx"
         ],
-        "bytes": 1460450462,
-        "descomprimido": 1460394240,
-        "icono": "e2208a16bf53.jpg",
+        "bytes": 2033948279,
+        "descomprimido": 2188902400,
+        "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/65b8c578d2fc.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deadp.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip": {
+        "fecha": "2026-12-05T07:14:18Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/game/TransGame/CookedXenon/all_shared.xxx",
+            "/switch/deadpool-nx/game/TransGame/CookedXenon/all_shared_LOC_int.xxx",
+            "/switch/deadpool-nx/game/TransGame/Localization/Cooked/Xenon/Coalesced.DEU"
+        ],
+        "bytes": 1306386449,
+        "descomprimido": 1338104412,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip": {
+        "fecha": "2026-12-05T07:15:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/deadpool.toml"
+        ],
+        "bytes": 535,
+        "descomprimido": 771,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip": {
+        "fecha": "2026-12-05T07:15:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/deadpool.toml"
+        ],
+        "bytes": 532,
+        "descomprimido": 771,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip": {
+        "fecha": "2026-12-05T07:15:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/deadpool.toml"
+        ],
+        "bytes": 534,
+        "descomprimido": 771,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip": {
+        "fecha": "2026-12-05T07:15:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/deadpool.toml"
+        ],
+        "bytes": 534,
+        "descomprimido": 771,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip": {
+        "fecha": "2026-12-05T07:15:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/deadpool-nx/deadpool.toml"
+        ],
+        "bytes": 535,
+        "descomprimido": 771,
+        "icono": "1c006c3cf437.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic1.zip": {
         "fecha": "2026-11-14T04:40:03Z",
