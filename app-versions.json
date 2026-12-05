@@ -1757,20 +1757,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip": {
-        "fecha": "2026-11-30T01:56:46Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": {
+        "fecha": "2026-12-05T10:07:26Z",
         "version": "",
         "marcas": [
             "/switch/fear-nx/fear_nx.nro",
-            "/switch/fear-nx/fear-nx.toml",
-            "/switch/fear-nx/game/default.xex"
+            "/switch/fear-nx/LICENSES.txt",
+            "/switch/fear-nx/fear-nx.toml"
         ],
-        "bytes": 4083897251,
-        "descomprimido": 4083834533,
-        "icono": "5823c98d2fbd.jpg",
+        "bytes": 3630041803,
+        "descomprimido": 4083847914,
+        "icono": "00d0afcfebfe.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fear.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849dac9ef5c0.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd24f96b93a.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": {
@@ -2807,21 +2807,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip": {
-        "fecha": "2026-10-26T03:13:27Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": {
+        "fecha": "2026-12-05T10:03:29Z",
         "version": "",
         "marcas": [
-            "/switch/mcdub3-nx/mcdub3-nx-usa.nro",
+            "/switch/mcdub3-nx/mcdub3.nro",
             "/switch/mcdub3-nx/game/assets_x.dat",
             "/switch/mcdub3-nx/game/assets_x.dat_1"
         ],
-        "bytes": 3655772581,
-        "descomprimido": 3655615745,
-        "icono": "6a2889d96b7a.jpg",
+        "bytes": 2585833741,
+        "descomprimido": 3655667426,
+        "icono": "976583944de6.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5eede25bd2bd.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/91f4296fb169.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip": {
         "fecha": "2026-11-23T00:40:31Z",
