@@ -1604,21 +1604,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfspu.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfu2.zip": {
-        "fecha": "2026-10-26T03:22:18Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU2.zip": {
+        "fecha": "2026-12-05T19:43:40Z",
         "version": "",
         "marcas": [
             "/switch/nfsu2x/nfsu2x.nro",
-            "/switch/nfsu2x/game/B3/B3.xbe",
-            "/switch/nfsu2x/game/B3/Data/After.kfs"
+            "/switch/nfsu2x/nfsu2x_env.txt",
+            "/switch/nfsu2x/game/dashupdate.xbe"
         ],
-        "bytes": 2769428868,
-        "descomprimido": 2769385422,
-        "icono": "cfe111d315bd.jpg",
+        "bytes": 2065677640,
+        "descomprimido": 2768671858,
+        "icono": "b402e644765e.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c23f7ad2c6ba.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfu2.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97f1d4651c30.jpg",
+        "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": {
         "fecha": "2026-12-05T16:26:04Z",
