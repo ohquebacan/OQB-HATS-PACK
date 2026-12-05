@@ -395,8 +395,9 @@
         "Gears of War 1 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
         "Gears of War 1 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
         "Gears of War 1 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip",
-        "Gears of War 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip",
-        "Gears of War 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip",
+        "Gears of War 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+        "Gears of War 2 [Español] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip",
+        "Gears of War 2 [Inglés] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip",
         "Metal Gear Rising (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip",
         "Metal Gear Rising (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip",
         "Metal Gear Rising (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip",
@@ -1388,6 +1389,34 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Gears of War 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg"
+        },
         "F.E.A.R.": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
@@ -2148,8 +2177,9 @@
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
@@ -3253,8 +3283,30 @@
         },
         "Gears of War 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ]
         },
         "Metal Gear Rising": {
