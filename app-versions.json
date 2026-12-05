@@ -4619,68 +4619,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx31.zip": {
-        "fecha": "2026-11-28T00:01:41Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip": {
+        "fecha": "2026-12-05T09:51:42Z",
         "version": "",
         "marcas": [
             "/switch/fnxf_xiii/fnxf_xiii_o3_lto.nro",
             "/switch/fnxf_xiii/assets/default.xex",
             "/switch/fnxf_xiii/assets/nxeart"
         ],
-        "bytes": 3837431947,
-        "descomprimido": 3837417605,
-        "icono": "c762e75af1c7.jpg",
+        "bytes": 16017887184,
+        "descomprimido": 16358953909,
+        "icono": "f682edb9f992.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79b5893ce796.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx32.zip": {
-        "fecha": "2026-11-28T00:09:42Z",
-        "version": "",
-        "marcas": [
-            "/switch/fnxf_xiii/assets/white_data/movie/z008_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/movie/z016_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/sys/filelistu.x360.bin"
-        ],
-        "bytes": 4123260757,
-        "descomprimido": 4228536326,
-        "icono": "c762e75af1c7.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79b5893ce796.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx33.zip": {
-        "fecha": "2026-11-28T00:22:49Z",
-        "version": "",
-        "marcas": [
-            "/switch/fnxf_xiii/assets/white_data/movie/z017_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/movie/z018_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/movie/z019_us.x360.wmp"
-        ],
-        "bytes": 4207830233,
-        "descomprimido": 4251454580,
-        "icono": "c762e75af1c7.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79b5893ce796.jpg",
-        "revisado": 4
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fx34.zip": {
-        "fecha": "2026-11-28T00:17:50Z",
-        "version": "",
-        "marcas": [
-            "/switch/fnxf_xiii/assets/white_data/movie/z000_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/movie/z002_us.x360.wmp",
-            "/switch/fnxf_xiii/assets/white_data/movie/z003_us.x360.wmp"
-        ],
-        "bytes": 3694434996,
-        "descomprimido": 3694432584,
-        "icono": "c762e75af1c7.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fx.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79b5893ce796.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a354bc429131.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los1.zip": {
