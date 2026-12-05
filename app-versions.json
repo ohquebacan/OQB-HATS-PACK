@@ -1048,21 +1048,81 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/73a50d002c76.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": {
-        "fecha": "2026-11-18T03:05:21Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-1.zip": {
+        "fecha": "2026-12-05T07:08:46Z",
+        "version": "new",
         "marcas": [
             "/switch/gow-nx/gow-nx.nro",
-            "/switch/gow-nx/data/mods/gow1_psp2_SCEA.psarc.kbm.tsv",
-            "/switch/gow-nx/data/mods/gow1_psp2_SCEA.psarc.vtpatch"
+            "/switch/gow-nx/gow1.nro",
+            "/switch/gow-nx/gow2.nro"
         ],
-        "bytes": 3640982000,
-        "descomprimido": 3640909186,
-        "icono": "319f06364386.jpg",
+        "bytes": 1623182926,
+        "descomprimido": 1877791677,
+        "icono": "e6b3a4f1992d.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/89d4a9bfb021.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b457f6f77dbc.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GOW-Base-PARTE-2.zip": {
+        "fecha": "2026-12-05T07:08:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gow-nx/game/PCSA00126/exec/gow1_psp2_SCEA.psarc",
+            "/switch/gow-nx/game/PCSA00126/exec/gow2_psp2_SCEA.psarc",
+            "/switch/gow-nx/game/PCSA00126/gow1.self"
+        ],
+        "bytes": 1610214267,
+        "descomprimido": 1762318379,
+        "icono": "e6b3a4f1992d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b457f6f77dbc.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip": {
+        "fecha": "2026-12-05T07:06:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gow-nx/gow-nx.nro",
+            "/switch/gow-nx/gow1.nro",
+            "/switch/gow-nx/gow2.nro"
+        ],
+        "bytes": 91580916,
+        "descomprimido": 280318662,
+        "icono": "e6b3a4f1992d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b457f6f77dbc.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip": {
+        "fecha": "2026-12-05T07:06:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gow-nx/data/vitart_options.ini"
+        ],
+        "bytes": 425,
+        "descomprimido": 1427,
+        "icono": "e6b3a4f1992d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b457f6f77dbc.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip": {
+        "fecha": "2026-12-05T07:06:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gow-nx/data/vitart_options.ini"
+        ],
+        "bytes": 425,
+        "descomprimido": 1427,
+        "icono": "e6b3a4f1992d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b457f6f77dbc.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip": {
         "fecha": "2026-11-16T03:07:47Z",
