@@ -719,21 +719,6 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg"
     },
-    "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": {
-        "fecha": "2026-11-25T18:36:09Z",
-        "version": "new",
-        "marcas": [
-            "/switch/reNsanity/reNsanity.nro",
-            "/switch/reNsanity/game.iso"
-        ],
-        "bytes": 1833001439,
-        "descomprimido": 2581786076,
-        "icono": "91d7bde0c8f3.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/73a50d002c76.jpg",
-        "revisado": 4
-    },
     "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-1.zip": {
         "fecha": "2026-11-26T03:41:57Z",
         "version": "new",
@@ -856,102 +841,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1d8edefbbdb4.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip": {
-        "fecha": "2026-11-26T04:13:25Z",
-        "version": "new",
-        "marcas": [
-            "/switch/b3x/b3x.nro",
-            "/switch/b3x/b3x_env.txt",
-            "/switch/b3x/game/Data/After.kfs"
-        ],
-        "bytes": 1774211978,
-        "descomprimido": 2253235851,
-        "icono": "bc4975c5b56b.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip": {
-        "fecha": "2026-11-26T04:13:37Z",
-        "version": "new",
-        "marcas": [
-            "/switch/b3x/game/ovid/TkdTrp02.xmv",
-            "/switch/b3x/game/ovid/TkdTrp03.xmv",
-            "/switch/b3x/game/ovid/TkdTrp04.xmv"
-        ],
-        "bytes": 236187536,
-        "descomprimido": 273396156,
-        "icono": "bc4975c5b56b.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": {
-        "fecha": "2026-11-26T04:14:44Z",
-        "version": "new",
-        "marcas": [
-            "/switch/b3x/b3x.nro",
-            "/switch/b3x/b3x_env.txt",
-            "/switch/b3x/save/Partition0.img"
-        ],
-        "bytes": 18890598,
-        "descomprimido": 50532956,
-        "icono": "bc4975c5b56b.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": {
-        "fecha": "2026-11-26T04:14:43Z",
-        "version": "new",
-        "marcas": [
-            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH1.RWS",
-            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH2.RWS",
-            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH3.RWS"
-        ],
-        "bytes": 1525427229,
-        "descomprimido": 1955601407,
-        "icono": "bc4975c5b56b.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": {
-        "fecha": "2026-11-26T04:32:18Z",
-        "version": "new",
-        "marcas": [
-            "/switch/usm/usm_switch.nro",
-            "/switch/usm/Data/game.ini",
-            "/switch/usm/Data/movies/pc/ATVI spin logo 640 none.dat"
-        ],
-        "bytes": 1361428434,
-        "descomprimido": 2042033353,
-        "icono": "98edcfca0b96.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4e79feb3ba07.jpg",
-        "revisado": 4
-    },
-    "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": {
-        "fecha": "2026-11-26T04:31:23Z",
-        "version": "new",
-        "marcas": [
-            "/switch/usm/usm_switch.nro",
-            "/switch/usm/Data/Sound/pc/CITY_ARENA/ARACHNO_MAN_COSTUME.WBK",
-            "/switch/usm/Data/Sound/pc/CITY_ARENA/ARACHNO_MAN_COSTUME_EN.WBK"
-        ],
-        "bytes": 1077270750,
-        "descomprimido": 1676733722,
-        "icono": "98edcfca0b96.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4e79feb3ba07.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-1.zip": {
@@ -1112,22 +1001,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e7d85f44d22.jpg",
         "revisado": 4
     },
-    "https://github.com/erobles546/apps/releases/download/new/SC64.zip": {
-        "fecha": "2026-12-05T00:35:58Z",
-        "version": "new",
-        "marcas": [
-            "/switch/StarCraft64/StarCraft64.nro",
-            "/switch/StarCraft64/rom.z64",
-            "/LICENSE-StarCraft64-NX.txt"
-        ],
-        "bytes": 29364747,
-        "descomprimido": 39292739,
-        "icono": "a36314622e44.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a2429f2d126.jpg",
-        "revisado": 4
-    },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": {
         "fecha": "2026-09-15T20:15:52Z",
         "version": "21.2.0",
@@ -1143,6 +1016,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7b21ad97e885.jpg",
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": {
+        "fecha": "2026-11-25T18:36:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/reNsanity/reNsanity.nro",
+            "/switch/reNsanity/game.iso"
+        ],
+        "bytes": 1833001439,
+        "descomprimido": 2581786076,
+        "icono": "91d7bde0c8f3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/73a50d002c76.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": {
         "fecha": "2026-11-18T03:05:21Z",
@@ -1285,6 +1173,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/aed953b145c4.jpg",
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SC64.zip": {
+        "fecha": "2026-12-05T00:35:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/StarCraft64/StarCraft64.nro",
+            "/switch/StarCraft64/rom.z64",
+            "/LICENSE-StarCraft64-NX.txt"
+        ],
+        "bytes": 29364747,
+        "descomprimido": 39292739,
+        "icono": "a36314622e44.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a2429f2d126.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": {
         "fecha": "2026-10-29T00:58:20Z",
@@ -2276,6 +2180,70 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mp4.png"
     },
+    "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip": {
+        "fecha": "2026-11-26T04:13:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/b3x/b3x.nro",
+            "/switch/b3x/b3x_env.txt",
+            "/switch/b3x/game/Data/After.kfs"
+        ],
+        "bytes": 1774211978,
+        "descomprimido": 2253235851,
+        "icono": "bc4975c5b56b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip": {
+        "fecha": "2026-11-26T04:13:37Z",
+        "version": "new",
+        "marcas": [
+            "/switch/b3x/game/ovid/TkdTrp02.xmv",
+            "/switch/b3x/game/ovid/TkdTrp03.xmv",
+            "/switch/b3x/game/ovid/TkdTrp04.xmv"
+        ],
+        "bytes": 236187536,
+        "descomprimido": 273396156,
+        "icono": "bc4975c5b56b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": {
+        "fecha": "2026-11-26T04:14:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/b3x/b3x.nro",
+            "/switch/b3x/b3x_env.txt",
+            "/switch/b3x/save/Partition0.img"
+        ],
+        "bytes": 18890598,
+        "descomprimido": 50532956,
+        "icono": "bc4975c5b56b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": {
+        "fecha": "2026-11-26T04:14:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH1.RWS",
+            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH2.RWS",
+            "/switch/b3x/game/Tracks/AS/C1_V1/CRASH3.RWS"
+        ],
+        "bytes": 1525427229,
+        "descomprimido": 1955601407,
+        "icono": "bc4975c5b56b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/27fee486790c.jpg",
+        "revisado": 4
+    },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip": {
         "fecha": "2026-12-04T02:39:41Z",
         "version": "",
@@ -2339,6 +2307,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/53d69e1dbe1d.jpg",
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dfj.png"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": {
+        "fecha": "2026-11-26T04:32:18Z",
+        "version": "new",
+        "marcas": [
+            "/switch/usm/usm_switch.nro",
+            "/switch/usm/Data/game.ini",
+            "/switch/usm/Data/movies/pc/ATVI spin logo 640 none.dat"
+        ],
+        "bytes": 1361428434,
+        "descomprimido": 2042033353,
+        "icono": "98edcfca0b96.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4e79feb3ba07.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": {
+        "fecha": "2026-11-26T04:31:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/usm/usm_switch.nro",
+            "/switch/usm/Data/Sound/pc/CITY_ARENA/ARACHNO_MAN_COSTUME.WBK",
+            "/switch/usm/Data/Sound/pc/CITY_ARENA/ARACHNO_MAN_COSTUME_EN.WBK"
+        ],
+        "bytes": 1077270750,
+        "descomprimido": 1676733722,
+        "icono": "98edcfca0b96.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4e79feb3ba07.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip": {
         "fecha": "2026-10-18T20:05:51Z",
