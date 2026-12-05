@@ -1204,35 +1204,35 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96459c32e681.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": {
-        "fecha": "2026-11-20T19:45:29Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/MF.zip": {
+        "fecha": "2026-12-05T08:11:19Z",
+        "version": "new",
         "marcas": [
             "/switch/metroid_fusion/metroid_fusion.nro",
             "/switch/metroid_fusion/game/metfu.gba"
         ],
-        "bytes": 29501759,
-        "descomprimido": 29500447,
-        "icono": "0881b00bc9e8.jpg",
+        "bytes": 4829312,
+        "descomprimido": 8660278,
+        "icono": "864cf4893e9b.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bd6894c9f744.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-fusion.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c5f5617f13ef.jpg",
+        "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": {
-        "fecha": "2026-11-20T19:48:30Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/MZ.zip": {
+        "fecha": "2026-12-05T08:11:19Z",
+        "version": "new",
         "marcas": [
             "/switch/metroid_zero_mission/metroid_zero_mission.nro",
             "/switch/metroid_zero_mission/game/metze.gba"
         ],
-        "bytes": 29503766,
-        "descomprimido": 29502394,
-        "icono": "b652b249fb79.jpg",
+        "bytes": 5437864,
+        "descomprimido": 8676200,
+        "icono": "34cdbee8366f.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cc3c6ae61a7f.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-zero-mission.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4c86d9acb493.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": {
         "fecha": "2026-11-16T03:51:11Z",
