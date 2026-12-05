@@ -1933,21 +1933,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tw.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip": {
-        "fecha": "2026-10-29T23:19:47Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIFASTREET.zip": {
+        "fecha": "2026-12-05T16:54:22Z",
         "version": "",
         "marcas": [
             "/switch/street-nx/street.nro",
-            "/switch/street-nx/game/data/anims.big",
-            "/switch/street-nx/game/data/aptanims/aptfntz.big"
+            "/switch/street-nx/LICENSES.txt",
+            "/switch/street-nx/game/data/FEENG.loc"
         ],
-        "bytes": 1786127105,
-        "descomprimido": 1786094031,
-        "icono": "048f3fc53d90.jpg",
+        "bytes": 1495754463,
+        "descomprimido": 1786109968,
+        "icono": "3acd21f29deb.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2afc054fddd4.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffs.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/87c3452d9660.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/FS2.zip": {
         "fecha": "2026-12-05T07:40:18Z",
