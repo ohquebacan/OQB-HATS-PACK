@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip": {
+        "fecha": "2026-12-05T18:58:30Z",
+        "version": "",
+        "marcas": [
+            "/switch/usf4-nx/usf4.nro",
+            "/switch/usf4-nx/LICENSES.txt",
+            "/switch/usf4-nx/game_root/Capture.xex"
+        ],
+        "bytes": 7900046094,
+        "descomprimido": 8107690778,
+        "icono": "17720ccddc5d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultra-street-fighter-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c936dfb304cc.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPECOPS.zip": {
         "fecha": "2026-12-05T17:49:53Z",
         "version": "",
@@ -2590,21 +2606,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ea9f063937bf.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip": {
-        "fecha": "2026-10-21T20:57:28Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip": {
+        "fecha": "2026-12-05T18:53:44Z",
         "version": "",
         "marcas": [
-            "/switch/skate3rust/skate3rust.nro",
-            "/switch/skate3rust/assets/private/audio/aems/AC_Commerce_Unit_1.abk",
-            "/switch/skate3rust/assets/private/audio/aems/AC_Commerce_Unit_2.abk"
+            "/switch/skate3/skate3.nro",
+            "/switch/skate3/game/$SystemUpdate/su20076000_00000000",
+            "/switch/skate3/game/$SystemUpdate/system.manifest"
         ],
-        "bytes": 3986785241,
-        "descomprimido": 5013400286,
-        "icono": "31bd1e6532fd.jpg",
+        "bytes": 5932266558,
+        "descomprimido": 6572711699,
+        "icono": "52ba6ae5521c.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/531bb73d72a0.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/skate-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/146269cd653e.jpg",
+        "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": {
         "fecha": "2026-12-05T16:45:18Z",
@@ -3433,20 +3449,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1d724c793d97.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/airbone.zip": {
-        "fecha": "2026-12-04T00:35:46Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip": {
+        "fecha": "2026-12-05T18:59:42Z",
         "version": "",
         "marcas": [
-            "/switch/AirborneNX/AirborneNX.nro",
-            "/switch/AirborneNX/assets/api_key.txt",
-            "/switch/AirborneNX/assets/crashlytics-build.properties"
+            "/switch/a8retry_nx/a8retry_nx.nro",
+            "/switch/a8retry_nx/A8R.apk",
+            "/switch/a8retry_nx/config.ini"
         ],
-        "bytes": 2177539644,
-        "descomprimido": 2177183678,
-        "icono": "d404e7a4a20e.jpg",
+        "bytes": 1881704800,
+        "descomprimido": 2036972796,
+        "icono": "3e52d7927a50.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/airbone.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7f2cf18772f3.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asphalt-8-airborne-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/93ea3c5153c1.jpg",
         "revisado": 4
     },
     "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ang1.zip": {
