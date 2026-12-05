@@ -200,11 +200,11 @@
         "God of War Collection (1 + 2) [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip",
         "God of War Collection (1 + 2) [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip",
         "God of War Collection (1 + 2) [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip",
-        "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
+        "The King of Fighters 2002: Ultimate Match": "https://github.com/erobles546/apps/releases/download/new/KO20.zip",
         "Shadow of the Colossus": "https://github.com/erobles546/apps/releases/download/new/SH.zip",
         "Manhunt 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip",
         "Metroid Prime 2: Echoes": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip",
-        "Metroid: Samus Returns": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mts.zip",
+        "Metroid: Samus Returns": "https://github.com/erobles546/apps/releases/download/new/MSR.zip",
         "Metroid Fusion": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip",
         "Metroid: Zero Mission": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip",
         "GoldenEye 007": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
@@ -220,9 +220,10 @@
         "Need For Speed: Most Wanted (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip",
         "Dragon Ball: Budokai Tenkaichi 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip",
         "Condemned Criminal Origins": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip",
-        "Bloody Roar Extreme": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blodext.zip",
+        "Bloody Roar Extreme": "https://github.com/erobles546/apps/releases/download/new/BRE.zip",
         "Jak 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip",
-        "Guitar Hero 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip",
+        "Guitar Hero 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip",
+        "Guitar Hero 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip",
         "The Godfather: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
         "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
         "Harvest Moon: Magical Melody": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
@@ -292,7 +293,7 @@
         "Jackie Chan Stuntmaster": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip",
         "Splinter Cell Pandora Tomorrow": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip",
         "Plants vs Zombies Ultimate": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pvzu.zip",
-        "Halo: Combat Evolved": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hce.zip",
+        "Halo: Combat Evolved": "https://github.com/erobles546/apps/releases/download/new/HCE.zip",
         "Super Smash Bros Remix": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip",
         "Super Smash Bros 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip",
         "Super Smash Bros Melee": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip",
@@ -303,7 +304,7 @@
         "Geometry Dash": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip",
         "Hitman Go": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip",
         "Bully": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip",
-        "Super Mario World Remastered": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip",
+        "Super Mario World Remastered": "https://github.com/erobles546/apps/releases/download/new/SWM.zip",
         "Super Mario Bros Remastered": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip",
         "Grand Theft Auto: San Andreas": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
         "Grand Theft Auto: Chinatown Wars": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip",
@@ -1382,6 +1383,43 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Bloody Roar Extreme": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BRE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bloody-roar-extreme.jpg"
+        },
+        "Guitar Hero 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg"
+        },
+        "Halo: Combat Evolved": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HCE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-combat-evolved.jpg"
+        },
+        "The King of Fighters 2002: Ultimate Match": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KO20.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kof-2002-um.jpg"
+        },
+        "Metroid: Samus Returns": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MSR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg"
+        },
+        "Super Mario World Remastered": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SWM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg"
+        },
         "Downhill Domination": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
@@ -1803,11 +1841,11 @@
         "https://github.com/erobles546/apps/releases/download/new/GOW-Update.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GOW-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GOW-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-collection.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kof2.png",
+        "https://github.com/erobles546/apps/releases/download/new/KO20.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kof-2002-um.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metp2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mts.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mts.png",
+        "https://github.com/erobles546/apps/releases/download/new/MSR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
@@ -1823,9 +1861,10 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsmw-nx.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/db3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conded.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blodext.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/blodext.png",
+        "https://github.com/erobles546/apps/releases/download/new/BRE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bloody-roar-extreme.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jak2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jak2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gh3.png",
+        "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png",
         "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
@@ -1895,7 +1934,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jack.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/scpt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pvzu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvzu.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hce.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hce.png",
+        "https://github.com/erobles546/apps/releases/download/new/HCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-combat-evolved.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smashr.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png",
@@ -1906,7 +1945,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gdash.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hitmango.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bull.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smw.png",
+        "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtacw.png",
@@ -2179,7 +2218,7 @@
         },
         "The King of Fighters 2002: Ultimate Match": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/KO20.zip"
             ]
         },
         "Shadow of the Colossus": {
@@ -2199,7 +2238,7 @@
         },
         "Metroid: Samus Returns": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mts.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MSR.zip"
             ]
         },
         "Metroid Fusion": {
@@ -2275,7 +2314,7 @@
         },
         "Bloody Roar Extreme": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/blodext.zip"
+                "https://github.com/erobles546/apps/releases/download/new/BRE.zip"
             ]
         },
         "Jak 2": {
@@ -2285,7 +2324,8 @@
         },
         "Guitar Hero 3": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gh3.zip"
+                "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip"
             ]
         },
         "The Godfather: The Game": {
@@ -2664,7 +2704,7 @@
         },
         "Halo: Combat Evolved": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/hce.zip"
+                "https://github.com/erobles546/apps/releases/download/new/HCE.zip"
             ]
         },
         "Super Smash Bros Remix": {
@@ -2719,7 +2759,7 @@
         },
         "Super Mario World Remastered": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip"
+                "https://github.com/erobles546/apps/releases/download/new/SWM.zip"
             ]
         },
         "Super Mario Bros Remastered": {
