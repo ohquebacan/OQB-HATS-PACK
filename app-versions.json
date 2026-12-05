@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-05T21:48:54Z",
-        "version": "v1.4.6",
-        "nro_version": "1.4.6",
+        "fecha": "2026-12-05T23:28:29Z",
+        "version": "v1.4.7",
+        "nro_version": "1.4.7",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -3092,21 +3092,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16984a5c6207.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip": {
-        "fecha": "2026-10-19T04:58:22Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip": {
+        "fecha": "2026-12-05T23:29:12Z",
         "version": "",
         "marcas": [
             "/switch/fo2x/fo2x-vulkan.nro",
             "/switch/fo2x/fo2x_env.txt",
             "/switch/fo2x/game/dashupdate.xbe"
         ],
-        "bytes": 2479440322,
-        "descomprimido": 2479419820,
-        "icono": "48424a75d4b7.jpg",
+        "bytes": 2263737433,
+        "descomprimido": 2479443138,
+        "icono": "2c136de5a366.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9459383bc72.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/935bf5e13494.jpg",
+        "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": {
         "fecha": "2026-12-05T10:03:29Z",
