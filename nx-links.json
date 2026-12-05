@@ -1412,7 +1412,7 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/HCE.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-combat-evolved.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg"
         },
         "The King of Fighters 2002: Ultimate Match": {
             "partes": [
@@ -1424,7 +1424,7 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MSR.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg"
         },
         "Super Mario World Remastered": {
             "partes": [
@@ -1857,7 +1857,7 @@
         "https://github.com/erobles546/apps/releases/download/new/SH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-of-the-colossus.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metp2.png",
-        "https://github.com/erobles546/apps/releases/download/new/MSR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MSR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-fusion.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-zero-mission.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
@@ -1946,7 +1946,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jack.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/scpt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pvzu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvzu.png",
-        "https://github.com/erobles546/apps/releases/download/new/HCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-combat-evolved.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smashr.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smashr.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png",
