@@ -1761,20 +1761,36 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/downh.zip": {
-        "fecha": "2026-11-28T05:20:35Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip": {
+        "fecha": "2026-12-05T07:40:33Z",
+        "version": "new",
         "marcas": [
             "/switch/downhill-revived/downhill.nro",
             "/switch/downhill-revived/disc.layout",
             "/switch/downhill-revived/disc.metadata"
         ],
-        "bytes": 2551209221,
-        "descomprimido": 2551174091,
-        "icono": "45be8ffda57c.jpg",
+        "bytes": 1812003231,
+        "descomprimido": 2029620031,
+        "icono": "aa1e42c0860e.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/downh.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/120984d317cd.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/71501b53c13e.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip": {
+        "fecha": "2026-12-05T07:38:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/downhill-revived/game/models.bin",
+            "/switch/downhill-revived/game/resources.bin",
+            "/switch/downhill-revived/game/textures.bin"
+        ],
+        "bytes": 478797293,
+        "descomprimido": 521587287,
+        "icono": "aa1e42c0860e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/71501b53c13e.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip": {
@@ -1841,20 +1857,48 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffs.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip": {
-        "fecha": "2026-11-28T01:19:37Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/FS2.zip": {
+        "fecha": "2026-12-05T07:40:18Z",
+        "version": "new",
         "marcas": [
             "/switch/street2-nx/street2.nro",
-            "/switch/street2-nx/game/data/anims.big",
-            "/switch/street2-nx/game/data/aptanims/aptfnts.big"
+            "/switch/street2-nx/LICENSES.txt",
+            "/switch/street2-nx/game/data/anims.big"
         ],
-        "bytes": 2048965241,
-        "descomprimido": 2048938243,
-        "icono": "7e5967861006.jpg",
+        "bytes": 1587901662,
+        "descomprimido": 2048944829,
+        "icono": "32dda401d5cd.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street2.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/527d00dc7b3e.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6f51193165d9.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip": {
+        "fecha": "2026-12-05T07:37:50Z",
+        "version": "new",
+        "marcas": [
+            "/switch/street2-nx/street2-settings.toml"
+        ],
+        "bytes": 2262,
+        "descomprimido": 4326,
+        "icono": "32dda401d5cd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6f51193165d9.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip": {
+        "fecha": "2026-12-05T07:37:50Z",
+        "version": "new",
+        "marcas": [
+            "/switch/street2-nx/street2-settings.toml"
+        ],
+        "bytes": 2262,
+        "descomprimido": 4323,
+        "icono": "32dda401d5cd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6f51193165d9.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip": {
