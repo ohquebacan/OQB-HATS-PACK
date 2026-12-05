@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Tekken 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip",
         "Fallout: New Vegas (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
         "Fallout: New Vegas (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
         "Fallout: New Vegas (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
@@ -367,9 +368,7 @@
         "Blur (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip",
         "Ultimate Marvel vs Capcom 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip",
         "Ultimate Marvel vs Capcom 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip",
-        "DmC: Devil May Cry (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip",
-        "DmC: Devil May Cry (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip",
-        "DmC: Devil May Cry (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip",
+        "DmC: Devil May Cry": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip",
         "Forza Horizon 1": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip",
         "X-Men Origins: Wolverine (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
         "X-Men Origins: Wolverine (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip",
@@ -1389,6 +1388,18 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "DmC: Devil May Cry": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg"
+        },
+        "Tekken 6": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg"
+        },
         "Final Fantasy XIII": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FF13.zip"
@@ -1895,6 +1906,7 @@
         "atmosphere": "1.12.2"
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
@@ -2091,9 +2103,7 @@
         "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-marvel-vs-capcom-3.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dmc.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
@@ -2161,6 +2171,11 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
     },
     "ports": {
+        "Tekken 6": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
+            ]
+        },
         "Fallout: New Vegas": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
@@ -3111,9 +3126,7 @@
         },
         "DmC: Devil May Cry": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc2.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dmc3.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip"
             ]
         },
         "Forza Horizon 1": {
