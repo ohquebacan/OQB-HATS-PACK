@@ -203,6 +203,14 @@ def main(base=None):
         accesos = [a for a in datos.get("accesos", []) or [] if isinstance(a, dict) and isinstance(a.get("nro"), str)]
         if accesos and nombre in nuevo["ports"]:
             nuevo["ports"][nombre]["accesos"] = accesos
+        # "fijo": N lo deja arriba en «Recientes» (1 primero); "destacado": true
+        # lo muestra en el filtro «Destacados» (5.2.0).
+        if nombre in nuevo["ports"]:
+            fijo = datos.get("fijo")
+            if isinstance(fijo, int) and not isinstance(fijo, bool) and fijo > 0:
+                nuevo["ports"][nombre]["fijo"] = fijo
+            if datos.get("destacado") is True:
+                nuevo["ports"][nombre]["destacado"] = True
 
     if nuevo == catalogo:
         print("sin cambios")

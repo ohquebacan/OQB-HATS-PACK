@@ -387,8 +387,10 @@
         "Dark Souls II: Scholar of the First Sin (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dark22.zip",
         "Dishonored (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish1.zip",
         "Dishonored (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish2.zip",
-        "Gears of War 1 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip",
-        "Gears of War 1 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears2.zip",
+        "Gears of War 1 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip",
+        "Gears of War 1 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
+        "Gears of War 1 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
+        "Gears of War 1 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip",
         "Gears of War 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip",
         "Gears of War 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip",
         "Metal Gear Rising (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising1.zip",
@@ -1383,6 +1385,15 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Gears of War 1": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg"
+        },
         "Ben 10: Protector of Earth": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BEN.zip"
@@ -1631,7 +1642,8 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+            "fijo": 1
         },
         "Sheep, Dog 'n' Wolf": {
             "partes": [
@@ -1797,7 +1809,8 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
+            "fijo": 2
         },
         "StarCraft 64": {
             "partes": [
@@ -2052,8 +2065,10 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dark22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dark2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png",
+        "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rising1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rising.png",
@@ -2104,12 +2119,14 @@
         "Futurama": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f.zip"
-            ]
+            ],
+            "fijo": 1
         },
         "Minecraft Java (Horizon)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
-            ]
+            ],
+            "fijo": 2
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
@@ -3135,8 +3152,10 @@
         },
         "Gears of War 1": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip"
             ]
         },
         "Gears of War 2": {
