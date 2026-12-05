@@ -345,7 +345,7 @@ def icono_acceso(crudo):
 
 
 def icono_de_port(url, url_icono):
-    """El ícono de ports.json a LADO_PORT y el del acceso directo, o {} si no se pudo."""
+    """El ícono del port a LADO_PORT y el del acceso directo, o {} si no se pudo."""
     if not url_icono:
         return {}
     try:
@@ -368,7 +368,7 @@ def icono_de_port(url, url_icono):
 
 def versiones_de_port(url, url_icono):
     """Para un port: qué archivos deja en la SD (para saber si está instalado) y
-    su ícono, el de ports.json."""
+    su ícono, el del port."""
     todos, total = indice_zip(url)
     nombres = [n for n in todos if not n.startswith("__MACOSX") and not n.endswith("/")]
     quitar = envoltorio(nombres)

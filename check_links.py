@@ -89,9 +89,7 @@ def main():
 
     # Varias secciones comparten la misma url; se comprueba una vez y se
     # informa de todos los sitios donde aparece.
-    # Los ports vienen de ports.json de alucardiio-yt (sync_ports.py): si uno se
-    # rompe, se arregla allá. Aquí no se comprueban para no avisar de lo que
-    # no podemos arreglar.
+    # Los enlaces de los ports se revisan aparte (update_app_versions.py).
     de_ports = set((catalogo.get("apps_ports") or {}).values()) | set((catalogo.get("iconos_ports") or {}).values())
     donde = {}
     for camino, url in recorrer(catalogo):

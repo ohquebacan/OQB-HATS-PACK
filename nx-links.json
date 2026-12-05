@@ -174,7 +174,6 @@
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
-        "Crash Twinsanity (reNsanity)": "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip",
         "Asura's Wrath (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-1.zip",
         "Asura's Wrath (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-2.zip",
         "Asura's Wrath (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-3.zip",
@@ -183,12 +182,6 @@
         "Asura's Wrath [DLC] (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/A-DLC-PARTE-2.zip",
         "Asura's Wrath [DLC] (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/A-DLC-PARTE-3.zip",
         "Asura's Wrath [Actualización 1.0.2] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/A-Update-1.0.2.zip",
-        "Burnout 3: Takedown (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
-        "Burnout 3: Takedown (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip",
-        "Burnout 3: Takedown [Actualización 0.2.4] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip",
-        "Burnout 3: Takedown [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip",
-        "Ultimate Spider-Man": "https://github.com/erobles546/apps/releases/download/new/U-ES.zip",
-        "Ultimate Spider-Man [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/U-EN.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-1.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-2.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-3.zip",
@@ -199,8 +192,8 @@
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip",
         "Call of Duty: Black Ops II Online (Multijugador y Zombies) [Actualización 0.4.2] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip",
         "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/mnho.zip",
-        "StarCraft 64": "https://github.com/erobles546/apps/releases/download/new/SC64.zip",
         "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
+        "Crash Twinsanity (reNsanity)": "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip",
         "God of War Collection (1 + 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip",
         "The King of Fighters 2002: Ultimate Match": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip",
         "Shadow of the Colossus": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip",
@@ -210,6 +203,7 @@
         "Metroid Fusion": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip",
         "Metroid: Zero Mission": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip",
         "GoldenEye 007": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
+        "StarCraft 64": "https://github.com/erobles546/apps/releases/download/new/SC64.zip",
         "Mortal Kombat: Shaolin Monks": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip",
         "Need For Speed: Hot Pursuit 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip",
         "Need For Speed: Carbon": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip",
@@ -272,10 +266,16 @@
         "Super Paper Mario": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spmw.zip",
         "Super Mario Strikers": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip",
         "Mario Party 4": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip",
+        "Burnout 3: Takedown (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
+        "Burnout 3: Takedown (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip",
+        "Burnout 3: Takedown [Actualización 0.2.4] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip",
+        "Burnout 3: Takedown [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip",
         "MegaMan X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip",
         "Skate 3 (Tarda en arrancar)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip",
         "Ultrakill": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip",
         "Def Jam: Fight For NY": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip",
+        "Ultimate Spider-Man": "https://github.com/erobles546/apps/releases/download/new/U-ES.zip",
+        "Ultimate Spider-Man [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/U-EN.zip",
         "PES 2021": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip",
         "Conker's Bad Fur Day": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conker.zip",
         "Driver 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip",
@@ -1561,7 +1561,6 @@
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
         "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
@@ -1570,12 +1569,6 @@
         "https://github.com/erobles546/apps/releases/download/new/A-DLC-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "https://github.com/erobles546/apps/releases/download/new/A-DLC-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "https://github.com/erobles546/apps/releases/download/new/A-Update-1.0.2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
-        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
-        "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
@@ -1586,9 +1579,8 @@
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/twin.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/twin.png",
+        "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kof2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kof2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coloso.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coloso.png",
@@ -1598,7 +1590,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/craft64.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/craft64.png",
+        "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshot.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
@@ -1639,6 +1631,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mask.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zoot.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/wkr.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-gc.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-hd.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/re1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/re1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/re21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/re21.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/re22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/re22.png",
@@ -1660,12 +1653,16 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spmw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spmw.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skrs.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mp4.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/b3x.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/b3x.png",
+        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
+        "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/megax.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/skate3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skate3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ultra.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultra.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dfj.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spider.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spider.png",
+        "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pes21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes21.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conker.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/conker.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/d2.png",
@@ -1799,8 +1796,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh23.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png",
-        "https://github.com/erobles546/apps/releases/download/new/SW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-hd.jpg"
+        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
     },
     "ports": {
         "Mario Kart Wii (KartPadNX)": {
@@ -1808,11 +1804,6 @@
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
-            ]
-        },
-        "Crash Twinsanity (reNsanity)": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip"
             ]
         },
         "Asura's Wrath": {
@@ -1847,56 +1838,6 @@
                         "https://github.com/erobles546/apps/releases/download/new/A-Update-1.0.2.zip"
                     ],
                     "opcional": true
-                }
-            ]
-        },
-        "Burnout 3: Takedown": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
-                "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip"
-            ],
-            "secciones": [
-                {
-                    "nombre": "Juego base",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip"
-                    ]
-                },
-                {
-                    "nombre": "Actualización 0.2.4",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip"
-                    ]
-                },
-                {
-                    "nombre": "Español",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip"
-                    ],
-                    "opcional": true
-                }
-            ]
-        },
-        "Ultimate Spider-Man": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/U-ES.zip"
-            ],
-            "secciones": [
-                {
-                    "nombre": "Español",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/U-ES.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Inglés",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/U-EN.zip"
-                    ],
-                    "grupo": "Idioma"
                 }
             ]
         },
@@ -1949,16 +1890,16 @@
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ]
         },
-        "StarCraft 64": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/SC64.zip"
-            ]
-        },
         "9th SEP: Grand Theft Auto V": {
             "partes": [
                 "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip"
             ],
             "actualizacion": true
+        },
+        "Crash Twinsanity (reNsanity)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip"
+            ]
         },
         "God of War Collection (1 + 2)": {
             "partes": [
@@ -2003,6 +1944,11 @@
         "GoldenEye 007": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip"
+            ]
+        },
+        "StarCraft 64": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SC64.zip"
             ]
         },
         "Mortal Kombat: Shaolin Monks": {
@@ -2311,6 +2257,35 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip"
             ]
         },
+        "Burnout 3: Takedown": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización 0.2.4",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip"
+                    ],
+                    "opcional": true
+                }
+            ]
+        },
         "MegaMan X": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip"
@@ -2329,6 +2304,27 @@
         "Def Jam: Fight For NY": {
             "partes": [
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dfj.zip"
+            ]
+        },
+        "Ultimate Spider-Man": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/U-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/U-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/U-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ]
         },
         "PES 2021": {
