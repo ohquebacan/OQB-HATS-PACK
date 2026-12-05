@@ -4095,36 +4095,68 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears1.zip": {
-        "fecha": "2026-12-02T19:37:34Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-1.zip": {
+        "fecha": "2026-12-05T08:35:06Z",
+        "version": "new",
         "marcas": [
             "/switch/gears-nx/gears-nx.nro",
             "/switch/gears-nx/deko3d_glsl.bin",
             "/switch/gears-nx/deko3d_shaders.bin"
         ],
-        "bytes": 3250649971,
-        "descomprimido": 3250464803,
-        "icono": "5d6f3f529e19.jpg",
+        "bytes": 2039716048,
+        "descomprimido": 2731211176,
+        "icono": "d9b26925428f.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6f6654696cc.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85679588dfc5.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gears2.zip": {
-        "fecha": "2026-11-30T01:10:29Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip": {
+        "fecha": "2026-12-05T08:35:10Z",
+        "version": "new",
         "marcas": [
-            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_Caves_Fall_Cine_LOC_esn.xxx",
-            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_Caves_Fall_Cine_LOC_fra.xxx",
-            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_Caves_Fall_Cine_LOC_int.xxx"
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_EBARW_S03_Scripting_LOC_esm.xxx",
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_EBARW_S03_Scripting_LOC_esn.xxx",
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_EBARW_S03_Scripting_LOC_fra.xxx"
         ],
-        "bytes": 3974990589,
-        "descomprimido": 4173955072,
-        "icono": "5d6f3f529e19.jpg",
+        "bytes": 2039448612,
+        "descomprimido": 2125496320,
+        "icono": "d9b26925428f.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gears1.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6f6654696cc.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85679588dfc5.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip": {
+        "fecha": "2026-12-05T08:34:53Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_OldEphyra_P.xxx",
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_OldEphyra_S01Shanty_B.xxx",
+            "/switch/gears-nx/game_root/WarGame/CookedXenon/SP_OldEphyra_S01Shanty_C.xxx"
+        ],
+        "bytes": 1743786920,
+        "descomprimido": 1841007043,
+        "icono": "d9b26925428f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85679588dfc5.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip": {
+        "fecha": "2026-12-05T08:32:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gears-nx/game_root/WarGame/Movies/Ending.bik",
+            "/switch/gears-nx/game_root/WarGame/Movies/Ending.txt",
+            "/switch/gears-nx/game_root/WarGame/Movies/EpicLogo.bik"
+        ],
+        "bytes": 701059379,
+        "descomprimido": 725283437,
+        "icono": "d9b26925428f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85679588dfc5.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip": {
