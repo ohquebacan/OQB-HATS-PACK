@@ -330,7 +330,9 @@
         "Angry Birds Star Wars 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip",
         "Castle of Illusion": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip",
         "Bad Piggies": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip",
-        "The Simpsons: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip",
+        "The Simpsons: The Game (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
+        "The Simpsons: The Game (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
+        "The Simpsons: The Game (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip",
         "The Simpsons: Hit And Run": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip",
         "Sonic Adventure 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicad2.zip",
         "Sonic Jump": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jump.zip",
@@ -1366,6 +1368,14 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "The Simpsons: The Game": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg"
+        },
         "Fallout 1": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/f1s.zip"
@@ -1777,7 +1787,9 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/coi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coi.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bp.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simpg.png",
+        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simp.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicad2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicad2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jump.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jump.png",
@@ -2661,7 +2673,9 @@
         },
         "The Simpsons: The Game": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/simpg.zip"
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
             ]
         },
         "The Simpsons: Hit And Run": {
