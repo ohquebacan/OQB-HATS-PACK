@@ -1528,13 +1528,13 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/mnho.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg"
         },
         "StarCraft 64": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SC64.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg"
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg"
         }
     },
     "ports_cambios": {
@@ -1587,7 +1587,7 @@
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Base-PARTE-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
         "https://github.com/erobles546/apps/releases/download/new/C-Update-0.4.2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-online.png",
-        "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-horizon.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/mnho.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png",
         "https://github.com/erobles546/apps/releases/download/new/Nsanity.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-twinsanity.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gowc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gowc.png",
@@ -1599,7 +1599,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metfu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metfu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metze.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metze.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
-        "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft-64.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshot.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
