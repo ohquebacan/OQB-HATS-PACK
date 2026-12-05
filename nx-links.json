@@ -240,7 +240,7 @@
         "Max Payne 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip",
         "Yu-Gi-Oh: Forbidden Memories": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip",
         "Pepsiman": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
-        "F.E.A.R": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip",
+        "F.E.A.R.": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
         "Cold Fear": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip",
         "Pokemon X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip",
         "Pokemon Full Dex (GBA, NDS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip",
@@ -306,7 +306,7 @@
         "Super Smash Bros 64": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip",
         "Super Smash Bros Melee": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip",
         "FlatOut 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip",
-        "Midnight Club 3: DUB EDITION": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip",
+        "Midnight Club 3: DUB Edition": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip",
         "Shank 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip",
         "Shank 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip",
         "Geometry Dash": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip",
@@ -1388,6 +1388,24 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "F.E.A.R.": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
+            "reemplaza": [
+                "F.E.A.R"
+            ]
+        },
+        "Midnight Club 3: DUB Edition": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
+            "reemplaza": [
+                "Midnight Club 3: DUB EDITION"
+            ]
+        },
         "DmC: Devil May Cry": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip"
@@ -1975,7 +1993,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/yugi.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fear.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coldf.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokdex.png",
@@ -2041,7 +2059,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/smash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smash.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/melee.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/melee.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank2.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gdash.png",
@@ -2499,9 +2517,9 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip"
             ]
         },
-        "F.E.A.R": {
+        "F.E.A.R.": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fear.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
             ]
         },
         "Cold Fear": {
@@ -2850,9 +2868,9 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/flat.zip"
             ]
         },
-        "Midnight Club 3: DUB EDITION": {
+        "Midnight Club 3: DUB Edition": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mc3.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
             ]
         },
         "Shank 1": {
