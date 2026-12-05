@@ -124,9 +124,9 @@
         "revisado": 4
     },
     "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro": {
-        "fecha": "2026-11-29T12:24:40Z",
-        "version": "2.29",
-        "nro_version": "2.29",
+        "fecha": "2026-12-04T05:53:04Z",
+        "version": "2.30",
+        "nro_version": "2.30",
         "icono": "8ee50788cdee.jpg",
         "revisado": 4
     },
@@ -4219,37 +4219,49 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85679588dfc5.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear11.zip": {
-        "fecha": "2026-10-24T01:00:55Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip": {
+        "fecha": "2026-12-05T10:07:43Z",
         "version": "",
         "marcas": [
             "/switch/gears2-nx/gears2-nx.nro",
             "/switch/gears2-nx/game/Coalesced.pad",
-            "/switch/gears2-nx/game/default.xex"
+            "/switch/gears2-nx/game/GearGame/CookedXenon/Coalesced_cht.bin"
         ],
-        "bytes": 3657753425,
-        "descomprimido": 3657514139,
-        "icono": "8909d4f0b2c6.jpg",
+        "bytes": 6708076776,
+        "descomprimido": 7271119479,
+        "icono": "e9aa30b2c686.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6f576294573.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86de899eb0b.jpg",
+        "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gear12.zip": {
-        "fecha": "2026-10-24T00:35:46Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip": {
+        "fecha": "2026-12-05T10:02:12Z",
         "version": "",
         "marcas": [
-            "/switch/gears2-nx/game/GearGame/CookedXenon/SP_Intervention_10.xxx",
-            "/switch/gears2-nx/game/GearGame/CookedXenon/SP_Intervention_10_S.xxx",
-            "/switch/gears2-nx/game/GearGame/CookedXenon/SP_Intervention_10_S_LOC_ESM.xxx"
+            "/switch/gears2-nx/gow2.toml"
         ],
-        "bytes": 3613770370,
-        "descomprimido": 3613555712,
-        "icono": "8909d4f0b2c6.jpg",
+        "bytes": 206,
+        "descomprimido": 56,
+        "icono": "e9aa30b2c686.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6f576294573.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gear.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86de899eb0b.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip": {
+        "fecha": "2026-12-05T10:02:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/gears2-nx/gow2.toml"
+        ],
+        "bytes": 206,
+        "descomprimido": 56,
+        "icono": "e9aa30b2c686.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86de899eb0b.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/MGR-PARTE-1.zip": {
         "fecha": "2026-12-05T09:04:11Z",
@@ -4379,37 +4391,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e2381f473332.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw41.zip": {
-        "fecha": "2026-10-18T19:46:49Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/COD4.zip": {
+        "fecha": "2026-12-05T10:30:16Z",
         "version": "",
         "marcas": [
             "/switch/codmw/codmw.nro",
-            "/switch/codmw/codmw.toml",
-            "/switch/codmw/codmw_pipelines_base.bin"
+            "/switch/codmw/README_RU.txt",
+            "/switch/codmw/codmw.toml"
         ],
-        "bytes": 3880157489,
-        "descomprimido": 3880140629,
-        "icono": "510a4b7e81cd.jpg",
+        "bytes": 5798610844,
+        "descomprimido": 5943439109,
+        "icono": "08f6ce12aea5.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1b80a4275dbc.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cwm.png"
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cmw42.zip": {
-        "fecha": "2026-10-18T19:45:51Z",
-        "version": "",
-        "marcas": [
-            "/switch/codmw/game/Aftermath_load.bik",
-            "/switch/codmw/game/mp_pipeline.ff",
-            "/switch/codmw/game/mp_pipeline_load.ff"
-        ],
-        "bytes": 2063295952,
-        "descomprimido": 2063290256,
-        "icono": "510a4b7e81cd.jpg",
-        "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1b80a4275dbc.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cwm.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ad6c0bf784f2.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip": {
         "fecha": "2026-11-25T01:17:20Z",
