@@ -671,22 +671,6 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
-    "https://github.com/erobles546/apps/releases/download/new/sdw.zip": {
-        "fecha": "2026-12-05T02:23:06Z",
-        "version": "new",
-        "marcas": [
-            "/switch/sheepdogwolf/sheepdogwolf.nro",
-            "/switch/sheepdogwolf/Bonus/Color.sdw",
-            "/switch/sheepdogwolf/Bonus/Decor.sdw"
-        ],
-        "bytes": 415459752,
-        "descomprimido": 521706438,
-        "icono": "cac064c4dc01.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b7c829c811e.jpg",
-        "revisado": 4
-    },
     "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": {
         "fecha": "2026-11-24T04:57:39Z",
         "version": "new",
@@ -1446,20 +1430,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sheep.zip": {
-        "fecha": "2026-12-04T02:12:58Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/sdw.zip": {
+        "fecha": "2026-12-05T02:23:06Z",
+        "version": "new",
         "marcas": [
             "/switch/sheepdogwolf/sheepdogwolf.nro",
             "/switch/sheepdogwolf/Bonus/Color.sdw",
             "/switch/sheepdogwolf/Bonus/Decor.sdw"
         ],
-        "bytes": 521875565,
-        "descomprimido": 521717937,
-        "icono": "24a11f88f0bb.jpg",
+        "bytes": 415459752,
+        "descomprimido": 521706438,
+        "icono": "cac064c4dc01.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sheep.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5c9b69a84387.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b7c829c811e.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": {
