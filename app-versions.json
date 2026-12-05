@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSU.zip": {
+        "fecha": "2026-12-05T19:14:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/nfsu1x/nfsu1x.nro",
+            "/switch/nfsu1x/nfsu1x_env.txt",
+            "/switch/nfsu1x/game/default.xbe"
+        ],
+        "bytes": 1742608250,
+        "descomprimido": 1742534806,
+        "icono": "d15a22cc26b6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-underground-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9a17ac3bb402.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/USF4.zip": {
         "fecha": "2026-12-05T18:58:30Z",
         "version": "",
