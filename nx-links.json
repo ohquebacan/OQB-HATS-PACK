@@ -240,12 +240,15 @@
         "Medievil": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip",
         "Disney Hercules": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip",
         "Project Zomboid": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip",
-        "Downhill Domination": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/downh.zip",
+        "Downhill Domination (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
+        "Downhill Domination (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip",
         "Jet Set Radio Future": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip",
         "Sonic All Stars Racing Transformed": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip",
         "Twisted Metal": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip",
         "Fifa Street": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip",
-        "Fifa Street 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip",
+        "Fifa Street 2": "https://github.com/erobles546/apps/releases/download/new/FS2.zip",
+        "Fifa Street 2 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip",
+        "Fifa Street 2 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip",
         "TLOZ: Majoras Mask (3DS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip",
         "TLOZ: Ocarina of Time (3DS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip",
         "TLOZ: Wind Waker (GAMECUBE)": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/wkr.zip",
@@ -1379,6 +1382,41 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Downhill Domination": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg"
+        },
+        "Fifa Street 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FS2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg"
+        },
         "Blur": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
@@ -1805,12 +1843,15 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/med.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/herc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pz.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/downh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/downh.png",
+        "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jet.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jet.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tw.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tw.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ffs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffs.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street2.png",
+        "https://github.com/erobles546/apps/releases/download/new/FS2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-2.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mask.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mask.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/zoot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zoot.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/wkr.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-gc.jpg",
@@ -2334,7 +2375,8 @@
         },
         "Downhill Domination": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/downh.zip"
+                "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip"
             ]
         },
         "Jet Set Radio Future": {
@@ -2359,7 +2401,30 @@
         },
         "Fifa Street 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/street2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/FS2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FS2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ]
         },
         "TLOZ: Majoras Mask (3DS)": {
