@@ -1470,37 +1470,21 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfu2.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp1.zip": {
-        "fecha": "2026-09-30T22:35:02Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": {
+        "fecha": "2026-12-05T10:36:07Z",
         "version": "",
         "marcas": [
             "/switch/nfsmw-nx/nfsmw-nx.nro",
-            "/switch/nfsmw-nx/game_root/default.xex",
-            "/switch/nfsmw-nx/game_root/Movies/attract_movie_spanish_pal.wmv"
+            "/switch/nfsmw-nx/game_root/Movies/attract_movie_spanish_pal.wmv",
+            "/switch/nfsmw-nx/game_root/Movies/blacklist_01_spanish_pal.wmv"
         ],
-        "bytes": 3335319976,
-        "descomprimido": 3335309738,
-        "icono": "2b77222c212e.jpg",
+        "bytes": 5595742681,
+        "descomprimido": 7072101983,
+        "icono": "420b1c230280.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cc0bdea9656f.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsmw-nx.png"
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfsp2.zip": {
-        "fecha": "2026-09-30T22:35:32Z",
-        "version": "",
-        "marcas": [
-            "/switch/nfsmw-nx/game_root/NFS/ZZDATA0.BIN",
-            "/switch/nfsmw-nx/game_root/NFS/ZZDATA1.BIN",
-            "/switch/nfsmw-nx/game_root/NFS/ZZDATA2.BIN"
-        ],
-        "bytes": 3736840712,
-        "descomprimido": 3736838144,
-        "icono": "2b77222c212e.jpg",
-        "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cc0bdea9656f.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsmw-nx.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-most-wanted-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c266fab6cf3b.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip": {
         "fecha": "2026-11-16T03:51:16Z",
