@@ -222,8 +222,8 @@
         "The Godfather: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
         "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
         "Harvest Moon: Magical Melody": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
-        "Fallout 1": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip",
-        "Fallout 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip",
+        "Fallout 1": "https://github.com/erobles546/apps/releases/download/new/f1s.zip",
+        "Fallout 2": "https://github.com/erobles546/apps/releases/download/new/f2s.zip",
         "Gran Turismo 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip",
         "Gran Turismo 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip",
         "Max Payne 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip",
@@ -1366,6 +1366,18 @@
         "chromium-nx.nro"
     ],
     "ports_propios": {
+        "Fallout 1": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/f1s.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg"
+        },
+        "Fallout 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/f2s.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg"
+        },
         "X-Men Origins: Wolverine": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
@@ -1657,8 +1669,8 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png",
         "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout2.png",
+        "https://github.com/erobles546/apps/releases/download/new/f1s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/f2s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png",
@@ -2089,12 +2101,12 @@
         },
         "Fallout 1": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout1.zip"
+                "https://github.com/erobles546/apps/releases/download/new/f1s.zip"
             ]
         },
         "Fallout 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/fallout2.zip"
+                "https://github.com/erobles546/apps/releases/download/new/f2s.zip"
             ]
         },
         "Gran Turismo 2": {
