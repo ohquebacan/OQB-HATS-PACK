@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Gravity Rush": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip",
         "The Oracles Project": "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip",
         "Max Payne": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip",
         "Dragon Ball: Raging Blast 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB2.zip",
@@ -2497,6 +2498,14 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
             "creditos": "thibautbus, toniisound",
             "version": "1.5.0"
+        },
+        "Gravity Rush": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
+            "creditos": "Vita3K team",
+            "version": "1.4.1"
         }
     },
     "ports_cambios": {
@@ -2550,6 +2559,7 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-raging-blast-2-portada.jpg",
@@ -2841,6 +2851,13 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "Gravity Rush": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip"
+            ],
+            "creditos": "Vita3K team",
+            "version": "1.4.1"
+        },
         "The Oracles Project": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip"
