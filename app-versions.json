@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": {
+        "fecha": "2026-12-06T08:32:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/mw3-nx/COD_MW3.nro",
+            "/switch/mw3-nx/COD_MW3_MP.nro",
+            "/switch/mw3-nx/COD_MW3.toml"
+        ],
+        "bytes": 8346806834,
+        "descomprimido": 8879731834,
+        "icono": "27059c877801.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/348dda5d6a75.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip": {
         "fecha": "2026-12-06T07:51:22Z",
         "version": "",
