@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "The Witcher 2: Assassins of Kings": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip",
         "Angry Birds Epic": "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip",
         "Half-Life 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip",
         "Half-Life 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip",
@@ -2439,6 +2440,14 @@
             ],
             "creditos": "AlvaroEPena",
             "version": "1.1.0"
+        },
+        "The Witcher 2: Assassins of Kings": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-witcher-2-portada.jpg",
+            "creditos": "ReXGlue",
+            "version": "0.1.46"
         }
     },
     "ports_cambios": {
@@ -2489,9 +2498,16 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
             "version": "8.0 hotfix 2"
+        },
+        "Sega vs. Capcom: The Next Level (Demo)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-witcher-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-epic-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
@@ -2776,9 +2792,17 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SAINTSEIYA.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/saint-seiya-soldiers-soul-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "The Witcher 2: Assassins of Kings": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip"
+            ],
+            "creditos": "ReXGlue",
+            "version": "0.1.46"
+        },
         "Angry Birds Epic": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip"
