@@ -171,6 +171,20 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Space Channel 5: Part 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip",
+        "Ms. Pac-Man: Maze Madness": "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip",
+        "Yu-Gi-Oh! Forbidden Memories": "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip",
+        "Peggle": "https://github.com/erobles546/apps/releases/download/new/PEGGLE.zip",
+        "Bounce": "https://github.com/erobles546/apps/releases/download/new/BOUNCE.zip",
+        "Worms 4: Mayhem": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WORMS4.zip",
+        "Rampage: Total Destruction": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RAMPAGE.zip",
+        "Bully": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip",
+        "Zuma's Revenge!": "https://github.com/erobles546/apps/releases/download/new/ZUMASREVENGE.zip",
+        "Super Hexagon": "https://github.com/erobles546/apps/releases/download/new/SUPERHEXAGON.zip",
+        "Silent Hill: Homecoming (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-1.zip",
+        "Silent Hill: Homecoming (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-2.zip",
+        "Dead Space (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-1.zip",
+        "Dead Space (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-2.zip",
         "Friday Night Funkin'": "https://github.com/erobles546/apps/releases/download/new/FNF.zip",
         "Crazy Taxi (Dreamcast)": "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip",
         "Alice: Madness Returns (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip",
@@ -365,7 +379,7 @@
         "The Simpsons: The Game (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
         "The Simpsons: The Game (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
         "The Simpsons: The Game (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip",
-        "The Simpsons: Hit And Run": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip",
+        "The Simpsons: Hit & Run": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip",
         "Sonic and Sega All Stars Racing": "https://github.com/erobles546/apps/releases/download/new/SSASR.zip",
         "Mass Effect": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip",
         "Blur (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip",
@@ -2925,6 +2939,129 @@
             "creditos": "alice-nx (unofficial)",
             "version": "1.0.0",
             "actualizado": "2026-12-06"
+        },
+        "Space Channel 5: Part 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-channel-5-part-2-portada.jpg",
+            "creditos": "BiroGrafx",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Ms. Pac-Man: Maze Madness": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ms-pac-man-maze-madness-portada.jpg",
+            "creditos": "adumah",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Yu-Gi-Oh! Forbidden Memories": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yu-gi-oh-forbidden-memories-portada.jpg",
+            "creditos": "Unchiga",
+            "version": "0.3.0-switch.2",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Yu-Gi-Oh: Forbidden Memories"
+            ]
+        },
+        "Peggle": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PEGGLE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Bounce": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BOUNCE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bounce-portada.jpg",
+            "creditos": "M-Essa11",
+            "version": "1.00",
+            "actualizado": "2026-12-06"
+        },
+        "Worms 4: Mayhem": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WORMS4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/worms-4-mayhem-portada.jpg",
+            "creditos": "cdelestre",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Rampage: Total Destruction": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RAMPAGE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rampage-total-destruction-portada.jpg",
+            "creditos": "jjmhalew",
+            "version": "1.2.8",
+            "actualizado": "2026-12-06"
+        },
+        "Bully": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bully-portada.jpg",
+            "creditos": "givethesourceplox",
+            "version": "0.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "Zuma's Revenge!": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZUMASREVENGE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zumas-revenge-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "The Simpsons: Hit & Run": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/simpsons-hit-and-run-portada.jpg",
+            "version": "0.70",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "The Simpsons: Hit And Run"
+            ]
+        },
+        "Super Hexagon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SUPERHEXAGON.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-hexagon-portada.jpg",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill: Homecoming": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-homecoming-portada.jpg",
+            "creditos": "RECOMP-GUTO",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Dead Space": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-1-portada.jpg",
+            "creditos": "VasilkovND",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -2981,6 +3118,13 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
+        },
+        "Initial D Arcade Stage 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg",
+            "version": "0.3.98"
         }
     },
     "ports_desactivados": {
@@ -3031,10 +3175,6 @@
         "Gran Turismo 3": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png"
-        },
-        "Yu-Gi-Oh: Forbidden Memories": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/yugi.png"
         },
         "Pepsiman": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
@@ -3179,10 +3319,6 @@
         "Shank 2": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank2.png"
-        },
-        "Bully": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bull.png"
         },
         "Grand Theft Auto: San Andreas": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
@@ -3332,10 +3468,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los4.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png"
         },
-        "Silent Hill: Homecoming": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shome.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shome.png"
-        },
         "Silent Hill: Downpour (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shd11.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shdown.png"
@@ -3374,6 +3506,20 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-channel-5-part-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ms-pac-man-maze-madness-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yu-gi-oh-forbidden-memories-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PEGGLE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BOUNCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bounce-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WORMS4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/worms-4-mayhem-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RAMPAGE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rampage-total-destruction-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bully-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ZUMASREVENGE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zumas-revenge-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SUPERHEXAGON.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-hexagon-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-homecoming-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-homecoming-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-1-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/friday-night-funkin-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
@@ -3568,7 +3714,7 @@
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simp.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/simpsons-hit-and-run-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SSASR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-sega-all-stars-racing-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BL-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/blur.jpg",
@@ -3609,9 +3755,107 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg"
     },
     "ports": {
+        "Space Channel 5: Part 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip"
+            ],
+            "creditos": "BiroGrafx",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Ms. Pac-Man: Maze Madness": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip"
+            ],
+            "creditos": "adumah",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Yu-Gi-Oh! Forbidden Memories": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip"
+            ],
+            "creditos": "Unchiga",
+            "version": "0.3.0-switch.2",
+            "actualizado": "2026-12-06"
+        },
+        "Peggle": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PEGGLE.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Bounce": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BOUNCE.zip"
+            ],
+            "creditos": "M-Essa11",
+            "version": "1.00",
+            "actualizado": "2026-12-06"
+        },
+        "Worms 4: Mayhem": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WORMS4.zip"
+            ],
+            "creditos": "cdelestre",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Rampage: Total Destruction": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RAMPAGE.zip"
+            ],
+            "creditos": "jjmhalew",
+            "version": "1.2.8",
+            "actualizado": "2026-12-06"
+        },
+        "Bully": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip"
+            ],
+            "creditos": "givethesourceplox",
+            "version": "0.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "Zuma's Revenge!": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZUMASREVENGE.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Super Hexagon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SUPERHEXAGON.zip"
+            ],
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill: Homecoming": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-2.zip"
+            ],
+            "creditos": "RECOMP-GUTO",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Dead Space": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-2.zip"
+            ],
+            "creditos": "VasilkovND",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Friday Night Funkin'": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/FNF.zip"
@@ -4934,10 +5178,12 @@
             "creditos": "Rodrigo Ferreira (R-drg)",
             "version": "1.0.1"
         },
-        "The Simpsons: Hit And Run": {
+        "The Simpsons: Hit & Run": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip"
+            ],
+            "version": "0.70",
+            "actualizado": "2026-12-06"
         },
         "Sonic and Sega All Stars Racing": {
             "partes": [
