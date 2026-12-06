@@ -2495,9 +2495,10 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
             "creditos": "thibautbus, toniisound",
-            "version": "1.5.0"
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
         },
         "Gravity Rush": {
             "partes": [
@@ -2560,7 +2561,7 @@
     },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-raging-blast-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-witcher-2-portada.jpg",
@@ -2863,7 +2864,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip"
             ],
             "creditos": "thibautbus, toniisound",
-            "version": "1.5.0"
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
         },
         "Max Payne": {
             "partes": [
