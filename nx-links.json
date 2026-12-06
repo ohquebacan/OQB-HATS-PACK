@@ -3346,6 +3346,33 @@
         },
         "TLOZ: Wind Waker (GAMECUBE)": {
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-gc.jpg"
+        },
+        "Castlevania: Symphony of the Night": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-sotn-portada.jpg"
+        },
+        "Super Mario Strikers": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-strikers-portada.jpg"
+        },
+        "Driver 2": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-2-portada.jpg"
+        },
+        "Hitman Go": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hitman-go-portada.jpg"
+        },
+        "Crazy Taxi": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-dc-portada.jpg"
+        },
+        "Celeste 64": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/celeste-64-portada.jpg"
+        },
+        "Dr. Mario Mania": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dr-mario-portada.jpg"
+        },
+        "TLOZ: Majoras Mask": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majoras-mask-portada.jpg"
+        },
+        "Bad Piggies": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bad-piggies-portada.jpg"
         }
     },
     "nexus_bacan": {
@@ -3937,9 +3964,9 @@
         "https://github.com/erobles546/apps/releases/download/new/SW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wind-waker-hd.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-3-definitive-edition-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/black-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-sotn-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFA.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-adventures-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/skrs.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/skrs.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-strikers-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://github.com/erobles546/apps/releases/download/new/B-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
@@ -3950,7 +3977,7 @@
         "https://github.com/erobles546/apps/releases/download/new/DJ-Ancha.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/d2.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
@@ -3959,7 +3986,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hitmango.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hitman-go-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SMB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-bros-remastered-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CTW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-chinatown-wars-v2-portada.jpg",
@@ -3967,14 +3994,14 @@
         "https://github.com/erobles546/apps/releases/download/new/AC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-gc-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-dc-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DSS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cel.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drm.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/celeste-64-portada.jpg",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dr-mario-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff3d.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zeldamm.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majoras-mask-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SOH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SOH-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffd.png",
@@ -3986,7 +4013,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png",
         "https://github.com/erobles546/apps/releases/download/new/AB2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/COI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castle-of-illusion-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bp.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/bp.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bad-piggies-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
