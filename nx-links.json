@@ -171,6 +171,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Mario Party 4 (Party Board)": "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip",
+        "Backstab": "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip",
         "American McGee's Alice": "https://github.com/erobles546/apps/releases/download/new/ALICE.zip",
         "Buckshot Roulette": "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip",
         "Manhunt": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip",
@@ -2871,6 +2873,26 @@
             "creditos": "dishonored-nx",
             "version": "0.20",
             "actualizado": "2026-12-06"
+        },
+        "Mario Party 4 (Party Board)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-party-4-portada.jpg",
+            "creditos": "Mario Party R&D (Switch port: mp4-switch)",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Mario Party 4"
+            ]
+        },
+        "Backstab": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/backstab-portada.jpg",
+            "creditos": "muhilhammau, Gameloft",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3081,10 +3103,6 @@
         "Super Paper Mario": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spmw.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spmw.png"
-        },
-        "Mario Party 4": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mp4.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mp4.png"
         },
         "MegaMan X": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/megax.zip",
@@ -3336,6 +3354,8 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-party-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/backstab-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ALICE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/american-mcgees-alice-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/buckshot-roulette-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/manhunt-portada.jpg",
@@ -3568,6 +3588,21 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
     },
     "ports": {
+        "Mario Party 4 (Party Board)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip"
+            ],
+            "creditos": "Mario Party R&D (Switch port: mp4-switch)",
+            "actualizado": "2026-12-06"
+        },
+        "Backstab": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip"
+            ],
+            "creditos": "muhilhammau, Gameloft",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
         "American McGee's Alice": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ALICE.zip"
