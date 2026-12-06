@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip": {
+        "fecha": "2026-12-06T08:38:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/zumaportable/zuma-switch.nro",
+            "/switch/zumaportable/music/zuma.mo3",
+            "/switch/zumaportable/images/_mmARCADEBUTTON.gif"
+        ],
+        "bytes": 9057406,
+        "descomprimido": 15349999,
+        "icono": "0a4f8c6acc26.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-deluxe-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/45851f0cabe4.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip": {
+        "fecha": "2026-12-06T08:38:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/kyujo_trilogy/KyujoTrilogy.nro",
+            "/switch/kyujo_trilogy/roms/Pokemon Stadium 2 (USA).n64",
+            "/switch/kyujo_trilogy/roms/Pocket Monsters Stadium (J) [!].n64"
+        ],
+        "bytes": 120146430,
+        "descomprimido": 207802436,
+        "icono": "87a06c6d9099.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a6281aa7b2d4.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": {
         "fecha": "2026-12-06T08:32:18Z",
         "version": "",
