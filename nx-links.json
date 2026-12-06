@@ -176,6 +176,8 @@
         "Fear & Hunger": "https://github.com/erobles546/apps/releases/download/new/FH.zip",
         "Prototype (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
         "Prototype (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip",
+        "Prototype [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/QE.zip",
+        "Prototype [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/QI.zip",
         "Space Channel 5: Part 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip",
         "Ms. Pac-Man: Maze Madness": "https://github.com/erobles546/apps/releases/download/new/MPM.zip",
         "Yu-Gi-Oh! Forbidden Memories": "https://github.com/erobles546/apps/releases/download/new/YFM.zip",
@@ -3110,7 +3112,30 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
             "creditos": "fungalspores",
             "version": "1.0.0",
-            "actualizado": "2026-12-06"
+            "actualizado": "2026-12-06",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/QE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/QI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ]
         }
     },
     "ports_cambios": {
@@ -3560,6 +3585,8 @@
         "https://github.com/erobles546/apps/releases/download/new/FH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/QE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/QI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-channel-5-part-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MPM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ms-pac-man-maze-madness-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/YFM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yu-gi-oh-forbidden-memories-portada.jpg",
@@ -3846,7 +3873,31 @@
         "Prototype": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/QE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/QE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/QI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "creditos": "fungalspores",
             "version": "1.0.0",
