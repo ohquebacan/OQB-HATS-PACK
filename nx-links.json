@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Fable II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip",
+        "Fable II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip",
+        "Silent Hill: Downpour (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip",
+        "Silent Hill: Downpour (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-2.zip",
         "Silent Hill 4: The Room": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip",
         "Project Gotham Racing 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
         "Project Gotham Racing 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip",
@@ -379,7 +383,7 @@
         "Super Mario World Remastered": "https://github.com/erobles546/apps/releases/download/new/SWM.zip",
         "Super Mario Bros Remastered": "https://github.com/erobles546/apps/releases/download/new/SMB.zip",
         "Grand Theft Auto: Chinatown Wars": "https://github.com/erobles546/apps/releases/download/new/CTW.zip",
-        "Grand Theft Auto: Liberty City Stories": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip",
+        "Grand Theft Auto: Liberty City Stories": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LW.zip",
         "Animal Crossing (Gamecube)": "https://github.com/erobles546/apps/releases/download/new/AC.zip",
         "Animal Crossing: Pocket Camp": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip",
         "After Burner Climax": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip",
@@ -3305,6 +3309,35 @@
             "creditos": "sh4-nx",
             "version": "0.01",
             "actualizado": "2026-12-06"
+        },
+        "Fable II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
+            "creditos": "Ad0ky, StevensND",
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill: Downpour": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
+            "creditos": "fungalspores",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Grand Theft Auto: Liberty City Stories": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-liberty-city-stories-portada.jpg",
+            "creditos": "naga",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3702,14 +3735,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los4.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png"
         },
-        "Silent Hill: Downpour (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shd11.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shdown.png"
-        },
-        "Silent Hill: Downpour (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shd12.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shdown.png"
-        },
         "Silent Hill 3 (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh31.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh3.png"
@@ -3724,6 +3749,10 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
@@ -3932,7 +3961,7 @@
         "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SMB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-bros-remastered-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CTW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-chinatown-wars-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-liberty-city-stories-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/AC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-gc-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png",
@@ -4005,6 +4034,24 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "Fable II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip"
+            ],
+            "creditos": "Ad0ky, StevensND",
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill: Downpour": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-2.zip"
+            ],
+            "creditos": "fungalspores",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
         "Silent Hill 4: The Room": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip"
@@ -5452,8 +5499,11 @@
         },
         "Grand Theft Auto: Liberty City Stories": {
             "partes": [
-                "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LW.zip"
+            ],
+            "creditos": "naga",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         },
         "Animal Crossing (Gamecube)": {
             "partes": [
