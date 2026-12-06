@@ -620,9 +620,9 @@
         "revisado": 4
     },
     "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro": {
-        "fecha": "2026-11-19T01:08:01Z",
-        "version": "v2.5.2",
-        "nro_version": "2.5.2",
+        "fecha": "2026-12-06T21:16:44Z",
+        "version": "v2.5.3",
+        "nro_version": "2.5.3",
         "icono": "666f741d5804.jpg",
         "revisado": 4
     },
@@ -669,6 +669,22 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip": {
+        "fecha": "2026-12-06T21:40:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/sh4-nx/sh4-nx.nro",
+            "/switch/sh4-nx/data/and.bin",
+            "/switch/sh4-nx/data/and_z.bin"
+        ],
+        "bytes": 2429221983,
+        "descomprimido": 3676796936,
+        "icono": "9eed0976c9a8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5ca12c94d577.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip": {
