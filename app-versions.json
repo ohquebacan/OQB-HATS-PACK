@@ -671,6 +671,85 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/GR.zip": {
+        "fecha": "2026-12-06T23:04:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/AmateurSurgeon4_nx/amateursurgeon4_nx.nro",
+            "/switch/AmateurSurgeon4_nx/Amateur+Surgeon+4_2.7.10_APKPure.apk"
+        ],
+        "bytes": 100765227,
+        "descomprimido": 105488917,
+        "icono": "34333f5d4a28.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b3a82d073b99.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LL.zip": {
+        "fecha": "2026-12-06T23:05:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hp2/HarryPotter2.nro",
+            "/switch/hp2/help/Background.bmp",
+            "/switch/hp2/help/Button0.wav"
+        ],
+        "bytes": 333122998,
+        "descomprimido": 526728017,
+        "icono": "94c6bf4568de.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-chamber-of-secrets-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c43f8cf9f817.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/EL.zip": {
+        "fecha": "2026-12-06T23:05:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/SonAdvance-nx/SonAdvance-nx.nro",
+            "/switch/SonAdvance-nx/PUT_YOUR_ROM_HERE.txt",
+            "/switch/SonAdvance-nx/Sonic Advance (USA) (En,Ja).gba"
+        ],
+        "bytes": 6010926,
+        "descomprimido": 23889232,
+        "icono": "322151d0d727.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-advance-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/34c1fac4a6e4.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OL.zip": {
+        "fecha": "2026-12-06T23:08:31Z",
+        "version": "",
+        "marcas": [
+            "/switch/sdt/sdt_nx.nro",
+            "/switch/sdt/base.apk",
+            "/switch/sdt/lib/libil2cpp.so"
+        ],
+        "bytes": 1894790456,
+        "descomprimido": 2387488386,
+        "icono": "be34d312d587.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-thorhax-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/388a42535163.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZK.zip": {
+        "fecha": "2026-12-06T23:11:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/SonicAdventureRe-nx/SonicAdventureRe-nx.nro",
+            "/switch/SonicAdventureRe-nx/COPYING.txt",
+            "/switch/SonicAdventureRe-nx/disc/PUT_JAPANESE_DISC_HERE.txt"
+        ],
+        "bytes": 2138484241,
+        "descomprimido": 2561599795,
+        "icono": "14d3c2e06424.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d7354b63e152.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/HW.zip": {
         "fecha": "2026-12-06T22:47:52Z",
         "version": "new",
