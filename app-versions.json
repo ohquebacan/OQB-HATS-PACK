@@ -671,6 +671,149 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/EQ.zip": {
+        "fecha": "2026-12-06T22:20:57Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ducktales_nx/ducktales_nx.nro",
+            "/switch/ducktales_nx/com.disney.ducktalesremastered_goo_1.0.2-APK_Award.apk",
+            "/switch/ducktales_nx/obb/main.9.com.disney.ducktalesremastered_goo.obb"
+        ],
+        "bytes": 486147086,
+        "descomprimido": 621017847,
+        "icono": "a00fb4ca7d34.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ducktales-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/73dc73e50984.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip": {
+        "fecha": "2026-12-06T22:31:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/project8-sw/project8-sw.nro",
+            "/switch/project8-sw/thps_p8.toml",
+            "/switch/project8-sw/game/DATA/ANIMS/standardkeyQ.bin.xen"
+        ],
+        "bytes": 2429631115,
+        "descomprimido": 2525343069,
+        "icono": "3d475239a044.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8211dcfa8d8f.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip": {
+        "fecha": "2026-12-06T22:35:13Z",
+        "version": "",
+        "marcas": [
+            "/switch/project8-sw/game/DATA/ANIMS/standardkeyT.bin.xen",
+            "/switch/project8-sw/game/DATA/COMPRESSED/compress.toc.lst.xen",
+            "/switch/project8-sw/game/DATA/COMPRESSED/compress.toc.xen"
+        ],
+        "bytes": 2462640856,
+        "descomprimido": 2525326872,
+        "icono": "3d475239a044.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8211dcfa8d8f.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KM.zip": {
+        "fecha": "2026-12-06T22:28:11Z",
+        "version": "",
+        "marcas": [
+            "/switch/infinityblade3_nx/infinityblade3_nx.nro",
+            "/switch/infinityblade3_nx/cursor.png",
+            "/switch/infinityblade3_nx/game/Payload/SwordGame.app/battle-1-A-intro.mp3"
+        ],
+        "bytes": 1936544981,
+        "descomprimido": 3014953599,
+        "icono": "2a1b76650ca6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/251be896c986.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LO.zip": {
+        "fecha": "2026-12-06T22:21:56Z",
+        "version": "new",
+        "marcas": [
+            "/switch/openaok/OpenAoK.nro",
+            "/switch/openaok/game/assets/extracted_data/ai.json",
+            "/switch/openaok/game/assets/extracted_data/animations.json"
+        ],
+        "bytes": 271920741,
+        "descomprimido": 370617601,
+        "icono": "1d46a1b7dd64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/age-of-empires-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2e30fb4407bb.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/KX.zip": {
+        "fecha": "2026-12-06T22:23:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pacman-nx/pacman-nx.nro",
+            "/switch/pacman-nx/deko3d_glsl.bin",
+            "/switch/pacman-nx/dlc/1266B34A16BC9BAFE93DA457F021597FE54E54FA58"
+        ],
+        "bytes": 416149702,
+        "descomprimido": 469572138,
+        "icono": "8fdb0e90a6db.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-championship-edition-dx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/93f9522d11c8.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MM.zip": {
+        "fecha": "2026-12-06T22:23:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crazytaxi2/crazytaxi2.nro",
+            "/switch/crazytaxi2/COPYING.txt",
+            "/switch/crazytaxi2/crazytaxi2.toml"
+        ],
+        "bytes": 132107260,
+        "descomprimido": 189664445,
+        "icono": "eaed68ea60df.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1792ee47de08.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DC.zip": {
+        "fecha": "2026-12-06T22:23:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/PokeDoku-NX/PokeDoku-NX.nro",
+            "/switch/PokeDoku-NX/music/01 - National Park.ogg",
+            "/switch/PokeDoku-NX/music/02 - N's Farewell.ogg"
+        ],
+        "bytes": 59374324,
+        "descomprimido": 65832495,
+        "icono": "693ba53a0ffc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokedoku-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3317fb93bdb4.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TK.zip": {
+        "fecha": "2026-12-06T22:23:50Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pewdiepie_nx/pewdiepie_nx.nro",
+            "/switch/pewdiepie_nx/pewdiepie.apk"
+        ],
+        "bytes": 83701861,
+        "descomprimido": 95080523,
+        "icono": "5987093ec83a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pewdiepie-legend-of-the-brofist-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/51daa2878fae.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip": {
         "fecha": "2026-12-06T22:05:18Z",
         "version": "",
