@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip": {
+        "fecha": "2026-12-06T10:39:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/partyboard/partyboard.nro",
+            "/switch/partyboard/initial_dawn_cache.db",
+            "/switch/partyboard/initial_pipeline_cache.db"
+        ],
+        "bytes": 508725233,
+        "descomprimido": 659083959,
+        "icono": "e8e9f44bceba.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-party-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/dca9d4ae25d9.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip": {
+        "fecha": "2026-12-06T10:42:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/backstab_nx/backstab_nx.nro",
+            "/switch/backstab_nx/.setup",
+            "/switch/backstab_nx/classes.txt"
+        ],
+        "bytes": 732978950,
+        "descomprimido": 1335507522,
+        "icono": "b606ee23dc1e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/backstab-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/75854e92efe1.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/ALICE.zip": {
         "fecha": "2026-12-06T10:16:51Z",
         "version": "new",
