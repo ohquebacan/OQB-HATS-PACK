@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-05T23:28:29Z",
-        "version": "v1.4.7",
-        "nro_version": "1.4.7",
+        "fecha": "2026-12-06T03:11:54Z",
+        "version": "v1.4.71",
+        "nro_version": "1.4.71",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -669,6 +669,22 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": {
+        "fecha": "2026-12-06T03:40:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/maxpayne/max_nx.nro",
+            "/switch/maxpayne/x_data.ras",
+            "/switch/maxpayne/MaxPayneSoundsSpanishv2.msf"
+        ],
+        "bytes": 625511970,
+        "descomprimido": 769371364,
+        "icono": "d2326397e884.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/76fe9b56f3de.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB2.zip": {
