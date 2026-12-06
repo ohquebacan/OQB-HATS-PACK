@@ -4907,5 +4907,15 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8e88cda53b58.jpg",
         "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": {
+        "fecha": "2026-12-06T19:48:46Z",
+        "version": "",
+        "bytes": 8677889840,
+        "icono": "48fb01f79fb1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/099971fe6921.jpg",
+        "revisado": 4
     }
 }
