@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-06T10:53:54Z",
-        "version": "v1.4.73",
-        "nro_version": "1.4.73",
+        "fecha": "2026-12-06T14:29:55Z",
+        "version": "v1.4.74",
+        "nro_version": "1.4.74",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -669,6 +669,227 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": {
+        "fecha": "2026-12-06T16:54:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/sc5p2-nx/sc5p2.nro",
+            "/switch/sc5p2-nx/game_root.nxidx",
+            "/switch/sc5p2-nx/game_root.nxpack"
+        ],
+        "bytes": 1442880479,
+        "descomprimido": 1814982657,
+        "icono": "44f5e073a535.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-channel-5-part-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/80129ec350da.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip": {
+        "fecha": "2026-12-06T16:49:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mspacman/mspacman.nro",
+            "/switch/mspacman/assets/psxrecomp.png",
+            "/switch/mspacman/bios/openbios.bin"
+        ],
+        "bytes": 299933738,
+        "descomprimido": 449467911,
+        "icono": "5cec6e5897f2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ms-pac-man-maze-madness-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8d474560f182.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip": {
+        "fecha": "2026-12-06T16:50:59Z",
+        "version": "new",
+        "marcas": [
+            "/switch/yfm-redecomp/yfm-redecomp.nro",
+            "/switch/yfm-redecomp/game/README.txt",
+            "/switch/yfm-redecomp/game/Yu-Gi-Oh! Forbidden Memories (USA).bin"
+        ],
+        "bytes": 214236035,
+        "descomprimido": 534789724,
+        "icono": "d841188c51e3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yu-gi-oh-forbidden-memories-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/435dc3b25fb1.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PEGGLE.zip": {
+        "fecha": "2026-12-06T16:51:22Z",
+        "version": "new",
+        "marcas": [
+            "/switch/peggle1-nx/peggle1.nro",
+            "/switch/peggle1-nx/deko3d_glsl.bin",
+            "/switch/peggle1-nx/dlc/6AE5772224F8D86683B03E3A1B7509A48D1D4AAE58"
+        ],
+        "bytes": 133475625,
+        "descomprimido": 180094473,
+        "icono": "cce4de16bae6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1b541f5a89a3.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BOUNCE.zip": {
+        "fecha": "2026-12-06T16:51:28Z",
+        "version": "new",
+        "marcas": [
+            "/switch/bounce-nx/bounce-nx.nro"
+        ],
+        "bytes": 4257599,
+        "descomprimido": 9084962,
+        "icono": "475c56f46b65.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bounce-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/44ee6e77ef7e.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WORMS4.zip": {
+        "fecha": "2026-12-06T16:59:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/worms4nx/worms4nx.nro",
+            "/switch/worms4nx/assets/acting.txt",
+            "/switch/worms4nx/assets/attachments.txt"
+        ],
+        "bytes": 1106861127,
+        "descomprimido": 1429452449,
+        "icono": "3f787c1a3f1b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/worms-4-mayhem-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0180fcd2afce.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RAMPAGE.zip": {
+        "fecha": "2026-12-06T17:01:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/rampagere/rampage.nro",
+            "/switch/rampagere/LICENSE",
+            "/switch/rampagere/Rampage - Total Destruction (USA).iso"
+        ],
+        "bytes": 1053752503,
+        "descomprimido": 4634798414,
+        "icono": "5d0ef4a8c142.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rampage-total-destruction-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54e405755669.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip": {
+        "fecha": "2026-12-06T17:04:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/bully/bully_nx.nro",
+            "/switch/bully/assets/AVConfig.json",
+            "/switch/bully/assets/data_0.zip"
+        ],
+        "bytes": 2130164236,
+        "descomprimido": 3005155945,
+        "icono": "3545e36cc19b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bully-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9c1d5812c8d9.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ZUMASREVENGE.zip": {
+        "fecha": "2026-12-06T16:52:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/zumasrevenge-nx/zumasrevenge.nro",
+            "/switch/zumasrevenge-nx/game_root.nxidx",
+            "/switch/zumasrevenge-nx/game_root.nxpack"
+        ],
+        "bytes": 399462463,
+        "descomprimido": 432418883,
+        "icono": "38263198edca.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zumas-revenge-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/108b6f09fe80.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SUPERHEXAGON.zip": {
+        "fecha": "2026-12-06T16:52:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/superhexagon/superhexagon-nx.nro",
+            "/switch/superhexagon/data/beats.bin",
+            "/switch/superhexagon/data/fonts/bumpitup.ttf"
+        ],
+        "bytes": 22427224,
+        "descomprimido": 27792676,
+        "icono": "c4444bf46121.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-hexagon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9aebe0bed32b.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-1.zip": {
+        "fecha": "2026-12-06T17:11:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/shh-nx/shh.nro",
+            "/switch/shh-nx/game_root/audio/OGG/Dialogue/English/ADA400.ogg",
+            "/switch/shh-nx/game_root/audio/OGG/Dialogue/English/ADA401.ogg"
+        ],
+        "bytes": 2092589181,
+        "descomprimido": 2579763567,
+        "icono": "60c11e7c6b37.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-homecoming-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/960df1e7b9ec.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SHHOMECOMING-2.zip": {
+        "fecha": "2026-12-06T17:14:08Z",
+        "version": "",
+        "marcas": [
+            "/switch/shh-nx/deko3d_shaders.bin",
+            "/switch/shh-nx/game_root/$SystemUpdate/su20076000_00000000",
+            "/switch/shh-nx/game_root/assets_xenon_b.xml"
+        ],
+        "bytes": 2171174341,
+        "descomprimido": 2579739568,
+        "icono": "60c11e7c6b37.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-homecoming-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/960df1e7b9ec.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-1.zip": {
+        "fecha": "2026-12-06T17:18:16Z",
+        "version": "",
+        "marcas": [
+            "/switch/ds1-nx/ds1-nx.nro",
+            "/switch/ds1-nx/bigfile0.viv"
+        ],
+        "bytes": 3142998023,
+        "descomprimido": 3457631548,
+        "icono": "760639c9ab88.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/42019029e209.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEADSPACE-2.zip": {
+        "fecha": "2026-12-06T17:22:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/ds1-nx/bigfile1.viv",
+            "/switch/ds1-nx/default.xex",
+            "/switch/ds1-nx/ds1_shaders.dslib"
+        ],
+        "bytes": 3010141814,
+        "descomprimido": 3441329524,
+        "icono": "760639c9ab88.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-1-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/42019029e209.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/FNF.zip": {
@@ -3715,20 +3936,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a0c09fb39f6.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip": {
-        "fecha": "2026-11-30T04:08:24Z",
-        "version": "21.2.0",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip": {
+        "fecha": "2026-12-06T17:08:06Z",
+        "version": "",
         "marcas": [
-            "/switch/Simpsons_Hit_And_Run/simpsons.nro",
-            "/switch/Simpsons_Hit_And_Run/eax.dll",
-            "/switch/Simpsons_Hit_And_Run/music00.rcf"
+            "/switch/simpsons/SimpsonsNTSC.nro",
+            "/switch/simpsons/ambience.rcf",
+            "/switch/simpsons/art/atc/atc.p3d"
         ],
-        "bytes": 1946521112,
-        "descomprimido": 2335734405,
-        "icono": "eda6c5c14c4d.jpg",
+        "bytes": 1651387091,
+        "descomprimido": 2011453059,
+        "icono": "dd80150a4d9b.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simp.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bd434f6d2fb.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/simpsons-hit-and-run-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bb54df98af84.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/SSASR.zip": {
@@ -4347,6 +4568,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8cb9d7f3549.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": {
+        "fecha": "2026-12-06T17:23:54Z",
+        "version": "",
+        "bytes": 2238586072,
+        "icono": "38ebfd4d64a7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8e88cda53b58.jpg",
         "revisado": 4
     }
 }
