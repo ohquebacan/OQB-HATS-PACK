@@ -749,6 +749,34 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/66151c353b34.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/QE.zip": {
+        "fecha": "2026-12-06T19:02:42Z",
+        "version": "new",
+        "marcas": [
+            "/switch/prototype-nx/prototype.toml"
+        ],
+        "bytes": 956,
+        "descomprimido": 1692,
+        "icono": "ef47f04d4014.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/66151c353b34.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/QI.zip": {
+        "fecha": "2026-12-06T19:02:45Z",
+        "version": "new",
+        "marcas": [
+            "/switch/prototype-nx/prototype.toml"
+        ],
+        "bytes": 957,
+        "descomprimido": 1692,
+        "icono": "ef47f04d4014.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/66151c353b34.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": {
         "fecha": "2026-12-06T16:54:34Z",
         "version": "",
