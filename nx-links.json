@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "TimeShift (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
+        "TimeShift (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip",
+        "TimeShift [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SQ.zip",
+        "TimeShift [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MQ.zip",
         "Amateur Surgeon 4": "https://github.com/erobles546/apps/releases/download/new/GR.zip",
         "Harry Potter and the Chamber of Secrets": "https://github.com/erobles546/apps/releases/download/new/LL.zip",
         "Sonic Advance": "https://github.com/erobles546/apps/releases/download/new/EL.zip",
@@ -3543,6 +3547,39 @@
             "creditos": "FurryLilManChild",
             "version": "0.5.0",
             "actualizado": "2026-12-06"
+        },
+        "TimeShift": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+            "creditos": "vasin228",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SQ.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/MQ.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ]
         }
     },
     "ports_cambios": {
@@ -3984,6 +4021,10 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-4-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/LL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-chamber-of-secrets-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/EL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-advance-portada.jpg",
@@ -4289,6 +4330,39 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "TimeShift": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SQ.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SQ.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/MQ.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "creditos": "vasin228",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Amateur Surgeon 4": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/GR.zip"
