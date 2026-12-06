@@ -1387,6 +1387,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54273d67f31e.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip": {
+        "fecha": "2026-12-06T09:01:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tekken6-nx/tekken6-nx.nro"
+        ],
+        "bytes": 23724552,
+        "descomprimido": 51422036,
+        "icono": "8c594a547fc8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54273d67f31e.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": {
         "fecha": "2026-12-05T09:29:40Z",
         "version": "new",
