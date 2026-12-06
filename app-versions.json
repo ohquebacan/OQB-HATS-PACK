@@ -671,6 +671,21 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip": {
+        "fecha": "2026-12-06T06:49:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes6-nx/pes6-nx.nro",
+            "/switch/pes6-nx/pes6.iso"
+        ],
+        "bytes": 875102643,
+        "descomprimido": 1325438414,
+        "icono": "0bc8ec05a24e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/528d020d80e3.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip": {
         "fecha": "2026-12-06T06:35:49Z",
         "version": "",
