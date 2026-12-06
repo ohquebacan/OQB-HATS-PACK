@@ -291,7 +291,7 @@
         "Tekken 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip",
         "Super Metroid": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip",
         "NBA Street Vol 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip",
-        "Black": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bl4ck.zip",
+        "Black": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip",
         "Castlevania: Harmony of Despair": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip",
         "Castlevania: Symphony of the Night": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip",
         "Star Wars Rogue Squadron": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip",
@@ -2457,6 +2457,17 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-raging-blast-2-portada.jpg",
             "creditos": "rb2-switch-port",
             "version": "0.2.0"
+        },
+        "Black": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/black-portada.jpg",
+            "reemplaza": [
+                "Black"
+            ],
+            "creditos": "RECOMP-GUTO",
+            "version": "0.2.6"
         }
     },
     "ports_cambios": {
@@ -2636,7 +2647,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tek3.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spm.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nbas.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bl4ck.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bl4ck.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/black-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cashd.png",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/rogue.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rogue.png",
@@ -3519,8 +3530,10 @@
         },
         "Black": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bl4ck.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip"
+            ],
+            "creditos": "RECOMP-GUTO",
+            "version": "0.2.6"
         },
         "Castlevania: Harmony of Despair": {
             "partes": [
