@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip": {
+        "fecha": "2026-12-06T06:55:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon_or/pokemon_or.nro",
+            "/switch/pokemon_or/game.3ds",
+            "/switch/pokemon_or/data/dksh/shaders.pack"
+        ],
+        "bytes": 1682060659,
+        "descomprimido": 2104394797,
+        "icono": "be1192fa8f0d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/676691828033.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip": {
         "fecha": "2026-12-06T06:49:53Z",
         "version": "",
