@@ -815,6 +815,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6150df55fe3f.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip": {
+        "fecha": "2026-12-06T09:31:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/mirrorsedge-nx/banjo_shaders.mesp",
+            "/switch/mirrorsedge-nx/banjo_shaders.mesp.idx"
+        ],
+        "bytes": 164596574,
+        "descomprimido": 519294516,
+        "icono": "7aa4881a0fb5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6150df55fe3f.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip": {
         "fecha": "2026-12-06T07:59:14Z",
         "version": "",
