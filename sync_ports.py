@@ -136,6 +136,22 @@ def main(base=None):
     lista = OrderedDict(base if base is not None else (catalogo.get("apps_ports") or {}))
     iconos = OrderedDict(catalogo.get("iconos_ports") or {})
     anteriores = OrderedDict(catalogo.get("apps_ports") or {})
+    # "ports_desactivados" (entrada -> {"url", "icono"}): fuera de la lista
+    # hasta que vuelvan; con "activo": true regresan al final y salen de aquí.
+    desactivados = OrderedDict(catalogo.get("ports_desactivados") or {})
+    for n in list(lista):
+        if n in desactivados:
+            lista.pop(n)
+    for n, d in list(desactivados.items()):
+        if isinstance(d, dict) and d.get("activo") is True and isinstance(d.get("url"), str):
+            lista[n] = d["url"]
+            if isinstance(d.get("icono"), str):
+                iconos[d["url"]] = d["icono"]
+            desactivados.pop(n)
+    if "ports_desactivados" in catalogo:
+        catalogo_desactivados = desactivados
+    else:
+        catalogo_desactivados = None
     aplicar_cambios(catalogo, lista, iconos)
     propios_de.extras.clear()
     propios, iconos_propios = propios_de(catalogo)
@@ -177,6 +193,8 @@ def main(base=None):
         if clave in ("apps_ports", "iconos_ports", "ports"):
             continue
         nuevo[clave] = todas if clave == "apps" else valor
+        if clave == "ports_desactivados" and catalogo_desactivados is not None:
+            nuevo[clave] = catalogo_desactivados
         if clave == "apps_sistema":
             nuevo["apps_ports"] = ports
     if "apps_ports" not in nuevo:
