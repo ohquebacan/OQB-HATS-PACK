@@ -171,6 +171,9 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "NBA Street V3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip",
+        "Tom Clancy's H.A.W.X": "https://github.com/erobles546/apps/releases/download/new/HAWX.zip",
+        "Pokémon Y": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip",
         "UFC Undisputed 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip",
         "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip",
         "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip",
@@ -269,7 +272,7 @@
         "Pepsiman": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
         "F.E.A.R.": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
         "Cold Fear": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip",
-        "Pokemon X": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip",
+        "Pokémon X": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip",
         "Pokemon Full Dex (GBA, NDS)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip",
         "Medievil": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip",
         "Disney Hercules": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip",
@@ -2535,6 +2538,41 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
             "creditos": "Diego Biancato",
             "version": "0.115"
+        },
+        "NBA Street V3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-v3-portada.jpg",
+            "creditos": "sBananz",
+            "version": "1.0.0"
+        },
+        "Tom Clancy's H.A.W.X": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HAWX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
+            "creditos": "Iqbalriz",
+            "version": "0.1.0"
+        },
+        "Pokémon X": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
+            "reemplaza": [
+                "Pokemon X"
+            ],
+            "creditos": "omega-nx",
+            "version": "0.1.0"
+        },
+        "Pokémon Y": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
+            "creditos": "omega-nx",
+            "version": "0.1.0"
         }
     },
     "ports_cambios": {
@@ -2588,6 +2626,9 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-v3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HAWX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
@@ -2686,7 +2727,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coldf.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokdex.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/med.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/med.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/herc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/herc.png",
@@ -2883,6 +2924,27 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "NBA Street V3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip"
+            ],
+            "creditos": "sBananz",
+            "version": "1.0.0"
+        },
+        "Tom Clancy's H.A.W.X": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HAWX.zip"
+            ],
+            "creditos": "Iqbalriz",
+            "version": "0.1.0"
+        },
+        "Pokémon Y": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+            ],
+            "creditos": "omega-nx",
+            "version": "0.1.0"
+        },
         "UFC Undisputed 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip"
@@ -3482,10 +3544,12 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/coldf.zip"
             ]
         },
-        "Pokemon X": {
+        "Pokémon X": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+            ],
+            "creditos": "omega-nx",
+            "version": "0.1.0"
         },
         "Pokemon Full Dex (GBA, NDS)": {
             "partes": [
