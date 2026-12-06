@@ -171,6 +171,11 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Project Gotham Racing 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
+        "Project Gotham Racing 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip",
+        "TimeSplitters: Future Perfect": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip",
+        "Angry Birds Space": "https://github.com/erobles546/apps/releases/download/new/FJ.zip",
+        "Virtua Racing Deluxe": "https://github.com/erobles546/apps/releases/download/new/XO.zip",
         "Grand Theft Auto: Vice City Stories": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip",
         "Left 4 Dead (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip",
         "Left 4 Dead (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip",
@@ -3254,6 +3259,42 @@
             "creditos": "Asce22",
             "version": "0.0.1",
             "actualizado": "2026-12-06"
+        },
+        "Project Gotham Racing 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "TimeSplitters: Future Perfect": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-future-perfect-portada.jpg",
+            "creditos": "tsfpx",
+            "actualizado": "2026-12-06"
+        },
+        "Angry Birds Space": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FJ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-space-portada.jpg",
+            "creditos": "aks796, Rovio Entertainment",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Virtua Racing Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/virtua-racing-deluxe-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3539,10 +3580,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/battleb.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/battleb.png"
         },
-        "Angry Birds Space": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/abs.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abs.png"
-        },
         "Angry Birds Star Wars 2": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/absw.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/absw.png"
@@ -3681,6 +3718,11 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-future-perfect-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-space-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/virtua-racing-deluxe-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-vice-city-stories-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
@@ -3956,6 +3998,38 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "Project Gotham Racing 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "TimeSplitters: Future Perfect": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip"
+            ],
+            "creditos": "tsfpx",
+            "actualizado": "2026-12-06"
+        },
+        "Angry Birds Space": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FJ.zip"
+            ],
+            "creditos": "aks796, Rovio Entertainment",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Virtua Racing Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XO.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Grand Theft Auto: Vice City Stories": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip"
