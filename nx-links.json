@@ -171,6 +171,11 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Sleeping Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
+        "Sleeping Dogs (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip",
+        "Sleeping Dogs [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip",
+        "Sleeping Dogs [DLC] (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-2.zip",
+        "Sleeping Dogs [DLC] (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-3.zip",
         "Zuma Deluxe": "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip",
         "Kyujo Trilogy (Pokémon Stadium 1 y 2)": "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip",
         "Call of Duty: Modern Warfare 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip",
@@ -2672,6 +2677,20 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
             "creditos": "Dan B. Cooper",
             "version": "0.9.0"
+        },
+        "Sleeping Dogs": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip"
+            ],
+            "dlc": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+            "creditos": "Bánh Mì",
+            "version": "1.0.6"
         }
     },
     "ports_cambios": {
@@ -2725,6 +2744,11 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-deluxe-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
@@ -3032,6 +3056,32 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "Sleeping Dogs": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "DLC",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-3.zip"
+                    ],
+                    "opcional": true
+                }
+            ],
+            "creditos": "Bánh Mì",
+            "version": "1.0.6"
+        },
         "Zuma Deluxe": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip"
