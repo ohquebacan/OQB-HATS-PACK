@@ -171,6 +171,19 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Smash Hit": "https://github.com/erobles546/apps/releases/download/new/QV.zip",
+        "PokeMMO": "https://github.com/erobles546/apps/releases/download/new/JW.zip",
+        "Sega Rally Championship": "https://github.com/erobles546/apps/releases/download/new/XQ.zip",
+        "Assassin's Creed: Altaïr's Chronicles HD": "https://github.com/erobles546/apps/releases/download/new/VN.zip",
+        "Mega Man X": "https://github.com/erobles546/apps/releases/download/new/QJ.zip",
+        "Donkey Kong Country 3": "https://github.com/erobles546/apps/releases/download/new/ZB.zip",
+        "Grand Theft Auto: Vice City Stories": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip",
+        "Infinity Blade II": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XF.zip",
+        "Peggle 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OJ.zip",
+        "Silent Hill 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
+        "Silent Hill 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip",
+        "Left 4 Dead (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip",
+        "Left 4 Dead (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip",
         "Tom and Jerry in War of the Whiskers": "https://github.com/erobles546/apps/releases/download/new/TJ.zip",
         "Speed Racer: The Great Plan": "https://github.com/erobles546/apps/releases/download/new/SR.zip",
         "Fear & Hunger": "https://github.com/erobles546/apps/releases/download/new/FH.zip",
@@ -1379,7 +1392,8 @@
         "chromium-nx.nro",
         "ufc3-runtime.nro",
         "COD_MW3.nro",
-        "COD_MW3_MP.nro"
+        "COD_MW3_MP.nro",
+        "wine-nx-runtime.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -3136,6 +3150,110 @@
                     "grupo": "Idioma"
                 }
             ]
+        },
+        "Smash Hit": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/QV.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-hit-portada.jpg",
+            "creditos": "hazevauks",
+            "version": "0.1.3",
+            "actualizado": "2026-12-06"
+        },
+        "PokeMMO": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/JW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemmo-portada.jpg",
+            "creditos": "Petit_Prince",
+            "version": "1.1.9",
+            "actualizado": "2026-12-06"
+        },
+        "Sega Rally Championship": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XQ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-rally-championship-portada.jpg",
+            "creditos": "Guillaume",
+            "version": "0.5.1",
+            "actualizado": "2026-12-06"
+        },
+        "Assassin's Creed: Altaïr's Chronicles HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/VN.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-altairs-chronicles-portada.jpg",
+            "creditos": "Iqbalriz",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Mega Man X": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/QJ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-recompiled-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.3.0",
+            "actualizado": "2026-12-06"
+        },
+        "Donkey Kong Country 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZB.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-country-3-portada.jpg",
+            "creditos": "elliotttate and Souldbminer",
+            "version": "0.0.5",
+            "actualizado": "2026-12-06"
+        },
+        "Grand Theft Auto: Vice City Stories": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-vice-city-stories-portada.jpg",
+            "creditos": "VCSNX (PSPRecomp port)",
+            "version": "0.4.0",
+            "actualizado": "2026-12-06"
+        },
+        "Infinity Blade II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
+            "creditos": "aks796, InfinityBladeGuy",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Peggle 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OJ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-2-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+            "creditos": "sh2-nx",
+            "version": "0.55",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Silent Hill 2: Enhanced Edition"
+            ]
+        },
+        "Left 4 Dead": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
+            "creditos": "Asce22",
+            "version": "0.0.1",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3562,24 +3680,25 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh32.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh3.png"
         },
-        "Silent Hill 2: Enhanced Edition (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh21.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png"
-        },
-        "Silent Hill 2: Enhanced Edition (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh22.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png"
-        },
-        "Silent Hill 2: Enhanced Edition (PARTE 3)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh23.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh2.png"
-        },
         "Silent Hill 1 (Actualizado)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/QV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-hit-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/JW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemmo-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-rally-championship-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/VN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-altairs-chronicles-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/QJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-recompiled-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ZB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-country-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-vice-city-stories-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tom-and-jerry-war-of-the-whiskers-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/speed-racer-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
@@ -3841,6 +3960,96 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg"
     },
     "ports": {
+        "Smash Hit": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/QV.zip"
+            ],
+            "creditos": "hazevauks",
+            "version": "0.1.3",
+            "actualizado": "2026-12-06"
+        },
+        "PokeMMO": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/JW.zip"
+            ],
+            "creditos": "Petit_Prince",
+            "version": "1.1.9",
+            "actualizado": "2026-12-06"
+        },
+        "Sega Rally Championship": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XQ.zip"
+            ],
+            "creditos": "Guillaume",
+            "version": "0.5.1",
+            "actualizado": "2026-12-06"
+        },
+        "Assassin's Creed: Altaïr's Chronicles HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/VN.zip"
+            ],
+            "creditos": "Iqbalriz",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Mega Man X": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/QJ.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.3.0",
+            "actualizado": "2026-12-06"
+        },
+        "Donkey Kong Country 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZB.zip"
+            ],
+            "creditos": "elliotttate and Souldbminer",
+            "version": "0.0.5",
+            "actualizado": "2026-12-06"
+        },
+        "Grand Theft Auto: Vice City Stories": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip"
+            ],
+            "creditos": "VCSNX (PSPRecomp port)",
+            "version": "0.4.0",
+            "actualizado": "2026-12-06"
+        },
+        "Infinity Blade II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XF.zip"
+            ],
+            "creditos": "aks796, InfinityBladeGuy",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Peggle 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OJ.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+            ],
+            "creditos": "sh2-nx",
+            "version": "0.55",
+            "actualizado": "2026-12-06"
+        },
+        "Left 4 Dead": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip"
+            ],
+            "creditos": "Asce22",
+            "version": "0.0.1",
+            "actualizado": "2026-12-06"
+        },
         "Tom and Jerry in War of the Whiskers": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TJ.zip"
