@@ -171,6 +171,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Zuma Deluxe": "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip",
+        "Kyujo Trilogy (Pokémon Stadium 1 y 2)": "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip",
         "Call of Duty: Modern Warfare 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip",
         "Mirror's Edge": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip",
         "Fight Night Champion": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip",
@@ -2654,6 +2656,22 @@
             ],
             "creditos": "Bánh Mì",
             "version": "1.0.1"
+        },
+        "Zuma Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-deluxe-portada.jpg",
+            "creditos": "Sebastian",
+            "version": "1.1.0"
+        },
+        "Kyujo Trilogy (Pokémon Stadium 1 y 2)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
+            "creditos": "Dan B. Cooper",
+            "version": "0.9.0"
         }
     },
     "ports_cambios": {
@@ -2707,6 +2725,8 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-deluxe-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fight-night-champion-portada.jpg",
@@ -3012,6 +3032,20 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "Zuma Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip"
+            ],
+            "creditos": "Sebastian",
+            "version": "1.1.0"
+        },
+        "Kyujo Trilogy (Pokémon Stadium 1 y 2)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip"
+            ],
+            "creditos": "Dan B. Cooper",
+            "version": "0.9.0"
+        },
         "Call of Duty: Modern Warfare 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip"
