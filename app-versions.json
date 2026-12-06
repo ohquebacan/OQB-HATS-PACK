@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-06T04:15:22Z",
-        "version": "v1.4.72",
-        "nro_version": "1.4.72",
+        "fecha": "2026-12-06T10:53:54Z",
+        "version": "v1.4.73",
+        "nro_version": "1.4.73",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -669,6 +669,68 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FNF.zip": {
+        "fecha": "2026-12-06T10:46:21Z",
+        "version": "new",
+        "marcas": [
+            "/switch/Funkin.nro"
+        ],
+        "bytes": 738384341,
+        "descomprimido": 1007345009,
+        "icono": "9eac1cf3aa25.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/friday-night-funkin-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3d7cd385e121.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip": {
+        "fecha": "2026-12-06T10:46:59Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crazytaxi/crazytaxi.nro",
+            "/switch/crazytaxi/COPYING.txt",
+            "/switch/crazytaxi/crazytaxi.toml"
+        ],
+        "bytes": 137847661,
+        "descomprimido": 1260462161,
+        "icono": "e435dfb89a1b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d938acdacf87.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip": {
+        "fecha": "2026-12-06T10:51:17Z",
+        "version": "",
+        "marcas": [
+            "/switch/alice-nx/alice.nro",
+            "/switch/alice-nx/game_root/$SystemUpdate/system.manifest",
+            "/switch/alice-nx/game_root/AliceGame/CookedXenon/AliceEntry.xxx"
+        ],
+        "bytes": 2426976410,
+        "descomprimido": 2562111445,
+        "icono": "c00c0fafe2c7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/13582c1117b4.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-2.zip": {
+        "fecha": "2026-12-06T10:56:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/alice-nx/alice.toml",
+            "/switch/alice-nx/deko3d_shaders.bin",
+            "/switch/alice-nx/game_root/$SystemUpdate/su20076000_00000000"
+        ],
+        "bytes": 2307161293,
+        "descomprimido": 2562111444,
+        "icono": "c00c0fafe2c7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/13582c1117b4.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip": {
