@@ -671,6 +671,69 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/ALICE.zip": {
+        "fecha": "2026-12-06T10:16:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/LookingGlass/LookingGlass.nro",
+            "/switch/LookingGlass/base/pak0.pk3",
+            "/switch/LookingGlass/base/pak1_large.pk3"
+        ],
+        "bytes": 669161752,
+        "descomprimido": 688446802,
+        "icono": "b4e2ffc0f70f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/american-mcgees-alice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4376cac9ed3e.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip": {
+        "fecha": "2026-12-06T10:18:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/buckshot_roulette/buckshot_roulette.nro",
+            "/switch/buckshot_roulette/buckshot_roulette.pck"
+        ],
+        "bytes": 489675250,
+        "descomprimido": 799784394,
+        "icono": "d767b245dd22.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/buckshot-roulette-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6dc7f0facba4.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip": {
+        "fecha": "2026-12-06T10:24:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/manhunt1_nx/manhunt.nro",
+            "/switch/manhunt1_nx/game/audio/xbox/EXECUTE/AXE/AXE1A.RIB",
+            "/switch/manhunt1_nx/game/audio/xbox/EXECUTE/AXE/AXE1B.RIB"
+        ],
+        "bytes": 2020400575,
+        "descomprimido": 2500524921,
+        "icono": "48f7eef635a4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/manhunt-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6716c9051cd.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip": {
+        "fecha": "2026-12-06T10:34:20Z",
+        "version": "",
+        "marcas": [
+            "/switch/dishonored-nx/dishonored.nro",
+            "/switch/dishonored-nx/game_root/$SystemUpdate/AvatarEditor.xex",
+            "/switch/dishonored-nx/game_root/$SystemUpdate/BiometricSetup.xex"
+        ],
+        "bytes": 4107265111,
+        "descomprimido": 4263884666,
+        "icono": "a4cc456f8bb8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1d2a8d9b6cbd.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/POKEMONGEN2.zip": {
         "fecha": "2026-12-06T10:04:53Z",
         "version": "new",
