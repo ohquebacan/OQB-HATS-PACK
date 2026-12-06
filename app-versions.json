@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": {
+        "fecha": "2026-12-06T06:21:39Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon-alpha-sapphire/pokemon_as.nro",
+            "/switch/pokemon-alpha-sapphire/titles/000400000011C500/shaders.txt.readers",
+            "/switch/pokemon-alpha-sapphire/titles/000400000011C500/achievements.txt"
+        ],
+        "bytes": 1686092687,
+        "descomprimido": 2104369837,
+        "icono": "bad572917d2f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a10dad01c1dd.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": {
+        "fecha": "2026-12-06T06:29:23Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon-ultra-sun/pokemon_us.nro",
+            "/switch/pokemon-ultra-sun/game.3ds",
+            "/switch/pokemon-ultra-sun/data/dksh/shaders.pack"
+        ],
+        "bytes": 2982959736,
+        "descomprimido": 3977809203,
+        "icono": "94e28502edbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6123560d657d.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": {
         "fecha": "2026-12-06T05:40:36Z",
         "version": "",
