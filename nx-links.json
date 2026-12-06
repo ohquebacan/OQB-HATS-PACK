@@ -374,7 +374,7 @@
         "The Simpsons: Hit And Run": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip",
         "Sonic Adventure 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicad2.zip",
         "Sonic Jump": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jump.zip",
-        "Sonic and Sega All Stars Racing": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicall.zip",
+        "Sonic and Sega All Stars Racing": "https://github.com/erobles546/apps/releases/download/new/SSASR.zip",
         "Sonic the Hedgehog 4: Episode II": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic4.zip",
         "Sonic Triple Trouble 16-Bit": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip",
         "Sonic The Hedgehog (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip",
@@ -434,9 +434,7 @@
         "Call of Duty: Black Ops 1 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip",
         "Call of Duty: Black Ops 1 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo12.zip",
         "Call of Duty: Black Ops 1 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip",
-        "Call of Duty: Black Ops 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod21.zip",
-        "Call of Duty: Black Ops 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod22.zip",
-        "Call of Duty: Black Ops 2 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod23.zip",
+        "Call of Duty: Black Ops 2 Zombies": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BO2.zip",
         "Team Fortress 2 (PARTE 1)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip",
         "Team Fortress 2 (PARTE 2)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf22.zip",
         "Team Fortress 2 (PARTE 3)": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf23.zip",
@@ -2422,6 +2420,25 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
             "version": "0.1.1"
+        },
+        "Sonic and Sega All Stars Racing": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SSASR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-sega-all-stars-racing-portada.jpg",
+            "creditos": "aks796",
+            "version": "1.0.0"
+        },
+        "Call of Duty: Black Ops 2 Zombies": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BO2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-2-portada.jpg",
+            "reemplaza": [
+                "Call of Duty: Black Ops 2"
+            ],
+            "creditos": "AlvaroEPena",
+            "version": "1.1.0"
         }
     },
     "ports_cambios": {
@@ -2678,7 +2695,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Simp-H-A-R.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/simp.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicad2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicad2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jump.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jump.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicall.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicall.png",
+        "https://github.com/erobles546/apps/releases/download/new/SSASR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-sega-all-stars-racing-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic4.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic4.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/stt.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stt.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/soth1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/soth.png",
@@ -2738,9 +2755,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo12.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod23.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BO2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-2-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf22.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf23.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png",
@@ -3968,8 +3983,10 @@
         },
         "Sonic and Sega All Stars Racing": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicall.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/SSASR.zip"
+            ],
+            "creditos": "aks796",
+            "version": "1.0.0"
         },
         "Sonic the Hedgehog 4: Episode II": {
             "partes": [
@@ -4221,12 +4238,12 @@
                 "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip"
             ]
         },
-        "Call of Duty: Black Ops 2": {
+        "Call of Duty: Black Ops 2 Zombies": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod21.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod22.zip",
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod23.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BO2.zip"
+            ],
+            "creditos": "AlvaroEPena",
+            "version": "1.1.0"
         },
         "Team Fortress 2": {
             "partes": [
