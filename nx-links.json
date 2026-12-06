@@ -171,6 +171,11 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Tom and Jerry in War of the Whiskers": "https://github.com/erobles546/apps/releases/download/new/TOMJERRYWOTW.zip",
+        "Speed Racer: The Great Plan": "https://github.com/erobles546/apps/releases/download/new/SPEEDRACER.zip",
+        "Fear & Hunger": "https://github.com/erobles546/apps/releases/download/new/FEARHUNGER.zip",
+        "Prototype (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
+        "Prototype (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip",
         "Space Channel 5: Part 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip",
         "Ms. Pac-Man: Maze Madness": "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip",
         "Yu-Gi-Oh! Forbidden Memories": "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip",
@@ -3062,6 +3067,48 @@
             "creditos": "VasilkovND",
             "version": "1.0.0",
             "actualizado": "2026-12-06"
+        },
+        "Tom and Jerry in War of the Whiskers": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TOMJERRYWOTW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tom-and-jerry-war-of-the-whiskers-portada.jpg",
+            "creditos": "Community Port",
+            "version": "0.80.0",
+            "actualizado": "2026-12-06"
+        },
+        "Speed Racer: The Great Plan": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SPEEDRACER.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/speed-racer-portada.jpg",
+            "creditos": "r4lix",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Fear & Hunger": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FEARHUNGER.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06",
+            "accesos": [
+                {
+                    "nro": "/switch/fh-nx/fh-nx.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg"
+                }
+            ]
+        },
+        "Prototype": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+            "creditos": "fungalspores",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3506,6 +3553,11 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/TOMJERRYWOTW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tom-and-jerry-war-of-the-whiskers-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SPEEDRACER.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/speed-racer-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FEARHUNGER.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-channel-5-part-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MSPACMAN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ms-pac-man-maze-madness-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/YFMREDECOMP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yu-gi-oh-forbidden-memories-portada.jpg",
@@ -3759,6 +3811,44 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg"
     },
     "ports": {
+        "Tom and Jerry in War of the Whiskers": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TOMJERRYWOTW.zip"
+            ],
+            "creditos": "Community Port",
+            "version": "0.80.0",
+            "actualizado": "2026-12-06"
+        },
+        "Speed Racer: The Great Plan": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SPEEDRACER.zip"
+            ],
+            "creditos": "r4lix",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Fear & Hunger": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FEARHUNGER.zip"
+            ],
+            "accesos": [
+                {
+                    "nro": "/switch/fh-nx/fh-nx.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg"
+                }
+            ],
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Prototype": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip"
+            ],
+            "creditos": "fungalspores",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Space Channel 5: Part 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip"
