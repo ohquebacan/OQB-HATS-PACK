@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip": {
+        "fecha": "2026-12-06T09:32:17Z",
+        "version": "",
+        "marcas": [
+            "/switch/warriorsx/warriorsx.nro",
+            "/switch/warriorsx/warriorsx_env.txt",
+            "/switch/warriorsx/game/System.wad0"
+        ],
+        "bytes": 1891328092,
+        "descomprimido": 2776167063,
+        "icono": "6e6793499590.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2309a097d49b.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip": {
+        "fecha": "2026-12-06T09:34:27Z",
+        "version": "",
+        "marcas": [
+            "/switch/warriorsx/intro.pak",
+            "/switch/warriorsx/game/Paks.wad0",
+            "/switch/warriorsx/game/Main.wad3"
+        ],
+        "bytes": 2092855094,
+        "descomprimido": 2776143033,
+        "icono": "6e6793499590.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2309a097d49b.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip": {
         "fecha": "2026-12-06T08:41:04Z",
         "version": "",
@@ -2343,20 +2375,19 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b7c829c811e.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": {
-        "fecha": "2026-11-30T07:14:03Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HARVESTMOONMM.zip": {
+        "fecha": "2026-12-06T09:30:08Z",
         "version": "",
         "marcas": [
             "/switch/hmmmgc-nx/hmmmgc-nx.nro",
-            "/switch/hmmmgc-nx/Harvest Moon - Magical Melody (USA).iso",
-            "/switch/hmmmgc-nx/settings.json"
+            "/switch/hmmmgc-nx/Harvest Moon - Magical Melody (USA).iso"
         ],
-        "bytes": 1490901900,
-        "descomprimido": 1490901038,
-        "icono": "1da52de799b1.jpg",
+        "bytes": 1372685456,
+        "descomprimido": 1490929119,
+        "icono": "eb916d78a651.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/155f0f6b56d6.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harvest-moon-magical-melody-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f083dc26c9ac.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/f1s.zip": {
@@ -2422,20 +2453,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip": {
-        "fecha": "2026-11-30T07:20:52Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip": {
+        "fecha": "2026-12-06T09:27:56Z",
         "version": "",
         "marcas": [
-            "/switch/MPayne2-nx/MPayne2-nx.nro",
-            "/switch/MPayne2-nx/game/assets/levels/01/captureF.cap",
-            "/switch/MPayne2-nx/game/assets/levels/01/captureF.cp2"
+            "/switch/mp2-nx/mp2-nx.nro",
+            "/switch/mp2-nx/game/assets/levels/01/captureF.cap",
+            "/switch/mp2-nx/game/assets/levels/01/captureF.cp2"
         ],
-        "bytes": 1798705043,
-        "descomprimido": 1798606195,
-        "icono": "4f5d837c334f.jpg",
+        "bytes": 1461580387,
+        "descomprimido": 1791696066,
+        "icono": "f17b73c4ca50.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d467c855ef65.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9c21873a0499.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip": {
@@ -5575,6 +5606,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7b217faae9a6.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": {
+        "fecha": "2026-12-06T09:25:40Z",
+        "version": "",
+        "bytes": 5762264,
+        "icono": "17741f1ae00b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8cb9d7f3549.jpg",
         "revisado": 4
     }
 }
