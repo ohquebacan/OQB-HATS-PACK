@@ -171,6 +171,15 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "DuckTales: Remastered": "https://github.com/erobles546/apps/releases/download/new/EQ.zip",
+        "Tony Hawk's Project 8 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip",
+        "Tony Hawk's Project 8 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip",
+        "Infinity Blade III": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KM.zip",
+        "Age of Empires II: The Age of Kings (OpenAoK)": "https://github.com/erobles546/apps/releases/download/new/LO.zip",
+        "PAC-MAN Championship Edition DX+": "https://github.com/erobles546/apps/releases/download/new/KX.zip",
+        "Crazy Taxi 2": "https://github.com/erobles546/apps/releases/download/new/MM.zip",
+        "PokeDoku": "https://github.com/erobles546/apps/releases/download/new/DC.zip",
+        "PewDiePie: Legend of the Brofist": "https://github.com/erobles546/apps/releases/download/new/TK.zip",
         "Fable II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip",
         "Fable II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip",
         "Silent Hill: Downpour (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip",
@@ -3337,6 +3346,82 @@
             "creditos": "naga",
             "version": "1.0.0",
             "actualizado": "2026-12-06"
+        },
+        "DuckTales: Remastered": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/EQ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ducktales-remastered-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Ducktales Remastered"
+            ]
+        },
+        "Tony Hawk's Project 8": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
+            "creditos": "Rodrigo Ferreira",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Infinity Blade III": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
+            "creditos": "aks796, InfinityBladeGuy",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Age of Empires II: The Age of Kings (OpenAoK)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/age-of-empires-2-portada.jpg",
+            "creditos": "Zaydme8 and the OpenAoK contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "PAC-MAN Championship Edition DX+": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-championship-edition-dx-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Crazy Taxi 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-2-portada.jpg",
+            "creditos": "CT2-nx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "PokeDoku": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokedoku-portada.jpg",
+            "creditos": "Terremotixx",
+            "version": "2.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "PewDiePie: Legend of the Brofist": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pewdiepie-legend-of-the-brofist-portada.jpg",
+            "creditos": "xFlippy",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3648,10 +3733,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png"
         },
-        "Ducktales Remastered": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png"
-        },
         "Donkey Kong 64": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kong64.png"
@@ -3794,6 +3875,15 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/EQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ducktales-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/age-of-empires-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-championship-edition-dx-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokedoku-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pewdiepie-legend-of-the-brofist-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
@@ -4078,6 +4168,71 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "DuckTales: Remastered": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/EQ.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Tony Hawk's Project 8": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip"
+            ],
+            "creditos": "Rodrigo Ferreira",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Infinity Blade III": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KM.zip"
+            ],
+            "creditos": "aks796, InfinityBladeGuy",
+            "version": "1.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Age of Empires II: The Age of Kings (OpenAoK)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LO.zip"
+            ],
+            "creditos": "Zaydme8 and the OpenAoK contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "PAC-MAN Championship Edition DX+": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KX.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Crazy Taxi 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MM.zip"
+            ],
+            "creditos": "CT2-nx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "PokeDoku": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DC.zip"
+            ],
+            "creditos": "Terremotixx",
+            "version": "2.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "PewDiePie: Legend of the Brofist": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TK.zip"
+            ],
+            "creditos": "xFlippy",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
+        },
         "Fable II": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip",
