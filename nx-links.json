@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Friday Night Funkin'": "https://github.com/erobles546/apps/releases/download/new/FNF.zip",
+        "Crazy Taxi (Dreamcast)": "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip",
+        "Alice: Madness Returns (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip",
+        "Alice: Madness Returns (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-2.zip",
         "Mario Party 4 (Party Board)": "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip",
         "Backstab": "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip",
         "American McGee's Alice": "https://github.com/erobles546/apps/releases/download/new/ALICE.zip",
@@ -2893,6 +2897,34 @@
             "creditos": "muhilhammau, Gameloft",
             "version": "0.1.0",
             "actualizado": "2026-12-06"
+        },
+        "Friday Night Funkin'": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FNF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/friday-night-funkin-portada.jpg",
+            "creditos": "The Funkin' Crew",
+            "version": "0.8.7",
+            "actualizado": "2026-12-06"
+        },
+        "Crazy Taxi (Dreamcast)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-portada.jpg",
+            "creditos": "CTDC-nx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Alice: Madness Returns": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
+            "creditos": "alice-nx (unofficial)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3160,10 +3192,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtavcs.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtavcs.png"
         },
-        "Crazy Taxi (Dreamcast)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/crazyd.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crazyd.png"
-        },
         "Ducktales Remastered": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ducktales.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ducktales.png"
@@ -3235,14 +3263,6 @@
         "Banjo Kazooie Nuts and bolts (PARTE 2)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nuts2.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nuts.png"
-        },
-        "Alice: Madness Returns (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic1.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/alic.png"
-        },
-        "Alice: Madness Returns (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic2.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/alic.png"
         },
         "Dark Souls II: Scholar of the First Sin (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dark21.zip",
@@ -3354,6 +3374,10 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/FNF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/friday-night-funkin-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crazy-taxi-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alice-madness-returns-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-party-4-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BACKSTAB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/backstab-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ALICE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/american-mcgees-alice-portada.jpg",
@@ -3588,6 +3612,31 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
     },
     "ports": {
+        "Friday Night Funkin'": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FNF.zip"
+            ],
+            "creditos": "The Funkin' Crew",
+            "version": "0.8.7",
+            "actualizado": "2026-12-06"
+        },
+        "Crazy Taxi (Dreamcast)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CRAZYTAXI.zip"
+            ],
+            "creditos": "CTDC-nx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Alice: Madness Returns": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALICEMR-2.zip"
+            ],
+            "creditos": "alice-nx (unofficial)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Mario Party 4 (Party Board)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/PARTYBOARD.zip"
