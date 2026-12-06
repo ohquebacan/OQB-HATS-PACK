@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip": {
+        "fecha": "2026-12-06T07:34:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/thug2/thug2.nro",
+            "/switch/thug2/LICENSE",
+            "/switch/thug2/THIRD_PARTY.txt"
+        ],
+        "bytes": 3073689180,
+        "descomprimido": 3593417798,
+        "icono": "f6279d8cb94e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/11713f1d687a.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip": {
         "fecha": "2026-12-06T06:55:59Z",
         "version": "",
