@@ -179,7 +179,9 @@
         "Half-Life 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/HL2-HL2.zip",
         "Half-Life 2 [Episode One] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip",
         "Half-Life 2 [Episode Two] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip",
-        "Prototype 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip",
+        "Prototype 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip",
+        "Prototype 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip",
+        "Prototype 2 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-EN.zip",
         "Geometry Dash Meltdown": "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip",
         "Geometry Dash SubZero": "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip",
         "Geometry Dash World": "https://github.com/erobles546/apps/releases/download/new/GDASH-WORLD.zip",
@@ -2204,11 +2206,35 @@
         },
         "Prototype 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
             "creditos": "penettrator, fungalspores",
-            "version": "0.2.0"
+            "version": "0.2.0",
+            "actualizado": "2026-12-05"
         },
         "Need For Speed: Carbon": {
             "partes": [
@@ -2539,6 +2565,8 @@
         "https://github.com/erobles546/apps/releases/download/new/HL2-EP1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HL2-EP2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GDASH-SUBZERO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GDASH-WORLD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-world.jpg",
@@ -2887,10 +2915,34 @@
         },
         "Prototype 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "creditos": "penettrator, fungalspores",
-            "version": "0.2.0"
+            "version": "0.2.0",
+            "actualizado": "2026-12-05"
         },
         "Geometry Dash Meltdown": {
             "partes": [
