@@ -671,6 +671,70 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-1.zip": {
+        "fecha": "2026-12-06T22:05:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/fable2-nx/fable2-nx.nro",
+            "/switch/fable2-nx/fable2.toml",
+            "/switch/fable2-nx/game_root/$SystemUpdate/system.manifest"
+        ],
+        "bytes": 3313284891,
+        "descomprimido": 3565704267,
+        "icono": "177fd86eff53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/68c8c6a95592.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GQ-2.zip": {
+        "fecha": "2026-12-06T22:08:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/fable2-nx/deko3d_shaders.bin",
+            "/switch/fable2-nx/game_root/$SystemUpdate/su20076000_00000000",
+            "/switch/fable2-nx/game_root/data/art/gui/gui_streaming.bnk"
+        ],
+        "bytes": 3135182989,
+        "descomprimido": 3565680646,
+        "icono": "177fd86eff53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fable-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/68c8c6a95592.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-1.zip": {
+        "fecha": "2026-12-06T22:00:10Z",
+        "version": "",
+        "marcas": [
+            "/switch/shd-nx/shd.nro",
+            "/switch/shd-nx/shd.toml",
+            "/switch/shd-nx/game/AvatarAssetPack"
+        ],
+        "bytes": 2372948382,
+        "descomprimido": 2450523545,
+        "icono": "207e11d6374a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/666c7cb19002.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TZ-2.zip": {
+        "fecha": "2026-12-06T22:02:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/shd-nx/game/SHGame/CookedXenon/00_otw_din_pe_ai.xxx",
+            "/switch/shd-nx/game/SHGame/CookedXenon/00_pe_devils_pit.xxx",
+            "/switch/shd-nx/game/SHGame/CookedXenon/00_pe_devils_pit_sd.xxx"
+        ],
+        "bytes": 2436817754,
+        "descomprimido": 2450483152,
+        "icono": "207e11d6374a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-downpour-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/666c7cb19002.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip": {
         "fecha": "2026-12-06T21:40:53Z",
         "version": "",
@@ -3931,21 +3995,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9c4604cf121.jpg",
         "revisado": 4
     },
-    "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip": {
-        "fecha": "2026-07-11T04:07:31Z",
-        "version": "21.2.0",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LW.zip": {
+        "fecha": "2026-12-06T21:58:08Z",
+        "version": "",
         "marcas": [
             "/switch/gtalcs/gtalcs_nx.nro",
             "/switch/gtalcs/data_main.wad",
             "/switch/gtalcs/data_music.wad"
         ],
-        "bytes": 1256679675,
-        "descomprimido": 2064475800,
-        "icono": "f71ce854d61d.jpg",
+        "bytes": 2053406065,
+        "descomprimido": 2064471040,
+        "icono": "6f0c24c34387.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8a587fddfd93.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-liberty-city-stories-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fcebad333236.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/AC.zip": {
         "fecha": "2026-12-06T18:29:53Z",
