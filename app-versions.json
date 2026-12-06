@@ -1014,15 +1014,15 @@
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": {
-        "fecha": "2026-12-05T22:26:12Z",
+        "fecha": "2026-12-06T08:05:05Z",
         "version": "",
         "marcas": [
             "/switch/Prototype2/prototype2.nro",
-            "/switch/Prototype2/VERSION",
-            "/switch/Prototype2/prototype2.toml"
+            "/switch/Prototype2/prototype2.toml",
+            "/switch/Prototype2/VERSION"
         ],
-        "bytes": 7274493543,
-        "descomprimido": 7919746976,
+        "bytes": 7276244894,
+        "descomprimido": 7922393225,
         "icono": "d69f007ceb6a.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
