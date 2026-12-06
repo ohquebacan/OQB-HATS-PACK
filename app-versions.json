@@ -766,6 +766,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b09af728067f.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip": {
+        "fecha": "2026-12-06T07:22:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ufc3/ufc3-runtime.nro"
+        ],
+        "bytes": 33483420,
+        "descomprimido": 83424068,
+        "icono": "ea2fd5865e51.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b09af728067f.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": {
         "fecha": "2026-12-06T06:21:39Z",
         "version": "",
