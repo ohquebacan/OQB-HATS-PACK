@@ -671,6 +671,212 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip": {
+        "fecha": "2026-12-06T19:02:33Z",
+        "version": "",
+        "marcas": [
+            "/switch/vcsnx/vcsnx.nro",
+            "/switch/vcsnx/PSP_DATA/PSP_GAME/ICON0.PNG",
+            "/switch/vcsnx/PSP_DATA/PSP_GAME/ICON1.PMF"
+        ],
+        "bytes": 1599133771,
+        "descomprimido": 2051155292,
+        "icono": "813cdf7dbf96.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-vice-city-stories-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fa2eceec23d4.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-1.zip": {
+        "fecha": "2026-12-06T19:29:29Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead/wine-nx-runtime.nro",
+            "/switch/left4dead/drive_c/dxvk64/d3d10core.dll",
+            "/switch/left4dead/drive_c/dxvk64/d3d11.dll"
+        ],
+        "bytes": 1703163452,
+        "descomprimido": 3171445468,
+        "icono": "409976ce531a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b67772d9aa6d.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ-2.zip": {
+        "fecha": "2026-12-06T19:42:20Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead/build-manifest.json",
+            "/switch/left4dead/config/keys.txt",
+            "/switch/left4dead/config/settings.json"
+        ],
+        "bytes": 1682592837,
+        "descomprimido": 3171423643,
+        "icono": "409976ce531a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b67772d9aa6d.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/QV.zip": {
+        "fecha": "2026-12-06T18:54:45Z",
+        "version": "new",
+        "marcas": [
+            "/switch/smashhit_nx/smashhit_nx.nro",
+            "/switch/smashhit_nx/com.mediocre.smashhit_1.5.14-1051400_minAPI26(arm64-v8a,armeabi-v7a,x86,x86_64)(nodpi)_apkmirror.com.apk"
+        ],
+        "bytes": 73235552,
+        "descomprimido": 98078169,
+        "icono": "dc6a02fe7f83.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-hit-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ca6459d8531a.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/JW.zip": {
+        "fecha": "2026-12-06T18:55:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/PokeMMO/PokeMMO.nro",
+            "/switch/PokeMMO/isolate-root/game/bin/linux/arm64/PokeMMO",
+            "/switch/PokeMMO/isolate-root/game/config/main.properties"
+        ],
+        "bytes": 344342058,
+        "descomprimido": 782214319,
+        "icono": "25d14f97e9a3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemmo-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/13366c40c3ac.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/XQ.zip": {
+        "fecha": "2026-12-06T18:56:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/segarally/gpt61sol/segarally.nro",
+            "/switch/segarally/gpt61sol/roms/segabill.zip",
+            "/switch/segarally/gpt61sol/roms/srallyc.zip"
+        ],
+        "bytes": 123935906,
+        "descomprimido": 163645048,
+        "icono": "452901aecf25.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-rally-championship-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/140e6787d211.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/VN.zip": {
+        "fecha": "2026-12-06T18:57:07Z",
+        "version": "new",
+        "marcas": [
+            "/switch/assassinscreed_nx/assassinscreed_nx.nro",
+            "/switch/assassinscreed_nx/Assassin's Creed Altair's Chronicles HD.apk",
+            "/switch/assassinscreed_nx/gameloft/gameloft2zero"
+        ],
+        "bytes": 138545997,
+        "descomprimido": 200417010,
+        "icono": "c26c98e9f038.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-altairs-chronicles-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/83c43290508c.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/QJ.zip": {
+        "fecha": "2026-12-06T18:57:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MegaManX/MegaManX.nro",
+            "/switch/MegaManX/Mega Man X2 (USA).sfc",
+            "/switch/MegaManX/Mega Man X3 (USA).sfc"
+        ],
+        "bytes": 18969699,
+        "descomprimido": 41994683,
+        "icono": "36398dc746f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-recompiled-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8b73f0a44ea4.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ZB.zip": {
+        "fecha": "2026-12-06T18:57:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dkc3/dkc3.nro",
+            "/switch/dkc3/rom.sfc"
+        ],
+        "bytes": 10785926,
+        "descomprimido": 24668575,
+        "icono": "dbf01d02251f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-country-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a121372f03d1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XF.zip": {
+        "fecha": "2026-12-06T19:04:00Z",
+        "version": "",
+        "marcas": [
+            "/switch/infinityblade2_nx/infinityblade3_nx.nro",
+            "/switch/infinityblade2_nx/cursor.png",
+            "/switch/infinityblade2_nx/game/Payload/SwordGame.app/19-defeatingthane.mp3"
+        ],
+        "bytes": 1113523035,
+        "descomprimido": 1341901024,
+        "icono": "b639e55ad26c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5064cb842355.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OJ.zip": {
+        "fecha": "2026-12-06T19:07:26Z",
+        "version": "",
+        "marcas": [
+            "/switch/peggle2-nx/peggle2.nro",
+            "/switch/peggle2-nx/game_root.nxidx",
+            "/switch/peggle2-nx/game_root.nxpack"
+        ],
+        "bytes": 2287513636,
+        "descomprimido": 2773137726,
+        "icono": "a43141d0c74e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/087db66a7d40.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip": {
+        "fecha": "2026-12-06T19:11:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/sh2-nx/sh2-nx.nro",
+            "/switch/sh2-nx/data/bg/ap/ap01.cld",
+            "/switch/sh2-nx/data/bg/ap/ap01.kg2"
+        ],
+        "bytes": 2066902281,
+        "descomprimido": 3357584086,
+        "icono": "82d448c35a0c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c71de2848439.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip": {
+        "fecha": "2026-12-06T19:16:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/sh2-nx/data/bg/ap/ap.map",
+            "/switch/sh2-nx/data/bg/ap/ap01.cam",
+            "/switch/sh2-nx/data/bg/ap/ap06.kg2"
+        ],
+        "bytes": 1842779308,
+        "descomprimido": 3357531162,
+        "icono": "82d448c35a0c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c71de2848439.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/TJ.zip": {
         "fecha": "2026-12-06T18:19:20Z",
         "version": "new",
