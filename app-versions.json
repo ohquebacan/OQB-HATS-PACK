@@ -2551,21 +2551,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1ae3a28d4426.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bl4ck.zip": {
-        "fecha": "2026-10-25T19:28:25Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip": {
+        "fecha": "2026-12-06T03:09:20Z",
         "version": "",
         "marcas": [
-            "/switch/Black/black.nro",
-            "/switch/Black/chars/guns/GrdLnchr.wdd",
-            "/switch/Black/chars/guns/GrdLnchr.wdo"
+            "/switch/black/black.nro",
+            "/switch/black/game/black.iso"
         ],
-        "bytes": 3943097572,
-        "descomprimido": 3942810756,
-        "icono": "c353deffa21f.jpg",
+        "bytes": 1647578564,
+        "descomprimido": 2237815235,
+        "icono": "06c4e91b3e5a.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17497ebcb2c4.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bl4ck.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/black-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d57006aecde7.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip": {
         "fecha": "2026-11-19T01:32:09Z",
