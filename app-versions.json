@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": {
+        "fecha": "2026-12-06T05:40:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/gravityrush/GravityRush.nro",
+            "/switch/gravityrush/fs/vs0/app/NPXS10013/json-configs/rp.json",
+            "/switch/gravityrush/fs/vs0/app/NPXS10013/gaikai-player.suprx"
+        ],
+        "bytes": 1074728786,
+        "descomprimido": 1870772364,
+        "icono": "e7a0214ab92a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d6992adc92cb.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": {
         "fecha": "2026-12-06T05:09:41Z",
         "version": "new",
