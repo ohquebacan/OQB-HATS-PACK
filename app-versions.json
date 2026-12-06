@@ -808,6 +808,36 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0bb91998bb69.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-ES.zip": {
+        "fecha": "2026-12-06T04:51:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/Prototype2/game_root/skuinfo.p3d",
+            "/switch/Prototype2/prototype2.toml"
+        ],
+        "bytes": 1979,
+        "descomprimido": 3522,
+        "icono": "d69f007ceb6a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0bb91998bb69.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PROTOTYPE2-EN.zip": {
+        "fecha": "2026-12-06T04:51:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/Prototype2/game_root/skuinfo.p3d",
+            "/switch/Prototype2/prototype2.toml"
+        ],
+        "bytes": 1978,
+        "descomprimido": 3522,
+        "icono": "d69f007ceb6a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0bb91998bb69.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/GDASH-MELTDOWN.zip": {
         "fecha": "2026-12-05T22:30:28Z",
         "version": "new",
