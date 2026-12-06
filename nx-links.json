@@ -171,6 +171,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "The Warriors (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
+        "The Warriors (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip",
         "Sleeping Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
         "Sleeping Dogs (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip",
         "Sleeping Dogs [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip",
@@ -278,12 +280,12 @@
         "Guitar Hero 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip",
         "The Godfather: The Game": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip",
         "Sheep, Dog 'n' Wolf": "https://github.com/erobles546/apps/releases/download/new/sdw.zip",
-        "Harvest Moon: Magical Melody": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip",
+        "Harvest Moon: Magical Melody": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HARVESTMOONMM.zip",
         "Fallout 1": "https://github.com/erobles546/apps/releases/download/new/f1s.zip",
         "Fallout 2": "https://github.com/erobles546/apps/releases/download/new/f2s.zip",
         "Gran Turismo 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip",
         "Gran Turismo 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip",
-        "Max Payne 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip",
+        "Max Payne 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip",
         "Yu-Gi-Oh: Forbidden Memories": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip",
         "Pepsiman": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip",
         "F.E.A.R.": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
@@ -2723,6 +2725,30 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
             "creditos": "Bánh Mì",
             "version": "1.0.6"
+        },
+        "Max Payne 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-2-portada.jpg",
+            "version": "0.0.1"
+        },
+        "Harvest Moon: Magical Melody": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HARVESTMOONMM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harvest-moon-magical-melody-portada.jpg",
+            "creditos": "zxkzxx",
+            "version": "0.1.0"
+        },
+        "The Warriors": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
+            "creditos": "GorillaDev",
+            "version": "0.1.0"
         }
     },
     "ports_cambios": {
@@ -2773,9 +2799,17 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
+        },
+        "Aladdin (SNES)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
@@ -2883,12 +2917,12 @@
         "https://github.com/erobles546/apps/releases/download/new/GH3-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/guitar-hero-3.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tgf.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tgf.png",
         "https://github.com/erobles546/apps/releases/download/new/sdw.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sheep-dog-n-wolf.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harm.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HARVESTMOONMM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harvest-moon-magical-melody-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/f1s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-1.jpg",
         "https://github.com/erobles546/apps/releases/download/new/f2s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt2.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gt3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gt3.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max2.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-2-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/yugi.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/yugi.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pep.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pepsiman.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
@@ -3087,9 +3121,18 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/street-fighter-x-tekken-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SM64NX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
     },
     "ports": {
+        "The Warriors": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip"
+            ],
+            "creditos": "GorillaDev",
+            "version": "0.1.0"
+        },
         "Sleeping Dogs": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
@@ -3795,8 +3838,10 @@
         },
         "Harvest Moon: Magical Melody": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/harm.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HARVESTMOONMM.zip"
+            ],
+            "creditos": "zxkzxx",
+            "version": "0.1.0"
         },
         "Fallout 1": {
             "partes": [
@@ -3824,8 +3869,9 @@
         },
         "Max Payne 2": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/max2.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip"
+            ],
+            "version": "0.0.1"
         },
         "Yu-Gi-Oh: Forbidden Memories": {
             "partes": [
