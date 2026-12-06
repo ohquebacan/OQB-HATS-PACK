@@ -177,6 +177,7 @@
         "Tom Clancy's H.A.W.X": "https://github.com/erobles546/apps/releases/download/new/HAWX.zip",
         "Pokémon Y": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip",
         "UFC Undisputed 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip",
+        "UFC Undisputed 3 [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip",
         "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip",
         "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip",
         "Gravity Rush": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip",
@@ -2539,7 +2540,22 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
             "creditos": "Diego Biancato",
-            "version": "0.115"
+            "version": "0.139",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip"
+                    ]
+                }
+            ],
+            "actualizado": "2026-12-06"
         },
         "NBA Street V3": {
             "partes": [
@@ -2649,6 +2665,7 @@
         "https://github.com/erobles546/apps/releases/download/new/HAWX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
@@ -2979,10 +2996,26 @@
         },
         "UFC Undisputed 3": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/UFC3-UPDATE.zip"
+                    ]
+                }
             ],
             "creditos": "Diego Biancato",
-            "version": "0.115"
+            "version": "0.139",
+            "actualizado": "2026-12-06"
         },
         "Pokémon Alpha Sapphire": {
             "partes": [
