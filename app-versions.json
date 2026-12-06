@@ -671,6 +671,84 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/TOMJERRYWOTW.zip": {
+        "fecha": "2026-12-06T17:28:42Z",
+        "version": "new",
+        "marcas": [
+            "/switch/Tom-and-Jerry-War-of-the-Whiskers/WOTW-NX-v0.80.0.nro",
+            "/switch/Tom-and-Jerry-War-of-the-Whiskers/.wotw-originals/default.xbe",
+            "/switch/Tom-and-Jerry-War-of-the-Whiskers/.wotw-originals/FONT.xmf"
+        ],
+        "bytes": 161438107,
+        "descomprimido": 248312640,
+        "icono": "9574342c558f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tom-and-jerry-war-of-the-whiskers-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/001890fa4468.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SPEEDRACER.zip": {
+        "fecha": "2026-12-06T17:28:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/speedracer-nx.nro"
+        ],
+        "bytes": 60223550,
+        "descomprimido": 79726831,
+        "icono": "8505e3fb6bdb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/speed-racer-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8454402514bb.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FEARHUNGER.zip": {
+        "fecha": "2026-12-06T17:31:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh-nx/fh-nx.nro",
+            "/switch/fh-nx/www/.DS_Store",
+            "/switch/fh-nx/www/audio/.DS_Store"
+        ],
+        "bytes": 676928408,
+        "descomprimido": 908058114,
+        "icono": "8e06036f7acd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efb0084ec517.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-1.zip": {
+        "fecha": "2026-12-06T17:35:09Z",
+        "version": "",
+        "marcas": [
+            "/switch/prototype-nx/prototype.nro",
+            "/switch/prototype-nx/prototype.toml",
+            "/switch/prototype-nx/game/00movies.rcf"
+        ],
+        "bytes": 3491416092,
+        "descomprimido": 3663078498,
+        "icono": "ef47f04d4014.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/66151c353b34.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip": {
+        "fecha": "2026-12-06T17:38:33Z",
+        "version": "",
+        "marcas": [
+            "/switch/prototype-nx/game/00art.rcf",
+            "/switch/prototype-nx/game/00audio.rcf",
+            "/switch/prototype-nx/game/00cells.rcf"
+        ],
+        "bytes": 3523602169,
+        "descomprimido": 3606689267,
+        "icono": "ef47f04d4014.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/66151c353b34.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SC5P2.zip": {
         "fecha": "2026-12-06T16:54:34Z",
         "version": "",
