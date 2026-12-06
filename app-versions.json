@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip": {
+        "fecha": "2026-12-06T01:14:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/witcher2/witcher2.nro",
+            "/switch/witcher2/cache/vfs_index_game_root.bin",
+            "/switch/witcher2/deko3d_glsl.bin"
+        ],
+        "bytes": 6671449868,
+        "descomprimido": 8117150590,
+        "icono": "530915c57803.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-witcher-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9545bc1e217.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/ABEPIC.zip": {
         "fecha": "2026-12-05T23:10:38Z",
         "version": "new",
@@ -5150,6 +5166,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-64-nx-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bbc06ba9c43.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": {
+        "fecha": "2026-12-06T01:15:29Z",
+        "version": "",
+        "bytes": 2975013125,
+        "icono": "0df088afbfe1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7b217faae9a6.jpg",
         "revisado": 4
     }
 }
