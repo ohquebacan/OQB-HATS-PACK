@@ -171,6 +171,11 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Amateur Surgeon 4": "https://github.com/erobles546/apps/releases/download/new/GR.zip",
+        "Harry Potter and the Chamber of Secrets": "https://github.com/erobles546/apps/releases/download/new/LL.zip",
+        "Sonic Advance": "https://github.com/erobles546/apps/releases/download/new/EL.zip",
+        "Sonic Dream Team (Thorhax)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OL.zip",
+        "Sonic Adventure": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZK.zip",
         "Sonic Rush": "https://github.com/erobles546/apps/releases/download/new/HW.zip",
         "Pokémon Pinball (Pinball NX)": "https://github.com/erobles546/apps/releases/download/new/TQ.zip",
         "Sonic Dream Team": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip",
@@ -3493,6 +3498,51 @@
             "creditos": "digdat0",
             "version": "0.1.0",
             "actualizado": "2026-12-06"
+        },
+        "Amateur Surgeon 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-4-portada.jpg",
+            "creditos": "simplePsyduck",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Harry Potter and the Chamber of Secrets": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-chamber-of-secrets-portada.jpg",
+            "creditos": "the_deshpande",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Advance": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/EL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-advance-portada.jpg",
+            "creditos": "SonAdvance-nx (SAT-R decomp)",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Dream Team (Thorhax)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-thorhax-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.10.3",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Adventure": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-portada.jpg",
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3934,6 +3984,11 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/GR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-chamber-of-secrets-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/EL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-advance-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-thorhax-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-rush-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-pinball-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-portada.jpg",
@@ -4234,6 +4289,46 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "Amateur Surgeon 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GR.zip"
+            ],
+            "creditos": "simplePsyduck",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Harry Potter and the Chamber of Secrets": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LL.zip"
+            ],
+            "creditos": "the_deshpande",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Advance": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/EL.zip"
+            ],
+            "creditos": "SonAdvance-nx (SAT-R decomp)",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Dream Team (Thorhax)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OL.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.10.3",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Adventure": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZK.zip"
+            ],
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
         "Sonic Rush": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/HW.zip"
