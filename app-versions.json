@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB2.zip": {
+        "fecha": "2026-12-06T01:23:39Z",
+        "version": "",
+        "marcas": [
+            "/switch/rb2-nx/rb2.nro",
+            "/switch/rb2-nx/game/$SystemUpdate/su20076000_00000000",
+            "/switch/rb2-nx/game/$SystemUpdate/system.manifest"
+        ],
+        "bytes": 4747962850,
+        "descomprimido": 5734742375,
+        "icono": "bb952ff23f91.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-raging-blast-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/12bc72074a0a.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip": {
         "fecha": "2026-12-06T01:14:32Z",
         "version": "",
