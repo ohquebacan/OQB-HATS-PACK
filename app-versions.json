@@ -671,6 +671,117 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/HW.zip": {
+        "fecha": "2026-12-06T22:47:52Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sonicrush-nx/sonicrush-nx.nro",
+            "/switch/sonicrush-nx/game.toml",
+            "/switch/sonicrush-nx/Sonic Rush (USA) (En,Ja,Fr,De,Es,It).nds"
+        ],
+        "bytes": 66400707,
+        "descomprimido": 118819477,
+        "icono": "5c3ab8d53e88.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-rush-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e0a734e21f63.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TQ.zip": {
+        "fecha": "2026-12-06T22:47:57Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pinball-nx/pinball-nx.nro",
+            "/switch/pinball-nx/pokemon_pinball.gbc",
+            "/switch/pinball-nx/pokemon_pinball_generations.gbc"
+        ],
+        "bytes": 1446915,
+        "descomprimido": 4568633,
+        "icono": "cd806cdf97ee.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-pinball-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/072138db4660.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip": {
+        "fecha": "2026-12-06T22:50:39Z",
+        "version": "",
+        "marcas": [
+            "/switch/projectdream_nx/projectdream_nx.nro",
+            "/switch/projectdream_nx/sdt.apk"
+        ],
+        "bytes": 1931288611,
+        "descomprimido": 2395889443,
+        "icono": "3098e761c44f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7f9105d15df4.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OO.zip": {
+        "fecha": "2026-12-06T22:53:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/nbasv2nx/NBASV2NX.nro",
+            "/switch/nbasv2nx/game/anim/anibfe.bin",
+            "/switch/nbasv2nx/game/anim/anibgb.bin"
+        ],
+        "bytes": 1672212119,
+        "descomprimido": 2290494479,
+        "icono": "9dcfc0cf72cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-vol-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/62e8ee592e93.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KH.zip": {
+        "fecha": "2026-12-06T22:58:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/reo-nx/reo-nx.nro",
+            "/switch/reo-nx/data/0FLIST.DIR",
+            "/switch/reo-nx/data/BIN/0.DAT"
+        ],
+        "bytes": 3611723205,
+        "descomprimido": 4316263711,
+        "icono": "cc85e39c825c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-outbreak-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4fc787d6d988.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UB.zip": {
+        "fecha": "2026-12-06T22:54:15Z",
+        "version": "",
+        "marcas": [
+            "/switch/gtasa/gtasa_nx.nro",
+            "/switch/gtasa/anim/anim.img",
+            "/switch/gtasa/anim/cuts.img"
+        ],
+        "bytes": 1919205555,
+        "descomprimido": 2662163797,
+        "icono": "486e17e2c83b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-san-andreas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9915fe1142cc.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IO.zip": {
+        "fecha": "2026-12-06T23:00:31Z",
+        "version": "",
+        "marcas": [
+            "/switch/RogueLeader-NX/RogueLeader-NX.nro",
+            "/switch/RogueLeader-NX/mods/hd/GSWE64/CREDITS.TXT",
+            "/switch/RogueLeader-NX/mods/hd/GSWE64/HUD/tex1_1024x256_m_9ff2670d89a3049c_0.dds"
+        ],
+        "bytes": 1720095077,
+        "descomprimido": 2178546822,
+        "icono": "97f5d6d5ed27.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rogue-leader-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16e3afccf49d.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/EQ.zip": {
         "fecha": "2026-12-06T22:20:57Z",
         "version": "new",
