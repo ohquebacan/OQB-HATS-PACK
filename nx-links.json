@@ -217,6 +217,7 @@
         "Pure (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip",
         "Pure [1080p] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip",
         "Tekken 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip",
+        "Tekken 6 [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip",
         "Fallout: New Vegas (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip",
         "Fallout: New Vegas (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip",
         "Fallout: New Vegas (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
@@ -1687,7 +1688,22 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
             "creditos": "xsaja",
-            "version": "1.0.0"
+            "version": "1.0.1",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip"
+                    ]
+                }
+            ],
+            "actualizado": "2026-12-06"
         },
         "Final Fantasy XIII": {
             "partes": [
@@ -2790,6 +2806,7 @@
         "https://github.com/erobles546/apps/releases/download/new/PURE-720p.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PURE-1080p.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pure-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-6-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
@@ -3407,10 +3424,26 @@
         },
         "Tekken 6": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T6.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/T6-UPDATE.zip"
+                    ]
+                }
             ],
             "creditos": "xsaja",
-            "version": "1.0.0"
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
         },
         "Fallout: New Vegas": {
             "partes": [
