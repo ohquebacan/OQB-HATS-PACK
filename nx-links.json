@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "American McGee's Alice": "https://github.com/erobles546/apps/releases/download/new/ALICE.zip",
+        "Buckshot Roulette": "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip",
+        "Manhunt": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip",
+        "Dishonored": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip",
         "Pokémon Oro, Plata y Cristal (Gen2Recomped)": "https://github.com/erobles546/apps/releases/download/new/POKEMONGEN2.zip",
         "Road Rash": "https://github.com/erobles546/apps/releases/download/new/ROADRASH.zip",
         "Mario Kart: Super Circuit": "https://github.com/erobles546/apps/releases/download/new/MKSUPERCIRCUIT.zip",
@@ -2825,6 +2829,48 @@
             "creditos": "Budokai port / ReXGlue",
             "version": "0.1.40",
             "actualizado": "2026-12-06"
+        },
+        "American McGee's Alice": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ALICE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/american-mcgees-alice-portada.jpg",
+            "creditos": "Adumah",
+            "version": "0.33.0-preview.4",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "American McGees Alice"
+            ]
+        },
+        "Buckshot Roulette": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/buckshot-roulette-portada.jpg",
+            "creditos": "Mike Klubnika - port by HolyJoey",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Manhunt": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/manhunt-portada.jpg",
+            "creditos": "Manhunt Recompilation Team",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Manhunt 1"
+            ]
+        },
+        "Dishonored": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-portada.jpg",
+            "creditos": "dishonored-nx",
+            "version": "0.20",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -2884,10 +2930,6 @@
         }
     },
     "ports_desactivados": {
-        "Manhunt 1": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/manh.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/manh.png"
-        },
         "Metroid Prime 2: Echoes": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/metp2.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metp2.png"
@@ -3184,10 +3226,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/alic2.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/alic.png"
         },
-        "American McGees Alice": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/ama.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/amc.png"
-        },
         "Dark Souls II: Scholar of the First Sin (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dark21.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dark2.png"
@@ -3195,14 +3233,6 @@
         "Dark Souls II: Scholar of the First Sin (PARTE 2)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dark22.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dark2.png"
-        },
-        "Dishonored (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish1.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png"
-        },
-        "Dishonored (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/dish2.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dish.png"
         },
         "Left 4 Dead (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/l4d11.zip",
@@ -3306,6 +3336,10 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/ALICE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/american-mcgees-alice-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/buckshot-roulette-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/manhunt-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/POKEMONGEN2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-oro-plata-cristal-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ROADRASH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/road-rash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MKSUPERCIRCUIT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-super-circuit-portada.jpg",
@@ -3534,6 +3568,38 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
     },
     "ports": {
+        "American McGee's Alice": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ALICE.zip"
+            ],
+            "creditos": "Adumah",
+            "version": "0.33.0-preview.4",
+            "actualizado": "2026-12-06"
+        },
+        "Buckshot Roulette": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BUCKSHOT.zip"
+            ],
+            "creditos": "Mike Klubnika - port by HolyJoey",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Manhunt": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip"
+            ],
+            "creditos": "Manhunt Recompilation Team",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Dishonored": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+            ],
+            "creditos": "dishonored-nx",
+            "version": "0.20",
+            "actualizado": "2026-12-06"
+        },
         "Pokémon Oro, Plata y Cristal (Gen2Recomped)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/POKEMONGEN2.zip"
