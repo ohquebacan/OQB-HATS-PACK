@@ -171,6 +171,14 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Bejeweled Deluxe": "https://github.com/erobles546/apps/releases/download/new/BEJEWELED.zip",
+        "Medabots (Metabee y Rokusho)": "https://github.com/erobles546/apps/releases/download/new/MEDABOTS.zip",
+        "Titan Souls": "https://github.com/erobles546/apps/releases/download/new/TITANSOULS.zip",
+        "Amateur Surgeon 3": "https://github.com/erobles546/apps/releases/download/new/AMATEURSURGEON3.zip",
+        "SoulCalibur": "https://github.com/erobles546/apps/releases/download/new/SOULCALIBUR.zip",
+        "Vector": "https://github.com/erobles546/apps/releases/download/new/VECTOR.zip",
+        "The Simpsons (Arcade)": "https://github.com/erobles546/apps/releases/download/new/SIMPSONSARCADE.zip",
+        "Wangan Midnight Maximum Tune 3DX+": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WANGAN3DX.zip",
         "The Warriors (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
         "The Warriors (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip",
         "Sleeping Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip",
@@ -262,7 +270,7 @@
         "Metroid: Samus Returns": "https://github.com/erobles546/apps/releases/download/new/MSR.zip",
         "Metroid Fusion": "https://github.com/erobles546/apps/releases/download/new/MF.zip",
         "Metroid: Zero Mission": "https://github.com/erobles546/apps/releases/download/new/MZ.zip",
-        "GoldenEye 007": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip",
+        "GoldenEye 007": "https://github.com/erobles546/apps/releases/download/new/GOLDENEYE.zip",
         "StarCraft 64": "https://github.com/erobles546/apps/releases/download/new/SC64.zip",
         "Mortal Kombat: Shaolin Monks": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip",
         "Need For Speed: Hot Pursuit 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip",
@@ -315,7 +323,7 @@
         "Resident Evil Survivor": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/resu.zip",
         "Resident Evil: Code Veronica": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/revc.zip",
         "Resident Evil: Outbreak": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/reo.zip",
-        "Tekken 3": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip",
+        "Tekken 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip",
         "Super Metroid": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip",
         "NBA Street Vol 2": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip",
         "Black": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip",
@@ -2749,6 +2757,96 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
             "creditos": "GorillaDev",
             "version": "0.1.0"
+        },
+        "Bejeweled Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BEJEWELED.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bejeweled-deluxe-portada.jpg",
+            "creditos": "PopCap Games",
+            "version": "1.87.0",
+            "actualizado": "2026-12-06"
+        },
+        "Medabots (Metabee y Rokusho)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MEDABOTS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/medabots-portada.jpg",
+            "creditos": "Niecks90",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Titan Souls": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TITANSOULS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/titan-souls-portada.jpg",
+            "creditos": "TitanSouls-nx",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
+        },
+        "Amateur Surgeon 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AMATEURSURGEON3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-3-portada.jpg",
+            "creditos": "simplePsyduck",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "SoulCalibur": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SOULCALIBUR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/soulcalibur-portada.jpg",
+            "creditos": "simplePsyduck",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "GoldenEye 007": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GOLDENEYE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/goldeneye-007-xbla-portada.jpg",
+            "creditos": "jhonfaraccoon",
+            "version": "0.38.0",
+            "actualizado": "2026-12-06"
+        },
+        "Vector": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/VECTOR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/vector-portada.jpg",
+            "creditos": "VectorNX",
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "The Simpsons (Arcade)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SIMPSONSARCADE.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-arcade-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Tekken 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-3-definitive-edition-portada.jpg",
+            "creditos": "markaurel13",
+            "version": "1.5.1",
+            "actualizado": "2026-12-06"
+        },
+        "Wangan Midnight Maximum Tune 3DX+": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WANGAN3DX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wangan-midnight-maximum-tune-3dx-portada.jpg",
+            "creditos": "Super3DXPlus-NX",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -2808,6 +2906,14 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/BEJEWELED.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bejeweled-deluxe-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MEDABOTS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/medabots-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TITANSOULS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/titan-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AMATEURSURGEON3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SOULCALIBUR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/soulcalibur-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/VECTOR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/vector-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SIMPSONSARCADE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-arcade-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WANGAN3DX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wangan-midnight-maximum-tune-3dx-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-warriors-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
@@ -2899,7 +3005,7 @@
         "https://github.com/erobles546/apps/releases/download/new/MSR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-samus-returns-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-fusion.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-zero-mission.jpg",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png",
+        "https://github.com/erobles546/apps/releases/download/new/GOLDENEYE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/goldeneye-007-xbla-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SC64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/starcraft64.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/mksh.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mksh.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfshot.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfshot.png",
@@ -2952,7 +3058,7 @@
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/resu.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/resu.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/revc.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revc.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/reo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/reo.png",
-        "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tek3.png",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-3-definitive-edition-portada.jpg",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spm.png",
         "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nbas.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BLACK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/black-portada.jpg",
@@ -3125,6 +3231,70 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg"
     },
     "ports": {
+        "Bejeweled Deluxe": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BEJEWELED.zip"
+            ],
+            "creditos": "PopCap Games",
+            "version": "1.87.0",
+            "actualizado": "2026-12-06"
+        },
+        "Medabots (Metabee y Rokusho)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MEDABOTS.zip"
+            ],
+            "creditos": "Niecks90",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Titan Souls": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TITANSOULS.zip"
+            ],
+            "creditos": "TitanSouls-nx",
+            "version": "1.0.1",
+            "actualizado": "2026-12-06"
+        },
+        "Amateur Surgeon 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AMATEURSURGEON3.zip"
+            ],
+            "creditos": "simplePsyduck",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "SoulCalibur": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SOULCALIBUR.zip"
+            ],
+            "creditos": "simplePsyduck",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Vector": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/VECTOR.zip"
+            ],
+            "creditos": "VectorNX",
+            "version": "1.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "The Simpsons (Arcade)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SIMPSONSARCADE.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Wangan Midnight Maximum Tune 3DX+": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WANGAN3DX.zip"
+            ],
+            "creditos": "Super3DXPlus-NX",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "The Warriors": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
@@ -3741,8 +3911,11 @@
         },
         "GoldenEye 007": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip"
-            ]
+                "https://github.com/erobles546/apps/releases/download/new/GOLDENEYE.zip"
+            ],
+            "creditos": "jhonfaraccoon",
+            "version": "0.38.0",
+            "actualizado": "2026-12-06"
         },
         "StarCraft 64": {
             "partes": [
@@ -4039,8 +4212,11 @@
         },
         "Tekken 3": {
             "partes": [
-                "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip"
-            ]
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip"
+            ],
+            "creditos": "markaurel13",
+            "version": "1.5.1",
+            "actualizado": "2026-12-06"
         },
         "Super Metroid": {
             "partes": [
