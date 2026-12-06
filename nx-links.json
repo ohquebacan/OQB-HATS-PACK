@@ -171,6 +171,13 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Sonic Rush": "https://github.com/erobles546/apps/releases/download/new/HW.zip",
+        "Pokémon Pinball (Pinball NX)": "https://github.com/erobles546/apps/releases/download/new/TQ.zip",
+        "Sonic Dream Team": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip",
+        "NBA Street Vol. 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OO.zip",
+        "Resident Evil: Outbreak": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KH.zip",
+        "Grand Theft Auto: San Andreas": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UB.zip",
+        "Star Wars: Rogue Squadron II - Rogue Leader": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IO.zip",
         "DuckTales: Remastered": "https://github.com/erobles546/apps/releases/download/new/EQ.zip",
         "Tony Hawk's Project 8 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip",
         "Tony Hawk's Project 8 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip",
@@ -3422,6 +3429,70 @@
             "creditos": "xFlippy",
             "version": "1.0.1",
             "actualizado": "2026-12-06"
+        },
+        "Sonic Rush": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-rush-portada.jpg",
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Pokémon Pinball (Pinball NX)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TQ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-pinball-portada.jpg",
+            "creditos": "Niecks90",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Dream Team": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-portada.jpg",
+            "creditos": "aks796, Beatz / SEGA HARDlight",
+            "version": "1.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "NBA Street Vol. 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-vol-2-portada.jpg",
+            "creditos": "NBASV2NX contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "NBA Street Vol 2"
+            ]
+        },
+        "Resident Evil: Outbreak": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-outbreak-portada.jpg",
+            "actualizado": "2026-12-06"
+        },
+        "Grand Theft Auto: San Andreas": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UB.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-san-andreas-portada.jpg",
+            "creditos": "naga",
+            "version": "1.0.5",
+            "actualizado": "2026-12-06"
+        },
+        "Star Wars: Rogue Squadron II - Rogue Leader": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rogue-leader-portada.jpg",
+            "creditos": "digdat0",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3649,17 +3720,9 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/revc.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revc.png"
         },
-        "Resident Evil: Outbreak": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/reo.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/reo.png"
-        },
         "Super Metroid": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spm.png"
-        },
-        "NBA Street Vol 2": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nbas.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nbas.png"
         },
         "Castlevania: Harmony of Despair": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cashd.zip",
@@ -3728,10 +3791,6 @@
         "Shank 2": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shank.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shank2.png"
-        },
-        "Grand Theft Auto: San Andreas": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/gtasa.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png"
         },
         "Donkey Kong 64": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/kong64.zip",
@@ -3875,6 +3934,13 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/HW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-rush-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-pinball-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-dream-team-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-vol-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-outbreak-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-san-andreas-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rogue-leader-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/EQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ducktales-remastered-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-project-8-portada.jpg",
@@ -4168,6 +4234,60 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "Sonic Rush": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HW.zip"
+            ],
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-06"
+        },
+        "Pokémon Pinball (Pinball NX)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TQ.zip"
+            ],
+            "creditos": "Niecks90",
+            "version": "0.2.0",
+            "actualizado": "2026-12-06"
+        },
+        "Sonic Dream Team": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FK.zip"
+            ],
+            "creditos": "aks796, Beatz / SEGA HARDlight",
+            "version": "1.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "NBA Street Vol. 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OO.zip"
+            ],
+            "creditos": "NBASV2NX contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Resident Evil: Outbreak": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KH.zip"
+            ],
+            "actualizado": "2026-12-06"
+        },
+        "Grand Theft Auto: San Andreas": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UB.zip"
+            ],
+            "creditos": "naga",
+            "version": "1.0.5",
+            "actualizado": "2026-12-06"
+        },
+        "Star Wars: Rogue Squadron II - Rogue Leader": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IO.zip"
+            ],
+            "creditos": "digdat0",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
         "DuckTales: Remastered": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/EQ.zip"
