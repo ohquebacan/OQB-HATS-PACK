@@ -671,6 +671,66 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip": {
+        "fecha": "2026-12-06T23:25:25Z",
+        "version": "",
+        "marcas": [
+            "/switch/timeshift/timeshift.nro",
+            "/switch/timeshift/timeshift.toml",
+            "/switch/timeshift/deko3d_shaders.bin"
+        ],
+        "bytes": 2312569843,
+        "descomprimido": 2524015566,
+        "icono": "37b92602df9f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79052fe46556.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip": {
+        "fecha": "2026-12-06T23:27:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/timeshift/game/default.xex",
+            "/switch/timeshift/game/paks360/initial_ps.s3dpak",
+            "/switch/timeshift/game/paks360/initial_textures.s3dpak"
+        ],
+        "bytes": 2474519187,
+        "descomprimido": 2524019055,
+        "icono": "37b92602df9f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79052fe46556.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SQ.zip": {
+        "fecha": "2026-12-06T23:23:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/timeshift/timeshift.toml"
+        ],
+        "bytes": 565,
+        "descomprimido": 793,
+        "icono": "37b92602df9f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79052fe46556.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MQ.zip": {
+        "fecha": "2026-12-06T23:23:08Z",
+        "version": "new",
+        "marcas": [
+            "/switch/timeshift/timeshift.toml"
+        ],
+        "bytes": 565,
+        "descomprimido": 793,
+        "icono": "37b92602df9f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/79052fe46556.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/GR.zip": {
         "fecha": "2026-12-06T23:04:36Z",
         "version": "new",
