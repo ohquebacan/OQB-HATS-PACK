@@ -3373,6 +3373,21 @@
         },
         "Bad Piggies": {
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bad-piggies-portada.jpg"
+        },
+        "Final Fantasy III: 3D Remake": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-3-3d-portada.jpg"
+        },
+        "Final Fantasy IV: 3D Remake": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-4-3d-portada.jpg"
+        },
+        "Final Fantasy IV: The After Years": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-4-after-years-portada.jpg"
+        },
+        "Final Fantasy: Dimensions": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-dimensions-portada.jpg"
+        },
+        "Final Fantasy: Dimensions II": {
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-dimensions-2-portada.jpg"
         }
     },
     "nexus_bacan": {
@@ -3998,16 +4013,16 @@
         "https://github.com/erobles546/apps/releases/download/new/DSS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-space-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/celeste-64-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dr-mario-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff3d.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-3-3d-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majoras-mask-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SOH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SOH-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffd.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd2.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ffd2.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4d.png",
-        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ff4tay.png",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-dimensions-portada.jpg",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ffd2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-dimensions-2-portada.jpg",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4d.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-4-3d-portada.jpg",
+        "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff4tay.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-4-after-years-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ASPHALT8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asphalt-8-airborne-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/AB1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-classic-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/angjo.zip": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angjo.png",
