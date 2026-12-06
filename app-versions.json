@@ -688,19 +688,19 @@
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": {
-        "fecha": "2026-12-06T05:09:41Z",
+        "fecha": "2026-12-06T05:49:17Z",
         "version": "new",
         "marcas": [
             "/switch/the-oracles-project-nx/the-oracles-project-nx.nro",
             "/switch/the-oracles-project-nx/roms/Oracle of Ages (USA).gbc",
             "/switch/the-oracles-project-nx/roms/Oracle of Seasons (USA).gbc"
         ],
-        "bytes": 6345648,
-        "descomprimido": 13475401,
-        "icono": "b6f5e145374b.jpg",
+        "bytes": 6326044,
+        "descomprimido": 13457181,
+        "icono": "44b309e57acf.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/643b3b47f2fd.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f8a130f27d43.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": {
