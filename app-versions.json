@@ -671,6 +671,132 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/BEJEWELED.zip": {
+        "fecha": "2026-12-06T09:44:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/bejeweled.nro"
+        ],
+        "bytes": 4742193,
+        "descomprimido": 10031485,
+        "icono": "14ba1f1583de.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bejeweled-deluxe-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8131c753e7a.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MEDABOTS.zip": {
+        "fecha": "2026-12-06T09:45:12Z",
+        "version": "new",
+        "marcas": [
+            "/switch/medabots_nx/medabots_nx.nro",
+            "/switch/medabots_nx/config.txt",
+            "/switch/medabots_nx/gba_bios.bin"
+        ],
+        "bytes": 98168555,
+        "descomprimido": 314442030,
+        "icono": "3d2210ef05ca.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/medabots-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0db21d393118.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TITANSOULS.zip": {
+        "fecha": "2026-12-06T09:45:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/titansouls_nx/titansouls_nx.nro",
+            "/switch/titansouls_nx/obb/main.31.com.devolver.titansouls.obb",
+            "/switch/titansouls_nx/Titan-Souls-v1-0-3.apk"
+        ],
+        "bytes": 130630876,
+        "descomprimido": 197463026,
+        "icono": "40a2491b2571.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/titan-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/695568debff2.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AMATEURSURGEON3.zip": {
+        "fecha": "2026-12-06T09:46:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/AmateurSurgeon3_nx/amateursurgeon3_nx.nro",
+            "/switch/AmateurSurgeon3_nx/Amateur Surgeon 3 v1.43_apk-mod.com.apk",
+            "/switch/AmateurSurgeon3_nx/main.1151.com.turner.amateursurgeon3.obb"
+        ],
+        "bytes": 408844632,
+        "descomprimido": 412526410,
+        "icono": "27a48f7b94aa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/amateur-surgeon-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f825a456f19b.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SOULCALIBUR.zip": {
+        "fecha": "2026-12-06T09:46:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/SoulCalibur_nx/soulcalibur_nx.nro",
+            "/switch/SoulCalibur_nx/main.33.com.namcobandaigames.soulcaliburgp.obb",
+            "/switch/SoulCalibur_nx/SoulCalibur-v1-0-15-file.apk"
+        ],
+        "bytes": 179473601,
+        "descomprimido": 240772213,
+        "icono": "489ae90db36d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/soulcalibur-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4223226fe5e0.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/VECTOR.zip": {
+        "fecha": "2026-12-06T09:47:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/vector/vector_nx.nro",
+            "/switch/vector/assets/bin/Data/00000000000000000000000000000000",
+            "/switch/vector/assets/bin/Data/0000000000000000f000000000000000"
+        ],
+        "bytes": 189984606,
+        "descomprimido": 769405673,
+        "icono": "21a9f14fb122.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/vector-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/82786e29e65a.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SIMPSONSARCADE.zip": {
+        "fecha": "2026-12-06T09:47:21Z",
+        "version": "new",
+        "marcas": [
+            "/switch/simpsons-arcade/simpsons.nro",
+            "/switch/simpsons-arcade/roms/simpsons.zip",
+            "/switch/simpsons-arcade/simpsons-icon.jpg"
+        ],
+        "bytes": 21308024,
+        "descomprimido": 54967494,
+        "icono": "b1dc12c96d42.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-arcade-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/23d4e18cda9c.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WANGAN3DX.zip": {
+        "fecha": "2026-12-06T09:52:40Z",
+        "version": "",
+        "marcas": [
+            "/switch/Super3DXPlus/Super3DXPlus.nro",
+            "/switch/Super3DXPlus/data/arrows.names",
+            "/switch/Super3DXPlus/data/arrows.wpk"
+        ],
+        "bytes": 1144498302,
+        "descomprimido": 3259412729,
+        "icono": "77393bac1a5e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wangan-midnight-maximum-tune-3dx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e10e6c4abc21.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip": {
         "fecha": "2026-12-06T09:32:17Z",
         "version": "",
@@ -2087,21 +2213,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4c86d9acb493.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/golden.zip": {
-        "fecha": "2026-11-16T03:51:11Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/GOLDENEYE.zip": {
+        "fecha": "2026-12-06T09:47:00Z",
+        "version": "new",
         "marcas": [
             "/switch/goldeneye_xbla/Goldeneye_remastered.nro",
-            "/switch/goldeneye_xbla/arranque_29.log",
-            "/switch/goldeneye_xbla/cache/nfsmw_dksh.bin"
+            "/switch/goldeneye_xbla/game/ArcadeInfo.xml",
+            "/switch/goldeneye_xbla/game/Bean_GameIMAGE.png"
         ],
-        "bytes": 767501180,
-        "descomprimido": 766631458,
-        "icono": "ea2924edc867.jpg",
+        "bytes": 379841575,
+        "descomprimido": 755918990,
+        "icono": "4f53e0c7cbb7.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/aed953b145c4.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/goldeneye-007-xbla-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/278dcad1c11f.jpg",
+        "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/SC64.zip": {
         "fecha": "2026-12-05T00:35:58Z",
@@ -2929,21 +3055,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f01318a14d77.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tek3.zip": {
-        "fecha": "2026-10-30T18:30:40Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TEKKEN3.zip": {
+        "fecha": "2026-12-06T09:49:56Z",
         "version": "",
         "marcas": [
             "/switch/tekken3/tekken3_nx.nro",
-            "/switch/tekken3/config.txt",
-            "/switch/tekken3/disc/Tekken 3 (USA) (Track 1).bin"
+            "/switch/tekken3/addons/tmst/workspace/boss-intro/heihachi.cine",
+            "/switch/tekken3/addons/tmst/workspace/t2-music/arcade/t2-anna.bgm"
         ],
-        "bytes": 700126677,
-        "descomprimido": 700125091,
-        "icono": "ea0c083589a2.jpg",
+        "bytes": 1688328377,
+        "descomprimido": 2304046707,
+        "icono": "40defdf4fc5e.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b2e454fafb5c.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tek3.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-3-definitive-edition-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/555d968b6538.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spm.zip": {
         "fecha": "2026-11-02T00:55:40Z",
