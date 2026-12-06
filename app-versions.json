@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip": {
+        "fecha": "2026-12-06T07:51:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/mirrorsedge-launcher/mirrorsedge-launcher.nro",
+            "/switch/mirrorsedge-nx/banjo_shaders.mesp",
+            "/switch/mirrorsedge-nx/banjo_shaders.mesp.idx"
+        ],
+        "bytes": 5066873241,
+        "descomprimido": 6554017561,
+        "icono": "7aa4881a0fb5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6150df55fe3f.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip": {
+        "fecha": "2026-12-06T07:59:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/fnc-nx/fnc-nx.nro",
+            "/switch/fnc-nx/fnc-nx.toml",
+            "/switch/fnc-nx/game_root/$SystemUpdate/su20076000_00000000"
+        ],
+        "bytes": 5632951517,
+        "descomprimido": 5780338089,
+        "icono": "c085beb5d234.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fight-night-champion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/71adbc97c491.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip": {
         "fecha": "2026-12-06T07:34:12Z",
         "version": "",
@@ -845,19 +877,19 @@
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": {
-        "fecha": "2026-12-06T05:49:17Z",
+        "fecha": "2026-12-06T07:57:35Z",
         "version": "new",
         "marcas": [
             "/switch/the-oracles-project-nx/the-oracles-project-nx.nro",
             "/switch/the-oracles-project-nx/roms/Oracle of Ages (USA).gbc",
             "/switch/the-oracles-project-nx/roms/Oracle of Seasons (USA).gbc"
         ],
-        "bytes": 6326044,
-        "descomprimido": 13457181,
-        "icono": "44b309e57acf.jpg",
+        "bytes": 6350365,
+        "descomprimido": 13479114,
+        "icono": "02dabd70585c.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f8a130f27d43.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9c733a5b6636.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": {
