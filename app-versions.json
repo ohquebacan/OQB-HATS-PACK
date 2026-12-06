@@ -671,6 +671,54 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip": {
+        "fecha": "2026-12-06T06:35:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/streetv3nx/STREETV3NX.nro",
+            "/switch/streetv3nx/NBA Street V3 env.txt",
+            "/switch/streetv3nx/README.txt"
+        ],
+        "bytes": 2226365482,
+        "descomprimido": 2284690625,
+        "icono": "f7ac55a56392.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-v3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/587718ccca2b.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HAWX.zip": {
+        "fecha": "2026-12-06T06:33:49Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hawx_nx/hawx_nx.nro",
+            "/switch/hawx_nx/Tom Clancy's H.A.W.X.apk",
+            "/switch/hawx_nx/gameloft/games/Hawx/E_HX_M06_AAW_0050_01.ogg"
+        ],
+        "bytes": 99713385,
+        "descomprimido": 104680979,
+        "icono": "97b3ffab06e6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6367b7d8c271.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": {
+        "fecha": "2026-12-06T06:40:17Z",
+        "version": "",
+        "marcas": [
+            "/switch/pokemon-y/pokemon_y.nro",
+            "/switch/pokemon-y/game.3ds",
+            "/switch/pokemon-y/data/dksh/shaders.pack"
+        ],
+        "bytes": 1420224564,
+        "descomprimido": 1993712023,
+        "icono": "7a46b7159828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5ec8e06eefba.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip": {
         "fecha": "2026-12-06T06:31:27Z",
         "version": "",
@@ -2204,20 +2252,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3e525ba35238.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokx.zip": {
-        "fecha": "2026-12-02T19:25:25Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip": {
+        "fecha": "2026-12-06T06:38:04Z",
         "version": "",
         "marcas": [
-            "/switch/pokemon-x/Pokemon X.nro",
-            "/switch/pokemon-x/data/dksh/shaders.pack",
-            "/switch/pokemon-x/game.3ds"
+            "/switch/pokemon-x/pokemon_x.nro",
+            "/switch/pokemon-x/game.3ds",
+            "/switch/pokemon-x/data/dksh/shaders.pack"
         ],
-        "bytes": 1999929825,
-        "descomprimido": 1999927209,
-        "icono": "feaeedf8b952.jpg",
+        "bytes": 1426440787,
+        "descomprimido": 1999929124,
+        "icono": "001a565fc856.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokx.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5fbabbdfbe53.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f38edc94520.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pokdex.zip": {
