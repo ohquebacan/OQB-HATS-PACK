@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Silent Hill 4: The Room": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip",
         "Project Gotham Racing 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
         "Project Gotham Racing 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip",
         "TimeSplitters: Future Perfect": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip",
@@ -3295,6 +3296,15 @@
             "creditos": "Thorhax",
             "version": "1.0.0",
             "actualizado": "2026-12-06"
+        },
+        "Silent Hill 4: The Room": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-4-portada.jpg",
+            "creditos": "sh4-nx",
+            "version": "0.01",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3700,10 +3710,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/shd12.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/shdown.png"
         },
-        "Silent Hill 4: The Room": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh4.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh4.png"
-        },
         "Silent Hill 3 (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh31.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh3.png"
@@ -3718,6 +3724,7 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-future-perfect-portada.jpg",
@@ -3998,6 +4005,14 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
     },
     "ports": {
+        "Silent Hill 4: The Room": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HV.zip"
+            ],
+            "creditos": "sh4-nx",
+            "version": "0.01",
+            "actualizado": "2026-12-06"
+        },
         "Project Gotham Racing 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip",
