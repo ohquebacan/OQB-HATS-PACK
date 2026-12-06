@@ -180,6 +180,7 @@
         "Kyujo Trilogy (Pokémon Stadium 1 y 2)": "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip",
         "Call of Duty: Modern Warfare 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip",
         "Mirror's Edge": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip",
+        "Mirror's Edge [Actualización] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip",
         "Fight Night Champion": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip",
         "Tony Hawk's Underground 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip",
         "Pokémon Omega Ruby": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip",
@@ -2650,7 +2651,22 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
             "creditos": "etonedemid",
-            "version": "1.4.0"
+            "version": "1.4.0",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip"
+                    ]
+                }
+            ],
+            "actualizado": "2026-12-06"
         },
         "Fight Night Champion": {
             "partes": [
@@ -2769,6 +2785,7 @@
         "https://github.com/erobles546/apps/releases/download/new/KYUJO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kyujo-trilogy-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fight-night-champion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
@@ -3132,10 +3149,26 @@
         },
         "Mirror's Edge": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE.zip"
+                    ]
+                },
+                {
+                    "nombre": "Actualización",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip"
+                    ]
+                }
             ],
             "creditos": "etonedemid",
-            "version": "1.4.0"
+            "version": "1.4.0",
+            "actualizado": "2026-12-06"
         },
         "Fight Night Champion": {
             "partes": [
