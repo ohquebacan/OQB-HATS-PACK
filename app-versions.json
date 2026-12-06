@@ -1894,16 +1894,32 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d59d9738a884.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2.zip": {
-        "fecha": "2026-12-06T08:05:05Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2-1.zip": {
+        "fecha": "2026-12-06T17:40:34Z",
         "version": "",
         "marcas": [
             "/switch/Prototype2/prototype2.nro",
-            "/switch/Prototype2/prototype2.toml",
-            "/switch/Prototype2/VERSION"
+            "/switch/Prototype2/p2mem.nsp",
+            "/switch/Prototype2/LICENSE"
         ],
-        "bytes": 7276244894,
-        "descomprimido": 7922393225,
+        "bytes": 3623111267,
+        "descomprimido": 3899019407,
+        "icono": "d69f007ceb6a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0bb91998bb69.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE2-2.zip": {
+        "fecha": "2026-12-06T17:44:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/Prototype2/game_root/00audio.rcf",
+            "/switch/Prototype2/game_root/00movies.rcf",
+            "/switch/Prototype2/game_root/01art.rcf"
+        ],
+        "bytes": 3599302083,
+        "descomprimido": 3966138006,
         "icono": "d69f007ceb6a.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prototype-2-portada.jpg",
