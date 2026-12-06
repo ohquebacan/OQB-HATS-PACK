@@ -171,6 +171,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip",
+        "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip",
         "Gravity Rush": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip",
         "The Oracles Project": "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip",
         "Max Payne": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip",
@@ -2507,6 +2509,22 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
             "creditos": "Vita3K team",
             "version": "1.4.1"
+        },
+        "Pokémon Alpha Sapphire": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
+            "creditos": "omega-nx",
+            "version": "0.1.0"
+        },
+        "Pokémon Ultra Sun": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
+            "creditos": "omega-nx",
+            "version": "0.1.0"
         }
     },
     "ports_cambios": {
@@ -2560,6 +2578,8 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-portada.jpg",
@@ -2852,6 +2872,20 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg"
     },
     "ports": {
+        "Pokémon Alpha Sapphire": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip"
+            ],
+            "creditos": "omega-nx",
+            "version": "0.1.0"
+        },
+        "Pokémon Ultra Sun": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+            ],
+            "creditos": "omega-nx",
+            "version": "0.1.0"
+        },
         "Gravity Rush": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip"
