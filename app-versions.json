@@ -3872,20 +3872,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2ad3924c603e.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonicall.zip": {
-        "fecha": "2026-11-30T07:44:17Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/SSASR.zip": {
+        "fecha": "2026-12-06T00:05:02Z",
+        "version": "new",
         "marcas": [
             "/switch/sonic_allstars_nx/sonic_allstars_nx.nro",
-            "/switch/sonic_allstars_nx/com.sega.ssasr-1.0.1.apk",
-            "/switch/sonic_allstars_nx/main.20.com.sega.ssasr.obb"
+            "/switch/sonic_allstars_nx/.setup",
+            "/switch/sonic_allstars_nx/classes.txt"
         ],
-        "bytes": 479008931,
-        "descomprimido": 479007993,
-        "icono": "406766c693e3.jpg",
+        "bytes": 424219351,
+        "descomprimido": 481502671,
+        "icono": "eb7cdd3c6a5d.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonicall.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bb6197ff7af4.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-sega-all-stars-racing-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9e38748b17b4.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sonic4.zip": {
@@ -4818,53 +4818,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e0df6e135bd0.jpg",
         "revisado": 4
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod21.zip": {
-        "fecha": "2026-11-18T00:52:18Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BO2.zip": {
+        "fecha": "2026-12-06T00:15:49Z",
         "version": "",
         "marcas": [
             "/switch/bo2zm/bo2cp.nro",
             "/switch/bo2zm/bo2cp.toml",
-            "/switch/bo2zm/bo2cp_shaders.spvpack"
+            "/switch/bo2zm/bo2cp_shaders.spvidx"
         ],
-        "bytes": 3984683698,
-        "descomprimido": 6225339979,
-        "icono": "603f5c14b045.jpg",
+        "bytes": 12223946181,
+        "descomprimido": 14633031416,
+        "icono": "3cce388d3df1.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/943021aadb20.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png"
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod22.zip": {
-        "fecha": "2026-11-18T01:12:28Z",
-        "version": "",
-        "marcas": [
-            "/switch/bo2zm/game/base.ipak",
-            "/switch/bo2zm/game/stream/cmn_root.all.sabs",
-            "/switch/bo2zm/game/stream/cmn_root.english.sabs"
-        ],
-        "bytes": 3651289828,
-        "descomprimido": 3740395520,
-        "icono": "603f5c14b045.jpg",
-        "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/943021aadb20.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png"
-    },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod23.zip": {
-        "fecha": "2026-11-18T01:02:31Z",
-        "version": "",
-        "marcas": [
-            "/switch/bo2zm/game/a1_vault_menendez_1.webm",
-            "/switch/bo2zm/game/a1_vault_menendez_2.webm",
-            "/switch/bo2zm/game/a1_vault_menendez_3.webm"
-        ],
-        "bytes": 3998909597,
-        "descomprimido": 3998859067,
-        "icono": "603f5c14b045.jpg",
-        "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/943021aadb20.jpg",
-        "revisado": 4,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod2.png"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/cod-black-ops-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e77b66ffdf15.jpg",
+        "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip": {
         "fecha": "2026-11-20T01:42:21Z",
