@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/ORACLES.zip": {
+        "fecha": "2026-12-06T05:09:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/the-oracles-project-nx/the-oracles-project-nx.nro",
+            "/switch/the-oracles-project-nx/roms/Oracle of Ages (USA).gbc",
+            "/switch/the-oracles-project-nx/roms/Oracle of Seasons (USA).gbc"
+        ],
+        "bytes": 6345648,
+        "descomprimido": 13475401,
+        "icono": "b6f5e145374b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/643b3b47f2fd.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": {
         "fecha": "2026-12-06T03:40:56Z",
         "version": "",
@@ -2678,20 +2694,20 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/luigi.png"
     },
-    "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sfa.zip": {
-        "fecha": "2026-11-25T22:13:28Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFA.zip": {
+        "fecha": "2026-12-06T05:09:35Z",
         "version": "",
         "marcas": [
             "/switch/SFA-NX/SFA-NX.nro",
-            "/switch/SFA-NX/config/switch_menu.ini",
-            "/switch/SFA-NX/mods/hd/Bosses/tex1_128x128_m_778f93e165fad56e_14.dds"
+            "/switch/SFA-NX/Star Fox Adventures (USA) (Rev 1).rvz",
+            "/switch/SFA-NX/sfa-shaderdb.bin"
         ],
-        "bytes": 1557890211,
-        "descomprimido": 1556876937,
-        "icono": "aee9427a5cdd.jpg",
+        "bytes": 974751702,
+        "descomprimido": 1560156720,
+        "icono": "fc3c0c508d9b.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sfa.png",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0292e52bdcb6.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-adventures-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/aaa033428171.jpg",
         "revisado": 4
     },
     "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/spmw.zip": {
