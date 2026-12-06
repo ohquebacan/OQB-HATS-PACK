@@ -671,6 +671,86 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-1.zip": {
+        "fecha": "2026-12-06T20:43:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/pgr3-nx/pgr3-nx.nro",
+            "/switch/pgr3-nx/pipeline_list.bin",
+            "/switch/pgr3-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 2747464342,
+        "descomprimido": 2779573093,
+        "icono": "96f75a03fff1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d261a63268d2.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KD-2.zip": {
+        "fecha": "2026-12-06T20:44:38Z",
+        "version": "",
+        "marcas": [
+            "/switch/pgr3-nx/game_root/Game/Areas/Garage_01_sunny.pak",
+            "/switch/pgr3-nx/game_root/Game/Areas/Garage_02_game.pak",
+            "/switch/pgr3-nx/game_root/Game/Areas/Garage_02_sunny_cubemaps0.xpr.lz4b"
+        ],
+        "bytes": 2779646292,
+        "descomprimido": 2779560346,
+        "icono": "96f75a03fff1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d261a63268d2.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WM.zip": {
+        "fecha": "2026-12-06T20:41:25Z",
+        "version": "",
+        "marcas": [
+            "/switch/tsfpx/tsfpx-vulkan.nro",
+            "/switch/tsfpx/clx_env.txt",
+            "/switch/tsfpx/clx_options.txt"
+        ],
+        "bytes": 2871314242,
+        "descomprimido": 4097053433,
+        "icono": "4ec19064fd39.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-future-perfect-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9d9ccfcb3ca4.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FJ.zip": {
+        "fecha": "2026-12-06T20:36:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/abspace_nx/abspace_nx.nro",
+            "/switch/abspace_nx/com.rovio.angrybirdsspaceHD_2.2.14.apk",
+            "/switch/abspace_nx/orbital/data/audio/music/AB_space_ambience_asteroids.mp3"
+        ],
+        "bytes": 165719413,
+        "descomprimido": 193432407,
+        "icono": "f2d3933ab375.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/angry-birds-space-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/45523d4c1c3c.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/XO.zip": {
+        "fecha": "2026-12-06T20:36:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/virtuaracing32x/VirtuaRacingDeluxe.nro",
+            "/switch/virtuaracing32x/README.md",
+            "/switch/virtuaracing32x/Virtua Racing Deluxe (USA).32x"
+        ],
+        "bytes": 4376135,
+        "descomprimido": 12807780,
+        "icono": "7e9a8caf16d5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/virtua-racing-deluxe-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/19008816084d.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YH.zip": {
         "fecha": "2026-12-06T19:02:33Z",
         "version": "",
