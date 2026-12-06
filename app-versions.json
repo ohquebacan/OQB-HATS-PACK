@@ -671,6 +671,86 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-1.zip": {
+        "fecha": "2026-12-06T08:41:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/Sleeping_Dogs-nx/Sleeping_Dogs-nx.nro",
+            "/switch/Sleeping_Dogs-nx/game/Animation.bix",
+            "/switch/Sleeping_Dogs-nx/game/buildlab.project.dat"
+        ],
+        "bytes": 3003613441,
+        "descomprimido": 3318336102,
+        "icono": "700f8bd7e895.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0330fcbde3fe.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-2.zip": {
+        "fecha": "2026-12-06T08:45:38Z",
+        "version": "",
+        "marcas": [
+            "/switch/Sleeping_Dogs-nx/deko3d_glsl.bin",
+            "/switch/Sleeping_Dogs-nx/deko3d_shaders.bin",
+            "/switch/Sleeping_Dogs-nx/deko3d_shaders.bin.idx"
+        ],
+        "bytes": 3172455275,
+        "descomprimido": 3318817114,
+        "icono": "700f8bd7e895.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0330fcbde3fe.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-1.zip": {
+        "fecha": "2026-12-06T08:50:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/Sleeping_Dogs-nx/dlc/533B1EF8EF4FCEF4802B854929A935FE6922C0B453",
+            "/switch/Sleeping_Dogs-nx/dlc/654CBB633755931D0A7C5B56D95340595249056553",
+            "/switch/Sleeping_Dogs-nx/dlc/91BBD5641EA37BDC52F99BF069621D9ABB8A810153"
+        ],
+        "bytes": 2860970901,
+        "descomprimido": 3184840704,
+        "icono": "700f8bd7e895.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0330fcbde3fe.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-2.zip": {
+        "fecha": "2026-12-06T08:54:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/Sleeping_Dogs-nx/dlc/1154900CB3705606E799F0DE3EC4D0BB554FF1A553",
+            "/switch/Sleeping_Dogs-nx/dlc/23830BB112107B95E8129F8960E63B887866E72253",
+            "/switch/Sleeping_Dogs-nx/dlc/3BAB526938AFAB95C642A14A603E594D5925E5BA53"
+        ],
+        "bytes": 2853672955,
+        "descomprimido": 3182903296,
+        "icono": "700f8bd7e895.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0330fcbde3fe.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SLEEPINGDOGS-DLC-3.zip": {
+        "fecha": "2026-12-06T08:59:16Z",
+        "version": "",
+        "marcas": [
+            "/switch/Sleeping_Dogs-nx/dlc/1EDD7716FD4A59BD8B498BD6E7A62C1FDE2DA77A53",
+            "/switch/Sleeping_Dogs-nx/dlc/3CF1B528DF54960E98A486D6F82CDD971D06A44453",
+            "/switch/Sleeping_Dogs-nx/dlc/6087B59DCC44035A6442D2BAE8B88D6F148A35D353"
+        ],
+        "bytes": 2841336479,
+        "descomprimido": 3163701248,
+        "icono": "700f8bd7e895.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sleeping-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0330fcbde3fe.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/ZUMADELUXE.zip": {
         "fecha": "2026-12-06T08:38:13Z",
         "version": "new",
