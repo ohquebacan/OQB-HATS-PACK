@@ -436,7 +436,7 @@
         "Celeste 64": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip",
         "Dr. Mario Mania": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip",
         "Final Fantasy III: 3D Remake": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip",
-        "TLOZ: Twilight Princess (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip",
+        "TLOZ: Twilight Princess (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip",
         "TLOZ: Twilight Princess (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip",
         "TLOZ: Majoras Mask": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip",
         "TLOZ: Ocarina of Time (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SOH.zip",
@@ -2355,14 +2355,14 @@
         },
         "TLOZ: Twilight Princess": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip"
                     ]
                 },
                 {
@@ -2375,8 +2375,20 @@
                 }
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
-            "creditos": "Twilit Realm, givethesourceplox",
-            "version": "1.4.1.0"
+            "creditos": "Twilit Realm, givethesourceplox, HayatoG",
+            "version": "1.4.3",
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip"
+                    ],
+                    "archivos": [
+                        "switch/Dusk/dusk.nro",
+                        "TwilitRealm/Dusklight/data_location.json"
+                    ]
+                }
+            }
         },
         "Geometry Dash": {
             "partes": [
@@ -4696,7 +4708,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/cel.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/celeste-64-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dr-mario-mania-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-3-3d-v2-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majoras-mask-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SOH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
@@ -6811,13 +6823,13 @@
         },
         "TLOZ: Twilight Princess": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip"
                     ]
                 },
                 {
@@ -6829,8 +6841,20 @@
                     "marcada": false
                 }
             ],
-            "creditos": "Twilit Realm, givethesourceplox",
-            "version": "1.4.1.0"
+            "creditos": "Twilit Realm, givethesourceplox, HayatoG",
+            "version": "1.4.3",
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip"
+                    ],
+                    "archivos": [
+                        "switch/Dusk/dusk.nro",
+                        "TwilitRealm/Dusklight/data_location.json"
+                    ]
+                }
+            }
         },
         "TLOZ: Majoras Mask": {
             "partes": [
