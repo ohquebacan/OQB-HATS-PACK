@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Smash Remix": "https://github.com/erobles546/apps/releases/download/new/FC.zip",
         "Afro Samurai": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip",
         "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
         "Midnight Club: Los Angeles (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip",
@@ -3760,6 +3761,18 @@
             "creditos": "BWDB07",
             "version": "0.0.1",
             "actualizado": "2026-12-06"
+        },
+        "Smash Remix": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada.jpg",
+            "creditos": "BattleShip",
+            "version": "2.0.1",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Super Smash Bros Remix"
+            ]
         }
     },
     "ports_cambios": {
@@ -4190,6 +4203,7 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/FC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
@@ -4523,6 +4537,14 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg"
     },
     "ports": {
+        "Smash Remix": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC.zip"
+            ],
+            "creditos": "BattleShip",
+            "version": "2.0.1",
+            "actualizado": "2026-12-06"
+        },
         "Afro Samurai": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip"
