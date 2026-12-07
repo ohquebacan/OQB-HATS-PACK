@@ -694,6 +694,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": {
+        "fecha": "2026-12-07T08:00:20Z",
+        "version": "",
+        "marcas": [
+            "/switch/rePOP/rePOP.nro",
+            "/switch/rePOP/game/dashupdate.xbe",
+            "/switch/rePOP/game/default.xbe"
+        ],
+        "bytes": 2293766879,
+        "descomprimido": 2535821609,
+        "icono": "d088c004f188.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-sands-of-time-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7cadd184cbc6.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": {
         "fecha": "2026-12-07T07:37:46Z",
         "version": "",
