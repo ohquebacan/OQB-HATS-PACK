@@ -3671,7 +3671,7 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada-v2.jpg",
             "creditos": "RECOMP-GUTO",
             "version": "1.0",
             "actualizado": "2026-12-06"
@@ -3894,7 +3894,7 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v2.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
             "version": "2.2.3",
             "actualizado": "2026-12-06"
         }
@@ -4203,7 +4203,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada-v2.jpg",
         "https://github.com/erobles546/apps/releases/download/new/AS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
@@ -4518,9 +4518,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v2.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg"
     },
     "ports": {
         "Afro Samurai": {
