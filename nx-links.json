@@ -171,6 +171,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
+        "Midnight Club: Los Angeles (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip",
         "Ridge Racer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip",
         "Dragon Ball: Budokai Tenkaichi 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip",
         "Dragon Ball Z: Budokai Tenkaichi 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip",
@@ -3738,6 +3740,16 @@
             "creditos": "Angle-Brackets",
             "version": "0.1.0",
             "actualizado": "2026-12-06"
+        },
+        "Midnight Club: Los Angeles": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+            "creditos": "Wivi2013",
+            "version": "0.3.0-c095",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -4168,6 +4180,8 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-z-budokai-tenkaichi-4-portada.jpg",
@@ -4498,6 +4512,15 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg"
     },
     "ports": {
+        "Midnight Club: Los Angeles": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip"
+            ],
+            "creditos": "Wivi2013",
+            "version": "0.3.0-c095",
+            "actualizado": "2026-12-06"
+        },
         "Ridge Racer 6": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip"
