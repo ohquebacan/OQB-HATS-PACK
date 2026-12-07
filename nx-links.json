@@ -172,12 +172,13 @@
     },
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
+        "RollerCoaster Tycoon 2 (OpenRCT2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip",
         "Fallout 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip",
         "Fallout 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-2.zip",
         "Fallout 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-3.zip",
         "Conker's Bad Fur Day (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip",
         "Conker's Bad Fur Day (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip",
-        "Project Zomboid (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+        "Project Zomboid (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
         "Project Zomboid (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip",
         "Project Zomboid (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip",
         "OpenRCT2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip",
@@ -4056,11 +4057,11 @@
         },
         "Project Zomboid": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
             "creditos": "etonedemid",
             "version": "1.0.0",
             "actualizado": "2026-12-06",
@@ -4068,7 +4069,7 @@
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
                     ]
                 },
@@ -4080,16 +4081,36 @@
                     "opcional": true,
                     "marcada": false
                 }
-            ]
-        },
-        "OpenRCT2": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/pz41.nro"
+                    ]
+                }
+            }
+        },
+        "RollerCoaster Tycoon 2 (OpenRCT2)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
             "creditos": "OpenRCT2 Community",
             "version": "0.5.4",
-            "actualizado": "2026-12-06"
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
+                    ],
+                    "archivos": [
+                        "switch/openrct2/openrct2.nro"
+                    ]
+                }
+            }
         },
         "Shank": {
             "partes": [
@@ -4573,15 +4594,16 @@
     },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada-v3.jpg",
@@ -4930,6 +4952,24 @@
             "version": "0.1.0",
             "actualizado": "2026-12-06"
         },
+        "RollerCoaster Tycoon 2 (OpenRCT2)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip"
+            ],
+            "creditos": "OpenRCT2 Community",
+            "version": "0.5.4",
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
+                    ],
+                    "archivos": [
+                        "switch/openrct2/openrct2.nro"
+                    ]
+                }
+            }
+        },
         "Fallout 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip",
@@ -4964,14 +5004,14 @@
         },
         "Project Zomboid": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
                     ]
                 },
@@ -4986,15 +5026,22 @@
             ],
             "creditos": "etonedemid",
             "version": "1.0.0",
-            "actualizado": "2026-12-06"
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/pz41.nro"
+                    ]
+                }
+            }
         },
         "OpenRCT2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
-            ],
-            "creditos": "OpenRCT2 Community",
-            "version": "0.5.4",
-            "actualizado": "2026-12-06"
+            ]
         },
         "Shank": {
             "partes": [
