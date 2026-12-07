@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": {
+        "fecha": "2026-12-07T02:09:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/AFRO-nx/AFRO-nx.nro",
+            "/switch/AFRO-nx/renut.toml",
+            "/switch/AFRO-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 3526494633,
+        "descomprimido": 3558625957,
+        "icono": "0e41874261fb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b0fea4fdf2c0.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": {
         "fecha": "2026-12-07T02:04:40Z",
         "version": "",
