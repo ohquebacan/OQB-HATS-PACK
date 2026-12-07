@@ -171,6 +171,15 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
+        "Conker's Bad Fur Day (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip",
+        "Conker's Bad Fur Day (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip",
+        "Project Zomboid (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+        "Project Zomboid (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip",
+        "Project Zomboid (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip",
+        "OpenRCT2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip",
+        "Shank": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip",
+        "Splinter Cell: Double Agent": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip",
         "Smash Remix": "https://github.com/erobles546/apps/releases/download/new/FC.zip",
         "Afro Samurai": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip",
         "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
@@ -4013,6 +4022,99 @@
             "reemplaza": [
                 "Super Smash Bros Remix"
             ]
+        },
+        "Conker's Bad Fur Day": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
+            "creditos": "HiroshiYamauchi",
+            "version": "RC1",
+            "actualizado": "2026-12-06",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip"
+                    ]
+                },
+                {
+                    "nombre": "Texturas HD",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ]
+        },
+        "Project Zomboid": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+            "creditos": "etonedemid",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Mods",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ]
+        },
+        "OpenRCT2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
+            "creditos": "OpenRCT2 Community",
+            "version": "0.5.4",
+            "actualizado": "2026-12-06"
+        },
+        "Shank": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-portada.jpg",
+            "creditos": "zhtipu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Shank 1"
+            ]
+        },
+        "Shank 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
+            "creditos": "zhtipu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Splinter Cell: Double Agent": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
+            "creditos": "SCDA XBE Recomp",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -4149,6 +4251,18 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
             "version": "2.2.3",
+            "actualizado": "2026-12-06"
+        },
+        "Call of Duty: Modern Warfare 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+            "creditos": "kyokoxdev",
+            "version": "1.0.3",
             "actualizado": "2026-12-06"
         }
     },
@@ -4443,6 +4557,15 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada-v3.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
@@ -4774,9 +4897,95 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg"
     },
     "ports": {
+        "Shank 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip"
+            ],
+            "creditos": "zhtipu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Conker's Bad Fur Day": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip"
+                    ]
+                },
+                {
+                    "nombre": "Texturas HD",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ],
+            "creditos": "HiroshiYamauchi",
+            "version": "RC1",
+            "actualizado": "2026-12-06"
+        },
+        "Project Zomboid": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Mods",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ],
+            "creditos": "etonedemid",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "OpenRCT2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
+            ],
+            "creditos": "OpenRCT2 Community",
+            "version": "0.5.4",
+            "actualizado": "2026-12-06"
+        },
+        "Shank": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip"
+            ],
+            "creditos": "zhtipu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Splinter Cell: Double Agent": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip"
+            ],
+            "creditos": "SCDA XBE Recomp",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
         "Smash Remix": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/FC.zip"
