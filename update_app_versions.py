@@ -471,7 +471,7 @@ def main():
                     if limpias:
                         datos["marcas"] = limpias
                 # Un port con el ícono chico de antes: solo se rehace el ícono (un pedido).
-                if url in ports and (previo.get("icono_v") != ICONO_PORT_V or previo.get("icono_fuente") != iconos_ports.get(url)):
+                if (url in ports or url in nsps) and (previo.get("icono_v") != ICONO_PORT_V or previo.get("icono_fuente") != iconos_ports.get(url)):
                     datos.update(icono_de_port(url, iconos_ports.get(url)))
             else:
                 try:
