@@ -671,6 +671,22 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/FC.zip": {
+        "fecha": "2026-12-07T02:30:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/BattleShip-Remix/BattleShip-Remix.nro",
+            "/switch/BattleShip-Remix/BattleShip-Remix.o2r",
+            "/switch/BattleShip-Remix/BattleShip-Remix.o2r.recipe"
+        ],
+        "bytes": 65531018,
+        "descomprimido": 74927501,
+        "icono": "20b2e692cc33.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1c9159d71ce1.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": {
         "fecha": "2026-12-07T02:09:41Z",
         "version": "",
