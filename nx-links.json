@@ -4216,7 +4216,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
             "creditos": "Ounce2NX contributors",
             "version": "0.1.1",
-            "actualizado": "2026-12-07"
+            "actualizado": "2026-12-07",
+            "destacado": true
         }
     },
     "ports_cambios": {
@@ -5036,6 +5037,7 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp"
             ],
+            "destacado": true,
             "creditos": "Ounce2NX contributors",
             "version": "0.1.1",
             "actualizado": "2026-12-07"
