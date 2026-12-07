@@ -671,6 +671,86 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip": {
+        "fecha": "2026-12-07T00:54:51Z",
+        "version": "",
+        "marcas": [
+            "/switch/OpenBLOPS-NX/OpenBLOPS-NX-MP.nro",
+            "/switch/OpenBLOPS-NX/localization.txt",
+            "/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro"
+        ],
+        "bytes": 3545241629,
+        "descomprimido": 3845518367,
+        "icono": "2039abda86cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2654c5d5c193.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip": {
+        "fecha": "2026-12-07T00:59:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/OpenBLOPS-NX/kbz/code_post_gfx.kbz",
+            "/switch/OpenBLOPS-NX/kbz/code_post_gfx_mp.kbz",
+            "/switch/OpenBLOPS-NX/kbz/code_pre_gfx.kbz"
+        ],
+        "bytes": 3553189844,
+        "descomprimido": 3845509791,
+        "icono": "2039abda86cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2654c5d5c193.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip": {
+        "fecha": "2026-12-07T01:03:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/OpenBLOPS-NX/kbz/common_zombie_patch.kbz",
+            "/switch/OpenBLOPS-NX/kbz/en_code_post_gfx.kbz",
+            "/switch/OpenBLOPS-NX/kbz/en_code_post_gfx_mp.kbz"
+        ],
+        "bytes": 3429779565,
+        "descomprimido": 3845514983,
+        "icono": "2039abda86cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2654c5d5c193.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip": {
+        "fecha": "2026-12-07T00:50:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/sh3-nx/sh3.nro",
+            "/switch/sh3-nx/game_root/sh3_360/data/bg/am/am11/model.bmodel",
+            "/switch/sh3-nx/game_root/sh3_360/data/bg/am/am11/model.dat"
+        ],
+        "bytes": 3544456800,
+        "descomprimido": 3774079890,
+        "icono": "e22b257fba64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9ac1f375ac34.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AS.zip": {
+        "fecha": "2026-12-07T00:43:42Z",
+        "version": "new",
+        "marcas": [
+            "/switch/zuma-nx/zuma.nro",
+            "/switch/zuma-nx/game_root.nxidx",
+            "/switch/zuma-nx/game_root.nxpack"
+        ],
+        "bytes": 37207089,
+        "descomprimido": 52628682,
+        "icono": "0a4f8c6acc26.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/45851f0cabe4.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": {
         "fecha": "2026-12-07T00:11:35Z",
         "version": "",
