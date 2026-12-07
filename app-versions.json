@@ -694,6 +694,54 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip": {
+        "fecha": "2026-12-07T20:35:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/game.ini",
+            "/switch/ounce2nx/games/pokopia/shaders.pack",
+            "/switch/ounce2nx/games/pokopia/updates/655360/exefs/main"
+        ],
+        "bytes": 1571742782,
+        "descomprimido": 3819467583,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip": {
+        "fecha": "2026-12-07T20:40:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/Ounce2NX.nro",
+            "/switch/ounce2nx/games/pokopia/movies.pack",
+            "/switch/ounce2nx/games/pokopia/updates/655360/exefs/subsdk0"
+        ],
+        "bytes": 3684043405,
+        "descomprimido": 3819455286,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip": {
+        "fecha": "2026-12-07T20:43:31Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/card-id",
+            "/switch/ounce2nx/games/pokopia/shaders.1.pack",
+            "/switch/ounce2nx/games/pokopia/updates/655360/exefs/main.npdm"
+        ],
+        "bytes": 3558730706,
+        "descomprimido": 3819455291,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": {
         "fecha": "2026-12-07T20:16:55Z",
         "version": "",
