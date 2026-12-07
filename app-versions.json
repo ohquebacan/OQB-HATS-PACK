@@ -694,6 +694,51 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": {
+        "fecha": "2026-12-07T19:55:50Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mariotennis/modules/250a510a934129cb38e930c9a29082b6.nro",
+            "/switch/ounce2nx/card-id",
+            "/switch/ounce2nx/games/mariotennis/game.ini"
+        ],
+        "bytes": 4325757146,
+        "descomprimido": 4343803871,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip": {
+        "fecha": "2026-12-07T19:59:45Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mariotennis/updates/327680/romfs/42.o2n-parts/1"
+        ],
+        "bytes": 3857705081,
+        "descomprimido": 3877483264,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip": {
+        "fecha": "2026-12-07T19:50:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mariotennis/movies.pack",
+            "/switch/ounce2nx/games/mariotennis/shaders.pack"
+        ],
+        "bytes": 870879740,
+        "descomprimido": 952578104,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": {
         "fecha": "2026-12-07T08:00:20Z",
         "version": "",
@@ -1574,6 +1619,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/251be896c986.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ.zip": {
+        "fecha": "2026-12-07T19:21:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/infinityblade3_nx/SaveData/.keep"
+        ],
+        "bytes": 320,
+        "descomprimido": 0,
+        "icono": "2a1b76650ca6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/251be896c986.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/LO.zip": {
         "fecha": "2026-12-06T22:21:56Z",
         "version": "new",
@@ -1965,6 +2024,20 @@
         ],
         "bytes": 1113523035,
         "descomprimido": 1341901024,
+        "icono": "b639e55ad26c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5064cb842355.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XZ.zip": {
+        "fecha": "2026-12-07T19:21:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/infinityblade2_nx/SaveData/.keep"
+        ],
+        "bytes": 320,
+        "descomprimido": 0,
         "icono": "b639e55ad26c.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
