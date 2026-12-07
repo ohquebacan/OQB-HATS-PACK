@@ -714,7 +714,6 @@
         "fecha": "2026-12-07T20:40:02Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/Ounce2NX.nro",
             "/switch/ounce2nx/games/pokopia/movies.pack",
             "/switch/ounce2nx/games/pokopia/updates/655360/exefs/subsdk0"
         ],
@@ -730,7 +729,6 @@
         "fecha": "2026-12-07T20:43:31Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/card-id",
             "/switch/ounce2nx/games/pokopia/shaders.1.pack",
             "/switch/ounce2nx/games/pokopia/updates/655360/exefs/main.npdm"
         ],
@@ -762,8 +760,6 @@
         "fecha": "2026-12-07T20:23:16Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/Ounce2NX.nro",
-            "/switch/ounce2nx/card-id",
             "/switch/ounce2nx/games/fast-fusion/game.ini"
         ],
         "bytes": 3672947846,
@@ -779,7 +775,6 @@
         "version": "",
         "marcas": [
             "/switch/ounce2nx/games/mariotennis/modules/250a510a934129cb38e930c9a29082b6.nro",
-            "/switch/ounce2nx/card-id",
             "/switch/ounce2nx/games/mariotennis/game.ini"
         ],
         "bytes": 4325757146,
