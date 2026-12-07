@@ -263,7 +263,8 @@ def envoltorio(nombres):
 
 
 # Archivos que muchos zips comparten: no dicen qué app está instalada.
-COMUNES = ("atmosphere/config", "atmosphere/hosts", "bootloader/", "config/", "hbmenu.nro", "atmosphere/package3", "atmosphere/stratosphere")
+COMUNES = ("atmosphere/config", "atmosphere/hosts", "bootloader/", "config/", "hbmenu.nro", "atmosphere/package3", "atmosphere/stratosphere",
+           "switch/ounce2nx/ounce2nx.nro", "switch/ounce2nx/card-id", "switch/ounce2nx/install/", "switch/ounce2nx/logs/")
 
 
 def marcas_de(nombres):
@@ -335,7 +336,7 @@ def indice_zip(url):
 
 # Lo que varios ports traen igual (los núcleos de RetroArch) no sirve para saber
 # si un port está: instalar Metroid Fusion hacía ver instalado Zero Mission.
-COMPARTIDOS_PORTS = ("/retroarch/",)
+COMPARTIDOS_PORTS = ("/retroarch/", "/switch/ounce2nx/ounce2nx.nro", "/switch/ounce2nx/card-id", "/switch/ounce2nx/install/", "/switch/ounce2nx/logs/")
 
 
 def sin_compartidos(marcas):
