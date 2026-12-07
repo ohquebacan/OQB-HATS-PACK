@@ -694,6 +694,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": {
+        "fecha": "2026-12-07T20:16:55Z",
+        "version": "",
+        "marcas": [
+            "/switch/infinityblade_nx/infinityblade_nx.nro",
+            "/switch/infinityblade_nx/cursor.png",
+            "/switch/infinityblade_nx/libIB1.so"
+        ],
+        "bytes": 771698826,
+        "descomprimido": 1139054931,
+        "icono": "b639e55ad26c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5064cb842355.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": {
+        "fecha": "2026-12-07T20:23:16Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/Ounce2NX.nro",
+            "/switch/ounce2nx/card-id",
+            "/switch/ounce2nx/games/fast-fusion/game.ini"
+        ],
+        "bytes": 3672947846,
+        "descomprimido": 3957728445,
+        "icono": "0eb0b25aa8e0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": {
         "fecha": "2026-12-07T19:55:50Z",
         "version": "",
