@@ -171,6 +171,11 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Call of Duty: Black Ops (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip",
+        "Call of Duty: Black Ops (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip",
+        "Call of Duty: Black Ops (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip",
+        "Silent Hill 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip",
+        "Zuma Deluxe (ChanseyIsTheBest)": "https://github.com/erobles546/apps/releases/download/new/AS.zip",
         "Midnight Club II": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip",
         "Splinter Cell: Pandora Tomorrow": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
         "Splinter Cell: Pandora Tomorrow [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/IF.zip",
@@ -1431,7 +1436,9 @@
         "ufc3-runtime.nro",
         "COD_MW3.nro",
         "COD_MW3_MP.nro",
-        "wine-nx-runtime.nro"
+        "wine-nx-runtime.nro",
+        "OpenBLOPS-NX.nro",
+        "OpenBLOPS-NX-MP.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -3624,6 +3631,48 @@
                     "grupo": "Idioma"
                 }
             ]
+        },
+        "Call of Duty: Black Ops": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+            "creditos": "HDErick, NaGa, TheGabr0",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Call of Duty: Black Ops 1"
+            ],
+            "accesos": [
+                {
+                    "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-campana.jpg"
+                },
+                {
+                    "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX-MP.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-multijugador.jpg"
+                }
+            ]
+        },
+        "Silent Hill 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada.jpg",
+            "creditos": "RECOMP-GUTO",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Zuma Deluxe (ChanseyIsTheBest)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -4018,18 +4067,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png"
         },
-        "Call of Duty: Black Ops 1 (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo1.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png"
-        },
-        "Call of Duty: Black Ops 1 (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo12.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png"
-        },
-        "Call of Duty: Black Ops 1 (PARTE 3)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bo13.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bo1.png"
-        },
         "Team Fortress 2 (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png"
@@ -4058,14 +4095,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/los4.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/los.png"
         },
-        "Silent Hill 3 (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh31.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh3.png"
-        },
-        "Silent Hill 3 (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh32.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh3.png"
-        },
         "Silent Hill 1 (Actualizado)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/sh1.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
@@ -4076,6 +4105,11 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
@@ -4391,6 +4425,42 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg"
     },
     "ports": {
+        "Call of Duty: Black Ops": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip"
+            ],
+            "accesos": [
+                {
+                    "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-campana.jpg"
+                },
+                {
+                    "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX-MP.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-multijugador.jpg"
+                }
+            ],
+            "creditos": "HDErick, NaGa, TheGabr0",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Silent Hill 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip"
+            ],
+            "creditos": "RECOMP-GUTO",
+            "version": "1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Zuma Deluxe (ChanseyIsTheBest)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AS.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
         "Midnight Club II": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip"
