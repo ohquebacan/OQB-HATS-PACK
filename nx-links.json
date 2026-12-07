@@ -2142,7 +2142,8 @@
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
-            "creditos": "kawaii"
+            "creditos": "kawaii",
+            "destacado": true
         },
         "Crash Twinsanity (reNsanity)": {
             "partes": [
@@ -6428,6 +6429,7 @@
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
             ],
+            "destacado": true,
             "creditos": "kawaii"
         },
         "Asura's Wrath": {
