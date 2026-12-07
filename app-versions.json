@@ -687,6 +687,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": {
+        "fecha": "2026-12-07T06:40:50Z",
+        "version": "",
+        "marcas": [
+            "/switch/openrct2/openrct2.nro",
+            "/switch/openrct2/fonts.dat",
+            "/switch/openrct2/g2.dat"
+        ],
+        "bytes": 579980074,
+        "descomprimido": 787578107,
+        "icono": "be1b267b4487.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5324570a30d4.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip": {
         "fecha": "2026-12-07T06:24:06Z",
         "version": "",
@@ -764,20 +780,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17f3af3888d3.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip": {
-        "fecha": "2026-12-07T05:03:52Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip": {
+        "fecha": "2026-12-07T06:40:47Z",
         "version": "",
         "marcas": [
             "/switch/pz41.nro",
             "/pz41/args.txt",
             "/pz41/game/natives/libfmod.so"
         ],
-        "bytes": 1863025177,
-        "descomprimido": 3112639109,
-        "icono": "126e537e2136.jpg",
+        "bytes": 1863051604,
+        "descomprimido": 3112665333,
+        "icono": "374fb1bf6dc0.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/84c8e37afeed.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": {
@@ -788,10 +804,10 @@
         ],
         "bytes": 722340413,
         "descomprimido": 4089446400,
-        "icono": "126e537e2136.jpg",
+        "icono": "374fb1bf6dc0.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/84c8e37afeed.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": {
@@ -804,10 +820,10 @@
         ],
         "bytes": 15272278,
         "descomprimido": 22344967,
-        "icono": "126e537e2136.jpg",
+        "icono": "374fb1bf6dc0.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/84c8e37afeed.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": {
