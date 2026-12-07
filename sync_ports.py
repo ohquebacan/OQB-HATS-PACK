@@ -242,6 +242,18 @@ def main(base=None):
             for campo in ("version", "actualizado"):
                 if isinstance(datos.get(campo), str) and datos[campo].strip():
                     nuevo["ports"][nombre][campo] = datos[campo].strip()
+            # "parches": por zip nuevo, de qué subidas viene y qué archivos
+            # cambiaron; la app baja solo esos si tenía la de antes (5.4.0).
+            parches = datos.get("parches")
+            if isinstance(parches, dict):
+                partes_port = set(nuevo["ports"][nombre].get("partes", []))
+                for sec in nuevo["ports"][nombre].get("secciones", []) or []:
+                    partes_port.update(sec.get("partes", []))
+                validos = OrderedDict((u, OrderedDict(de=list(v["de"]), archivos=list(v["archivos"])))
+                                      for u, v in parches.items()
+                                      if u in partes_port and isinstance(v, dict) and isinstance(v.get("de"), list) and isinstance(v.get("archivos"), list) and v["archivos"])
+                if validos:
+                    nuevo["ports"][nombre]["parches"] = validos
 
     if nuevo == catalogo:
         print("sin cambios")
