@@ -181,7 +181,6 @@
         "Project Zomboid (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip",
         "Project Zomboid (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip",
         "Project Zomboid (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip",
-        "OpenRCT2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip",
         "Shank": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip",
         "Splinter Cell: Double Agent": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip",
         "Smash Remix": "https://github.com/erobles546/apps/releases/download/new/FC.zip",
@@ -4110,7 +4109,10 @@
                         "switch/openrct2/openrct2.nro"
                     ]
                 }
-            }
+            },
+            "reemplaza": [
+                "OpenRCT2"
+            ]
         },
         "Shank": {
             "partes": [
@@ -4603,7 +4605,6 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada-v3.jpg",
@@ -5037,11 +5038,6 @@
                     ]
                 }
             }
-        },
-        "OpenRCT2": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip"
-            ]
         },
         "Shank": {
             "partes": [
