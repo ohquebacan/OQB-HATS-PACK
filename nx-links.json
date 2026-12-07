@@ -171,6 +171,10 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Midnight Club II": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip",
+        "Splinter Cell: Pandora Tomorrow": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+        "Splinter Cell: Pandora Tomorrow [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/IF.zip",
+        "Splinter Cell: Pandora Tomorrow [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FI.zip",
         "TimeShift (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
         "TimeShift (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip",
         "TimeShift [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SQ.zip",
@@ -3580,6 +3584,46 @@
                     "grupo": "Idioma"
                 }
             ]
+        },
+        "Midnight Club II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
+            "creditos": "MC2Recomp",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Splinter Cell: Pandora Tomorrow": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+            "creditos": "scpt-nx",
+            "version": "0.3.4",
+            "actualizado": "2026-12-06",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/IF.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ]
         }
     },
     "ports_cambios": {
@@ -3692,6 +3736,21 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
             "version": "1.2"
+        },
+        "Mafia": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KU.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-portada.jpg",
+            "creditos": "The Familia (Switch port)",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Super Bomberman (SNES)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg"
         }
     },
     "ports_desactivados": {
@@ -3850,10 +3909,6 @@
         "Jackie Chan Stuntmaster": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/jack.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jack.png"
-        },
-        "Splinter Cell Pandora Tomorrow": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/scpt.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/scpt.png"
         },
         "Plants vs Zombies Ultimate": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/pvzu.zip",
@@ -4021,6 +4076,10 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/IF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
@@ -4327,9 +4386,50 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SEGAVSCAPCOM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sega-vs-capcom-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ALADDIN-SNES.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/aladdin-snes-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg"
     },
     "ports": {
+        "Midnight Club II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip"
+            ],
+            "creditos": "MC2Recomp",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
+        "Splinter Cell: Pandora Tomorrow": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+                "https://github.com/erobles546/apps/releases/download/new/IF.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/IF.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/FI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "creditos": "scpt-nx",
+            "version": "0.3.4",
+            "actualizado": "2026-12-06"
+        },
         "TimeShift": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
