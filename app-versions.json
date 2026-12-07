@@ -687,6 +687,70 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-1.zip": {
+        "fecha": "2026-12-07T06:18:33Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead2/wine-nx-runtime.nro",
+            "/switch/left4dead2/drive_c/dxvk64/d3d8.dll",
+            "/switch/left4dead2/drive_c/LEEME.txt"
+        ],
+        "bytes": 1851096630,
+        "descomprimido": 3394099866,
+        "icono": "cc33ae1cf777.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2d72de7f46da.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip": {
+        "fecha": "2026-12-07T06:47:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead2/drive_c/dxvk/dxvk.conf",
+            "/switch/left4dead2/drive_c/dxvk64/d3d9.dll",
+            "/switch/left4dead2/drive_c/Left 4 Dead 2/bin/bsppack.dll"
+        ],
+        "bytes": 1933962413,
+        "descomprimido": 3394099865,
+        "icono": "cc33ae1cf777.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2d72de7f46da.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip": {
+        "fecha": "2026-12-07T06:51:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead2/config/settings.json",
+            "/switch/left4dead2/drive_c/dxvk/d3d9.dll",
+            "/switch/left4dead2/drive_c/dxvk64/d3d10core.dll"
+        ],
+        "bytes": 1861126564,
+        "descomprimido": 3394099865,
+        "icono": "cc33ae1cf777.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2d72de7f46da.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip": {
+        "fecha": "2026-12-07T06:55:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/left4dead2/config/keys.txt",
+            "/switch/left4dead2/drive_c/dxvk64/d3d11.dll",
+            "/switch/left4dead2/drive_c/Left 4 Dead 2/bin/addoninstaller.exe"
+        ],
+        "bytes": 1869477431,
+        "descomprimido": 3394099865,
+        "icono": "cc33ae1cf777.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2d72de7f46da.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": {
         "fecha": "2026-12-07T06:40:50Z",
         "version": "",
@@ -824,22 +888,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada-v2.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/84c8e37afeed.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": {
-        "fecha": "2026-12-07T04:52:07Z",
-        "version": "",
-        "marcas": [
-            "/switch/openrct2/openrct2.nro",
-            "/switch/openrct2/fonts.dat",
-            "/switch/openrct2/g2.dat"
-        ],
-        "bytes": 579924914,
-        "descomprimido": 787523610,
-        "icono": "b01a9c7b9e64.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8c7a21c62ea9.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip": {
