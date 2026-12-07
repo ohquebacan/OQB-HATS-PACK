@@ -671,6 +671,145 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": {
+        "fecha": "2026-12-07T04:53:50Z",
+        "version": "",
+        "marcas": [
+            "/switch/shank2-nx/shank2.nro",
+            "/switch/shank2-nx/deko3d_glsl.bin",
+            "/switch/shank2-nx/game_root.nxidx"
+        ],
+        "bytes": 1272968180,
+        "descomprimido": 1349723504,
+        "icono": "85786b52d9a1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XX.zip": {
+        "fecha": "2026-12-07T04:47:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/ConkerRecomp/ConkerRecomp.nro",
+            "/switch/ConkerRecomp/conker.z64"
+        ],
+        "bytes": 68497227,
+        "descomprimido": 87123438,
+        "icono": "990bdf591c2d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17f3af3888d3.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DL.zip": {
+        "fecha": "2026-12-07T04:48:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/ConkerRecomp/Mods/CONKERS_BFD_HIRESTEXTURES.rtz"
+        ],
+        "bytes": 70977772,
+        "descomprimido": 508722683,
+        "icono": "990bdf591c2d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conkers-bad-fur-day-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17f3af3888d3.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-1.zip": {
+        "fecha": "2026-12-07T05:03:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/pz41.nro",
+            "/pz41/args.txt",
+            "/pz41/game/natives/libfmod.so"
+        ],
+        "bytes": 1863025177,
+        "descomprimido": 3112639109,
+        "icono": "126e537e2136.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OS-2.zip": {
+        "fecha": "2026-12-07T05:06:54Z",
+        "version": "",
+        "marcas": [
+            "/xfer/game.tar.00"
+        ],
+        "bytes": 722340413,
+        "descomprimido": 4089446400,
+        "icono": "126e537e2136.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TT.zip": {
+        "fecha": "2026-12-07T04:48:23Z",
+        "version": "",
+        "marcas": [
+            "/zomboid/mods/BetterSorting/.gitattributes",
+            "/zomboid/mods/BetterSorting/42/.gitattributes",
+            "/zomboid/mods/BetterSorting/42/LICENSE"
+        ],
+        "bytes": 15272278,
+        "descomprimido": 22344967,
+        "icono": "126e537e2136.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-zomboid-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/67459bbdfd8a.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UD.zip": {
+        "fecha": "2026-12-07T04:52:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/openrct2/openrct2.nro",
+            "/switch/openrct2/fonts.dat",
+            "/switch/openrct2/g2.dat"
+        ],
+        "bytes": 579924914,
+        "descomprimido": 787523610,
+        "icono": "b01a9c7b9e64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8c7a21c62ea9.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UI.zip": {
+        "fecha": "2026-12-07T04:55:48Z",
+        "version": "",
+        "marcas": [
+            "/switch/shank1-nx/shank1.nro",
+            "/switch/shank1-nx/LICENSES.txt",
+            "/switch/shank1-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 2168934533,
+        "descomprimido": 2168933825,
+        "icono": "e2bcf51fceca.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5dee400c1958.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip": {
+        "fecha": "2026-12-07T05:00:50Z",
+        "version": "",
+        "marcas": [
+            "/switch/scda/scda.nro",
+            "/switch/scda/game/adv/LoadingScreenEffectTexture.raw",
+            "/switch/scda/game/adv/Packages/Sounds/BOA02.hds"
+        ],
+        "bytes": 3505659245,
+        "descomprimido": 4094488364,
+        "icono": "38c1c3c5da43.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3f92c6ab5f93.jpg",
+        "revisado": 4
+    },
     "https://github.com/erobles546/apps/releases/download/new/FC.zip": {
         "fecha": "2026-12-07T02:30:17Z",
         "version": "new",
@@ -5799,6 +5938,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3139f38860f1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX.nsp": {
+        "fecha": "2026-12-07T04:58:57Z",
+        "version": "",
+        "bytes": 55947592,
+        "icono": "082481782da4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
         "revisado": 4
     }
 }
