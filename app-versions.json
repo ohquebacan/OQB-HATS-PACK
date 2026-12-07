@@ -4831,15 +4831,16 @@
         "revisado": 4,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-3-3d-v2-portada.jpg"
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK.zip": {
-        "fecha": "2026-12-05T22:30:12Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip": {
+        "fecha": "2026-12-07T04:03:51Z",
         "version": "",
         "marcas": [
             "/switch/Dusk/dusk.nro",
+            "/TwilitRealm/Dusklight/data_location.json",
             "/dusk/game.rvz"
         ],
-        "bytes": 953811063,
-        "descomprimido": 983228499,
+        "bytes": 956748266,
+        "descomprimido": 985425215,
         "icono": "0e28dcb36017.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
