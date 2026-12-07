@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-06T14:29:55Z",
-        "version": "v1.4.74",
-        "nro_version": "1.4.74",
+        "fecha": "2026-12-07T01:27:32Z",
+        "version": "v1.5.0",
+        "nro_version": "1.5.0",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -669,6 +669,117 @@
             }
         ],
         "icono": "bdff08ae44c5.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip": {
+        "fecha": "2026-12-07T01:17:00Z",
+        "version": "",
+        "marcas": [
+            "/switch/rr6-nx/rr6-nx.nro",
+            "/switch/rr6-nx/config.toml",
+            "/switch/rr6-nx/pipeline_list.bin"
+        ],
+        "bytes": 3643403434,
+        "descomprimido": 3673009698,
+        "icono": "f0e9470d83e3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/52747856d4f1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip": {
+        "fecha": "2026-12-07T01:19:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/tenkaichi-NX.nro",
+            "/switch/bt3-switch-data/DBZP.BIN",
+            "/switch/bt3-switch-data/disc/BIN/DBZP.BIN"
+        ],
+        "bytes": 1935426907,
+        "descomprimido": 3030579149,
+        "icono": "84a11bdc2686.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d3a032ef3238.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip": {
+        "fecha": "2026-12-07T01:25:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/BT4-NX.nro",
+            "/switch/bt4-nx-data/original-support/gfxm_e_b-arm.ll.guest-constants.bin",
+            "/switch/bt4-nx-data/original-support/vu0_a-arm.ll.guest-constants.bin"
+        ],
+        "bytes": 3740529231,
+        "descomprimido": 5962872073,
+        "icono": "80db398739ba.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-z-budokai-tenkaichi-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d45bc80173c7.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HQ.zip": {
+        "fecha": "2026-12-07T01:25:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pivvot_nx/pivvot_nx.nro",
+            "/switch/pivvot_nx/08522-Pivvot-v1-53.apk"
+        ],
+        "bytes": 35373119,
+        "descomprimido": 36813764,
+        "icono": "6028a5059c8d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pivvot-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e7ebf639586e.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-1.zip": {
+        "fecha": "2026-12-07T01:35:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/codwaw/codwaw.nro",
+            "/switch/codwaw/game/battlechatter/ge/0/GE_0_direction_relative_east_00.xma",
+            "/switch/codwaw/game/battlechatter/ge/0/GE_0_direction_relative_northeast_01.xma"
+        ],
+        "bytes": 3199625271,
+        "descomprimido": 3495634556,
+        "icono": "7ae597da5757.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-world-at-war-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86f836293e0.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-2.zip": {
+        "fecha": "2026-12-07T01:46:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/codwaw/cache/nfsmw_nativo_pipelines.bin",
+            "/switch/codwaw/codwaw.toml",
+            "/switch/codwaw/codwaw_dksh.pak"
+        ],
+        "bytes": 3114421780,
+        "descomprimido": 3495587461,
+        "icono": "7ae597da5757.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-world-at-war-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86f836293e0.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RK.zip": {
+        "fecha": "2026-12-07T01:54:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/uprisingnx/uprising_nx.nro",
+            "/switch/uprisingnx/rom/Kid Icarus - Uprising (USA) (En,Fr,Es).3ds",
+            "/switch/uprisingnx/rom/PLACE_DECRYPTED_US_ROM_HERE.txt"
+        ],
+        "bytes": 1583705896,
+        "descomprimido": 2170291026,
+        "icono": "109c046974c6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kid-icarus-uprising-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d8652d8d746.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip": {
@@ -5613,6 +5724,16 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8cd2d1edbacd.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": {
+        "fecha": "2026-12-07T01:52:38Z",
+        "version": "",
+        "bytes": 81764568,
+        "icono": "57cd021308fa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2734882b5c49.jpg",
         "revisado": 4
     }
 }
