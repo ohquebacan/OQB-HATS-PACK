@@ -171,6 +171,13 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Ridge Racer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip",
+        "Dragon Ball: Budokai Tenkaichi 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip",
+        "Dragon Ball Z: Budokai Tenkaichi 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip",
+        "Pivvot": "https://github.com/erobles546/apps/releases/download/new/HQ.zip",
+        "Call of Duty: World at War (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-1.zip",
+        "Call of Duty: World at War (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-2.zip",
+        "Kid Icarus: Uprising": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RK.zip",
         "Call of Duty: Black Ops (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip",
         "Call of Duty: Black Ops (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip",
         "Call of Duty: Black Ops (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip",
@@ -1438,7 +1445,8 @@
         "COD_MW3_MP.nro",
         "wine-nx-runtime.nro",
         "OpenBLOPS-NX.nro",
-        "OpenBLOPS-NX-MP.nro"
+        "OpenBLOPS-NX-MP.nro",
+        "codwaw.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -3673,6 +3681,63 @@
             "creditos": "ChanseyIsTheBest",
             "version": "1.0.0",
             "actualizado": "2026-12-06"
+        },
+        "Ridge Racer 6": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "Dragon Ball: Budokai Tenkaichi 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg",
+            "version": "1.5",
+            "actualizado": "2026-12-06"
+        },
+        "Dragon Ball Z: Budokai Tenkaichi 4": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-z-budokai-tenkaichi-4-portada.jpg",
+            "creditos": "alexyt2021es",
+            "version": "1.3",
+            "actualizado": "2026-12-06"
+        },
+        "Pivvot": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HQ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pivvot-portada.jpg",
+            "creditos": "aks796, Whitaker Trebella",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Call of Duty: World at War": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-world-at-war-portada.jpg",
+            "version": "2026.11.01",
+            "actualizado": "2026-12-06",
+            "reemplaza": [
+                "Call of Duty: World at War (PARTE 1)",
+                "Call of Duty: World at War (PARTE 2)"
+            ]
+        },
+        "Kid Icarus: Uprising": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kid-icarus-uprising-portada.jpg",
+            "creditos": "Angle-Brackets",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -3800,6 +3865,16 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg"
+        },
+        "WWE SmackDown vs. Raw 2011": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg",
+            "version": "2.2.3",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_desactivados": {
@@ -3826,10 +3901,6 @@
         "Need For Speed 5: Porsche Unleashed": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/nfspu.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfspu.png"
-        },
-        "Dragon Ball: Budokai Tenkaichi 3": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/db3.zip",
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg"
         },
         "Condemned Criminal Origins": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/conded.zip",
@@ -4059,14 +4130,6 @@
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/cod1.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/cod1.png"
         },
-        "Call of Duty: World at War (PARTE 1)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw1.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png"
-        },
-        "Call of Duty: World at War (PARTE 2)": {
-            "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/codwaw2.zip",
-            "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/codwaw.png"
-        },
         "Team Fortress 2 (PARTE 1)": {
             "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/tf21.zip",
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tf2.png"
@@ -4105,6 +4168,13 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-z-budokai-tenkaichi-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pivvot-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-world-at-war-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-world-at-war-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kid-icarus-uprising-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-black-ops-portada.jpg",
@@ -4422,9 +4492,59 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/INITIALD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/initial-d-arcade-stage-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg"
     },
     "ports": {
+        "Ridge Racer 6": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.2",
+            "actualizado": "2026-12-06"
+        },
+        "Dragon Ball: Budokai Tenkaichi 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip"
+            ],
+            "version": "1.5",
+            "actualizado": "2026-12-06"
+        },
+        "Dragon Ball Z: Budokai Tenkaichi 4": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip"
+            ],
+            "creditos": "alexyt2021es",
+            "version": "1.3",
+            "actualizado": "2026-12-06"
+        },
+        "Pivvot": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HQ.zip"
+            ],
+            "creditos": "aks796, Whitaker Trebella",
+            "version": "1.0.0",
+            "actualizado": "2026-12-06"
+        },
+        "Call of Duty: World at War": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IW-2.zip"
+            ],
+            "version": "2026.11.01",
+            "actualizado": "2026-12-06"
+        },
+        "Kid Icarus: Uprising": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RK.zip"
+            ],
+            "creditos": "Angle-Brackets",
+            "version": "0.1.0",
+            "actualizado": "2026-12-06"
+        },
         "Call of Duty: Black Ops": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NG-1.zip",
