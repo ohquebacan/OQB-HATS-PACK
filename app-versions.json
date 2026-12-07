@@ -178,9 +178,9 @@
         "revisado": 4
     },
     "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro": {
-        "fecha": "2026-12-01T00:31:20Z",
-        "version": "v1.0.6",
-        "nro_version": "1.0.6",
+        "fecha": "2026-12-07T23:01:09Z",
+        "version": "v1.0.7",
+        "nro_version": "1.0.7",
         "icono": "f280a4bed424.jpg",
         "revisado": 4
     },
@@ -1688,10 +1688,10 @@
         ],
         "bytes": 1936544981,
         "descomprimido": 3014953599,
-        "icono": "2a1b76650ca6.jpg",
+        "icono": "08fe9ee573e8.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/251be896c986.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada-b.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08677b7b65aa.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KZ.zip": {
@@ -1702,10 +1702,10 @@
         ],
         "bytes": 320,
         "descomprimido": 0,
-        "icono": "2a1b76650ca6.jpg",
+        "icono": "08fe9ee573e8.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/251be896c986.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-3-portada-b.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08677b7b65aa.jpg",
         "revisado": 4
     },
     "https://github.com/erobles546/apps/releases/download/new/LO.zip": {
@@ -2099,10 +2099,10 @@
         ],
         "bytes": 1113523035,
         "descomprimido": 1341901024,
-        "icono": "b639e55ad26c.jpg",
+        "icono": "f1b1b0692464.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5064cb842355.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada-b.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a4eeac4620f8.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XZ.zip": {
@@ -2113,10 +2113,10 @@
         ],
         "bytes": 320,
         "descomprimido": 0,
-        "icono": "b639e55ad26c.jpg",
+        "icono": "f1b1b0692464.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5064cb842355.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-2-portada-b.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a4eeac4620f8.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KN.zip": {
