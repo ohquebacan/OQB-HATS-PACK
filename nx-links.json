@@ -171,6 +171,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_ports": {
+        "Afro Samurai": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip",
         "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
         "Midnight Club: Los Angeles (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip",
         "Ridge Racer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip",
@@ -3750,6 +3751,15 @@
             "creditos": "Wivi2013",
             "version": "0.3.0-c095",
             "actualizado": "2026-12-06"
+        },
+        "Afro Samurai": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
+            "creditos": "BWDB07",
+            "version": "0.0.1",
+            "actualizado": "2026-12-06"
         }
     },
     "ports_cambios": {
@@ -4180,6 +4190,7 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
@@ -4512,6 +4523,14 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada.jpg"
     },
     "ports": {
+        "Afro Samurai": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip"
+            ],
+            "creditos": "BWDB07",
+            "version": "0.0.1",
+            "actualizado": "2026-12-06"
+        },
         "Midnight Club: Los Angeles": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
