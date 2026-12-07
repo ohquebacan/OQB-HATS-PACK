@@ -2398,7 +2398,8 @@
                         "TwilitRealm/Dusklight/data_location.json"
                     ]
                 }
-            }
+            },
+            "destacado": true
         },
         "Geometry Dash": {
             "partes": [
@@ -4264,7 +4265,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
             "creditos": "kyokoxdev",
             "version": "1.0.3",
-            "actualizado": "2026-12-06"
+            "actualizado": "2026-12-06",
+            "destacado": true
         }
     },
     "ports_desactivados": {
@@ -7052,6 +7054,7 @@
                     "marcada": false
                 }
             ],
+            "destacado": true,
             "creditos": "Twilit Realm, givethesourceplox, HayatoG",
             "version": "1.4.3",
             "actualizado": "2026-12-06",
