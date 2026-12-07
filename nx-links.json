@@ -415,7 +415,7 @@
         "Ultimate Spider-Man": "https://github.com/erobles546/apps/releases/download/new/U-ES.zip",
         "Ultimate Spider-Man [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/U-EN.zip",
         "Driver 2": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip",
-        "Mario Kart Double Dash (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip",
+        "Mario Kart Double Dash (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip",
         "Mario Kart Double Dash (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-2.zip",
         "Mario Kart Double Dash (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-3.zip",
         "Mario Kart 64": "https://github.com/erobles546/apps/releases/download/new/M64.zip",
@@ -1754,13 +1754,24 @@
         },
         "Mario Kart Double Dash": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-3.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
             "creditos": "digdat0",
-            "version": "1.6.1"
+            "version": "2.0.8",
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/MKDD-NX/MKDD-NX.nro"
+                    ]
+                }
+            }
         },
         "Metal Gear Rising": {
             "partes": [
@@ -4664,7 +4675,7 @@
         "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-2-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-double-dash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/M64.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-64-spaghetti.jpg",
@@ -6667,12 +6678,23 @@
         },
         "Mario Kart Double Dash": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-2.zip",
                 "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-3.zip"
             ],
             "creditos": "digdat0",
-            "version": "1.6.1"
+            "version": "2.0.8",
+            "actualizado": "2026-12-06",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/ZM-1.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DD-PARTE-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/MKDD-NX/MKDD-NX.nro"
+                    ]
+                }
+            }
         },
         "Mario Kart 64": {
             "partes": [
