@@ -671,6 +671,66 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": {
+        "fecha": "2026-12-07T00:11:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/mc22nx.nro",
+            "/mc2/BOOT.ELF",
+            "/mc2/mc2.iso"
+        ],
+        "bytes": 2618867343,
+        "descomprimido": 3285292812,
+        "icono": "3371816605d5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/35d23d4fafc7.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip": {
+        "fecha": "2026-12-07T00:15:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/scpt/scpt.nro",
+            "/switch/scpt/game/dashupdate.xbe",
+            "/switch/scpt/game/Default/dsstdfx.bin"
+        ],
+        "bytes": 2753776776,
+        "descomprimido": 3152284786,
+        "icono": "cbc96fad8e79.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a6f70ec5d99.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IF.zip": {
+        "fecha": "2026-12-07T00:05:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/scpt/game/Default/System/Default.ini"
+        ],
+        "bytes": 2717,
+        "descomprimido": 7321,
+        "icono": "cbc96fad8e79.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a6f70ec5d99.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FI.zip": {
+        "fecha": "2026-12-07T00:05:28Z",
+        "version": "new",
+        "marcas": [
+            "/switch/scpt/game/Default/System/Default.ini"
+        ],
+        "bytes": 2718,
+        "descomprimido": 7321,
+        "icono": "cbc96fad8e79.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a6f70ec5d99.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip": {
         "fecha": "2026-12-06T23:25:25Z",
         "version": "",
@@ -5453,6 +5513,26 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/brutal-legend-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/099971fe6921.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KU.nsp": {
+        "fecha": "2026-12-07T00:07:20Z",
+        "version": "",
+        "bytes": 5028228312,
+        "icono": "c81e075916cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1baf606039d1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GG.nsp": {
+        "fecha": "2026-12-07T00:05:30Z",
+        "version": "",
+        "bytes": 5008600,
+        "icono": "eff67c792790.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-bomberman-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8cd2d1edbacd.jpg",
         "revisado": 4
     }
 }
