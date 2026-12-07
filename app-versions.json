@@ -671,6 +671,38 @@
         "icono": "bdff08ae44c5.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": {
+        "fecha": "2026-12-07T02:04:40Z",
+        "version": "",
+        "marcas": [
+            "/switch/MCLA-NX/MCLA-NX.nro",
+            "/switch/MCLA-NX/game/attract576_4x3.bik",
+            "/switch/MCLA-NX/game/intro576_4x3.bik"
+        ],
+        "bytes": 2955453218,
+        "descomprimido": 3304746649,
+        "icono": "da4b21f6f215.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0287766e0e20.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": {
+        "fecha": "2026-12-07T02:07:19Z",
+        "version": "",
+        "marcas": [
+            "/switch/MCLA-NX/game/attract576_16x9.bik",
+            "/switch/MCLA-NX/game/attract720.bik",
+            "/switch/MCLA-NX/game/default.xex"
+        ],
+        "bytes": 3194317798,
+        "descomprimido": 3305663232,
+        "icono": "da4b21f6f215.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0287766e0e20.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RL.zip": {
         "fecha": "2026-12-07T01:17:00Z",
         "version": "",
