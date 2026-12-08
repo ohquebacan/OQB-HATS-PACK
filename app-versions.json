@@ -659,6 +659,18 @@
         "icono": "60aaf99b5cf5.jpg",
         "revisado": 4
     },
+    "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
+        "fecha": "2026-12-04T00:25:18Z",
+        "version": "v0.33.0",
+        "nros": [
+            {
+                "ruta": "/switch/TrophyNX.nro",
+                "version": "0.33.0"
+            }
+        ],
+        "icono": "2c6e66a194f5.jpg",
+        "revisado": 4
+    },
     "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip": {
         "fecha": "2026-11-29T22:08:48Z",
         "version": "v1.0.3",
