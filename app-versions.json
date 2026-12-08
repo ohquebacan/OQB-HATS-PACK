@@ -706,6 +706,86 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip": {
+        "fecha": "2026-12-08T05:42:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/wwe2k14-nx/wwe2k14-nx.nro",
+            "/switch/wwe2k14-nx/LICENSE.txt",
+            "/switch/wwe2k14-nx/game_root/pac/mot05.pac"
+        ],
+        "bytes": 4090361264,
+        "descomprimido": 4196621040,
+        "icono": "f51a32e1a7b7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f714bd6a0bb6.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip": {
+        "fecha": "2026-12-08T05:47:11Z",
+        "version": "",
+        "marcas": [
+            "/switch/wwe2k14-nx/wwe2k14.toml",
+            "/switch/wwe2k14-nx/THIRD_PARTY_NOTICES.md",
+            "/switch/wwe2k14-nx/game_root/pac/misc.pac"
+        ],
+        "bytes": 4126924085,
+        "descomprimido": 4196587653,
+        "icono": "f51a32e1a7b7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f714bd6a0bb6.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip": {
+        "fecha": "2026-12-08T05:33:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/colin-mcrae-rally-2.0/colin-mcrae-rally-2.0.nro",
+            "/switch/opencmr2/Data/Configuration/Controller.rcf",
+            "/switch/opencmr2/Data/Configuration/GameInfo.rcf"
+        ],
+        "bytes": 595785777,
+        "descomprimido": 651598377,
+        "icono": "091c840c394a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4c7eeff66dad.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip": {
+        "fecha": "2026-12-08T05:34:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/stevenrpg_nx/stevenrpg_nx.nro",
+            "/switch/stevenrpg_nx/attack-the-light-androidprog.com.apk",
+            "/switch/stevenrpg_nx/obb/main.52.com.turner.stevenrpg.obb"
+        ],
+        "bytes": 185236044,
+        "descomprimido": 190771524,
+        "icono": "69bc49ffb224.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/42fdafdb73d8.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": {
+        "fecha": "2026-12-08T05:37:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/jsrf-unleashed/jsrf-unleashed.nro",
+            "/switch/jsrf-unleashed/game/JSRF - Jet Set Radio Future (USA).xiso.iso",
+            "/switch/jsrf-unleashed/LICENSE"
+        ],
+        "bytes": 1692080026,
+        "descomprimido": 2542801149,
+        "icono": "aa597c614f28.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d3a593419df3.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip": {
         "fecha": "2026-12-07T20:35:44Z",
         "version": "",
