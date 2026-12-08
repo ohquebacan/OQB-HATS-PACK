@@ -3383,16 +3383,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6367b7d8c271.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": {
-        "fecha": "2026-12-06T06:40:17Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip": {
+        "fecha": "2026-12-08T19:19:22Z",
         "version": "",
         "marcas": [
             "/switch/pokemon-y/pokemon_y.nro",
-            "/switch/pokemon-y/game.3ds",
-            "/switch/pokemon-y/data/dksh/shaders.pack"
+            "/switch/omega-py/rom.txt",
+            "/switch/pokemon-y/game.3ds"
         ],
-        "bytes": 1420224564,
-        "descomprimido": 1993712023,
+        "bytes": 1420224802,
+        "descomprimido": 1993712054,
         "icono": "7a46b7159828.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
@@ -3445,16 +3445,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a10dad01c1dd.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": {
-        "fecha": "2026-12-06T06:29:23Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip": {
+        "fecha": "2026-12-08T19:21:18Z",
         "version": "",
         "marcas": [
             "/switch/pokemon-ultra-sun/pokemon_us.nro",
-            "/switch/pokemon-ultra-sun/game.3ds",
-            "/switch/pokemon-ultra-sun/data/dksh/shaders.pack"
+            "/switch/omega-us/rom.txt",
+            "/switch/pokemon-ultra-sun/game.3ds"
         ],
-        "bytes": 2982959736,
-        "descomprimido": 3977809203,
+        "bytes": 2982960034,
+        "descomprimido": 3977809242,
         "icono": "94e28502edbd.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
@@ -4719,16 +4719,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd24f96b93a.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip": {
-        "fecha": "2026-12-06T06:38:04Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip": {
+        "fecha": "2026-12-08T19:18:35Z",
         "version": "",
         "marcas": [
             "/switch/pokemon-x/pokemon_x.nro",
-            "/switch/pokemon-x/game.3ds",
-            "/switch/pokemon-x/data/dksh/shaders.pack"
+            "/switch/omega-px/rom.txt",
+            "/switch/pokemon-x/game.3ds"
         ],
-        "bytes": 1426440787,
-        "descomprimido": 1999929124,
+        "bytes": 1426441034,
+        "descomprimido": 1999929155,
         "icono": "001a565fc856.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
