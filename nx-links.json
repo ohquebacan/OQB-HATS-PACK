@@ -345,14 +345,14 @@
         "Mirror's Edge [Actualización] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip",
         "Fight Night Champion": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip",
         "Tony Hawk's Underground 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip",
-        "Pokémon Omega Ruby": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip",
+        "Pokémon Omega Ruby": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip",
         "Pro Evolution Soccer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip",
         "NBA Street V3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip",
         "Tom Clancy's H.A.W.X": "https://github.com/erobles546/apps/releases/download/new/HX.zip",
         "Pokémon Y": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip",
         "UFC Undisputed 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip",
         "UFC Undisputed 3 [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UF3-UPDATE.zip",
-        "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip",
+        "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip",
         "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip",
         "Gravity Rush": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip",
         "The Oracles Project": "https://github.com/erobles546/apps/releases/download/new/ORP.zip",
@@ -2708,12 +2708,31 @@
         },
         "Pokémon Alpha Sapphire": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
             "creditos": "omega-nx",
             "version": "0.1.0",
-            "actualizado": "2026-12-08"
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-as/rom.txt",
+                        "switch/pokemon-alpha-sapphire/pokemon_as.nro",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.readers",
+                        "switch/omega-as/titles/000400000011C500/achievements.txt",
+                        "switch/omega-as/titles/000400000011C500/profile.toml",
+                        "switch/omega-as/titles/000400000011C500/cheats.txt",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.reach",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.files",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt",
+                        "switch/omega-as/data/dksh/shaders.pack"
+                    ]
+                }
+            }
         },
         "Pokémon Ultra Sun": {
             "partes": [
@@ -2790,12 +2809,35 @@
         },
         "Pokémon Omega Ruby": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
             "creditos": "omega-nx",
             "version": "0.1.0",
-            "actualizado": "2026-12-08"
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-or/rom.txt",
+                        "switch/pokemon_or/pokemon_or.nro",
+                        "switch/omega-or/data/dksh/shaders.pack",
+                        "switch/omega-or/titles/000400000011C400/achievements.txt",
+                        "switch/omega-or/titles/000400000011C400/achievements.v14.txt",
+                        "switch/omega-or/titles/000400000011C400/cheats.txt",
+                        "switch/omega-or/titles/000400000011C400/cheats.v14.txt",
+                        "switch/omega-or/titles/000400000011C400/profile.toml",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.files",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.reach",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.readers",
+                        "switch/omega-or/titles/000400000011C400/overrides/lz.c",
+                        "switch/omega-or/titles/000400000011C400/overrides-v14/lz.c"
+                    ]
+                }
+            }
         },
         "Tony Hawk's Underground 2": {
             "partes": [
@@ -4971,14 +5013,14 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MIRRORSEDGE-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mirrors-edge-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FIGHTNIGHT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fight-night-champion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THUG2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-2-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-6-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-v3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UF3-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ORP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
@@ -6537,11 +6579,34 @@
         },
         "Pokémon Omega Ruby": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip"
             ],
             "creditos": "omega-nx",
             "version": "0.1.0",
-            "actualizado": "2026-12-08"
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-or/rom.txt",
+                        "switch/pokemon_or/pokemon_or.nro",
+                        "switch/omega-or/data/dksh/shaders.pack",
+                        "switch/omega-or/titles/000400000011C400/achievements.txt",
+                        "switch/omega-or/titles/000400000011C400/achievements.v14.txt",
+                        "switch/omega-or/titles/000400000011C400/cheats.txt",
+                        "switch/omega-or/titles/000400000011C400/cheats.v14.txt",
+                        "switch/omega-or/titles/000400000011C400/profile.toml",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.files",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.reach",
+                        "switch/omega-or/titles/000400000011C400/shaders.txt.readers",
+                        "switch/omega-or/titles/000400000011C400/overrides/lz.c",
+                        "switch/omega-or/titles/000400000011C400/overrides-v14/lz.c"
+                    ]
+                }
+            }
         },
         "Pro Evolution Soccer 6": {
             "partes": [
@@ -6595,11 +6660,30 @@
         },
         "Pokémon Alpha Sapphire": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip"
             ],
             "creditos": "omega-nx",
             "version": "0.1.0",
-            "actualizado": "2026-12-08"
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-as/rom.txt",
+                        "switch/pokemon-alpha-sapphire/pokemon_as.nro",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.readers",
+                        "switch/omega-as/titles/000400000011C500/achievements.txt",
+                        "switch/omega-as/titles/000400000011C500/profile.toml",
+                        "switch/omega-as/titles/000400000011C500/cheats.txt",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.reach",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt.files",
+                        "switch/omega-as/titles/000400000011C500/shaders.txt",
+                        "switch/omega-as/data/dksh/shaders.pack"
+                    ]
+                }
+            }
         },
         "Pokémon Ultra Sun": {
             "partes": [
