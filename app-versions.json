@@ -3320,16 +3320,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/11713f1d687a.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": {
-        "fecha": "2026-12-08T19:00:45Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RB.zip": {
+        "fecha": "2026-12-08T19:08:17Z",
         "version": "",
         "marcas": [
-            "/switch/omega-or/pokemon_or.nro",
-            "/switch/omega-or/game.3ds",
-            "/switch/omega-or/data/dksh/shaders.pack"
+            "/switch/pokemon_or/pokemon_or.nro",
+            "/switch/omega-or/rom.txt",
+            "/switch/pokemon_or/game.3ds"
         ],
-        "bytes": 1682060580,
-        "descomprimido": 2104394797,
+        "bytes": 1682060854,
+        "descomprimido": 2104394829,
         "icono": "be1192fa8f0d.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-omega-ruby-portada.jpg",
@@ -3429,16 +3429,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b09af728067f.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip": {
-        "fecha": "2026-12-08T19:01:50Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip": {
+        "fecha": "2026-12-08T19:09:20Z",
         "version": "",
         "marcas": [
-            "/switch/omega-as/pokemon_as.nro",
-            "/switch/omega-as/titles/000400000011C500/shaders.txt.readers",
-            "/switch/omega-as/titles/000400000011C500/achievements.txt"
+            "/switch/pokemon-alpha-sapphire/pokemon_as.nro",
+            "/switch/omega-as/rom.txt",
+            "/switch/omega-as/titles/000400000011C500/shaders.txt.readers"
         ],
-        "bytes": 1682194097,
-        "descomprimido": 2104369837,
+        "bytes": 1682194455,
+        "descomprimido": 2104369881,
         "icono": "bad572917d2f.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
