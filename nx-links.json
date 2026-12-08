@@ -177,18 +177,13 @@
     },
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
+        "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Need for Speed ProStreet (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip",
         "Need for Speed ProStreet (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip",
-        "Need for Speed ProStreet (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT.nsp",
         "WWE 2K14 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip",
         "WWE 2K14 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip",
-        "WWE 2K14 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK.nsp",
-        "Colin McRae Rally 2.0 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
-        "Colin McRae Rally 2.0 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.nsp",
-        "Steven Universe: Attack the Light (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
-        "Steven Universe: Attack the Light (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.nsp",
-        "Jet Set Radio Future (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-        "Jet Set Radio Future (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.nsp",
+        "Colin McRae Rally 2.0": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
+        "Steven Universe: Attack the Light": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
         "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
         "Pokémon Pokopia (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
@@ -4281,8 +4276,7 @@
         "WWE 2K14": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
             "creditos": "wwe2k14-nx",
@@ -4290,8 +4284,7 @@
         },
         "Colin McRae Rally 2.0": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
             "creditos": "OpenCMR2 contributors",
@@ -4299,8 +4292,7 @@
         },
         "Steven Universe: Attack the Light": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
             "creditos": "Iqbalriz",
@@ -4308,8 +4300,7 @@
         },
         "Jet Set Radio Future": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
             "creditos": "Eladerino & JuMatt",
@@ -4318,8 +4309,7 @@
         "Need for Speed ProStreet": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
             "creditos": "Kaays",
@@ -4768,18 +4758,13 @@
     },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -5155,11 +5140,17 @@
             "version": "0.1.0",
             "actualizado": "2026-12-06"
         },
+        "Jet Set Radio Future": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip"
+            ],
+            "creditos": "Eladerino & JuMatt",
+            "version": "0.5.5"
+        },
         "Need for Speed ProStreet": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip"
             ],
             "creditos": "Kaays",
             "version": "0.5.0"
@@ -5167,35 +5158,24 @@
         "WWE 2K14": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip"
             ],
             "creditos": "wwe2k14-nx",
             "version": "1.0.1"
         },
         "Colin McRae Rally 2.0": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip"
             ],
             "creditos": "OpenCMR2 contributors",
             "version": "1.9.1"
         },
         "Steven Universe: Attack the Light": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip"
             ],
             "creditos": "Iqbalriz",
             "version": "0.1.0"
-        },
-        "Jet Set Radio Future": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.nsp"
-            ],
-            "creditos": "Eladerino & JuMatt",
-            "version": "0.5.5"
         },
         "Pokémon Pokopia": {
             "partes": [
