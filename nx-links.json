@@ -187,14 +187,17 @@
         "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
         "Pokémon Pokopia (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
-        "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp",
+        "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip",
+        "Pokémon Pokopia (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-        "Fast Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp",
+        "Fast Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip",
+        "Fast Fusion (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp",
         "Mario Tennis Fever (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
         "Mario Tennis Fever (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
         "Mario Tennis Fever (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-        "Mario Tennis Fever (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp",
+        "Mario Tennis Fever (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip",
+        "Mario Tennis Fever (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp",
         "Prince of Persia: Las Arenas del Tiempo": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip",
         "Left 4 Dead 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip",
         "Left 4 Dead 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip",
@@ -4232,13 +4235,25 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07",
-            "destacado": true
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "destacado": true,
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/mariotennis/game.ini"
+                    ]
+                }
+            }
         },
         "Infinity Blade": {
             "partes": [
@@ -4252,26 +4267,51 @@
         "Fast Fusion": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07",
-            "destacado": true
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "destacado": true,
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/fast-fusion/game.ini"
+                    ]
+                }
+            }
         },
         "Pokémon Pokopia": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07",
-            "destacado": true
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "destacado": true,
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/pokopia/game.ini"
+                    ]
+                }
+            }
         },
         "WWE 2K14": {
             "partes": [
@@ -4768,14 +4808,17 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-sands-of-time-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
@@ -5182,12 +5225,25 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07"
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/pokopia/game.ini"
+                    ]
+                }
+            }
         },
         "Infinity Blade": {
             "partes": [
@@ -5200,24 +5256,48 @@
         "Fast Fusion": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07"
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/fast-fusion/game.ini"
+                    ]
+                }
+            }
         },
         "Mario Tennis Fever": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.1",
-            "actualizado": "2026-12-07"
+            "version": "0.1.3",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/mariotennis/game.ini"
+                    ]
+                }
+            }
         },
         "Prince of Persia: Las Arenas del Tiempo": {
             "partes": [
