@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-07T01:27:32Z",
-        "version": "v1.5.0",
-        "nro_version": "1.5.0",
+        "fecha": "2026-12-08T18:46:00Z",
+        "version": "v1.5.1",
+        "nro_version": "1.5.1",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -3320,15 +3320,15 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/11713f1d687a.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONOR.zip": {
-        "fecha": "2026-12-06T06:55:59Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": {
+        "fecha": "2026-12-08T19:00:45Z",
         "version": "",
         "marcas": [
-            "/switch/pokemon_or/pokemon_or.nro",
-            "/switch/pokemon_or/game.3ds",
-            "/switch/pokemon_or/data/dksh/shaders.pack"
+            "/switch/omega-or/pokemon_or.nro",
+            "/switch/omega-or/game.3ds",
+            "/switch/omega-or/data/dksh/shaders.pack"
         ],
-        "bytes": 1682060659,
+        "bytes": 1682060580,
         "descomprimido": 2104394797,
         "icono": "be1192fa8f0d.jpg",
         "icono_v": 3,
@@ -3429,15 +3429,15 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b09af728067f.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONAS.zip": {
-        "fecha": "2026-12-06T06:21:39Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AS.zip": {
+        "fecha": "2026-12-08T19:01:50Z",
         "version": "",
         "marcas": [
-            "/switch/pokemon-alpha-sapphire/pokemon_as.nro",
-            "/switch/pokemon-alpha-sapphire/titles/000400000011C500/shaders.txt.readers",
-            "/switch/pokemon-alpha-sapphire/titles/000400000011C500/achievements.txt"
+            "/switch/omega-as/pokemon_as.nro",
+            "/switch/omega-as/titles/000400000011C500/shaders.txt.readers",
+            "/switch/omega-as/titles/000400000011C500/achievements.txt"
         ],
-        "bytes": 1686092687,
+        "bytes": 1682194097,
         "descomprimido": 2104369837,
         "icono": "bad572917d2f.jpg",
         "icono_v": 3,
@@ -3810,6 +3810,21 @@
         ],
         "bytes": 4461464255,
         "descomprimido": 4685672000,
+        "icono": "77154b5e78b4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/naruto-rise-of-a-ninja-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f6a3f3133a08.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NR.zip": {
+        "fecha": "2026-12-08T18:59:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/naruto-nx/deko3d_glsl.bin",
+            "/switch/naruto-nx/deko3d_shaders.bin"
+        ],
+        "bytes": 5276595,
+        "descomprimido": 33909920,
         "icono": "77154b5e78b4.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/naruto-rise-of-a-ninja-portada.jpg",
