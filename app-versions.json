@@ -159,9 +159,9 @@
         "revisado": 4
     },
     "https://github.com/NaGaa95/Vita3K-nx/releases/latest/download/Vita3K.nro": {
-        "fecha": "2026-12-04T14:24:36Z",
-        "version": "1.4.4",
-        "nro_version": "1.4.4",
+        "fecha": "2026-12-08T14:31:23Z",
+        "version": "1.5.0",
+        "nro_version": "1.5.0",
         "icono": "0aa8456d1d88.jpg",
         "revisado": 4
     },
@@ -868,7 +868,6 @@
         "fecha": "2026-12-08T07:56:34Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/Ounce2NX.nro",
             "/switch/ounce2nx/games/pokopia/game.ini"
         ],
         "bytes": 1130569,
@@ -923,7 +922,6 @@
         "fecha": "2026-12-08T07:56:30Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/Ounce2NX.nro",
             "/switch/ounce2nx/games/fast-fusion/game.ini"
         ],
         "bytes": 1124954,
@@ -992,7 +990,6 @@
         "fecha": "2026-12-08T07:56:26Z",
         "version": "",
         "marcas": [
-            "/switch/ounce2nx/Ounce2NX.nro",
             "/switch/ounce2nx/games/mariotennis/game.ini"
         ],
         "bytes": 1124435,
