@@ -706,6 +706,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": {
+        "fecha": "2026-12-08T05:37:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/jsrf-unleashed/jsrf-unleashed.nro",
+            "/switch/jsrf-unleashed/game/JSRF - Jet Set Radio Future (USA).xiso.iso",
+            "/switch/jsrf-unleashed/LICENSE"
+        ],
+        "bytes": 1692080026,
+        "descomprimido": 2542801149,
+        "icono": "ef0f65cbc368.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": {
         "fecha": "2026-12-08T06:05:23Z",
         "version": "",
@@ -732,16 +748,6 @@
         ],
         "bytes": 2407445184,
         "descomprimido": 2783367725,
-        "icono": "530159d0d590.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/26892638b649.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT.nsp": {
-        "fecha": "2026-12-08T06:32:56Z",
-        "version": "",
-        "bytes": 804568,
         "icono": "530159d0d590.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
@@ -780,16 +786,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/810d5ec43068.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK.nsp": {
-        "fecha": "2026-12-08T06:32:55Z",
-        "version": "",
-        "bytes": 1066712,
-        "icono": "d0c6dfc50289.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/810d5ec43068.jpg",
-        "revisado": 4
-    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip": {
         "fecha": "2026-12-08T05:33:43Z",
         "version": "",
@@ -800,16 +796,6 @@
         ],
         "bytes": 595785777,
         "descomprimido": 651598377,
-        "icono": "7625b7dfa7c5.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54eb455906e1.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.nsp": {
-        "fecha": "2026-12-08T06:32:52Z",
-        "version": "",
-        "bytes": 346328,
         "icono": "7625b7dfa7c5.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
@@ -830,42 +816,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/af17efeda48f.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.nsp": {
-        "fecha": "2026-12-08T06:32:54Z",
-        "version": "",
-        "bytes": 1033944,
-        "icono": "a7ec8a3c7c09.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/af17efeda48f.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": {
-        "fecha": "2026-12-08T05:37:22Z",
-        "version": "",
-        "marcas": [
-            "/switch/jsrf-unleashed/jsrf-unleashed.nro",
-            "/switch/jsrf-unleashed/game/JSRF - Jet Set Radio Future (USA).xiso.iso",
-            "/switch/jsrf-unleashed/LICENSE"
-        ],
-        "bytes": 1692080026,
-        "descomprimido": 2542801149,
-        "icono": "ef0f65cbc368.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
-        "revisado": 4
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.nsp": {
-        "fecha": "2026-12-08T06:43:26Z",
-        "version": "",
-        "bytes": 1033944,
-        "icono": "ef0f65cbc368.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip": {
