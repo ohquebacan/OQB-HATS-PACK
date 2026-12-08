@@ -178,6 +178,8 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Kane & Lynch: Dead Men": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip",
+        "TimeSplitters 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip",
         "Need for Speed ProStreet (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip",
         "Need for Speed ProStreet (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip",
         "WWE 2K14 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip",
@@ -4455,6 +4457,20 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
             "creditos": "Kaays",
             "version": "0.5.0"
+        },
+        "Kane & Lynch: Dead Men": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kane-lynch-dead-men-portada.jpg",
+            "creditos": "Iqbalriz",
+            "version": "1.0.0"
+        },
+        "TimeSplitters 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-2-portada.jpg"
         }
     },
     "ports_cambios": {
@@ -4900,6 +4916,8 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kane-lynch-dead-men-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
@@ -5291,6 +5309,18 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Kane & Lynch: Dead Men": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip"
+            ],
+            "creditos": "Iqbalriz",
+            "version": "1.0.0"
+        },
+        "TimeSplitters 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip"
+            ]
         },
         "Need for Speed ProStreet": {
             "partes": [
