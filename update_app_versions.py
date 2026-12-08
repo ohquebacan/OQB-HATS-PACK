@@ -71,11 +71,18 @@ def urls_de_apps():
 
 
 def urls_nsp(catalogo):
+    # Los NSP: de los ports solo-NSP y también los que van como parte de un
+    # port con zip (el acceso directo de Ounce2NX, etc.). Antes estos se leían
+    # como zip, fallaba y quedaban sin entrada: la app no los daba por instalados.
     salida = []
-    for datos in (catalogo.get("ports_nsp") or {}).values():
-        for u in (datos.get("partes") or []) if isinstance(datos, dict) else []:
-            if isinstance(u, str) and u.lower().endswith(".nsp") and u not in salida:
-                salida.append(u)
+    for clave in ("ports_nsp", "ports_propios"):
+        for datos in (catalogo.get(clave) or {}).values():
+            for u in (datos.get("partes") or []) if isinstance(datos, dict) else []:
+                if isinstance(u, str) and u.lower().endswith(".nsp") and u not in salida:
+                    salida.append(u)
+    for u in (catalogo.get("apps_ports") or {}).values():
+        if isinstance(u, str) and u.lower().endswith(".nsp") and u not in salida:
+            salida.append(u)
     return salida
 
 
