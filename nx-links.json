@@ -94,6 +94,7 @@
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
         "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip",
+        "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip",
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
@@ -140,6 +141,7 @@
         "Switch Frame Tap (jugar en la PC) (0.7.23)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.23/switch-frame-tap-0.7.23-switch.zip",
         "CyberFoil": "https://github.com/luketanti/CyberFoil/releases/latest/download/cyberfoil.zip",
         "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
+        "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip"
     },
     "apps_instaladores": {
@@ -169,6 +171,7 @@
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
+        "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.3/greeny-1.0.3.zip",
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
@@ -611,7 +614,8 @@
         "ReverseNX-RT (2.2.1+r1)": "Overlay para cambiar en cada juego entre el modo portátil y el de TV mientras juegas: más resolución o más FPS según el modo. Versión de ppkantorski para Ultrahand. Necesita SaltyNX.",
         "SaltyNX-Tool": "Ajustes de SaltyNX desde una app: por ejemplo, quitar el logo de SaltyNX que sale al abrir cada juego. Se abre en modo applet (desde el Álbum).",
         "Greeny (logros)": "Logros para tus juegos de Switch: te avisa en pleno juego cuando consigues uno, con medallas, puntos, nivel y rankings con amigos. Instala un servicio en segundo plano; reinicia la consola después de instalarlo y ábrelo desde el menú Homebrew. Proyecto nuevo de JhondyDario.",
-        "LocalSend (pasar archivos)": "Pasa archivos y texto entre la consola y tu celular o computadora por Wi-Fi, sin cables. Funciona con la app LocalSend (Android, iPhone, Windows, Mac y Linux) en la misma red."
+        "LocalSend (pasar archivos)": "Pasa archivos y texto entre la consola y tu celular o computadora por Wi-Fi, sin cables. Funciona con la app LocalSend (Android, iPhone, Windows, Mac y Linux) en la misma red.",
+        "TrophyNX (logros)": "Logros para tus juegos de Switch (unos 80): lee tus estadísticas y partidas sin modificarlas y te avisa en pleno juego cuando consigues uno. Todo queda en la SD, sin cuentas ni internet. Instala un servicio en segundo plano; reinicia la consola después de instalarlo. Proyecto de Imp3r1us."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -619,6 +623,7 @@
         "SimpleModManager",
         "SaltyNX",
         "ARCropolis y Skyline",
+        "TrophyNX (logros)",
         "Greeny (logros)"
     ],
     "apps_grupos": {
@@ -717,6 +722,7 @@
                 "apps": [
                     "CyberFoil",
                     "NX-MCP (control con IA)",
+                    "TrophyNX (logros)",
                     "Greeny (logros)"
                 ]
             }
@@ -791,6 +797,7 @@
             {
                 "titulo": "Logros",
                 "apps": [
+                    "TrophyNX (logros)",
                     "Greeny (logros)"
                 ]
             }
