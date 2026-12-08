@@ -582,9 +582,9 @@
         "revisado": 4
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-08T18:46:00Z",
-        "version": "v1.5.1",
-        "nro_version": "1.5.1",
+        "fecha": "2026-12-08T23:22:24Z",
+        "version": "v1.5.2",
+        "nro_version": "1.5.2",
         "icono": "279b56bb5046.jpg",
         "revisado": 4
     },
@@ -720,6 +720,38 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip": {
+        "fecha": "2026-12-08T23:38:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/kanelynch-nx/kanelynch-nx.nro",
+            "/switch/kanelynch-nx/pipeline_list.bin",
+            "/switch/kanelynch-nx/kanelynch.toml"
+        ],
+        "bytes": 3605839163,
+        "descomprimido": 3605747139,
+        "icono": "9967e69115e6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kane-lynch-dead-men-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/22d18c8c555e.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip": {
+        "fecha": "2026-12-08T23:39:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/ts2x/ts2x-vulkan.nro",
+            "/switch/ts2x/clx_env.txt",
+            "/switch/ts2x/clx_options.txt"
+        ],
+        "bytes": 1300676888,
+        "descomprimido": 1861857100,
+        "icono": "a8229327454f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5bd533033d01.jpg",
         "revisado": 4
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": {
