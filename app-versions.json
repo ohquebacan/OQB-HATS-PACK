@@ -706,6 +706,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/991af81834c6.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": {
+        "fecha": "2026-12-08T06:05:23Z",
+        "version": "",
+        "marcas": [
+            "/switch/nfsprostreet-nx/nfsprostreet.nro",
+            "/switch/nfsprostreet-nx/game_root/Movies/fe_bg_english_ntsc.vp6",
+            "/switch/nfsprostreet-nx/game_root/Movies/fmv01_career_intro_english_ntsc.vp6"
+        ],
+        "bytes": 2198176779,
+        "descomprimido": 2785370460,
+        "icono": "9aabc9b46823.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f17bbeab2528.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip": {
+        "fecha": "2026-12-08T06:07:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/nfsprostreet-nx/game_root/default.xex",
+            "/switch/nfsprostreet-nx/game_root/Movies/attract_english_ntsc.vp6",
+            "/switch/nfsprostreet-nx/game_root/Movies/ea_bumper_english_ntsc.vp6"
+        ],
+        "bytes": 2407445184,
+        "descomprimido": 2783367725,
+        "icono": "9aabc9b46823.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f17bbeab2528.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-1.zip": {
         "fecha": "2026-12-08T05:42:54Z",
         "version": "",
