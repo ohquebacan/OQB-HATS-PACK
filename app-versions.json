@@ -864,10 +864,25 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp": {
-        "fecha": "2026-12-07T20:59:40Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip": {
+        "fecha": "2026-12-08T07:56:34Z",
         "version": "",
-        "bytes": 2205912,
+        "marcas": [
+            "/switch/ounce2nx/Ounce2NX.nro",
+            "/switch/ounce2nx/games/pokopia/game.ini"
+        ],
+        "bytes": 1130569,
+        "descomprimido": 2827254,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp": {
+        "fecha": "2026-12-08T07:56:35Z",
+        "version": "",
+        "bytes": 1338072,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -904,10 +919,25 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp": {
-        "fecha": "2026-12-07T20:59:44Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip": {
+        "fecha": "2026-12-08T07:56:30Z",
         "version": "",
-        "bytes": 1829080,
+        "marcas": [
+            "/switch/ounce2nx/Ounce2NX.nro",
+            "/switch/ounce2nx/games/fast-fusion/game.ini"
+        ],
+        "bytes": 1124954,
+        "descomprimido": 2788923,
+        "icono": "0eb0b25aa8e0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp": {
+        "fecha": "2026-12-08T07:56:32Z",
+        "version": "",
+        "bytes": 1321688,
         "icono": "0eb0b25aa8e0.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -958,10 +988,25 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": {
-        "fecha": "2026-12-07T20:59:41Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip": {
+        "fecha": "2026-12-08T07:56:26Z",
         "version": "",
-        "bytes": 2271448,
+        "marcas": [
+            "/switch/ounce2nx/Ounce2NX.nro",
+            "/switch/ounce2nx/games/mariotennis/game.ini"
+        ],
+        "bytes": 1124435,
+        "descomprimido": 2786919,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp": {
+        "fecha": "2026-12-08T07:56:28Z",
+        "version": "",
+        "bytes": 1354456,
         "icono": "c11369183117.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
