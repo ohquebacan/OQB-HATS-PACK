@@ -349,11 +349,11 @@
         "Pro Evolution Soccer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip",
         "NBA Street V3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip",
         "Tom Clancy's H.A.W.X": "https://github.com/erobles546/apps/releases/download/new/HX.zip",
-        "Pokémon Y": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip",
+        "Pokémon Y": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip",
         "UFC Undisputed 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip",
         "UFC Undisputed 3 [Actualización] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UF3-UPDATE.zip",
         "Pokémon Alpha Sapphire": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip",
-        "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip",
+        "Pokémon Ultra Sun": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip",
         "Gravity Rush": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip",
         "The Oracles Project": "https://github.com/erobles546/apps/releases/download/new/ORP.zip",
         "Max Payne": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip",
@@ -435,7 +435,7 @@
         "Fallout 2": "https://github.com/erobles546/apps/releases/download/new/f2s.zip",
         "Max Payne 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip",
         "F.E.A.R.": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
-        "Pokémon X": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip",
+        "Pokémon X": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip",
         "Downhill Domination (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
         "Downhill Domination (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip",
         "Sonic All Stars Racing Transformed": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip",
@@ -2736,11 +2736,29 @@
         },
         "Pokémon Ultra Sun": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-us/rom.txt",
+                        "switch/pokemon-ultra-sun/pokemon_us.nro",
+                        "switch/omega-us/data/dksh/shaders.pack",
+                        "switch/omega-us/titles/00040000001B5000/profile.toml",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt.files",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt.reach",
+                        "switch/omega-us/titles/00040000001B5000/overrides/movie_idle.c"
+                    ]
+                }
+            }
         },
         "UFC Undisputed 3": {
             "partes": [
@@ -2783,22 +2801,58 @@
         },
         "Pokémon X": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
             "reemplaza": [
                 "Pokemon X"
             ],
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-px/rom.txt",
+                        "switch/pokemon-x/pokemon_x.nro",
+                        "switch/omega-px/data/dksh/shaders.pack",
+                        "switch/omega-px/titles/0004000000055D00/profile.toml",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.files",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.reach",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.readers"
+                    ]
+                }
+            }
         },
         "Pokémon Y": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-py/rom.txt",
+                        "switch/pokemon-y/pokemon_y.nro",
+                        "switch/omega-py/data/dksh/shaders.pack",
+                        "switch/omega-py/titles/0004000000055E00/profile.toml",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.files",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.reach",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.readers"
+                    ]
+                }
+            }
         },
         "Pro Evolution Soccer 6": {
             "partes": [
@@ -5017,11 +5071,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-6-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NBASTREETV3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nba-street-v3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hawx-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-y-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UFC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/UF3-UPDATE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-alpha-sapphire-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-ultra-sun-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GRAVITYRUSH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-rush-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ORP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-oracles-project-ages-seasons-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-portada.jpg",
@@ -5103,7 +5157,7 @@
         "https://github.com/erobles546/apps/releases/download/new/f2s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SONICASRT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-all-stars-racing-transformed-portada.jpg",
@@ -6630,10 +6684,28 @@
         },
         "Pokémon Y": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip"
             ],
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONY.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-py/rom.txt",
+                        "switch/pokemon-y/pokemon_y.nro",
+                        "switch/omega-py/data/dksh/shaders.pack",
+                        "switch/omega-py/titles/0004000000055E00/profile.toml",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.files",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.reach",
+                        "switch/omega-py/titles/0004000000055E00/shaders.txt.readers"
+                    ]
+                }
+            }
         },
         "UFC Undisputed 3": {
             "partes": [
@@ -6687,10 +6759,28 @@
         },
         "Pokémon Ultra Sun": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip"
             ],
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UL.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONUS.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-us/rom.txt",
+                        "switch/pokemon-ultra-sun/pokemon_us.nro",
+                        "switch/omega-us/data/dksh/shaders.pack",
+                        "switch/omega-us/titles/00040000001B5000/profile.toml",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt.files",
+                        "switch/omega-us/titles/00040000001B5000/shaders.txt.reach",
+                        "switch/omega-us/titles/00040000001B5000/overrides/movie_idle.c"
+                    ]
+                }
+            }
         },
         "Gravity Rush": {
             "partes": [
@@ -7235,10 +7325,28 @@
         },
         "Pokémon X": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip"
             ],
             "creditos": "omega-nx",
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "actualizado": "2026-12-08",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/POKEMONX.zip"
+                    ],
+                    "archivos": [
+                        "switch/omega-px/rom.txt",
+                        "switch/pokemon-x/pokemon_x.nro",
+                        "switch/omega-px/data/dksh/shaders.pack",
+                        "switch/omega-px/titles/0004000000055D00/profile.toml",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.files",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.reach",
+                        "switch/omega-px/titles/0004000000055D00/shaders.txt.readers"
+                    ]
+                }
+            }
         },
         "Downhill Domination": {
             "partes": [
