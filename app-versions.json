@@ -159,9 +159,9 @@
         "revisado": 4
     },
     "https://github.com/NaGaa95/Vita3K-nx/releases/latest/download/Vita3K.nro": {
-        "fecha": "2026-12-08T14:31:23Z",
-        "version": "1.5.0",
-        "nro_version": "1.5.0",
+        "fecha": "2026-12-09T01:13:20Z",
+        "version": "1.5.1",
+        "nro_version": "1.5.1",
         "icono": "0aa8456d1d88.jpg",
         "revisado": 4
     },
@@ -6516,10 +6516,10 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8cd2d1edbacd.jpg",
         "revisado": 4
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS.nsp": {
-        "fecha": "2026-12-07T01:52:38Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HN.nsp": {
+        "fecha": "2026-12-09T05:57:16Z",
         "version": "",
-        "bytes": 81764568,
+        "bytes": 82501848,
         "icono": "f8eeaf405726.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
