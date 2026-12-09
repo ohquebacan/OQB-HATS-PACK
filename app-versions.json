@@ -683,9 +683,9 @@
         "revisado": 6
     },
     "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro": {
-        "fecha": "2026-12-02T18:44:49Z",
-        "version": "v0.1.3",
-        "nro_version": "0.1.3",
+        "fecha": "2026-12-09T22:37:38Z",
+        "version": "v0.2.0",
+        "nro_version": "0.2.0",
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
@@ -5162,22 +5162,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/146269cd653e.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": {
-        "fecha": "2026-12-05T16:45:18Z",
-        "version": "",
-        "marcas": [
-            "/switch/ultrakill/ultrakill_nx.nro",
-            "/switch/ultrakill/Preferences/LocalPrefs.json",
-            "/switch/ultrakill/assets/NxPort/nx_fsr.bundle"
-        ],
-        "bytes": 3381411184,
-        "descomprimido": 3796321164,
-        "icono": "f52dec7e1ed7.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
-        "revisado": 6
-    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": {
         "fecha": "2026-12-05T16:40:14Z",
         "version": "",
@@ -6572,6 +6556,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.nsp": {
+        "fecha": "2026-12-09T23:35:16Z",
+        "version": "",
+        "bytes": 188632,
+        "icono": "f52dec7e1ed7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -6650,6 +6644,22 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.zip": {
+        "fecha": "2026-12-09T23:39:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/ultrakill/ultrakill_nx.nro",
+            "/switch/ultrakill/assets/NxPort/boot-content.json",
+            "/switch/ultrakill/assets/NxPort/lang/de.tsv"
+        ],
+        "bytes": 3826710514,
+        "descomprimido": 3826668384,
+        "icono": "f52dec7e1ed7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
         "revisado": 6
     }
 }
