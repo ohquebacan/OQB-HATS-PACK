@@ -41,7 +41,7 @@ from collections import OrderedDict
 
 CATALOGO = "nx-links.json"
 # Sube cuando cambia lo que se saca de cada archivo: obliga a volver a abrirlos.
-REVISION = 4
+REVISION = 5
 ARCHIVO = "app-versions.json"
 ICONOS = "iconos"
 ICONOS_ZIP = "iconos.zip"
@@ -277,9 +277,18 @@ def envoltorio(nombres):
     primeras = {n.split("/", 1)[0] for n in nombres if "/" in n}
     if len(primeras) == 1 and all("/" in n for n in nombres):
         unica = primeras.pop()
-        if unica.lower() not in RAIZ:
+        # Como OQB Updater 5.4.4: solo es envoltorio si adentro trae carpetas
+        # de la raíz de la SD. Un port con su carpeta de juego sola arriba
+        # (SvR2011/pac/...) va tal cual.
+        adentro = {n.split("/")[1] for n in nombres if n.count("/") >= 2}
+        if unica.lower() not in RAIZ and adentro & RAIZ_APP:
             return unica + "/"
     return ""
+
+
+# Las que OQB Updater (extract::detectWrapperDir) toma como raíz de la SD.
+RAIZ_APP = {"atmosphere", "bootloader", "switch", "config", "Nintendo", "emuMMC", "sept", "warmboot_mariko", "payloads", "themes",
+            "games", "ReiNX", "sxos"}
 
 
 # Archivos que muchos zips comparten: no dicen qué app está instalada.
