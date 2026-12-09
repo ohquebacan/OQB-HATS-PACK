@@ -754,6 +754,34 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
         "revisado": 4
     },
+    "https://github.com/erobles546/apps/releases/download/new/G4-N.zip": {
+        "fecha": "2026-12-09T00:01:40Z",
+        "version": "new",
+        "marcas": [
+            "/switch/theft4-ultimate/gta4.toml"
+        ],
+        "bytes": 1401,
+        "descomprimido": 2862,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 4
+    },
+    "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip": {
+        "fecha": "2026-12-09T00:01:40Z",
+        "version": "new",
+        "marcas": [
+            "/switch/theft4-ultimate/gta4.toml"
+        ],
+        "bytes": 1401,
+        "descomprimido": 2797,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip": {
         "fecha": "2026-12-08T23:38:04Z",
         "version": "",
