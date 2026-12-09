@@ -463,7 +463,6 @@
         "Burnout 3: Takedown [Actualización 0.2.4] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip",
         "Burnout 3: Takedown [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip",
         "Skate 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip",
-        "Ultrakill": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip",
         "Def Jam: Fight For NY": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip",
         "Def Jam: Fight For NY [Pantalla ancha] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DJ-Ancha.zip",
         "Ultimate Spider-Man": "https://github.com/erobles546/apps/releases/download/new/U-ES.zip",
@@ -1670,14 +1669,6 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fifa-street-portada.jpg",
             "creditos": "xsaja",
-            "version": "0.1.0"
-        },
-        "Ultrakill": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
-            "creditos": "Dimasick-git",
             "version": "0.1.0"
         },
         "Def Jam: Fight For NY": {
@@ -4676,6 +4667,16 @@
             "version": "1.0.3",
             "actualizado": "2026-12-06",
             "destacado": true
+        },
+        "Ultrakill": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+            "creditos": "Dimasick-git",
+            "version": "2.0.0",
+            "actualizado": "2026-12-09"
         }
     },
     "ports_desactivados": {
@@ -5256,7 +5257,6 @@
         "https://github.com/erobles546/apps/releases/download/new/B-Update-0.2.4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://github.com/erobles546/apps/releases/download/new/B-Espanol.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/burnout-3.png",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/skate-3-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DEFJAM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DJ-Ancha.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/U-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultimate-spider-man.jpg",
@@ -5353,7 +5353,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UK.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg"
     },
     "ports": {
         "Shank 2": {
@@ -7626,13 +7628,6 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SKATE3.zip"
             ],
             "creditos": "SubterraneanHomesickAyan"
-        },
-        "Ultrakill": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ULTRAKILL.zip"
-            ],
-            "creditos": "Dimasick-git",
-            "version": "0.1.0"
         },
         "Def Jam: Fight For NY": {
             "partes": [
