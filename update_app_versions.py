@@ -41,7 +41,7 @@ from collections import OrderedDict
 
 CATALOGO = "nx-links.json"
 # Sube cuando cambia lo que se saca de cada archivo: obliga a volver a abrirlos.
-REVISION = 5
+REVISION = 6
 ARCHIVO = "app-versions.json"
 ICONOS = "iconos"
 ICONOS_ZIP = "iconos.zip"
@@ -421,8 +421,9 @@ def versiones_de_port(url, url_icono):
     quitar = envoltorio(nombres)
     propios = [n[len(quitar):] for n in nombres]
     # Primero el .nro del port: es lo que mejor dice que está instalado.
-    nros = ["/" + n.lstrip("/") for n in propios if n.lower().startswith("switch/") and n.lower().endswith(".nro")]
     propios_port = [n for n in propios if not ("/" + n.lstrip("/")).lower().startswith(COMPARTIDOS_PORTS)]
+    # Sin los compartidos: el Ounce2NX.nro de un port hacía ver instalados los demás.
+    nros = ["/" + n.lstrip("/") for n in propios_port if n.lower().startswith("switch/") and n.lower().endswith(".nro")]
     marcas = (nros[:1] + [m for m in marcas_de(propios_port) if m not in nros[:1]])[:3]
     salida = {"marcas": marcas} if marcas else {}
     salida["bytes"] = total
