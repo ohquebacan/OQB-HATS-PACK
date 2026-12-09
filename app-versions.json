@@ -6535,5 +6535,85 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
         "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
+        "fecha": "2026-12-07T01:57:35Z",
+        "version": "",
+        "marcas": [
+            "/DLC/52B7C1961DDC44C3F03C32EE0927BE54EEB5990554",
+            "/DLC/7EB63AE4F4F56ED80256DA17FE080E2C3D28AA4D54",
+            "/DLC/81F42D3FB0AD4AB110FF80B64CADCA38A1EEE1B954"
+        ],
+        "bytes": 2706820317,
+        "descomprimido": 3027852041,
+        "icono": "f8eeaf405726.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3139f38860f1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-2.zip": {
+        "fecha": "2026-12-07T02:00:32Z",
+        "version": "",
+        "marcas": [
+            "/default.xex",
+            "/movies/rtwmop.bik",
+            "/movies/titantron/050.bik"
+        ],
+        "bytes": 2735510585,
+        "descomprimido": 3027860626,
+        "icono": "f8eeaf405726.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-smackdown-vs-raw-2011-portada-v3.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3139f38860f1.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-1.zip": {
+        "fecha": "2026-12-07T04:51:51Z",
+        "version": "",
+        "marcas": [
+            "/atmosphere/contents/01F2D6C0A9E40000/game/af_chase.ff",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/af_chase_load.bik",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/airport.ff"
+        ],
+        "bytes": 2678531608,
+        "descomprimido": 2730968713,
+        "icono": "082481782da4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-2.zip": {
+        "fecha": "2026-12-07T04:55:00Z",
+        "version": "",
+        "marcas": [
+            "/atmosphere/contents/01F2D6C0A9E40000/game/af_caves.ff",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/af_caves_load.bik",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/airport_load.bik"
+        ],
+        "bytes": 2714346693,
+        "descomprimido": 2730968737,
+        "icono": "082481782da4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JX-3.zip": {
+        "fecha": "2026-12-07T04:58:52Z",
+        "version": "",
+        "marcas": [
+            "/atmosphere/contents/01F2D6C0A9E40000/game/afcaves_countdown_hires.bik",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/boneyard_load.bik",
+            "/atmosphere/contents/01F2D6C0A9E40000/game/cliffhanger.ff"
+        ],
+        "bytes": 2089022949,
+        "descomprimido": 2730968663,
+        "icono": "082481782da4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de9d252b1d9b.jpg",
+        "revisado": 4
     }
 }
