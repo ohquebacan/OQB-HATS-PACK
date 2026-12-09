@@ -582,9 +582,9 @@
         "revisado": 6
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-08T23:22:24Z",
-        "version": "v1.5.2",
-        "nro_version": "1.5.2",
+        "fecha": "2026-12-09T20:29:40Z",
+        "version": "v1.5.3",
+        "nro_version": "1.5.3",
         "icono": "279b56bb5046.jpg",
         "revisado": 6
     },
@@ -721,6 +721,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RG.zip": {
+        "fecha": "2026-12-09T20:27:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/recharged/recharged.nro",
+            "/switch/recharged/LICENSE",
+            "/switch/recharged/LICENSES/Apache-2.0.txt"
+        ],
+        "bytes": 1814405207,
+        "descomprimido": 1814386505,
+        "icono": "440e6cd4d02c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-strikers-charged-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b2bc7bb6bac5.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CK.zip": {
+        "fecha": "2026-12-09T20:28:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/cwkingdom_nx/cwkingdom_nx.nro",
+            "/switch/cwkingdom_nx/assets/ADBMobileConfig.json",
+            "/switch/cwkingdom_nx/assets/CharacterFaceAnim/BMO_BigActionReact.json"
+        ],
+        "bytes": 572886270,
+        "descomprimido": 572813032,
+        "icono": "725954909f59.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/card-wars-kingdom-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cdbd7a97185f.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip": {
         "fecha": "2026-12-08T23:55:05Z",
         "version": "",
@@ -813,32 +845,32 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5bd533033d01.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": {
-        "fecha": "2026-12-08T06:05:23Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PS-1.zip": {
+        "fecha": "2026-12-09T20:24:56Z",
         "version": "",
         "marcas": [
-            "/switch/nfsprostreet-nx/nfsprostreet.nro",
-            "/switch/nfsprostreet-nx/game_root/Movies/fe_bg_english_ntsc.vp6",
-            "/switch/nfsprostreet-nx/game_root/Movies/fmv01_career_intro_english_ntsc.vp6"
+            "/switch/prostreet-nx/nfsps.nro",
+            "/switch/prostreet-nx/cache/nfsmw_nativo_pipelines.bin",
+            "/switch/prostreet-nx/game_root/Movies/fe_bg_english_ntsc.vp6"
         ],
-        "bytes": 2198176779,
-        "descomprimido": 2785370460,
+        "bytes": 2783950435,
+        "descomprimido": 2783944615,
         "icono": "530159d0d590.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/26892638b649.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-2.zip": {
-        "fecha": "2026-12-08T06:07:47Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PS-2.zip": {
+        "fecha": "2026-12-09T20:26:38Z",
         "version": "",
         "marcas": [
-            "/switch/nfsprostreet-nx/game_root/default.xex",
-            "/switch/nfsprostreet-nx/game_root/Movies/attract_english_ntsc.vp6",
-            "/switch/nfsprostreet-nx/game_root/Movies/ea_bumper_english_ntsc.vp6"
+            "/switch/prostreet-nx/game_root/Movies/attract_english_ntsc.vp6",
+            "/switch/prostreet-nx/game_root/Movies/ea_bumper_english_ntsc.vp6",
+            "/switch/prostreet-nx/game_root/Movies/fmv02_career_extro_english_ntsc.vp6"
         ],
-        "bytes": 2407445184,
-        "descomprimido": 2783367725,
+        "bytes": 2783150632,
+        "descomprimido": 2783144662,
         "icono": "530159d0d590.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
