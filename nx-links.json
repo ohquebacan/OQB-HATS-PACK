@@ -180,6 +180,8 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Grand Theft Auto IV (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
         "Grand Theft Auto IV (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
+        "Grand Theft Auto IV [Normal (540-720p)] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/G4-N.zip",
+        "Grand Theft Auto IV [720p fijo (con OC 1224/614/1600)] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip",
         "Kane & Lynch: Dead Men": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip",
         "TimeSplitters 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip",
         "Need for Speed ProStreet (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip",
@@ -4480,6 +4482,29 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Normal (540-720p)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
+                    ],
+                    "grupo": "Rendimiento"
+                },
+                {
+                    "nombre": "720p fijo (con OC 1224/614/1600)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip"
+                    ],
+                    "grupo": "Rendimiento"
+                }
+            ],
             "creditos": "TheGabr0-AI · parche de Aibex",
             "version": "0.9.0-beta2"
         }
@@ -4929,6 +4954,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/G4-N.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kane-lynch-dead-men-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timesplitters-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/need-for-speed-prostreet-portada-b.jpg",
@@ -5326,7 +5353,31 @@
         "Grand Theft Auto IV": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Normal (540-720p)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
+                    ],
+                    "grupo": "Rendimiento"
+                },
+                {
+                    "nombre": "720p fijo (con OC 1224/614/1600)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip"
+                    ],
+                    "grupo": "Rendimiento"
+                }
             ],
             "creditos": "TheGabr0-AI · parche de Aibex",
             "version": "0.9.0-beta2"
