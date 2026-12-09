@@ -722,6 +722,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 4
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip": {
+        "fecha": "2026-12-08T23:55:05Z",
+        "version": "",
+        "marcas": [
+            "/switch/theft4-ultimate/theft4-ultimate.nro",
+            "/switch/theft4-ultimate/game_root/xbox360.rpf",
+            "/switch/theft4-ultimate/game_root/common.rpf"
+        ],
+        "bytes": 3707700113,
+        "descomprimido": 4183451969,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 4
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip": {
+        "fecha": "2026-12-08T23:56:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/theft4-ultimate/game_root/xbox360/audio/sfx/streamed_vehicles.rpf",
+            "/switch/theft4-ultimate/game_root/xbox360/data/cdimages/gtxd.img",
+            "/switch/theft4-ultimate/game_root/xbox360/data/cdimages/navmeshes.img"
+        ],
+        "bytes": 2844003634,
+        "descomprimido": 2899509344,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 4
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip": {
         "fecha": "2026-12-08T23:38:04Z",
         "version": "",
