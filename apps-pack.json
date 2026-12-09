@@ -3,12 +3,12 @@
  "base": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/apps-pack/",
  "packs": {
   "OQB-HATS-PACK-23.0.zip": [
-   "sphaira-f94e37f1",
-   "sys-clk-52e8d452",
+   "sphaira-f7b335c4",
+   "sys-clk-4d7f6fbe",
    "emuiibo-c7afd7a9",
    "missioncontrol-6186ad2f",
    "sys-patch-1d2b01f9",
-   "ultrahand-814bc8dd",
+   "ultrahand-57110235",
    "noexes-f197e006",
    "breeze-441139a7",
    "breezehand-4fc170ed",
@@ -21,8 +21,8 @@
    "status-monitor-7aaafc2e",
    "fpslocker-b3fb593f",
    "ovl-sysmodules-6ec94c3d",
-   "akira-e765c2f4",
-   "jksv-604202ea",
+   "akira-8986920a",
+   "jksv-6ff12ae8",
    "checkpoint-7675064d",
    "linkalho-4a4bba46",
    "themezer-45d541ab",
@@ -36,13 +36,13 @@
    "reset-parental-bd0feea0"
   ],
   "OQB-HATS-PACK-OC-23.0.zip": [
-   "sphaira-f94e37f1",
+   "sphaira-f7b335c4",
    "horizon-oc-6d020620",
    "saltynx-4aca4277",
    "emuiibo-c7afd7a9",
    "missioncontrol-6186ad2f",
    "sys-patch-1d2b01f9",
-   "ultrahand-814bc8dd",
+   "ultrahand-57110235",
    "noexes-f197e006",
    "breeze-441139a7",
    "breezehand-4fc170ed",
@@ -57,8 +57,8 @@
    "reversenx-rt-d484a062",
    "saltynx-tool-bca7f6b0",
    "ovl-sysmodules-6ec94c3d",
-   "akira-e765c2f4",
-   "jksv-604202ea",
+   "akira-8986920a",
+   "jksv-6ff12ae8",
    "checkpoint-7675064d",
    "linkalho-4a4bba46",
    "themezer-45d541ab",
@@ -74,44 +74,44 @@
   ]
  },
  "apps": {
-  "sphaira-f94e37f1": {
+  "sphaira-f7b335c4": {
    "nombre": "sphaira",
    "tipo": "Menú Homebrew",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "principal": "switch/sphaira/sphaira.nro",
-   "zip": "sphaira-f94e37f1.zip",
-   "bytes": 4918566,
+   "zip": "sphaira-f7b335c4.zip",
+   "bytes": 4935416,
    "reinicio": false,
    "archivos": [
     [
      "hbmenu.nro",
-     "a5a11b20",
-     5651693,
+     "afad28db",
+     5670621,
      0,
-     "1.1.1"
+     "1.1.2"
     ],
     [
      "switch/sphaira/sphaira.nro",
-     "a5a11b20",
-     5651693,
+     "afad28db",
+     5670621,
      0,
-     "1.1.1"
+     "1.1.2"
     ]
    ]
   },
-  "sys-clk-52e8d452": {
+  "sys-clk-4d7f6fbe": {
    "nombre": "sys-clk",
    "tipo": "Sysmodule y overlay",
-   "version": "2.0.1",
+   "version": "2.0.2",
    "principal": "switch/.overlays/sys-clk-overlay.ovl",
-   "zip": "sys-clk-52e8d452.zip",
-   "bytes": 3425896,
+   "zip": "sys-clk-4d7f6fbe.zip",
+   "bytes": 3454792,
    "reinicio": true,
    "archivos": [
     [
      "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
-     "149077b0",
-     173787,
+     "6f55ce11",
+     174135,
      0,
      ""
     ],
@@ -131,17 +131,17 @@
     ],
     [
      "switch/sys-clk-manager.nro",
-     "501ccd8f",
-     7581337,
+     "2752a51e",
+     7622297,
      0,
-     "2.0.1"
+     "2.0.2"
     ],
     [
      "switch/.overlays/sys-clk-overlay.ovl",
-     "7e74b03b",
-     352312,
+     "0b33cc9e",
+     356408,
      0,
-     "2.0.1"
+     "2.0.2"
     ]
    ]
   },
@@ -339,26 +339,26 @@
     ]
    ]
   },
-  "ultrahand-814bc8dd": {
+  "ultrahand-57110235": {
    "nombre": "Ultrahand",
    "tipo": "Menú de overlays",
-   "version": "2.5.4",
+   "version": "2.6.5",
    "principal": "switch/.overlays/ovlmenu.ovl",
-   "zip": "ultrahand-814bc8dd.zip",
-   "bytes": 654949,
+   "zip": "ultrahand-57110235.zip",
+   "bytes": 755361,
    "reinicio": true,
    "archivos": [
     [
      "atmosphere/contents/420000000007E51A/exefs.nsp",
-     "f07c2c92",
-     21170,
+     "23395bd6",
+     21194,
      0,
      ""
     ],
     [
      "atmosphere/contents/420000000007E51A/toolbox.json",
-     "943311fe",
-     113,
+     "65ff5233",
+     118,
      0,
      ""
     ],
@@ -371,7 +371,7 @@
     ],
     [
      "atmosphere/contents/420000000007E51B/exefs.nsp",
-     "3203ad40",
+     "78703237",
      9803,
      0,
      ""
@@ -385,14 +385,14 @@
     ],
     [
      "switch/.overlays/ovlmenu.ovl",
-     "c119fc58",
-     1077308,
+     "c16a8f88",
+     1175612,
      0,
-     "2.5.4"
+     "2.6.5"
     ],
     [
      "switch/Ultrahand-Reload/Ultrahand-Reload.nro",
-     "a219ea38",
+     "5cb147d9",
      90906,
      0,
      "1.0.1"
@@ -1028,40 +1028,40 @@
     ]
    ]
   },
-  "akira-e765c2f4": {
+  "akira-8986920a": {
    "nombre": "Akira",
    "tipo": "App",
-   "version": "0.7.0",
+   "version": "1.0.7",
    "principal": "switch/akira.nro",
-   "zip": "akira-e765c2f4.zip",
-   "bytes": 9490016,
+   "zip": "akira-8986920a.zip",
+   "bytes": 11912103,
    "reinicio": false,
    "archivos": [
     [
      "switch/akira.nro",
-     "e0fffcec",
-     21310104,
+     "65d48541",
+     24559768,
      0,
-     "0.7.0"
+     "1.0.7"
     ]
    ],
-   "catalogo": "https://github.com/xlanor/akira/releases/latest/download/akira.nro"
+   "catalogo": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro"
   },
-  "jksv-604202ea": {
+  "jksv-6ff12ae8": {
    "nombre": "JKSV BACÁN",
    "tipo": "Partidas",
-   "version": "3.4 OQB",
+   "version": "3.8 OQB",
    "principal": "switch/JKSV.nro",
-   "zip": "jksv-604202ea.zip",
-   "bytes": 4990515,
+   "zip": "jksv-6ff12ae8.zip",
+   "bytes": 5001679,
    "reinicio": false,
    "archivos": [
     [
      "switch/JKSV.nro",
-     "a2d1036b",
-     11233636,
+     "a04f9a58",
+     11262308,
      0,
-     "3.4 OQB"
+     "3.8 OQB"
     ]
    ],
    "catalogo": "https://github.com/ohquebacan/JKSV-BACAN/releases/latest/download/JKSV.nro"
