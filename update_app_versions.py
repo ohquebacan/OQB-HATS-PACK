@@ -67,7 +67,20 @@ def urls_de_apps():
             urls += [u for u in seccion.values() if isinstance(u, str) and u not in urls]
     # Los ports que son un NSP (5.2.1): solo su tamaño y su portada.
     urls += [u for u in urls_nsp(catalogo) if u not in urls]
+    urls += [u for u in zips_de_ports_nsp(catalogo) if u not in urls]
     return urls
+
+
+def zips_de_ports_nsp(catalogo):
+    # Los zips de un port de "ports_nsp" (SmackDown, MW2: datos + NSP) no
+    # pasan por apps_ports: sin esto quedaban sin tamaño y la app no mostraba
+    # los GB ni podía revisar el espacio.
+    salida = []
+    for datos in (catalogo.get("ports_nsp") or {}).values():
+        for u in (datos.get("partes") or []) if isinstance(datos, dict) else []:
+            if isinstance(u, str) and not u.lower().endswith(".nsp") and u not in salida:
+                salida.append(u)
+    return salida
 
 
 def urls_nsp(catalogo):
@@ -443,6 +456,7 @@ def main():
     with open(CATALOGO, encoding="utf-8") as fichero:
         catalogo = json.load(fichero, object_pairs_hook=OrderedDict)
     ports = set((catalogo.get("apps_ports") or {}).values())
+    ports |= set(zips_de_ports_nsp(catalogo))
     iconos_ports = catalogo.get("iconos_ports") or {}
     nsps = set(urls_nsp(catalogo))
 
