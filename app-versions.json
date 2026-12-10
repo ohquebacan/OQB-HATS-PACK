@@ -721,6 +721,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/XH.zip": {
+        "fecha": "2026-12-10T20:54:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/xash3d/xash.nro",
+            "/switch/xash3d/libref_soft.so",
+            "/switch/xash3d/libmenu.so"
+        ],
+        "bytes": 482120681,
+        "descomprimido": 481487667,
+        "icono": "227328425826.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/395159f03511.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/SP.zip": {
         "fecha": "2026-12-10T08:54:47Z",
         "version": "new",
@@ -6716,6 +6732,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG.nsp": {
+        "fecha": "2026-12-10T21:02:09Z",
+        "version": "",
+        "bytes": 280792,
+        "icono": "b37d5e70da64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -6874,6 +6900,54 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip": {
+        "fecha": "2026-12-10T20:55:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/mgsv-nx/mgsv-nx.nro",
+            "/switch/mgsv-nx/deko3d_glsl.bin",
+            "/switch/mgsv-nx/deko3d_shaders.bin"
+        ],
+        "bytes": 4415374698,
+        "descomprimido": 4415263958,
+        "icono": "b37d5e70da64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip": {
+        "fecha": "2026-12-10T20:59:26Z",
+        "version": "",
+        "marcas": [
+            "/switch/mgsv-nx/game_root/master/c3b/61daeecd9e8332d8.dat",
+            "/switch/mgsv-nx/game_root/master/c3b/61daf838ad3250fd.dat",
+            "/switch/mgsv-nx/game_root/master/c3b/61daf8bdba38176b.dat"
+        ],
+        "bytes": 4487473726,
+        "descomprimido": 4487457724,
+        "icono": "b37d5e70da64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip": {
+        "fecha": "2026-12-10T21:02:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/mgsv-nx/dlc/4B4E085E0F0000A2",
+            "/switch/mgsv-nx/dlc/4B4E085E0F0000A3",
+            "/switch/mgsv-nx/dlc/4B4E085E0F0000A4"
+        ],
+        "bytes": 4312511302,
+        "descomprimido": 4312510464,
+        "icono": "b37d5e70da64.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
         "revisado": 6
     }
 }
