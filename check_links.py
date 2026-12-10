@@ -39,6 +39,9 @@ def recorrer(nodo, camino=()):
     recorrer solo el primer nivel dejaría enlaces sin comprobar."""
     if isinstance(nodo, dict):
         for clave, valor in nodo.items():
+            # "cfws" es el aviso para versiones viejas de la app: su enlace no existe a propósito.
+            if camino == () and clave == "cfws":
+                continue
             yield from recorrer(valor, camino + (clave,))
     elif isinstance(nodo, str) and nodo.startswith(("http://", "https://")):
         yield camino, nodo

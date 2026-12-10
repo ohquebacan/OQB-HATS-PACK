@@ -4,6 +4,11 @@
     },
     "cfws": {
         "Atmosphere": {
+            "Actualiza OQB Updater en Herramientas para descargar el pack": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/actualiza-oqb-updater.zip"
+        }
+    },
+    "cfws_v2": {
+        "Atmosphere": {
             "OQB HATS PACK 23.5 · AMS 1.12.2": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-23.0.zip",
             "OVERCLOCK HATSPACK 23.5 · AMS 1.12.2": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-OC-23.0.zip"
         }
