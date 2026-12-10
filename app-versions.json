@@ -721,6 +721,132 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip": {
+        "fecha": "2026-12-10T04:34:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/daytona/daytona.nro",
+            "/switch/daytona/daytona.zip"
+        ],
+        "bytes": 27220661,
+        "descomprimido": 27220383,
+        "icono": "34dbd021d6ab.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/daytona-usa-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/de601e79fb0e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip": {
+        "fecha": "2026-12-10T04:34:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/MKDS_RE_NX/MKDS_RE_NX-v1.0.0.nro",
+            "/switch/MKDS_RE_NX/mkds.nds"
+        ],
+        "bytes": 52697722,
+        "descomprimido": 52697418,
+        "icono": "c982183ab91c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-ds-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/612611310884.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip": {
+        "fecha": "2026-12-10T04:34:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/papers_please/papersplease_nx.nro",
+            "/switch/papers_please/assets/Version.txt",
+            "/switch/papers_please/assets/bin/Data/95feb564ef846074f99f8fde685a29d1"
+        ],
+        "bytes": 74525686,
+        "descomprimido": 74517804,
+        "icono": "3745b82d844e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/papers-please-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a5997ff53fcd.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZH.zip": {
+        "fecha": "2026-12-10T04:34:37Z",
+        "version": "",
+        "marcas": [
+            "/switch/ZeldaRotH/ZeldaRotH_nx.nro",
+            "/switch/ZeldaRotH/config/system.dat",
+            "/switch/ZeldaRotH/data/images/effects/buisson.png"
+        ],
+        "bytes": 143356652,
+        "descomprimido": 143286202,
+        "icono": "209b9e00a8f7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-return-of-the-hylian-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4736fbec8fbb.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZO.zip": {
+        "fecha": "2026-12-10T04:34:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/ZeldaOLB/ZeldaOLB_nx.nro",
+            "/switch/ZeldaOLB/config/system.dat",
+            "/switch/ZeldaOLB/data/images/effects/buisson.png"
+        ],
+        "bytes": 232040352,
+        "descomprimido": 231944940,
+        "icono": "9d27f0c5f2ce.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-oni-link-begins-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/07023eb640c7.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-1.zip": {
+        "fecha": "2026-12-10T04:37:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/nier-nx/nier-nx.nro",
+            "/switch/nier-nx/dlc/B5849AE068830A162D28A72C2E07667A19BCD61853",
+            "/switch/nier-nx/game_root/media/layer2.cpk"
+        ],
+        "bytes": 3526822610,
+        "descomprimido": 3526821414,
+        "icono": "12d5710148c0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nier-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a2a31d053406.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-2.zip": {
+        "fecha": "2026-12-10T04:39:09Z",
+        "version": "",
+        "marcas": [
+            "/switch/nier-nx/cache/vfs_index_game_root.bin",
+            "/switch/nier-nx/deko3d_glsl.bin",
+            "/switch/nier-nx/deko3d_shaders.bin"
+        ],
+        "bytes": 3473120402,
+        "descomprimido": 3473118714,
+        "icono": "12d5710148c0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nier-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a2a31d053406.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip": {
+        "fecha": "2026-12-10T04:35:42Z",
+        "version": "",
+        "marcas": [
+            "/switch/psiops/PsiOps-Switch-v0.1.0.nro",
+            "/switch/psiops/data/global/GLOBAL.XBox",
+            "/switch/psiops/data/global/MAINDW.XBox"
+        ],
+        "bytes": 2827331098,
+        "descomprimido": 2827267618,
+        "icono": "29ccef90f7ea.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psi-ops-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2ee8d731dfa8.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RG.zip": {
         "fecha": "2026-12-09T20:27:43Z",
         "version": "",
