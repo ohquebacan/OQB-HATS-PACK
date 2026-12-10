@@ -6212,16 +6212,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f454713c9ec.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-1.zip": {
-        "fecha": "2026-12-05T07:15:23Z",
-        "version": "new",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DW.zip": {
+        "fecha": "2026-12-10T04:58:23Z",
+        "version": "",
         "marcas": [
             "/switch/deadpool-nx/deadpool.nro",
             "/switch/deadpool-nx/deadpool.toml",
             "/switch/deadpool-nx/deko3d_glsl.bin"
         ],
-        "bytes": 2014818236,
-        "descomprimido": 2288105473,
+        "bytes": 2288535361,
+        "descomprimido": 2288275263,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
@@ -6261,13 +6261,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip": {
-        "fecha": "2026-12-05T07:15:44Z",
+        "fecha": "2026-12-10T05:00:27Z",
         "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.toml"
         ],
-        "bytes": 535,
-        "descomprimido": 771,
+        "bytes": 2769,
+        "descomprimido": 2607,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
@@ -6275,13 +6275,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip": {
-        "fecha": "2026-12-05T07:15:44Z",
+        "fecha": "2026-12-10T04:59:54Z",
         "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.toml"
         ],
-        "bytes": 532,
-        "descomprimido": 771,
+        "bytes": 2769,
+        "descomprimido": 2607,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
@@ -6289,13 +6289,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip": {
-        "fecha": "2026-12-05T07:15:44Z",
+        "fecha": "2026-12-10T04:59:54Z",
         "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.toml"
         ],
-        "bytes": 534,
-        "descomprimido": 771,
+        "bytes": 2769,
+        "descomprimido": 2607,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
@@ -6303,13 +6303,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip": {
-        "fecha": "2026-12-05T07:15:44Z",
+        "fecha": "2026-12-10T04:59:54Z",
         "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.toml"
         ],
-        "bytes": 534,
-        "descomprimido": 771,
+        "bytes": 2768,
+        "descomprimido": 2606,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
@@ -6317,13 +6317,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip": {
-        "fecha": "2026-12-05T07:15:44Z",
+        "fecha": "2026-12-10T04:59:54Z",
         "version": "new",
         "marcas": [
             "/switch/deadpool-nx/deadpool.toml"
         ],
-        "bytes": 535,
-        "descomprimido": 771,
+        "bytes": 2768,
+        "descomprimido": 2606,
         "icono": "1c006c3cf437.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
