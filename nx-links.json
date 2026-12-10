@@ -4920,7 +4920,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
             "creditos": "yassinsolim",
             "version": "0.3.2",
-            "actualizado": "2026-12-10"
+            "actualizado": "2026-12-10",
+            "destacado": true
         },
         "Metal Gear Solid V: The Phantom Pain": {
             "partes": [
@@ -4931,7 +4932,8 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
             "version": "0.1.0",
-            "actualizado": "2026-12-10"
+            "actualizado": "2026-12-10",
+            "destacado": true
         }
     },
     "ports_desactivados": {
