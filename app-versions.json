@@ -6812,16 +6812,64 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AX.zip": {
-        "fecha": "2026-12-10T09:33:45Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-1.zip": {
+        "fecha": "2026-12-10T15:49:25Z",
+        "version": "",
+        "marcas": [
+            "/aw-nx/bin/aw.nro",
+            "/aw-nx/bin/awmp.nro",
+            "/aw-nx/bin/awmp17.nro"
+        ],
+        "bytes": 6705163516,
+        "descomprimido": 6705161114,
+        "icono": "3695ff75e69d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-2.zip": {
+        "fecha": "2026-12-10T15:53:44Z",
+        "version": "",
+        "marcas": [
+            "/aw-nx/dlc/8A2470FBF19D731200173C75D0833477856FDCF741",
+            "/aw-nx/dlc/9A19356F66A63B8F93AF8E136E902029E6B35BBC41",
+            "/aw-nx/dlc/9AA9341EAFA0BD71B858035DC1ED7A13B522542641"
+        ],
+        "bytes": 5921916608,
+        "descomprimido": 5921914880,
+        "icono": "3695ff75e69d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-3.zip": {
+        "fecha": "2026-12-10T15:59:02Z",
+        "version": "",
+        "marcas": [
+            "/aw-nx/dlc/content/0000000000000000/41560914/00000002/4156091407406280",
+            "/aw-nx/dlc/D045ECA0C4DC58E779EB1694E044F1D70BCC370A41",
+            "/aw-nx/dlc/D1D88214016A09FBFEFC69BE7ECB4594366C8C2341"
+        ],
+        "bytes": 4775724948,
+        "descomprimido": 4775688394,
+        "icono": "3695ff75e69d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-4.zip": {
+        "fecha": "2026-12-10T16:14:31Z",
         "version": "",
         "marcas": [
             "/switch/aw-nx/aw-nx.nro",
-            "/aw-nx/bin/aw.nro",
-            "/aw-nx/bin/awmp.nro"
+            "/aw-nx/game/imagefile13.pak",
+            "/aw-nx/game/imagefile14.pak"
         ],
-        "bytes": 23192866530,
-        "descomprimido": 23192508714,
+        "bytes": 5790061752,
+        "descomprimido": 5789744326,
         "icono": "3695ff75e69d.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
