@@ -6706,6 +6706,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6b9bcde6eb67.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AW.nsp": {
+        "fecha": "2026-12-10T08:51:01Z",
+        "version": "",
+        "bytes": 264408,
+        "icono": "3695ff75e69d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -6800,6 +6810,22 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ultrakill-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/054964d2ae29.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AX.zip": {
+        "fecha": "2026-12-10T09:33:45Z",
+        "version": "",
+        "marcas": [
+            "/switch/aw-nx/aw-nx.nro",
+            "/aw-nx/bin/aw.nro",
+            "/aw-nx/bin/awmp.nro"
+        ],
+        "bytes": 23192866530,
+        "descomprimido": 23192508714,
+        "icono": "3695ff75e69d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd0c87892b8.jpg",
         "revisado": 6
     }
 }
