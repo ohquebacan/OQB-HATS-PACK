@@ -178,6 +178,7 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "3D Pinball: Space Cadet": "https://github.com/erobles546/apps/releases/download/new/SP.zip",
         "Splinter Cell: Chaos Theory": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip",
         "Gran Turismo 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip",
         "Daytona USA": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip",
@@ -4718,6 +4719,15 @@
                     ]
                 }
             }
+        },
+        "3D Pinball: Space Cadet": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SP.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-cadet-pinball-portada.jpg",
+            "creditos": "averne",
+            "version": "1.1.1",
+            "actualizado": "2026-12-10"
         }
     },
     "ports_cambios": {
@@ -5173,6 +5183,7 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-cadet-pinball-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/daytona-usa-portada.jpg",
@@ -5580,6 +5591,14 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "3D Pinball: Space Cadet": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SP.zip"
+            ],
+            "creditos": "averne",
+            "version": "1.1.1",
+            "actualizado": "2026-12-10"
         },
         "Splinter Cell: Chaos Theory": {
             "partes": [
