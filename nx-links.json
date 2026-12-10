@@ -534,9 +534,6 @@
         "Deadpool (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip",
         "Deadpool [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip",
         "Deadpool [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip",
-        "Deadpool [Italiano] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip",
-        "Deadpool [Alemán] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip",
-        "Deadpool [Francés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip",
         "Gears of War 1 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DZ-1.zip",
         "Gears of War 1 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
         "Gears of War 1 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
@@ -2044,27 +2041,6 @@
                     "nombre": "Inglés",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Italiano",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Alemán",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Francés",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip"
                     ],
                     "grupo": "Idioma"
                 }
@@ -5411,9 +5387,6 @@
         "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DP-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
@@ -8185,27 +8158,6 @@
                     "nombre": "Inglés",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/DP-EN.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Italiano",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Alemán",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip"
-                    ],
-                    "grupo": "Idioma"
-                },
-                {
-                    "nombre": "Francés",
-                    "partes": [
-                        "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip"
                     ],
                     "grupo": "Idioma"
                 }
