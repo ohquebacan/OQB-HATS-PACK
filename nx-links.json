@@ -178,6 +178,7 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Half-Life": "https://github.com/erobles546/apps/releases/download/new/XH.zip",
         "3D Pinball: Space Cadet": "https://github.com/erobles546/apps/releases/download/new/SP.zip",
         "Splinter Cell: Chaos Theory": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip",
         "Gran Turismo 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip",
@@ -4728,6 +4729,15 @@
             "creditos": "averne",
             "version": "1.1.1",
             "actualizado": "2026-12-10"
+        },
+        "Half-Life": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-portada.jpg",
+            "creditos": "Flying With Gauss",
+            "version": "0.21",
+            "actualizado": "2026-12-10"
         }
     },
     "ports_cambios": {
@@ -4909,6 +4919,17 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
             "creditos": "yassinsolim",
             "version": "0.3.2",
+            "actualizado": "2026-12-10"
+        },
+        "Metal Gear Solid V: The Phantom Pain": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+            "version": "0.1.0",
             "actualizado": "2026-12-10"
         }
     },
@@ -5205,6 +5226,7 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-cadet-pinball-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
@@ -5602,7 +5624,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg"
     },
     "ports": {
         "Shank 2": {
@@ -5619,6 +5645,14 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Half-Life": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XH.zip"
+            ],
+            "creditos": "Flying With Gauss",
+            "version": "0.21",
+            "actualizado": "2026-12-10"
         },
         "3D Pinball: Space Cadet": {
             "partes": [
