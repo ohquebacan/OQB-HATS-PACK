@@ -721,6 +721,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip": {
+        "fecha": "2026-12-10T07:25:01Z",
+        "version": "",
+        "marcas": [
+            "/switch/moonengine/moonengine.nro"
+        ],
+        "bytes": 29149093,
+        "descomprimido": 29148931,
+        "icono": "f3b0f9ada4f2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1a37ea2bbd19.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip": {
         "fecha": "2026-12-10T04:34:22Z",
         "version": "",
