@@ -721,6 +721,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip": {
+        "fecha": "2026-12-10T07:44:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/scct/scct.nro",
+            "/switch/scct/game/adv/LoadingScreenEffectTexture.raw",
+            "/switch/scct/game/adv/Packages/Sounds/AQU03.hds"
+        ],
+        "bytes": 5794503111,
+        "descomprimido": 5794212517,
+        "icono": "77a4ab38043a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5ca56273f8fa.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip": {
         "fecha": "2026-12-10T07:25:01Z",
         "version": "",
