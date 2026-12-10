@@ -178,8 +178,8 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-        "Splinter Cell: Chaos Theory": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip",
-        "Gran Turismo 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip",
+        "Splinter Cell: Chaos Theory": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip",
+        "Gran Turismo 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip",
         "Daytona USA": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip",
         "Mario Kart DS": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip",
         "Papers, Please": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip",
@@ -4693,7 +4693,7 @@
         },
         "Gran Turismo 4": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
             "creditos": "CastleLine",
@@ -4702,12 +4702,22 @@
         },
         "Splinter Cell: Chaos Theory": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
             "creditos": "itouchdennis",
-            "version": "0.3.0",
-            "actualizado": "2026-12-10"
+            "version": "0.4.0",
+            "actualizado": "2026-12-10",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip"
+                    ],
+                    "archivos": [
+                        "switch/scct/scct.nro"
+                    ]
+                }
+            }
         }
     },
     "ports_cambios": {
@@ -5163,8 +5173,8 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gran-turismo-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/daytona-usa-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-ds-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/papers-please-portada.jpg",
@@ -5573,15 +5583,25 @@
         },
         "Splinter Cell: Chaos Theory": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip"
             ],
             "creditos": "itouchdennis",
-            "version": "0.3.0",
-            "actualizado": "2026-12-10"
+            "version": "0.4.0",
+            "actualizado": "2026-12-10",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CX.zip"
+                    ],
+                    "archivos": [
+                        "switch/scct/scct.nro"
+                    ]
+                }
+            }
         },
         "Gran Turismo 4": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GN.zip"
             ],
             "creditos": "CastleLine",
             "version": "0.5.2",
