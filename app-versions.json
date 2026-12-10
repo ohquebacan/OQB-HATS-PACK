@@ -6288,48 +6288,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/DP-IT.zip": {
-        "fecha": "2026-12-10T04:59:54Z",
-        "version": "new",
-        "marcas": [
-            "/switch/deadpool-nx/deadpool.toml"
-        ],
-        "bytes": 2769,
-        "descomprimido": 2607,
-        "icono": "1c006c3cf437.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/DP-DE.zip": {
-        "fecha": "2026-12-10T04:59:54Z",
-        "version": "new",
-        "marcas": [
-            "/switch/deadpool-nx/deadpool.toml"
-        ],
-        "bytes": 2768,
-        "descomprimido": 2606,
-        "icono": "1c006c3cf437.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/DP-FR.zip": {
-        "fecha": "2026-12-10T04:59:54Z",
-        "version": "new",
-        "marcas": [
-            "/switch/deadpool-nx/deadpool.toml"
-        ],
-        "bytes": 2768,
-        "descomprimido": 2606,
-        "icono": "1c006c3cf437.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/deadpool.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7d00a7641cc2.jpg",
-        "revisado": 6
-    },
     "https://github.com/erobles546/apps/releases/download/new/DZ-1.zip": {
         "fecha": "2026-12-07T03:23:46Z",
         "version": "new",
