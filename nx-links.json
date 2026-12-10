@@ -178,6 +178,14 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Daytona USA": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip",
+        "Mario Kart DS": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip",
+        "Papers, Please": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip",
+        "The Legend of Zelda: Return of the Hylian": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZH.zip",
+        "The Legend of Zelda: Oni Link Begins": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZO.zip",
+        "NieR (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-1.zip",
+        "NieR (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-2.zip",
+        "Psi-Ops: The Mindgate Conspiracy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip",
         "Mario Strikers Charged": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RG.zip",
         "Adventure Time: Card Wars Kingdom": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CK.zip",
         "Grand Theft Auto IV (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
@@ -4516,6 +4524,69 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/card-wars-kingdom-portada.jpg",
             "creditos": "simplePsyduck",
             "version": "1.0"
+        },
+        "Daytona USA": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/daytona-usa-portada.jpg",
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-09"
+        },
+        "Mario Kart DS": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-ds-portada.jpg",
+            "creditos": "xFlippy",
+            "version": "1.0.0",
+            "actualizado": "2026-12-09"
+        },
+        "Papers, Please": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/papers-please-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-09"
+        },
+        "The Legend of Zelda: Return of the Hylian": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-return-of-the-hylian-portada.jpg",
+            "creditos": "Worthis",
+            "version": "7.8.0.1",
+            "actualizado": "2026-12-09"
+        },
+        "The Legend of Zelda: Oni Link Begins": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZO.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-oni-link-begins-portada.jpg",
+            "creditos": "Worthis",
+            "version": "4.8.0.1",
+            "actualizado": "2026-12-09"
+        },
+        "NieR": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nier-portada.jpg",
+            "creditos": "LoLrD",
+            "version": "1.0.2",
+            "actualizado": "2026-12-09"
+        },
+        "Psi-Ops: The Mindgate Conspiracy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psi-ops-portada.jpg",
+            "version": "0.1",
+            "actualizado": "2026-12-09"
         }
     },
     "ports_cambios": {
@@ -4971,6 +5042,14 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/daytona-usa-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-ds-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/papers-please-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-return-of-the-hylian-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-oni-link-begins-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nier-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nier-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psi-ops-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-strikers-charged-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/card-wars-kingdom-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
@@ -5371,6 +5450,62 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Daytona USA": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DA.zip"
+            ],
+            "creditos": "Thorhax",
+            "version": "1.2.0",
+            "actualizado": "2026-12-09"
+        },
+        "Mario Kart DS": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MD.zip"
+            ],
+            "creditos": "xFlippy",
+            "version": "1.0.0",
+            "actualizado": "2026-12-09"
+        },
+        "Papers, Please": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PZ.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-09"
+        },
+        "The Legend of Zelda: Return of the Hylian": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZH.zip"
+            ],
+            "creditos": "Worthis",
+            "version": "7.8.0.1",
+            "actualizado": "2026-12-09"
+        },
+        "The Legend of Zelda: Oni Link Begins": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZO.zip"
+            ],
+            "creditos": "Worthis",
+            "version": "4.8.0.1",
+            "actualizado": "2026-12-09"
+        },
+        "NieR": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NI-2.zip"
+            ],
+            "creditos": "LoLrD",
+            "version": "1.0.2",
+            "actualizado": "2026-12-09"
+        },
+        "Psi-Ops: The Mindgate Conspiracy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip"
+            ],
+            "version": "0.1",
+            "actualizado": "2026-12-09"
         },
         "Mario Strikers Charged": {
             "partes": [
