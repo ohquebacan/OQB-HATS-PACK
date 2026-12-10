@@ -861,16 +861,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2ee8d731dfa8.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RG.zip": {
-        "fecha": "2026-12-09T20:27:43Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MH.zip": {
+        "fecha": "2026-12-10T07:36:18Z",
         "version": "",
         "marcas": [
             "/switch/recharged/recharged.nro",
             "/switch/recharged/LICENSE",
             "/switch/recharged/LICENSES/Apache-2.0.txt"
         ],
-        "bytes": 1814405207,
-        "descomprimido": 1814386505,
+        "bytes": 1833379704,
+        "descomprimido": 1833358748,
         "icono": "440e6cd4d02c.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-strikers-charged-portada.jpg",
