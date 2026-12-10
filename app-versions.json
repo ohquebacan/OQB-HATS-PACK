@@ -6742,6 +6742,46 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SD.nsp": {
+        "fecha": "2026-12-10T21:32:43Z",
+        "version": "",
+        "bytes": 264408,
+        "icono": "12eb7d4d1912.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-the-hedgehog-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9c8edcf9058.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ST.nsp": {
+        "fecha": "2026-12-10T21:34:55Z",
+        "version": "",
+        "bytes": 196320,
+        "icono": "bda98a518615.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-tricky-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8d75cf56ea7.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SX.nsp": {
+        "fecha": "2026-12-10T21:35:55Z",
+        "version": "",
+        "bytes": 280792,
+        "icono": "41d26420aced.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d5dcd74a7bc6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/S3.nsp": {
+        "fecha": "2026-12-10T21:37:44Z",
+        "version": "",
+        "bytes": 297176,
+        "icono": "c1472109cea0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ea298d4dcf21.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -6948,6 +6988,70 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3bc40de93b9.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SD.zip": {
+        "fecha": "2026-12-10T21:32:42Z",
+        "version": "",
+        "marcas": [
+            "/switch/shadow/shadow.nro",
+            "/switch/shadow/game/PUT-THE-GAME-HERE.txt",
+            "/switch/shadow/game/Shadow the Hedgehog (USA) (En,Ja,Fr,De,Es,It).xiso.iso"
+        ],
+        "bytes": 2582754763,
+        "descomprimido": 2582719149,
+        "icono": "12eb7d4d1912.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-the-hedgehog-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f9c8edcf9058.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ST.zip": {
+        "fecha": "2026-12-10T21:34:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/opentricky/SSX Tricky.nro",
+            "/switch/opentricky/game/data/audio/alaska.big",
+            "/switch/opentricky/game/data/audio/aloha.big"
+        ],
+        "bytes": 3064027403,
+        "descomprimido": 3063971659,
+        "icono": "bda98a518615.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-tricky-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8d75cf56ea7.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SX.zip": {
+        "fecha": "2026-12-10T21:35:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/ssx-android/ssx-android.nro",
+            "/switch/ssx-android/PUT_YOUR_APK_HERE.txt",
+            "/switch/ssx-android/README.txt"
+        ],
+        "bytes": 1328454878,
+        "descomprimido": 1328452688,
+        "icono": "41d26420aced.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d5dcd74a7bc6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/S3.zip": {
+        "fecha": "2026-12-10T21:37:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/ssx3nx/SSX3NX.nro",
+            "/switch/ssx3nx/game/data/audio/audio.big",
+            "/switch/ssx3nx/game/data/audio/english.big"
+        ],
+        "bytes": 2356578427,
+        "descomprimido": 2356552669,
+        "icono": "c1472109cea0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ea298d4dcf21.jpg",
         "revisado": 6
     }
 }
