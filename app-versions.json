@@ -721,6 +721,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/SP.zip": {
+        "fecha": "2026-12-10T08:54:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/SpaceCadetPinball/SpaceCadetPinball.nro"
+        ],
+        "bytes": 18107030,
+        "descomprimido": 18106624,
+        "icono": "4e2095a8660c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-cadet-pinball-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/34a2b3fe7d0d.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": {
         "fecha": "2026-12-10T08:08:57Z",
         "version": "",
