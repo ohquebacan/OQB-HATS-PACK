@@ -1498,9 +1498,8 @@
         }
     },
     "firmware_aviso": {
-        "version": "23.5.0",
-        "soportado": true,
-        "warmboot_url": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-WARMBOOT-23.5.zip"
+        "version": "23.6.0",
+        "soportado": false
     },
     "iconos_acceso_directo": {
         "nextendo.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nextendo.jpg",
