@@ -6782,6 +6782,46 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/25d26e43d6fb.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.nsp": {
+        "fecha": "2026-12-11T20:15:41Z",
+        "version": "",
+        "bytes": 1492696,
+        "icono": "e50241e594bf.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/51208447cb5b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": {
+        "fecha": "2026-12-11T20:15:43Z",
+        "version": "",
+        "bytes": 1017560,
+        "icono": "d50f69f7de93.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": {
+        "fecha": "2026-12-11T20:15:45Z",
+        "version": "",
+        "bytes": 1459928,
+        "icono": "dc988e19c828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.nsp": {
+        "fecha": "2026-12-11T20:15:46Z",
+        "version": "",
+        "bytes": 575192,
+        "icono": "a4cefa700e8c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -7052,6 +7092,70 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ssx-3-cuadrada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/25d26e43d6fb.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.zip": {
+        "fecha": "2026-12-11T20:15:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/CastlevaniaNX/castlevania.nro",
+            "/switch/CastlevaniaNX/Castlevania - The Adventure ReBirth (USA) (WiiWare).wad",
+            "/switch/CastlevaniaNX/LICENSE"
+        ],
+        "bytes": 56447714,
+        "descomprimido": 56446516,
+        "icono": "e50241e594bf.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/51208447cb5b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.zip": {
+        "fecha": "2026-12-11T20:14:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/mw12/mw12.nro",
+            "/switch/mw12/game_root/$SystemUpdate/AvatarEditor.xex",
+            "/switch/mw12/game_root/$SystemUpdate/BiometricSetup.xex"
+        ],
+        "bytes": 3960033819,
+        "descomprimido": 3959246411,
+        "icono": "d50f69f7de93.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": {
+        "fecha": "2026-12-11T20:15:01Z",
+        "version": "",
+        "marcas": [
+            "/switch/3ds-nx/thelegendofzeldatriforce.nro",
+            "/3ds-nx/cache/0004000000176f00/shaders.bin",
+            "/3ds-nx/cache/0004000000176f00/shaders.idx"
+        ],
+        "bytes": 674317328,
+        "descomprimido": 674314884,
+        "icono": "dc988e19c828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": {
+        "fecha": "2026-12-11T20:15:19Z",
+        "version": "",
+        "marcas": [
+            "/switch/3ds-nx/acecombatassaulthorizonl.nro",
+            "/3ds-nx/cache/0004000000064900/shaders.bin",
+            "/3ds-nx/cache/0004000000064900/shaders.idx"
+        ],
+        "bytes": 734300810,
+        "descomprimido": 734298138,
+        "icono": "a4cefa700e8c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
         "revisado": 6
     }
 }
