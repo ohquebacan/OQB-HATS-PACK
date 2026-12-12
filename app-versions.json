@@ -721,6 +721,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": {
+        "fecha": "2026-12-11T20:15:19Z",
+        "version": "",
+        "marcas": [
+            "/switch/3ds-nx/acecombatassaulthorizonl.nro",
+            "/3ds-nx/cache/0004000000064900/shaders.bin",
+            "/3ds-nx/cache/0004000000064900/shaders.idx"
+        ],
+        "bytes": 734300810,
+        "descomprimido": 734298138,
+        "icono": "a4cefa700e8c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": {
         "fecha": "2026-12-12T09:48:45Z",
         "version": "",
@@ -6892,16 +6908,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.nsp": {
-        "fecha": "2026-12-11T20:15:46Z",
-        "version": "",
-        "bytes": 575192,
-        "icono": "a4cefa700e8c.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
-        "revisado": 6
-    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -7220,22 +7226,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
-        "revisado": 6
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": {
-        "fecha": "2026-12-11T20:15:19Z",
-        "version": "",
-        "marcas": [
-            "/switch/3ds-nx/acecombatassaulthorizonl.nro",
-            "/3ds-nx/cache/0004000000064900/shaders.bin",
-            "/3ds-nx/cache/0004000000064900/shaders.idx"
-        ],
-        "bytes": 734300810,
-        "descomprimido": 734298138,
-        "icono": "a4cefa700e8c.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
         "revisado": 6
     }
 }
