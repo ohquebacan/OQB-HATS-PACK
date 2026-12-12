@@ -3605,16 +3605,48 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a6281aa7b2d4.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3.zip": {
-        "fecha": "2026-12-06T08:32:18Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3-1.zip": {
+        "fecha": "2026-12-12T10:14:01Z",
         "version": "",
         "marcas": [
             "/switch/mw3-nx/COD_MW3.nro",
             "/switch/mw3-nx/COD_MW3_MP.nro",
             "/switch/mw3-nx/COD_MW3.toml"
         ],
-        "bytes": 8346806834,
-        "descomprimido": 8879731834,
+        "bytes": 2782268661,
+        "descomprimido": 3260471029,
+        "icono": "27059c877801.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/348dda5d6a75.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3-2.zip": {
+        "fecha": "2026-12-12T10:16:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/mw3-nx/README.md",
+            "/switch/mw3-nx/game/berlin_tvanamorphic.bik",
+            "/switch/mw3-nx/game/common_mp.ff"
+        ],
+        "bytes": 2782266993,
+        "descomprimido": 2786269801,
+        "icono": "27059c877801.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/348dda5d6a75.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MW3-3.zip": {
+        "fecha": "2026-12-12T10:19:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/mw3-nx/deko3d_glsl.bin",
+            "/switch/mw3-nx/game/castle_load.bik",
+            "/switch/mw3-nx/game/code_post_gfx.ff"
+        ],
+        "bytes": 2782268772,
+        "descomprimido": 2832991004,
         "icono": "27059c877801.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-portada.jpg",
