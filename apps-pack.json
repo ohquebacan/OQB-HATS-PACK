@@ -3,15 +3,15 @@
  "base": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/apps-pack/",
  "packs": {
   "OQB-HATS-PACK-23.0.zip": [
-   "sphaira-f7b335c4",
+   "sphaira-2b02e091",
    "sys-clk-4d7f6fbe",
    "emuiibo-c7afd7a9",
-   "missioncontrol-6186ad2f",
+   "missioncontrol-c40717ed",
    "sys-patch-1d2b01f9",
    "ultrahand-57110235",
    "noexes-f197e006",
-   "breeze-441139a7",
-   "breezehand-4fc170ed",
+   "breeze-8aa59a94",
+   "breezehand-350d09ec",
    "edizon-70381fc2",
    "nxthemes-e8ba5731",
    "dbi-6c1421f3",
@@ -21,13 +21,13 @@
    "status-monitor-7aaafc2e",
    "fpslocker-b3fb593f",
    "ovl-sysmodules-6ec94c3d",
-   "akira-8986920a",
+   "akira-e69bdb14",
    "jksv-6ff12ae8",
    "checkpoint-7675064d",
    "linkalho-4a4bba46",
-   "themezer-45d541ab",
-   "daybreak-ad966abd",
-   "haze-53bf58e8",
+   "themezer-7643be28",
+   "daybreak-0ebd24a2",
+   "haze-c61ba672",
    "battery-desync-d7d6f209",
    "90dns-b7574a8f",
    "90dns-tester-a3c2c563",
@@ -36,16 +36,16 @@
    "reset-parental-bd0feea0"
   ],
   "OQB-HATS-PACK-OC-23.0.zip": [
-   "sphaira-f7b335c4",
+   "sphaira-2b02e091",
    "horizon-oc-6d020620",
    "saltynx-4aca4277",
    "emuiibo-c7afd7a9",
-   "missioncontrol-6186ad2f",
+   "missioncontrol-c40717ed",
    "sys-patch-1d2b01f9",
    "ultrahand-57110235",
    "noexes-f197e006",
-   "breeze-441139a7",
-   "breezehand-4fc170ed",
+   "breeze-8aa59a94",
+   "breezehand-350d09ec",
    "edizon-70381fc2",
    "nxthemes-e8ba5731",
    "dbi-6c1421f3",
@@ -57,13 +57,13 @@
    "reversenx-rt-d484a062",
    "saltynx-tool-bca7f6b0",
    "ovl-sysmodules-6ec94c3d",
-   "akira-8986920a",
+   "akira-e69bdb14",
    "jksv-6ff12ae8",
    "checkpoint-7675064d",
    "linkalho-4a4bba46",
-   "themezer-45d541ab",
-   "daybreak-ad966abd",
-   "haze-53bf58e8",
+   "themezer-7643be28",
+   "daybreak-0ebd24a2",
+   "haze-c61ba672",
    "benchmark-toolbox-86e28e53",
    "battery-desync-d7d6f209",
    "90dns-b7574a8f",
@@ -74,28 +74,28 @@
   ]
  },
  "apps": {
-  "sphaira-f7b335c4": {
+  "sphaira-2b02e091": {
    "nombre": "sphaira",
    "tipo": "Menú Homebrew",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "principal": "switch/sphaira/sphaira.nro",
-   "zip": "sphaira-f7b335c4.zip",
-   "bytes": 4935416,
+   "zip": "sphaira-2b02e091.zip",
+   "bytes": 5030626,
    "reinicio": false,
    "archivos": [
     [
      "hbmenu.nro",
-     "afad28db",
-     5670621,
+     "8d54c888",
+     5750017,
      0,
-     "1.1.2"
+     "1.1.3"
     ],
     [
      "switch/sphaira/sphaira.nro",
-     "afad28db",
-     5670621,
+     "8d54c888",
+     5750017,
      0,
-     "1.1.2"
+     "1.1.3"
     ]
    ]
   },
@@ -254,19 +254,19 @@
     ]
    ]
   },
-  "missioncontrol-6186ad2f": {
+  "missioncontrol-c40717ed": {
    "nombre": "MissionControl",
    "tipo": "Sysmodule",
    "version": "",
    "principal": "",
-   "zip": "missioncontrol-6186ad2f.zip",
-   "bytes": 152754,
+   "zip": "missioncontrol-c40717ed.zip",
+   "bytes": 152942,
    "reinicio": true,
    "archivos": [
     [
      "atmosphere/contents/010000000000bd00/exefs.nsp",
-     "51cbb662",
-     195248,
+     "e747ad74",
+     195381,
      0,
      ""
     ],
@@ -424,15 +424,29 @@
     ]
    ]
   },
-  "breeze-441139a7": {
+  "breeze-8aa59a94": {
    "nombre": "Breeze",
    "tipo": "Trucos",
-   "version": "beta128.12",
+   "version": "beta129.06",
    "principal": "switch/breeze/Breeze.nro",
-   "zip": "breeze-441139a7.zip",
-   "bytes": 7349123,
+   "zip": "breeze-8aa59a94.zip",
+   "bytes": 7597900,
    "reinicio": false,
    "archivos": [
+    [
+     "atmosphere/contents/420000000000012B/exefs.nsp",
+     "23766302",
+     206020,
+     0,
+     ""
+    ],
+    [
+     "atmosphere/contents/420000000000012B/toolbox.json",
+     "06361c74",
+     104,
+     0,
+     ""
+    ],
     [
      "switch/breeze/.Breeze.nro.star",
      "00000000",
@@ -449,10 +463,10 @@
     ],
     [
      "switch/breeze/Breeze.nro",
-     "9ec8336e",
-     8789466,
+     "8d7b9305",
+     8973786,
      0,
-     "beta128.12"
+     "beta129.06"
     ],
     [
      "switch/breeze/BreezeOptions.default",
@@ -652,13 +666,13 @@
     ]
    ]
   },
-  "breezehand-4fc170ed": {
+  "breezehand-350d09ec": {
    "nombre": "Breezehand",
    "tipo": "Overlay",
    "version": "0.10.5",
    "principal": "switch/.overlays/breezehand.ovl",
-   "zip": "breezehand-4fc170ed.zip",
-   "bytes": 921062,
+   "zip": "breezehand-350d09ec.zip",
+   "bytes": 1774937,
    "reinicio": false,
    "archivos": [
     [
@@ -667,6 +681,13 @@
      1916988,
      0,
      "0.10.5"
+    ],
+    [
+     "switch/.overlays/breezehand_watch.ovl",
+     "1ff1c391",
+     1835068,
+     0,
+     "0.10.4"
     ]
    ]
   },
@@ -1028,21 +1049,21 @@
     ]
    ]
   },
-  "akira-8986920a": {
+  "akira-e69bdb14": {
    "nombre": "Akira",
    "tipo": "App",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "principal": "switch/akira.nro",
-   "zip": "akira-8986920a.zip",
-   "bytes": 11912103,
+   "zip": "akira-e69bdb14.zip",
+   "bytes": 11914590,
    "reinicio": false,
    "archivos": [
     [
      "switch/akira.nro",
-     "65d48541",
+     "235b79d1",
      24559768,
      0,
-     "1.0.7"
+     "1.0.8"
     ]
    ],
    "catalogo": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro"
@@ -1103,54 +1124,54 @@
     ]
    ]
   },
-  "themezer-45d541ab": {
+  "themezer-7643be28": {
    "nombre": "Themezer-NX",
    "tipo": "Temas",
-   "version": "3.3.1",
+   "version": "4.0.0",
    "principal": "switch/themezer-nx.nro",
-   "zip": "themezer-45d541ab.zip",
-   "bytes": 4340688,
+   "zip": "themezer-7643be28.zip",
+   "bytes": 9558794,
    "reinicio": false,
    "archivos": [
     [
      "switch/themezer-nx.nro",
-     "d8cd1dc6",
-     9730240,
+     "d2ffc57b",
+     16388012,
      0,
-     "3.3.1"
+     "4.0.0"
     ]
    ]
   },
-  "daybreak-ad966abd": {
+  "daybreak-0ebd24a2": {
    "nombre": "Daybreak",
    "tipo": "Firmware",
    "version": "1.0.0",
    "principal": "switch/daybreak.nro",
-   "zip": "daybreak-ad966abd.zip",
-   "bytes": 218859,
+   "zip": "daybreak-0ebd24a2.zip",
+   "bytes": 218858,
    "reinicio": false,
    "archivos": [
     [
      "switch/daybreak.nro",
-     "527ba283",
+     "7e1dd814",
      454275,
      0,
      "1.0.0"
     ]
    ]
   },
-  "haze-53bf58e8": {
+  "haze-c61ba672": {
    "nombre": "Haze (USB a la PC)",
    "tipo": "App",
    "version": "1.0.0",
    "principal": "switch/haze.nro",
-   "zip": "haze-53bf58e8.zip",
-   "bytes": 150880,
+   "zip": "haze-c61ba672.zip",
+   "bytes": 150878,
    "reinicio": false,
    "archivos": [
     [
      "switch/haze.nro",
-     "9a747a93",
+     "a8aaf525",
      344799,
      0,
      "1.0.0"

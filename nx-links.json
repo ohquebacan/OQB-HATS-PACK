@@ -9,15 +9,15 @@
     },
     "cfws_v2": {
         "Atmosphere": {
-            "OQB HATS PACK 23.5 · AMS 1.12.2": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-23.0.zip",
-            "OVERCLOCK HATSPACK 23.5 · AMS 1.12.2": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-OC-23.0.zip"
+            "OQB HATS PACK 23.6 · AMS 1.12.3": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-23.0.zip",
+            "OVERCLOCK HATSPACK 23.6 · AMS 1.12.3": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/V1.4/OQB-HATS-PACK-OC-23.0.zip"
         }
     },
     "hekate": {
         "hekate_ctcaer_6.5.5_Nyx_1.9.5.zip": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip"
     },
     "payloads": {
-        "fusee.bin": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
+        "fusee.bin": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/fusee.bin",
         "TegraExplorer.bin": "https://github.com/suchmememanyskill/TegraExplorer/releases/download/4.2.0/TegraExplorer.bin"
     },
     "firmwares": {
@@ -572,12 +572,12 @@
         "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro"
     },
     "cfws_detalle": {
-        "OQB HATS PACK 23.5 · AMS 1.12.2": {
-            "desc": "Para firmware 23.5 o inferior. Atmosphère 1.12.2 con soporte para 23.5, Hekate actualizado y MissionControl 0.16.1.",
+        "OQB HATS PACK 23.6 · AMS 1.12.3": {
+            "desc": "Para firmware 23.6 o inferior. Atmosphère 1.12.3 con soporte para 23.6, Hekate actualizado y MissionControl 0.16.2.",
             "grupo": "Recomendado"
         },
-        "OVERCLOCK HATSPACK 23.5 · AMS 1.12.2": {
-            "desc": "Para firmware 23.5 o inferior. Es el pack oficial más overclock con Horizon-OC 2.6.0: desde su overlay subes CPU, GPU y RAM. Va en las entradas EMUNAND CFW y SEMI-STOCK CFW de Hekate. Incluye SaltyNX. Ideal para usuarios avanzados.",
+        "OVERCLOCK HATSPACK 23.6 · AMS 1.12.3": {
+            "desc": "Para firmware 23.6 o inferior. Es el pack oficial más overclock con Horizon-OC 2.6.1: desde su overlay subes CPU, GPU y RAM. Va en las entradas EMUNAND CFW y SEMI-STOCK CFW de Hekate. Incluye SaltyNX. Ideal para usuarios avanzados.",
             "grupo": "Variantes",
             "etiqueta": "Usuarios avanzados"
         }
@@ -854,10 +854,6 @@
             "nota": "Es una de las versiones compatibles con Nextendo Network, para jugar en línea sin cuenta de Nintendo. Es la única en la que Nextendo también guarda tus partidas en la nube.",
             "app": "Prelude (Nextendo Network)",
             "video": "https://www.youtube.com/watch?v=HXm7Q7lobj4"
-        },
-        "Firmware 23.6.0": {
-            "etiqueta": "En prueba",
-            "nota": "Todavía en prueba: lo más probable es que no arranque con el pack actual. Espera la próxima actualización del pack antes de instalarlo."
         }
     },
     "nextendo": {
@@ -1519,7 +1515,7 @@
     },
     "firmware_aviso": {
         "version": "23.6.0",
-        "soportado": false
+        "soportado": true
     },
     "iconos_acceso_directo": {
         "nextendo.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nextendo.jpg",
@@ -4816,11 +4812,12 @@
         "url": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/nexus-1.0/OQB-NEXUS-BACAN-2.zip",
         "firmwares": [
             "23.0.1",
-            "23.5.0"
+            "23.5.0",
+            "23.6.0"
         ],
         "oc": true,
         "tamano": "11 MB",
-        "atmosphere": "1.12.2"
+        "atmosphere": "1.12.3"
     },
     "ports_nsp": {
         "Street Fighter X Tekken": {
