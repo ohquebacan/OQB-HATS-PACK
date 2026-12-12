@@ -184,6 +184,16 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "God of War III Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip",
+        "God of War III Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip",
+        "God of War III Remastered (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip",
+        "God of War III Remastered (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-4.zip",
+        "God of War III Remastered (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-5.zip",
+        "God of War III Remastered (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-6.zip",
+        "God of War III Remastered (PARTE 7)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-7.zip",
+        "God of War III Remastered (PARTE 8)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-8.zip",
+        "God of War III Remastered (PARTE 9)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-9.zip",
+        "God of War III Remastered (PARTE 10)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip",
         "Ace Combat: Assault Horizon Legacy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip",
         "Tekken Tag Tournament 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip",
         "Tekken Tag Tournament 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip",
@@ -4765,6 +4775,24 @@
                 }
             ],
             "actualizado": "2026-12-12"
+        },
+        "God of War III Remastered": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-7.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-8.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-9.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+            "creditos": "devkakau",
+            "version": "0.1.0-alpha",
+            "actualizado": "2026-12-12"
         }
     },
     "ports_cambios": {
@@ -5315,6 +5343,16 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-9.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
@@ -5754,6 +5792,23 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "God of War III Remastered": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-7.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-8.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-9.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip"
+            ],
+            "creditos": "devkakau",
+            "version": "0.1.0-alpha",
+            "actualizado": "2026-12-12"
         },
         "Ace Combat: Assault Horizon Legacy": {
             "partes": [
