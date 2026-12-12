@@ -839,25 +839,8 @@
     "firmwares_etiquetas": {
         "Firmware 23.6.0": {
             "etiqueta": "Ya es seguro actualizar",
-            "nota": "El pack ya es compatible con 23.6.0. Antes de instalar el firmware, actualiza el pack desde Packs y firmwares."
-        },
-        "Firmware 23.5.0": {
-            "etiqueta": "Compatible con Nextendo",
-            "nota": "Es una de las versiones compatibles con Nextendo Network, para jugar en línea sin cuenta de Nintendo.",
-            "app": "Prelude (Nextendo Network)",
-            "video": "https://www.youtube.com/watch?v=HXm7Q7lobj4"
-        },
-        "Firmware 23.0.1": {
-            "etiqueta": "Compatible con Nextendo",
-            "nota": "Es una de las versiones compatibles con Nextendo Network, para jugar en línea sin cuenta de Nintendo.",
-            "app": "Prelude (Nextendo Network)",
-            "video": "https://www.youtube.com/watch?v=HXm7Q7lobj4"
-        },
-        "Firmware 22.5.0": {
-            "etiqueta": "Nextendo + nube",
-            "nota": "Es una de las versiones compatibles con Nextendo Network, para jugar en línea sin cuenta de Nintendo. Es la única en la que Nextendo también guarda tus partidas en la nube.",
-            "app": "Prelude (Nextendo Network)",
-            "video": "https://www.youtube.com/watch?v=HXm7Q7lobj4"
+            "nota": "El pack ya es compatible con 23.6.0. Antes de instalar el firmware, actualiza el pack desde Packs y firmwares.",
+            "pack_minimo": "2026-12-12"
         }
     },
     "nextendo": {
