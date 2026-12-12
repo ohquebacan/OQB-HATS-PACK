@@ -184,6 +184,9 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Tekken Tag Tournament 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip",
+        "Tekken Tag Tournament 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip",
+        "Tekken Tag Tournament 2 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip",
         "Half-Life": "https://github.com/erobles546/apps/releases/download/new/XH.zip",
         "3D Pinball: Space Cadet": "https://github.com/erobles546/apps/releases/download/new/SP.zip",
         "Splinter Cell: Chaos Theory": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip",
@@ -4732,6 +4735,17 @@
             "creditos": "Flying With Gauss",
             "version": "0.21",
             "actualizado": "2026-12-10"
+        },
+        "Tekken Tag Tournament 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+            "creditos": "Erikssen04",
+            "version": "0.0.1",
+            "actualizado": "2026-12-12"
         }
     },
     "ports_cambios": {
@@ -5290,6 +5304,9 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/half-life-cuadrada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/space-cadet-pinball-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-chaos-theory-portada.jpg",
@@ -5725,6 +5742,16 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Tekken Tag Tournament 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip"
+            ],
+            "creditos": "Erikssen04",
+            "version": "0.0.1",
+            "actualizado": "2026-12-12"
         },
         "Half-Life": {
             "partes": [
