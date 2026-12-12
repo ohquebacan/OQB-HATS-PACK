@@ -721,6 +721,54 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": {
+        "fecha": "2026-12-12T09:48:45Z",
+        "version": "",
+        "marcas": [
+            "/switch/ttt2-nx/ttt2-nx.nro",
+            "/switch/ttt2-nx/game/code/Tekken.rpx",
+            "/switch/ttt2-nx/game/code/app.xml"
+        ],
+        "bytes": 3357815729,
+        "descomprimido": 3357805731,
+        "icono": "454cd786820e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8183bf01c11.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip": {
+        "fecha": "2026-12-12T09:50:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/ttt2-nx/game/content/hdd/data012.bin",
+            "/switch/ttt2-nx/game/content/hdd/data016.bin",
+            "/switch/ttt2-nx/game/content/hdd/data021.bin"
+        ],
+        "bytes": 3368221969,
+        "descomprimido": 3368219337,
+        "icono": "454cd786820e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8183bf01c11.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip": {
+        "fecha": "2026-12-12T09:51:17Z",
+        "version": "",
+        "marcas": [
+            "/switch/ttt2-nx/game/content/hdd/data000.bin",
+            "/switch/ttt2-nx/game/content/hdd/data000.ofs",
+            "/switch/ttt2-nx/game/content/hdd/data002.bin"
+        ],
+        "bytes": 3357813698,
+        "descomprimido": 3357805722,
+        "icono": "454cd786820e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tekken-tag-tournament-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a8183bf01c11.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/XH.zip": {
         "fecha": "2026-12-10T20:54:09Z",
         "version": "new",
