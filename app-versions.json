@@ -721,6 +721,166 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": {
+        "fecha": "2026-12-12T11:27:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/gow3_switch.nro",
+            "/switch/gow3/boot-linked.bin",
+            "/switch/gow3/game/CUSA01623/eboot.bin"
+        ],
+        "bytes": 2595463183,
+        "descomprimido": 2595196949,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip": {
+        "fecha": "2026-12-12T11:28:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/CINEMATICS/HUBCRASH.BSF",
+            "/switch/gow3/game/CUSA01623/EXEC/CINEMATICS/HUBCRASH.TXT",
+            "/switch/gow3/game/CUSA01623/EXEC/CINEMATICS/JUDGEGRAB.BSF"
+        ],
+        "bytes": 2919346433,
+        "descomprimido": 2919342059,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip": {
+        "fecha": "2026-12-12T11:29:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/CINEMATICS/ZEUSDEATH.BSF",
+            "/switch/gow3/game/CUSA01623/EXEC/CINEMATICS/ZEUSDEATH.TXT",
+            "/switch/gow3/game/CUSA01623/EXEC/DEV/LOCALWADS.DCS"
+        ],
+        "bytes": 2945888703,
+        "descomprimido": 2945738171,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-4.zip": {
+        "fecha": "2026-12-12T11:31:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/SOUNDS/STREAMS_PS4/MUSIC/ICA70001L.XVAG",
+            "/switch/gow3/game/CUSA01623/EXEC/SOUNDS/STREAMS_PS4/MUSIC/ICA70002E.XVAG",
+            "/switch/gow3/game/CUSA01623/EXEC/SOUNDS/STREAMS_PS4/MUSIC/LAB05001L.XVAG"
+        ],
+        "bytes": 2862316070,
+        "descomprimido": 2862234652,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-5.zip": {
+        "fecha": "2026-12-12T11:32:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/CAV500.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/CAV550.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/CAV600.WAD"
+        ],
+        "bytes": 2862658324,
+        "descomprimido": 2862648392,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-6.zip": {
+        "fecha": "2026-12-12T11:33:09Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/HDS350.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/HDS350AI1.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/HDS350AI2.WAD"
+        ],
+        "bytes": 2922039115,
+        "descomprimido": 2922030763,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-7.zip": {
+        "fecha": "2026-12-12T11:34:27Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/LAB050.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/LAB100.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/LAB200.WAD"
+        ],
+        "bytes": 2875425142,
+        "descomprimido": 2875417090,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-8.zip": {
+        "fecha": "2026-12-12T11:35:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/OLY500.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/OLY500AI1.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/OLY600.WAD"
+        ],
+        "bytes": 2942548149,
+        "descomprimido": 2942530037,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-9.zip": {
+        "fecha": "2026-12-12T11:36:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/R_HELIOS.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/R_HEPHAESTUS.WAD",
+            "/switch/gow3/game/CUSA01623/EXEC/WAD/PS4_LE/R_HERA.WAD"
+        ],
+        "bytes": 2947259851,
+        "descomprimido": 2946691921,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip": {
+        "fecha": "2026-12-12T11:37:10Z",
+        "version": "",
+        "marcas": [
+            "/switch/gow3/game/CUSA01623/SPANISH/SOUNDS/STREAMS_PS4/CINEMATICS/PANDDEATH.XVAG",
+            "/switch/gow3/game/CUSA01623/SPANISH/SOUNDS/STREAMS_PS4/CINEMATICS/ZEUSDEATH.XVAG",
+            "/switch/gow3/game/CUSA01623/SPANISH/SOUNDS/STREAMS_PS4/CL_600_100_EDIT.XVAG"
+        ],
+        "bytes": 307377764,
+        "descomprimido": 307154244,
+        "icono": "9dd2cea78a95.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8f04e50736d6.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": {
         "fecha": "2026-12-11T20:15:19Z",
         "version": "",
