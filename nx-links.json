@@ -2333,11 +2333,11 @@
             "accesos": [
                 {
                     "nro": "/switch/t6game/t6mp.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-multijugador.jpg"
                 },
                 {
                     "nro": "/switch/t6game/t6zm.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-zombies.jpg"
                 }
             ],
             "creditos": "HDErick y MestreTM",
@@ -2935,11 +2935,11 @@
             "accesos": [
                 {
                     "nro": "/switch/mw3-nx/COD_MW3.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/call-of-duty-mw3-campana.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-campana.jpg"
                 },
                 {
                     "nro": "/switch/mw3-nx/COD_MW3_MP.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/call-of-duty-mw3-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-multijugador.jpg"
                 }
             ],
             "creditos": "Bánh Mì",
@@ -7315,11 +7315,11 @@
             "accesos": [
                 {
                     "nro": "/switch/mw3-nx/COD_MW3.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/call-of-duty-mw3-campana.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-campana.jpg"
                 },
                 {
                     "nro": "/switch/mw3-nx/COD_MW3_MP.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/call-of-duty-mw3-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-mw3-multijugador.jpg"
                 }
             ],
             "creditos": "Bánh Mì",
@@ -7863,11 +7863,11 @@
             "accesos": [
                 {
                     "nro": "/switch/t6game/t6mp.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-multijugador.jpg"
                 },
                 {
                     "nro": "/switch/t6game/t6zm.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo2-zombies.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo2-zombies.jpg"
                 }
             ],
             "destacado": true,
