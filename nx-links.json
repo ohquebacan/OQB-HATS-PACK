@@ -4016,11 +4016,11 @@
             "accesos": [
                 {
                     "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-campana.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo1-campana.jpg"
                 },
                 {
                     "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX-MP.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo1-multijugador.jpg"
                 }
             ],
             "parches": {
@@ -6363,11 +6363,11 @@
             "accesos": [
                 {
                     "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-campana.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo1-campana.jpg"
                 },
                 {
                     "nro": "/switch/OpenBLOPS-NX/OpenBLOPS-NX-MP.nro",
-                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bo1-multijugador.jpg"
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bo1-multijugador.jpg"
                 }
             ],
             "creditos": "HDErick, NaGa, TheGabr0",
