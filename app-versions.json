@@ -907,6 +907,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FX.zip": {
+        "fecha": "2026-12-13T02:07:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/game.ini"
+        ],
+        "bytes": 1126853,
+        "descomprimido": 2795384,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp": {
         "fecha": "2026-12-13T01:59:17Z",
         "version": "",
