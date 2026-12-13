@@ -721,6 +721,64 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip": {
+        "fecha": "2026-12-13T02:23:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mewgenics/base/exefs/main",
+            "/switch/ounce2nx/games/mewgenics/base/exefs/main.npdm",
+            "/switch/ounce2nx/games/mewgenics/base/exefs/rtld"
+        ],
+        "bytes": 2902426750,
+        "descomprimido": 2899983866,
+        "icono": "db038a4d55bc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip": {
+        "fecha": "2026-12-13T02:31:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mewgenics/base/romfs/audio/voices/female33/hiss02.wav",
+            "/switch/ounce2nx/games/mewgenics/base/romfs/audio/voices/female33/hiss03.wav",
+            "/switch/ounce2nx/games/mewgenics/base/romfs/audio/voices/female33/hiss04.wav"
+        ],
+        "bytes": 2704409713,
+        "descomprimido": 2702000699,
+        "icono": "db038a4d55bc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW.nsp": {
+        "fecha": "2026-12-13T02:31:54Z",
+        "version": "",
+        "bytes": 1827544,
+        "icono": "db038a4d55bc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": {
+        "fecha": "2026-12-13T02:33:37Z",
+        "version": "",
+        "marcas": [
+            "/switch/fuzionfrenzy/fuzionfrenzy.nro",
+            "/switch/fuzionfrenzy/game/Packages/BootSeq.xbp",
+            "/switch/fuzionfrenzy/game/Packages/BugBash.xbp"
+        ],
+        "bytes": 2102743479,
+        "descomprimido": 2102720329,
+        "icono": "6bfdfa428126.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/391ad3111cd8.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip": {
         "fecha": "2026-12-13T01:50:34Z",
         "version": "",
