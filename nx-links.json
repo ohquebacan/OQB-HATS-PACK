@@ -248,7 +248,7 @@
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
         "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
         "Pokémon Pokopia (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
-        "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp",
+        "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
         "Fast Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip",
@@ -4452,7 +4452,7 @@
                 {
                     "nombre": "DLC",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp"
                     ],
                     "opcional": true
                 }
@@ -5528,7 +5528,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -6358,7 +6358,7 @@
                 {
                     "nombre": "DLC",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp"
                     ],
                     "opcional": true
                 }
