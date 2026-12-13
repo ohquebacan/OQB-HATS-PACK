@@ -721,6 +721,202 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip": {
+        "fecha": "2026-12-13T01:50:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/game.ini",
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/movies.pack",
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/shaders-warm.txt"
+        ],
+        "bytes": 1703869540,
+        "descomprimido": 1818690394,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip": {
+        "fecha": "2026-12-13T01:51:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.000"
+        ],
+        "bytes": 2147751750,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip": {
+        "fecha": "2026-12-13T01:52:05Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.001"
+        ],
+        "bytes": 2147724102,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip": {
+        "fecha": "2026-12-13T01:52:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.002"
+        ],
+        "bytes": 2147741799,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip": {
+        "fecha": "2026-12-13T01:53:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.003"
+        ],
+        "bytes": 2147749039,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip": {
+        "fecha": "2026-12-13T01:54:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.004"
+        ],
+        "bytes": 2147685362,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip": {
+        "fecha": "2026-12-13T01:54:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.005"
+        ],
+        "bytes": 2147743544,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip": {
+        "fecha": "2026-12-13T01:55:30Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.006"
+        ],
+        "bytes": 2147749732,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip": {
+        "fecha": "2026-12-13T01:56:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.007"
+        ],
+        "bytes": 2147752327,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip": {
+        "fecha": "2026-12-13T01:56:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.008"
+        ],
+        "bytes": 2060469582,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip": {
+        "fecha": "2026-12-13T01:57:42Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.009"
+        ],
+        "bytes": 2147684615,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip": {
+        "fecha": "2026-12-13T01:58:30Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.010"
+        ],
+        "bytes": 2147592127,
+        "descomprimido": 2147418112,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip": {
+        "fecha": "2026-12-13T01:59:16Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.011",
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/3f14beac2a30b4d8.012",
+            "/switch/ounce2nx/games/fire-emblem-fortune-s-weave/updates/131072/romfs.o2n-img/manifest.ini"
+        ],
+        "bytes": 2338807436,
+        "descomprimido": 2355506207,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp": {
+        "fecha": "2026-12-13T01:59:17Z",
+        "version": "",
+        "bytes": 1421528,
+        "icono": "ae1c8caf736d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": {
         "fecha": "2026-12-12T11:27:43Z",
         "version": "",
