@@ -248,6 +248,7 @@
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
         "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
         "Pokémon Pokopia (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
+        "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
         "Fast Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip",
@@ -4437,10 +4438,29 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
             ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
+                    ]
+                },
+                {
+                    "nombre": "DLC",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp"
+                    ],
+                    "opcional": true
+                }
+            ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
             "creditos": "Ounce2NX contributors",
             "version": "0.1.4.1",
-            "actualizado": "2026-12-12",
+            "actualizado": "2026-12-13",
             "destacado": true,
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": {
@@ -5508,6 +5528,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -6323,10 +6344,29 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
             ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
+                    ]
+                },
+                {
+                    "nombre": "DLC",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PD.nsp"
+                    ],
+                    "opcional": true
+                }
+            ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
             "version": "0.1.4.1",
-            "actualizado": "2026-12-12",
+            "actualizado": "2026-12-13",
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": {
                     "de": [
