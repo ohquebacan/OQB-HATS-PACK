@@ -4374,7 +4374,13 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -4406,7 +4412,11 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -4432,7 +4442,12 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -4834,7 +4849,20 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FX.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -5881,7 +5909,20 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FX.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -6244,7 +6285,12 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PO.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -6274,7 +6320,11 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FV.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
@@ -6298,7 +6348,13 @@
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.zip": {
                     "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TG.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/Ounce2NX.nro",
