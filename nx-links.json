@@ -184,6 +184,20 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 7)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 8)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 9)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 10)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 11)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 12)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 13)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip",
+        "Fire Emblem: Fortune's Weave (PARTE 14)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp",
         "God of War III Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip",
         "God of War III Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip",
         "God of War III Remastered (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip",
@@ -4793,6 +4807,28 @@
             "creditos": "devkakau",
             "version": "0.1.0-alpha",
             "actualizado": "2026-12-12"
+        },
+        "Fire Emblem: Fortune's Weave": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.4",
+            "actualizado": "2026-12-12"
         }
     },
     "ports_cambios": {
@@ -5343,6 +5379,20 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/god-of-war-3-remastered-portada.jpg",
@@ -5792,6 +5842,27 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Fire Emblem: Fortune's Weave": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-7.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-8.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-9.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-10.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-11.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-12.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-13.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW.nsp"
+            ],
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.4",
+            "actualizado": "2026-12-12"
         },
         "God of War III Remastered": {
             "partes": [
