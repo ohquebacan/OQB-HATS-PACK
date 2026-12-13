@@ -13,7 +13,7 @@
    "breeze-8aa59a94",
    "breezehand-350d09ec",
    "edizon-70381fc2",
-   "nxthemes-e8ba5731",
+   "nxthemes-f1a264b9",
    "dbi-6c1421f3",
    "goldleaf-4a17a450",
    "appstore-539ab19e",
@@ -47,7 +47,7 @@
    "breeze-8aa59a94",
    "breezehand-350d09ec",
    "edizon-70381fc2",
-   "nxthemes-e8ba5731",
+   "nxthemes-f1a264b9",
    "dbi-6c1421f3",
    "goldleaf-4a17a450",
    "appstore-539ab19e",
@@ -62,7 +62,7 @@
    "checkpoint-7675064d",
    "linkalho-4a4bba46",
    "themezer-7643be28",
-   "daybreak-0ebd24a2",
+   "daybreak-ad966abd",
    "haze-c61ba672",
    "benchmark-toolbox-86e28e53",
    "battery-desync-d7d6f209",
@@ -723,21 +723,21 @@
     ]
    ]
   },
-  "nxthemes-e8ba5731": {
+  "nxthemes-f1a264b9": {
    "nombre": "NXThemes Installer",
    "tipo": "Temas",
-   "version": "3.0.2",
+   "version": "3.99.1",
    "principal": "switch/NXThemesInstaller.nro",
-   "zip": "nxthemes-e8ba5731.zip",
-   "bytes": 5446324,
+   "zip": "nxthemes-f1a264b9.zip",
+   "bytes": 5452004,
    "reinicio": false,
    "archivos": [
     [
      "switch/NXThemesInstaller.nro",
-     "ba990211",
-     10467778,
+     "dbbd4f06",
+     10480066,
      0,
-     "3.0.2"
+     "3.99.1"
     ],
     [
      "themes/systemPatches/121FDD88B9A3EB71D99F936E45A0C76538C6B5AF000000000000000000000000.ips",
@@ -1585,6 +1585,24 @@
     ]
    ],
    "catalogo": "https://github.com/masagrator/SaltyNX-Tool/releases/latest/download/SaltyNX-Tool.nro"
+  },
+  "daybreak-ad966abd": {
+   "nombre": "Daybreak",
+   "tipo": "Firmware",
+   "version": "1.0.0",
+   "principal": "switch/daybreak.nro",
+   "zip": "daybreak-ad966abd.zip",
+   "bytes": 218859,
+   "reinicio": false,
+   "archivos": [
+    [
+     "switch/daybreak.nro",
+     "527ba283",
+     454275,
+     0,
+     "1.0.0"
+    ]
+   ]
   },
   "benchmark-toolbox-86e28e53": {
    "nombre": "Benchmark Toolbox",
