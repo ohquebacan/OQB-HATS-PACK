@@ -753,6 +753,42 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": {
+        "fecha": "2026-12-14T21:32:29Z",
+        "version": "",
+        "marcas": [
+            "/switch/renut-nx/renut-nx.nro",
+            "/switch/renut-nx/deko3d_glsl.bin",
+            "/switch/renut-nx/deko3d_glsl.dict"
+        ],
+        "bytes": 2536472055,
+        "descomprimido": 3564822005,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": {
+        "fecha": "2026-12-14T21:35:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/renut-nx/game_root/Bundle/4f/01ca49",
+            "/switch/renut-nx/game_root/Bundle/4f/01ede7",
+            "/switch/renut-nx/game_root/Bundle/4f/03f312"
+        ],
+        "bytes": 2879725630,
+        "descomprimido": 3564759610,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip": {
+        "fecha": "2026-12-14T21:40:28Z",
+        "version": "",
+        "marcas": [
+            "/switch/boku3-nx/boku3_nx.nro",
+            "/switch/boku3-nx/EBOOT.elf",
+            "/switch/boku3-nx/USRDIR/3dmap/grassslide/daytime/gs_fan.n3d.gzx"
+        ],
+        "bytes": 3424993587,
+        "descomprimido": 4031240391,
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/KT.zip": {
         "fecha": "2026-12-14T21:17:31Z",
         "version": "new",

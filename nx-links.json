@@ -186,6 +186,9 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
+        "Banjo-Kazooie: Nuts & Bolts (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
+        "Banjo-Kazooie: Nuts & Bolts (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip",
+        "Boku no Natsuyasumi 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip",
         "Beautiful Katamari": "https://github.com/erobles546/apps/releases/download/new/KT.zip",
         "Project Gotham Racing 4 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip",
         "Project Gotham Racing 4 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip",
@@ -5913,6 +5916,29 @@
             "creditos": "EOT NX",
             "version": "1.0.0",
             "actualizado": "2026-12-14"
+        },
+        "Banjo-Kazooie: Nuts & Bolts": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.2",
+            "actualizado": "2026-12-14",
+            "reemplaza": [
+                "Banjo Kazooie Nuts and bolts (PARTE 1)",
+                "Banjo Kazooie Nuts and bolts (PARTE 2)"
+            ]
+        },
+        "Boku no Natsuyasumi 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
+            "creditos": "B站_不能说的秘密_",
+            "version": "1.0.3",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6477,6 +6503,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beautiful-katamari-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
@@ -6988,6 +7017,23 @@
             ],
             "creditos": "Eladerino + josiahg2502-glitch",
             "version": "0.5.4",
+            "actualizado": "2026-12-14"
+        },
+        "Banjo-Kazooie: Nuts & Bolts": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.2",
+            "actualizado": "2026-12-14"
+        },
+        "Boku no Natsuyasumi 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
+            ],
+            "creditos": "B站_不能说的秘密_",
+            "version": "1.0.3",
             "actualizado": "2026-12-14"
         },
         "Beautiful Katamari": {
