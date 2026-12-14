@@ -721,6 +721,38 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip": {
+        "fecha": "2026-12-14T00:50:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/h2nx/h2nx.nro",
+            "/switch/h2nx/game/maps/05a_deltaapproach.map",
+            "/switch/h2nx/game/maps/lockout.map"
+        ],
+        "bytes": 2392956891,
+        "descomprimido": 2392953905,
+        "icono": "ef6aebebae01.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/70665122fe4d.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip": {
+        "fecha": "2026-12-14T00:52:26Z",
+        "version": "",
+        "marcas": [
+            "/switch/h2nx/game/maps/04b_floodlab.map",
+            "/switch/h2nx/game/maps/04a_gasgiant.map",
+            "/switch/h2nx/game/maps/waterworks.map"
+        ],
+        "bytes": 2402685176,
+        "descomprimido": 2402674758,
+        "icono": "ef6aebebae01.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/70665122fe4d.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip": {
         "fecha": "2026-12-14T00:06:43Z",
         "version": "",
