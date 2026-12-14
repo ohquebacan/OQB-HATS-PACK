@@ -250,7 +250,9 @@ def main(base=None):
                 partes_port = set(nuevo["ports"][nombre].get("partes", []))
                 for sec in nuevo["ports"][nombre].get("secciones", []) or []:
                     partes_port.update(sec.get("partes", []))
-                validos = OrderedDict((u, OrderedDict(de=list(v["de"]), archivos=list(v["archivos"])))
+                # "bytes": lo que pesan esos archivos, para mostrarlo en la ficha (5.9.5).
+                validos = OrderedDict((u, OrderedDict(de=list(v["de"]), archivos=list(v["archivos"]),
+                                                      **({"bytes": v["bytes"]} if isinstance(v.get("bytes"), int) else {})))
                                       for u, v in parches.items()
                                       if u in partes_port and isinstance(v, dict) and isinstance(v.get("de"), list) and isinstance(v.get("archivos"), list) and v["archivos"])
                 if validos:
