@@ -721,6 +721,68 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip": {
+        "fecha": "2026-12-14T00:06:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/watchdogs-nx/watchdogs_nx.nro",
+            "/switch/watchdogs-nx/watchdogs_nx.toml",
+            "/switch/watchdogs-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 2906924429,
+        "descomprimido": 2906856117,
+        "icono": "e2992379bb84.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8deed6612471.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip": {
+        "fecha": "2026-12-14T00:08:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/watchdogs-nx/disc1/installation2/sound.dat",
+            "/switch/watchdogs-nx/disc1/installation2/common.fat",
+            "/switch/watchdogs-nx/disc1/installation2/shadersobj.dat"
+        ],
+        "bytes": 1780297101,
+        "descomprimido": 1780293355,
+        "icono": "e2992379bb84.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8deed6612471.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip": {
+        "fecha": "2026-12-14T00:10:39Z",
+        "version": "",
+        "marcas": [
+            "/switch/watchdogs-nx/disc1/installation1/worlds/windy_city/windy_city.dat"
+        ],
+        "bytes": 3180144440,
+        "descomprimido": 3180144082,
+        "icono": "e2992379bb84.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8deed6612471.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-4.zip": {
+        "fecha": "2026-12-14T00:13:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/watchdogs-nx/disc1/AvatarAssetPack",
+            "/switch/watchdogs-nx/disc1/$SystemUpdate/AvatarEditor.xex",
+            "/switch/watchdogs-nx/disc1/$SystemUpdate/BiometricSetup.xex"
+        ],
+        "bytes": 4479379729,
+        "descomprimido": 4479310829,
+        "icono": "e2992379bb84.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8deed6612471.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip": {
         "fecha": "2026-12-13T02:23:52Z",
         "version": "",
