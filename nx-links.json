@@ -4913,7 +4913,8 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
             "creditos": "BanhMi93P",
             "version": "1.0.0",
-            "actualizado": "2026-12-13"
+            "actualizado": "2026-12-13",
+            "nota": "Ábrelo desde su acceso del HOME, no desde el Álbum: ahí le falta memoria y la consola puede caerse. La primera vez ábrelo y ciérralo; desde la segunda corre con los 4 núcleos y va mejor. Si hiciste otro acceso con Sphaira, bórralo para no tenerlo repetido."
         }
     },
     "ports_cambios": {
@@ -5947,7 +5948,8 @@
             ],
             "creditos": "BanhMi93P",
             "version": "1.0.0",
-            "actualizado": "2026-12-13"
+            "actualizado": "2026-12-13",
+            "nota": "Ábrelo desde su acceso del HOME, no desde el Álbum: ahí le falta memoria y la consola puede caerse. La primera vez ábrelo y ciérralo; desde la segunda corre con los 4 núcleos y va mejor. Si hiciste otro acceso con Sphaira, bórralo para no tenerlo repetido."
         },
         "Mewgenics": {
             "partes": [

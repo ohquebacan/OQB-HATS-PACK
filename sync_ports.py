@@ -239,7 +239,8 @@ def main(base=None):
                 nuevo["ports"][nombre]["creditos"] = datos["creditos"].strip()
             # "version" y "actualizado" (AAAA-MM-DD): la versión del port en la
             # ficha y la etiqueta «Actualizado» por 15 días (5.3.0).
-            for campo in ("version", "actualizado"):
+            # "nota": cómo abrirlo para que corra bien, en la ficha (5.9.1).
+            for campo in ("version", "actualizado", "nota"):
                 if isinstance(datos.get(campo), str) and datos[campo].strip():
                     nuevo["ports"][nombre][campo] = datos[campo].strip()
             # "parches": por zip nuevo, de qué subidas viene y qué archivos
