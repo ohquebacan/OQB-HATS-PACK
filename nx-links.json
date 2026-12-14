@@ -184,8 +184,10 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-        "Halo 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
+        "Halo 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
         "Halo 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+        "Halo 2 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HE.zip",
+        "Halo 2 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HI.zip",
         "Watch Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip",
         "Watch Dogs (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip",
         "Watch Dogs (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip",
@@ -4920,14 +4922,49 @@
         },
         "Halo 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
             "creditos": "dukeflywalker",
-            "version": "0.1.0",
+            "version": "0.1.0 (14-dic)",
             "actualizado": "2026-12-14",
-            "nota": "La primera vez prepara los gráficos y puede tardar de 15 a 25 minutos: déjala conectada y no lo cierres. Pasa una sola vez. No lo abras en modo applet, porque ahí no tiene la memoria completa."
+            "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa.",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/h2nx/h2nx.nro",
+                        "switch/h2nx/vk_pipeline.cache",
+                        "switch/h2nx/vk_pipeline.cache.id"
+                    ]
+                }
+            }
         }
     },
     "ports_cambios": {
@@ -5490,8 +5527,10 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
@@ -5968,13 +6007,49 @@
         },
         "Halo 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/HI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "creditos": "dukeflywalker",
-            "version": "0.1.0",
+            "version": "0.1.0 (14-dic)",
             "actualizado": "2026-12-14",
-            "nota": "La primera vez prepara los gráficos y puede tardar de 15 a 25 minutos: déjala conectada y no lo cierres. Pasa una sola vez. No lo abras en modo applet, porque ahí no tiene la memoria completa."
+            "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa.",
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip"
+                    ],
+                    "archivos": [
+                        "switch/h2nx/h2nx.nro",
+                        "switch/h2nx/vk_pipeline.cache",
+                        "switch/h2nx/vk_pipeline.cache.id"
+                    ]
+                }
+            }
         },
         "Watch Dogs": {
             "partes": [
