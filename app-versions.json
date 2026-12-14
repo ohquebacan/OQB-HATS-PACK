@@ -763,7 +763,11 @@
         ],
         "bytes": 1603296079,
         "descomprimido": 2939070709,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "131c5d381f81.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beautiful-katamari-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c6f5a2cbf3e2.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip": {
         "fecha": "2026-12-14T21:19:47Z",
@@ -775,7 +779,11 @@
         ],
         "bytes": 2728739043,
         "descomprimido": 2848760082,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "2ef613f05103.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/24a4624ea9c1.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip": {
         "fecha": "2026-12-14T21:22:21Z",
@@ -787,7 +795,11 @@
         ],
         "bytes": 2816419094,
         "descomprimido": 2848752487,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "2ef613f05103.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/24a4624ea9c1.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip": {
         "fecha": "2026-12-14T21:25:30Z",
@@ -799,7 +811,11 @@
         ],
         "bytes": 2850218056,
         "descomprimido": 3020136502,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "8b361b757c20.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-edge-of-time-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85cb5fc57a8f.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip": {
         "fecha": "2026-12-14T21:28:56Z",
@@ -811,7 +827,11 @@
         ],
         "bytes": 2547916438,
         "descomprimido": 3020127917,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "8b361b757c20.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-edge-of-time-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/85cb5fc57a8f.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/CB.zip": {
         "fecha": "2026-12-14T20:13:14Z",
