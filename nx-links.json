@@ -2869,7 +2869,8 @@
                         "switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/146_150.rkg",
                         "switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/147_150.rkg",
                         "switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/41_150.rkg"
-                    ]
+                    ],
+                    "bytes": 193292679
                 },
                 "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip": {
                     "de": [
@@ -2985,7 +2986,8 @@
                         "switch/kartpad/retro-rewind/RetroRewind6/strm/tPirP_N.brstm",
                         "switch/kartpad/retro-rewind/RetroRewind6/strm/uDS_N.brstm",
                         "switch/kartpad/retro-rewind/RetroRewind6/xml/RetroRewind6.xml"
-                    ]
+                    ],
+                    "bytes": 155353437
                 }
             }
         },
