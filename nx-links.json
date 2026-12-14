@@ -184,6 +184,8 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Halo 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
+        "Halo 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
         "Watch Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip",
         "Watch Dogs (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip",
         "Watch Dogs (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip",
@@ -4915,6 +4917,17 @@
             "version": "1.0.0",
             "actualizado": "2026-12-13",
             "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
+        },
+        "Halo 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+            "creditos": "dukeflywalker",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14",
+            "nota": "La primera vez prepara los gráficos y puede tardar de 15 a 25 minutos: déjala conectada y no lo cierres. Pasa una sola vez. No lo abras en modo applet, porque ahí no tiene la memoria completa."
         }
     },
     "ports_cambios": {
@@ -5465,6 +5478,8 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
@@ -5938,6 +5953,16 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Halo 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+            ],
+            "creditos": "dukeflywalker",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14",
+            "nota": "La primera vez prepara los gráficos y puede tardar de 15 a 25 minutos: déjala conectada y no lo cierres. Pasa una sola vez. No lo abras en modo applet, porque ahí no tiene la memoria completa."
         },
         "Watch Dogs": {
             "partes": [
