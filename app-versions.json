@@ -582,9 +582,9 @@
         "revisado": 6
     },
     "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro": {
-        "fecha": "2026-12-09T20:29:40Z",
-        "version": "v1.5.3",
-        "nro_version": "1.5.3",
+        "fecha": "2026-12-14T19:14:08Z",
+        "version": "v1.5.4",
+        "nro_version": "1.5.4",
         "icono": "279b56bb5046.jpg",
         "revisado": 6
     },
@@ -719,6 +719,185 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CB.zip": {
+        "fecha": "2026-12-14T20:13:14Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crashbash-nx/crashbash-nx.nro",
+            "/switch/crashbash-nx/Crash Bash (USA).bin",
+            "/switch/crashbash-nx/Crash Bash (USA).cue"
+        ],
+        "bytes": 79215469,
+        "descomprimido": 195338278,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HU.zip": {
+        "fecha": "2026-12-14T20:19:24Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hcu/hcu.nro",
+            "/switch/hcu/deko3d",
+            "/switch/hcu/game/ArcadeInfo.xml"
+        ],
+        "bytes": 541168494,
+        "descomprimido": 1120814469,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MY.zip": {
+        "fecha": "2026-12-14T20:21:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MickeyDonald_nx/MickeyDonald_nx.nro",
+            "/switch/MickeyDonald_nx/roms/Castle of Illusion Starring Mickey Mouse (USA, Europe).md",
+            "/switch/MickeyDonald_nx/roms/QuackShot Starring Donald Duck (World).md"
+        ],
+        "bytes": 393930820,
+        "descomprimido": 436826175,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MW.zip": {
+        "fecha": "2026-12-14T20:26:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/warband_nx/warband_nx.nro",
+            "/switch/warband_nx/obb/main.40.com.taleworlds.mbwarband.obb",
+            "/switch/warband_nx/obb/patch.60.com.taleworlds.mbwarband.obb"
+        ],
+        "bytes": 846022827,
+        "descomprimido": 847501144,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ON.zip": {
+        "fecha": "2026-12-14T20:28:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/oni_nx/oni_nx.nro",
+            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport1_level_logic.bsl",
+            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport_cutscene.bsl"
+        ],
+        "bytes": 354112633,
+        "descomprimido": 645009556,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RM.zip": {
+        "fecha": "2026-12-14T20:34:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/3ds-nx/residentevilthemercenari.nro",
+            "/3ds-nx/cache/0004000000035900/shaders.bin",
+            "/3ds-nx/cache/0004000000035900/shaders.idx"
+        ],
+        "bytes": 541500915,
+        "descomprimido": 802144573,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PC.zip": {
+        "fecha": "2026-12-14T20:36:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pacman-nx/pacman-nx.nro",
+            "/switch/pacman-nx/LICENSES.txt",
+            "/switch/pacman-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 417927583,
+        "descomprimido": 469572138,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CH.zip": {
+        "fecha": "2026-12-14T20:36:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/cvhd/cvhd.nro",
+            "/switch/cvhd/deko3d",
+            "/switch/cvhd/game/32_58410A7A0002000100010001.png"
+        ],
+        "bytes": 219063200,
+        "descomprimido": 453054689,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/O3.zip": {
+        "fecha": "2026-12-14T20:39:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/oot3dre/oot3d_native_game.nro",
+            "/switch/oot3dre/Legend of Zelda, The - Ocarina of Time 3D (USA) (En,Fr,Es).3ds",
+            "/switch/oot3dre/config/anisotropy"
+        ],
+        "bytes": 741371514,
+        "descomprimido": 1100504936,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DX.zip": {
+        "fecha": "2026-12-14T20:42:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sadx/sadx.nro",
+            "/switch/sadx/sonic.exe",
+            "/SADX/sonicDX.ini"
+        ],
+        "bytes": 1098100243,
+        "descomprimido": 1663363278,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WI.zip": {
+        "fecha": "2026-12-14T20:55:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/wiisports-launcher.nro",
+            "/switch/wiisports.nro",
+            "/switch/wiisportsresort.nro"
+        ],
+        "bytes": 987159149,
+        "descomprimido": 1183258202,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PM.zip": {
+        "fecha": "2026-12-14T20:56:19Z",
+        "version": "new",
+        "marcas": [
+            "/switch/spm-nx/spm-nx.nro",
+            "/switch/spm-nx/UserData/button_icons/Kenney-License.txt",
+            "/switch/spm-nx/UserData/button_icons/nintendo/buttons.txt"
+        ],
+        "bytes": 280277672,
+        "descomprimido": 461279762,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RA.zip": {
+        "fecha": "2026-12-14T21:00:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ra2engine/ra2engine.nro",
+            "/switch/ra2engine/Arena.mmx",
+            "/switch/ra2engine/Barrel.mmx"
+        ],
+        "bytes": 1460336730,
+        "descomprimido": 1893163062,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GZ.zip": {
+        "fecha": "2026-12-14T21:01:16Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gambonanza/gambonanza.nro",
+            "/switch/gambonanza/game.apk"
+        ],
+        "bytes": 89524876,
+        "descomprimido": 93430646,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip": {
+        "fecha": "2026-12-14T21:04:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/wod_nx/wod_nx.nro",
+            "/switch/wod_nx/assets/AssetBundles/AssetBundles",
+            "/switch/wod_nx/assets/AssetBundles/AssetBundles.manifest"
+        ],
+        "bytes": 2019512263,
+        "descomprimido": 3227109768,
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": {

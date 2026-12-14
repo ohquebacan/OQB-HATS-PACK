@@ -184,6 +184,21 @@
     "apps_ports": {
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
+        "Crash Bash": "https://github.com/erobles546/apps/releases/download/new/CB.zip",
+        "Hard Corps: Uprising": "https://github.com/erobles546/apps/releases/download/new/HU.zip",
+        "Mickey & Donald Collection": "https://github.com/erobles546/apps/releases/download/new/MY.zip",
+        "Mount & Blade: Warband": "https://github.com/erobles546/apps/releases/download/new/MW.zip",
+        "Oni": "https://github.com/erobles546/apps/releases/download/new/ON.zip",
+        "Resident Evil: The Mercenaries 3D": "https://github.com/erobles546/apps/releases/download/new/RM.zip",
+        "Pac-Man Championship Edition DX+": "https://github.com/erobles546/apps/releases/download/new/PC.zip",
+        "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
+        "TLOZ: Ocarina of Time 3D": "https://github.com/erobles546/apps/releases/download/new/O3.zip",
+        "Sonic Adventure DX": "https://github.com/erobles546/apps/releases/download/new/DX.zip",
+        "Wii Sports + Wii Sports Resort": "https://github.com/erobles546/apps/releases/download/new/WI.zip",
+        "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
+        "Command & Conquer: Red Alert 2": "https://github.com/erobles546/apps/releases/download/new/RA.zip",
+        "Gambonanza": "https://github.com/erobles546/apps/releases/download/new/GZ.zip",
+        "World of Demons": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip",
         "Halo 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
         "Halo 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
         "Halo 2 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HE.zip",
@@ -5723,6 +5738,147 @@
                     ]
                 }
             }
+        },
+        "Crash Bash": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CB.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-bash-portada.jpg",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Hard Corps: Uprising": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hard-corps-uprising-portada.jpg",
+            "creditos": "hcu-switch",
+            "version": "0.297",
+            "actualizado": "2026-12-14"
+        },
+        "Mickey & Donald Collection": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MY.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mickey-donald-collection-portada.jpg",
+            "creditos": "simplePsyduck & Darhkfox",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Mount & Blade: Warband": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mount-blade-warband-portada.jpg",
+            "creditos": "Kaays",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Oni": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ON.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/oni-portada.jpg",
+            "creditos": "oni_nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Resident Evil: The Mercenaries 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Pac-Man Championship Edition DX+": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-ce-dx-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Castlevania: Harmony of Despair": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
+            "creditos": "cvhd-recomp",
+            "version": "0.295",
+            "actualizado": "2026-12-14"
+        },
+        "TLOZ: Ocarina of Time 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/O3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-ocarina-of-time-3d-portada.jpg",
+            "creditos": "OoT3D Recompiled",
+            "version": "0.3.0",
+            "actualizado": "2026-12-14"
+        },
+        "Sonic Adventure DX": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-dx-portada.jpg",
+            "creditos": "1243",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Wii Sports + Wii Sports Resort": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/WI.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wii-sports-resort-portada.jpg",
+            "creditos": "KartPad-NX",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14",
+            "accesos": [
+                {
+                    "nro": "/switch/wiisports-launcher.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wii-sports-resort-portada.jpg"
+                }
+            ]
+        },
+        "Super Paper Mario": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PM.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+            "creditos": "Eladerino + josiahg2502-glitch",
+            "version": "0.5.4",
+            "actualizado": "2026-12-14",
+            "reemplaza": [
+                "Super Paper Mario"
+            ]
+        },
+        "Command & Conquer: Red Alert 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RA.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/red-alert-2-portada.jpg",
+            "creditos": "RA2 Engine",
+            "version": "1.4.3",
+            "actualizado": "2026-12-14"
+        },
+        "Gambonanza": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gambonanza-portada.jpg",
+            "creditos": "lucarchives",
+            "version": "1.1.6",
+            "actualizado": "2026-12-14"
+        },
+        "World of Demons": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/world-of-demons-portada.jpg",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6285,6 +6441,21 @@
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-bash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hard-corps-uprising-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mickey-donald-collection-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mount-blade-warband-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ON.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/oni-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/RM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-ce-dx-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/O3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-ocarina-of-time-3d-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-dx-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wii-sports-resort-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/RA.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/red-alert-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gambonanza-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/world-of-demons-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
@@ -6763,6 +6934,129 @@
             ],
             "creditos": "Eladerino & JuMatt",
             "version": "0.5.5"
+        },
+        "Crash Bash": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CB.zip"
+            ],
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Hard Corps: Uprising": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HU.zip"
+            ],
+            "creditos": "hcu-switch",
+            "version": "0.297",
+            "actualizado": "2026-12-14"
+        },
+        "Mickey & Donald Collection": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MY.zip"
+            ],
+            "creditos": "simplePsyduck & Darhkfox",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Mount & Blade: Warband": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MW.zip"
+            ],
+            "creditos": "Kaays",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Oni": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ON.zip"
+            ],
+            "creditos": "oni_nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Resident Evil: The Mercenaries 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RM.zip"
+            ],
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Pac-Man Championship Edition DX+": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PC.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Castlevania: Harmony of Despair": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+            ],
+            "creditos": "cvhd-recomp",
+            "version": "0.295",
+            "actualizado": "2026-12-14"
+        },
+        "TLOZ: Ocarina of Time 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/O3.zip"
+            ],
+            "creditos": "OoT3D Recompiled",
+            "version": "0.3.0",
+            "actualizado": "2026-12-14"
+        },
+        "Sonic Adventure DX": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DX.zip"
+            ],
+            "creditos": "1243",
+            "version": "1.0",
+            "actualizado": "2026-12-14"
+        },
+        "Wii Sports + Wii Sports Resort": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/WI.zip"
+            ],
+            "accesos": [
+                {
+                    "nro": "/switch/wiisports-launcher.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wii-sports-resort-portada.jpg"
+                }
+            ],
+            "creditos": "KartPad-NX",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Super Paper Mario": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PM.zip"
+            ],
+            "creditos": "Eladerino + josiahg2502-glitch",
+            "version": "0.5.4",
+            "actualizado": "2026-12-14"
+        },
+        "Command & Conquer: Red Alert 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RA.zip"
+            ],
+            "creditos": "RA2 Engine",
+            "version": "1.4.3",
+            "actualizado": "2026-12-14"
+        },
+        "Gambonanza": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/GZ.zip"
+            ],
+            "creditos": "lucarchives",
+            "version": "1.1.6",
+            "actualizado": "2026-12-14"
+        },
+        "World of Demons": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip"
+            ],
+            "version": "1.0",
+            "actualizado": "2026-12-14"
         },
         "Halo 2": {
             "partes": [
