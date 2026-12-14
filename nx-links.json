@@ -5981,14 +5981,6 @@
             "reemplaza": [
                 "TLOZ: Majoras Mask (3DS)"
             ]
-        },
-        "The Legend of Zelda: Tri Force Heroes": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/TZ.zip"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-            "version": "1.0.0",
-            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6248,6 +6240,14 @@
                     ]
                 }
             }
+        },
+        "The Legend of Zelda: Tri Force Heroes": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+            "actualizado": "2026-12-11"
         }
     },
     "ports_desactivados": {
@@ -7029,7 +7029,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg"
     },
     "ports": {
         "Shank 2": {
@@ -7074,9 +7076,7 @@
         "The Legend of Zelda: Tri Force Heroes": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TZ.zip"
-            ],
-            "version": "1.0.0",
-            "actualizado": "2026-12-14"
+            ]
         },
         "Psychonauts": {
             "partes": [

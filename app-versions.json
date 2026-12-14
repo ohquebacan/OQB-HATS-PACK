@@ -7905,6 +7905,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": {
+        "fecha": "2026-12-11T20:15:45Z",
+        "version": "",
+        "bytes": 1459928,
+        "icono": "dc988e19c828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -8207,6 +8217,22 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": {
+        "fecha": "2026-12-11T20:15:01Z",
+        "version": "",
+        "marcas": [
+            "/switch/3ds-nx/thelegendofzeldatriforce.nro",
+            "/3ds-nx/cache/0004000000176f00/shaders.bin",
+            "/3ds-nx/cache/0004000000176f00/shaders.idx"
+        ],
+        "bytes": 674317328,
+        "descomprimido": 674314884,
+        "icono": "dc988e19c828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
         "revisado": 6
     }
 }
