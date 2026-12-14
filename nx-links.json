@@ -460,9 +460,10 @@
         "Ben 10: Protector of Earth": "https://github.com/erobles546/apps/releases/download/new/BEN.zip",
         "Futurama": "https://github.com/erobles546/apps/releases/download/new/f.zip",
         "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/MN.zip",
-        "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
-        "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
-        "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
+        "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip",
+        "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip",
+        "Mario Kart Wii (KartPadNX) (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/KQ-3.zip",
+        "Mario Kart Wii (KartPadNX) (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip",
         "Asura's Wrath (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-1.zip",
         "Asura's Wrath (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-2.zip",
         "Asura's Wrath (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-3.zip",
@@ -2225,13 +2226,16 @@
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
-                "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
-            "creditos": "kawaii",
-            "destacado": true
+            "creditos": "KawaiiBunga",
+            "destacado": true,
+            "version": "0.6.0",
+            "actualizado": "2026-12-14"
         },
         "Crash Twinsanity (reNsanity)": {
             "partes": [
@@ -5803,8 +5807,9 @@
         "https://github.com/erobles546/apps/releases/download/new/BEN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ben10-protector-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/f.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KQ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
         "https://github.com/erobles546/apps/releases/download/new/A-Base-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
@@ -8217,12 +8222,15 @@
         },
         "Mario Kart Wii (KartPadNX)": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip",
-                "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KQ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-3.zip"
             ],
             "destacado": true,
-            "creditos": "kawaii"
+            "creditos": "KawaiiBunga",
+            "version": "0.6.0",
+            "actualizado": "2026-12-14"
         },
         "Asura's Wrath": {
             "partes": [
