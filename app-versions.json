@@ -753,6 +753,18 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": {
+        "fecha": "2026-12-14T22:22:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/psychonauts-nx/psychonauts-nx.nro",
+            "/switch/psychonauts-nx/AudioDrv.dll",
+            "/switch/psychonauts-nx/DbgHelp.dll"
+        ],
+        "bytes": 4491394023,
+        "descomprimido": 5556629629,
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": {
         "fecha": "2026-12-14T21:32:29Z",
         "version": "",
