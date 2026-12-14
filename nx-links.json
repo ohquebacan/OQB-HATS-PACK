@@ -188,7 +188,8 @@
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip",
-        "Boku no Natsuyasumi 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip",
+        "Boku no Natsuyasumi 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip",
+        "Boku no Natsuyasumi 3 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/BE.zip",
         "Beautiful Katamari": "https://github.com/erobles546/apps/releases/download/new/KT.zip",
         "Project Gotham Racing 4 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip",
         "Project Gotham Racing 4 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip",
@@ -5933,12 +5934,29 @@
         },
         "Boku no Natsuyasumi 3": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BE.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
-            "creditos": "B站_不能说的秘密_",
+            "creditos": "B站_不能说的秘密_ · inglés: Lukabratzee",
             "version": "1.0.3",
-            "actualizado": "2026-12-14"
+            "actualizado": "2026-12-14",
+            "secciones": [
+                {
+                    "nombre": "Juego base (japonés)",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
+                    ]
+                },
+                {
+                    "nombre": "Traducción al inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/BE.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ]
         }
     },
     "ports_cambios": {
@@ -6506,6 +6524,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beautiful-katamari-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
@@ -7032,7 +7051,23 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
             ],
-            "creditos": "B站_不能说的秘密_",
+            "secciones": [
+                {
+                    "nombre": "Juego base (japonés)",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip"
+                    ]
+                },
+                {
+                    "nombre": "Traducción al inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/BE.zip"
+                    ],
+                    "opcional": true,
+                    "marcada": false
+                }
+            ],
+            "creditos": "B站_不能说的秘密_ · inglés: Lukabratzee",
             "version": "1.0.3",
             "actualizado": "2026-12-14"
         },

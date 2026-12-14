@@ -801,6 +801,22 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3b38e73bab87.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/BE.zip": {
+        "fecha": "2026-12-14T21:47:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/boku3-nx/EBOOT.elf",
+            "/switch/boku3-nx/USRDIR/EBOOT.BIN",
+            "/switch/boku3-nx/USRDIR/EBOOT.elf"
+        ],
+        "bytes": 447988698,
+        "descomprimido": 490533202,
+        "icono": "bcf5f9f66900.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3b38e73bab87.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/KT.zip": {
         "fecha": "2026-12-14T21:17:31Z",
         "version": "new",
