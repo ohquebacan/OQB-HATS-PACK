@@ -1026,20 +1026,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ddc43df0bde3.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/RM.zip": {
-        "fecha": "2026-12-14T20:34:46Z",
+        "fecha": "2026-12-14T23:24:27Z",
         "version": "new",
         "marcas": [
             "/switch/3ds-nx/residentevilthemercenari.nro",
             "/3ds-nx/cache/0004000000035900/shaders.bin",
             "/3ds-nx/cache/0004000000035900/shaders.idx"
         ],
-        "bytes": 541500915,
-        "descomprimido": 802144573,
-        "revisado": 6,
-        "icono": "3768773d3f44.jpg",
+        "bytes": 541512205,
+        "descomprimido": 802145613,
+        "icono": "88055b90b31a.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0229d8445195.jpg"
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/364cf46372f3.jpg",
+        "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/PC.zip": {
         "fecha": "2026-12-14T20:36:02Z",
