@@ -4626,14 +4626,14 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b09af728067f.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/UF3-UPDATE.zip": {
-        "fecha": "2026-12-06T18:30:00Z",
+    "https://github.com/erobles546/apps/releases/download/new/UU.zip": {
+        "fecha": "2026-12-14T21:23:22Z",
         "version": "new",
         "marcas": [
             "/switch/ufc3/ufc3-runtime.nro"
         ],
-        "bytes": 33483420,
-        "descomprimido": 83424068,
+        "bytes": 33620335,
+        "descomprimido": 83465028,
         "icono": "ea2fd5865e51.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ufc-undisputed-3-portada.jpg",
