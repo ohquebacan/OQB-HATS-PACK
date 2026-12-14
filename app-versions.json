@@ -763,7 +763,11 @@
         ],
         "bytes": 4491394023,
         "descomprimido": 5556629629,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "40f29dc69302.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psychonauts-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ac0f16cd29a.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": {
         "fecha": "2026-12-14T21:32:29Z",
