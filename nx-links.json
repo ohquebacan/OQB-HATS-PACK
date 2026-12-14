@@ -6540,6 +6540,1178 @@
             "icono": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png"
         }
     },
+    "ports_etiquetas": {
+        "generos": [
+            "Acción",
+            "Aventura",
+            "Plataformas",
+            "Carreras",
+            "Disparos",
+            "Pelea",
+            "Deportes",
+            "Rol",
+            "Terror",
+            "Estrategia",
+            "Puzles y casuales"
+        ],
+        "sagas_alias": {
+            "Grand Theft Auto": [
+                "gta"
+            ],
+            "Call of Duty": [
+                "cod"
+            ],
+            "Need for Speed": [
+                "nfs"
+            ],
+            "The Legend of Zelda": [
+                "zelda",
+                "tloz"
+            ],
+            "Resident Evil": [
+                "re",
+                "biohazard"
+            ],
+            "Final Fantasy": [
+                "ff"
+            ],
+            "Dragon Ball": [
+                "dbz"
+            ],
+            "Los Simpson": [
+                "simpsons",
+                "simpson"
+            ],
+            "Project Gotham Racing": [
+                "pgr"
+            ],
+            "Left 4 Dead": [
+                "l4d"
+            ],
+            "Half-Life": [
+                "hl"
+            ],
+            "Mario Kart": [
+                "mk"
+            ],
+            "Tony Hawk's": [
+                "thps",
+                "tony hawk"
+            ],
+            "Silent Hill": [
+                "sh"
+            ],
+            "Gears of War": [
+                "gow"
+            ],
+            "God of War": [
+                "gow"
+            ],
+            "Pokémon": [
+                "pokemon"
+            ]
+        },
+        "ports": {
+            "Shank 2": {
+                "genero": "Acción",
+                "saga": "Shank"
+            },
+            "Jet Set Radio Future": {
+                "genero": "Acción"
+            },
+            "Castlevania: Harmony of Despair": {
+                "genero": "Acción",
+                "saga": "Castlevania"
+            },
+            "Super Paper Mario": {
+                "genero": "Plataformas",
+                "saga": "Mario"
+            },
+            "TLOZ: Majora's Mask 3D": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "The Legend of Zelda: Tri Force Heroes": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "Psychonauts": {
+                "genero": "Plataformas"
+            },
+            "Banjo-Kazooie: Nuts & Bolts": {
+                "genero": "Plataformas"
+            },
+            "Boku no Natsuyasumi 3": {
+                "genero": "Aventura"
+            },
+            "Beautiful Katamari": {
+                "genero": "Puzles y casuales"
+            },
+            "Project Gotham Racing 4": {
+                "genero": "Carreras",
+                "saga": "Project Gotham Racing"
+            },
+            "Spider-Man: Edge of Time": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
+            },
+            "Crash Bash": {
+                "genero": "Puzles y casuales",
+                "saga": "Crash Bandicoot"
+            },
+            "Hard Corps: Uprising": {
+                "genero": "Disparos"
+            },
+            "Mickey & Donald Collection": {
+                "genero": "Plataformas",
+                "saga": "Disney"
+            },
+            "Mount & Blade: Warband": {
+                "genero": "Rol"
+            },
+            "Oni": {
+                "genero": "Acción"
+            },
+            "Resident Evil: The Mercenaries 3D": {
+                "genero": "Terror",
+                "saga": "Resident Evil"
+            },
+            "Pac-Man Championship Edition DX+": {
+                "genero": "Puzles y casuales",
+                "saga": "Pac-Man"
+            },
+            "TLOZ: Ocarina of Time 3D": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "Sonic Adventure DX": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Wii Sports + Wii Sports Resort": {
+                "genero": "Deportes"
+            },
+            "Command & Conquer: Red Alert 2": {
+                "genero": "Estrategia"
+            },
+            "Gambonanza": {
+                "genero": "Puzles y casuales"
+            },
+            "World of Demons": {
+                "genero": "Acción"
+            },
+            "Halo 2": {
+                "genero": "Disparos",
+                "saga": "Halo"
+            },
+            "Watch Dogs": {
+                "genero": "Acción"
+            },
+            "Mewgenics": {
+                "genero": "Estrategia"
+            },
+            "Fuzion Frenzy": {
+                "genero": "Puzles y casuales"
+            },
+            "Fire Emblem: Fortune's Weave": {
+                "genero": "Estrategia"
+            },
+            "God of War III Remastered": {
+                "genero": "Acción",
+                "saga": "God of War"
+            },
+            "Ace Combat: Assault Horizon Legacy": {
+                "genero": "Disparos"
+            },
+            "Tekken Tag Tournament 2": {
+                "genero": "Pelea",
+                "saga": "Tekken"
+            },
+            "Half-Life": {
+                "genero": "Disparos",
+                "saga": "Half-Life"
+            },
+            "3D Pinball: Space Cadet": {
+                "genero": "Puzles y casuales"
+            },
+            "Splinter Cell: Chaos Theory": {
+                "genero": "Acción",
+                "saga": "Splinter Cell"
+            },
+            "Gran Turismo 4": {
+                "genero": "Carreras"
+            },
+            "Daytona USA": {
+                "genero": "Carreras"
+            },
+            "Mario Kart DS": {
+                "genero": "Carreras",
+                "saga": "Mario Kart"
+            },
+            "Papers, Please": {
+                "genero": "Puzles y casuales"
+            },
+            "The Legend of Zelda: Return of the Hylian": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "The Legend of Zelda: Oni Link Begins": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "NieR": {
+                "genero": "Rol"
+            },
+            "Psi-Ops: The Mindgate Conspiracy": {
+                "genero": "Acción"
+            },
+            "Mario Strikers Charged": {
+                "genero": "Deportes",
+                "saga": "Mario Strikers"
+            },
+            "Adventure Time: Card Wars Kingdom": {
+                "genero": "Estrategia"
+            },
+            "Grand Theft Auto IV": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
+            },
+            "Kane & Lynch: Dead Men": {
+                "genero": "Disparos"
+            },
+            "TimeSplitters 2": {
+                "genero": "Disparos",
+                "saga": "TimeSplitters"
+            },
+            "Need for Speed ProStreet": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            },
+            "WWE 2K14": {
+                "genero": "Pelea"
+            },
+            "Colin McRae Rally 2.0": {
+                "genero": "Carreras"
+            },
+            "Steven Universe: Attack the Light": {
+                "genero": "Rol"
+            },
+            "Pokémon Pokopia": {
+                "genero": "Aventura",
+                "saga": "Pokémon"
+            },
+            "Infinity Blade": {
+                "genero": "Acción",
+                "saga": "Infinity Blade"
+            },
+            "Fast Fusion": {
+                "genero": "Carreras"
+            },
+            "Mario Tennis Fever": {
+                "genero": "Deportes"
+            },
+            "Prince of Persia: Las Arenas del Tiempo": {
+                "genero": "Acción"
+            },
+            "Left 4 Dead 2": {
+                "genero": "Disparos",
+                "saga": "Left 4 Dead"
+            },
+            "RollerCoaster Tycoon 2 (OpenRCT2)": {
+                "genero": "Estrategia"
+            },
+            "Fallout 3": {
+                "genero": "Rol",
+                "saga": "Fallout"
+            },
+            "Conker's Bad Fur Day": {
+                "genero": "Plataformas"
+            },
+            "Project Zomboid": {
+                "genero": "Terror"
+            },
+            "Shank": {
+                "genero": "Acción",
+                "saga": "Shank"
+            },
+            "Splinter Cell: Double Agent": {
+                "genero": "Acción",
+                "saga": "Splinter Cell"
+            },
+            "Smash Remix": {
+                "genero": "Pelea"
+            },
+            "Afro Samurai": {
+                "genero": "Acción"
+            },
+            "Midnight Club: Los Angeles": {
+                "genero": "Carreras",
+                "saga": "Midnight Club"
+            },
+            "Ridge Racer 6": {
+                "genero": "Carreras"
+            },
+            "Dragon Ball: Budokai Tenkaichi 3": {
+                "genero": "Pelea",
+                "saga": "Dragon Ball"
+            },
+            "Dragon Ball Z: Budokai Tenkaichi 4": {
+                "genero": "Pelea",
+                "saga": "Dragon Ball"
+            },
+            "Pivvot": {
+                "genero": "Puzles y casuales"
+            },
+            "Call of Duty: World at War": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Kid Icarus: Uprising": {
+                "genero": "Acción"
+            },
+            "Call of Duty: Black Ops": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Silent Hill 3": {
+                "genero": "Terror",
+                "saga": "Silent Hill"
+            },
+            "Zuma Deluxe (ChanseyIsTheBest)": {
+                "genero": "Puzles y casuales",
+                "saga": "Zuma"
+            },
+            "Midnight Club II": {
+                "genero": "Carreras",
+                "saga": "Midnight Club"
+            },
+            "Splinter Cell: Pandora Tomorrow": {
+                "genero": "Acción",
+                "saga": "Splinter Cell"
+            },
+            "TimeShift": {
+                "genero": "Disparos"
+            },
+            "Amateur Surgeon 4": {
+                "genero": "Puzles y casuales",
+                "saga": "Amateur Surgeon"
+            },
+            "Harry Potter and the Chamber of Secrets": {
+                "genero": "Aventura"
+            },
+            "Sonic Advance": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Sonic Dream Team (Thorhax)": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Sonic Adventure": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Sonic Rush": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Pokémon Pinball (Pinball NX)": {
+                "genero": "Puzles y casuales",
+                "saga": "Pokémon"
+            },
+            "Sonic Dream Team": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "NBA Street Vol. 2": {
+                "genero": "Deportes",
+                "saga": "NBA Street"
+            },
+            "Resident Evil: Outbreak": {
+                "genero": "Terror",
+                "saga": "Resident Evil"
+            },
+            "Grand Theft Auto: San Andreas": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
+            },
+            "Star Wars: Rogue Squadron II - Rogue Leader": {
+                "genero": "Disparos"
+            },
+            "DuckTales: Remastered": {
+                "genero": "Plataformas",
+                "saga": "Disney"
+            },
+            "Tony Hawk's Project 8": {
+                "genero": "Deportes",
+                "saga": "Tony Hawk's"
+            },
+            "Infinity Blade III": {
+                "genero": "Acción",
+                "saga": "Infinity Blade"
+            },
+            "Age of Empires II: The Age of Kings (OpenAoK)": {
+                "genero": "Estrategia"
+            },
+            "PAC-MAN Championship Edition DX+": {
+                "genero": "Puzles y casuales",
+                "saga": "Pac-Man"
+            },
+            "Crazy Taxi 2": {
+                "genero": "Carreras",
+                "saga": "Crazy Taxi"
+            },
+            "PokeDoku": {
+                "genero": "Puzles y casuales",
+                "saga": "Pokémon"
+            },
+            "PewDiePie: Legend of the Brofist": {
+                "genero": "Plataformas"
+            },
+            "Fable II": {
+                "genero": "Rol"
+            },
+            "Silent Hill: Downpour": {
+                "genero": "Terror",
+                "saga": "Silent Hill"
+            },
+            "Silent Hill 4: The Room": {
+                "genero": "Terror",
+                "saga": "Silent Hill"
+            },
+            "Project Gotham Racing 3": {
+                "genero": "Carreras",
+                "saga": "Project Gotham Racing"
+            },
+            "TimeSplitters: Future Perfect": {
+                "genero": "Disparos",
+                "saga": "TimeSplitters"
+            },
+            "Angry Birds Space": {
+                "genero": "Puzles y casuales",
+                "saga": "Angry Birds"
+            },
+            "Virtua Racing Deluxe": {
+                "genero": "Carreras"
+            },
+            "Grand Theft Auto: Vice City Stories": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
+            },
+            "Left 4 Dead": {
+                "genero": "Disparos",
+                "saga": "Left 4 Dead"
+            },
+            "Smash Hit": {
+                "genero": "Puzles y casuales"
+            },
+            "PokeMMO": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Sega Rally Championship": {
+                "genero": "Carreras"
+            },
+            "Assassin's Creed: Altaïr's Chronicles HD": {
+                "genero": "Acción"
+            },
+            "Mega Man X": {
+                "genero": "Plataformas"
+            },
+            "Donkey Kong Country 3": {
+                "genero": "Plataformas"
+            },
+            "Infinity Blade II": {
+                "genero": "Acción",
+                "saga": "Infinity Blade"
+            },
+            "Peggle 2": {
+                "genero": "Puzles y casuales",
+                "saga": "Peggle"
+            },
+            "Silent Hill 2": {
+                "genero": "Terror",
+                "saga": "Silent Hill"
+            },
+            "Tom and Jerry in War of the Whiskers": {
+                "genero": "Pelea"
+            },
+            "Speed Racer: The Great Plan": {
+                "genero": "Carreras"
+            },
+            "Fear & Hunger": {
+                "genero": "Terror"
+            },
+            "Prototype": {
+                "genero": "Acción",
+                "saga": "Prototype"
+            },
+            "Space Channel 5: Part 2": {
+                "genero": "Puzles y casuales"
+            },
+            "Ms. Pac-Man: Maze Madness": {
+                "genero": "Puzles y casuales",
+                "saga": "Pac-Man"
+            },
+            "Yu-Gi-Oh! Forbidden Memories": {
+                "genero": "Estrategia"
+            },
+            "Peggle": {
+                "genero": "Puzles y casuales",
+                "saga": "Peggle"
+            },
+            "Bounce": {
+                "genero": "Puzles y casuales"
+            },
+            "Worms 4: Mayhem": {
+                "genero": "Estrategia"
+            },
+            "Rampage: Total Destruction": {
+                "genero": "Acción"
+            },
+            "Bully": {
+                "genero": "Acción"
+            },
+            "Zuma's Revenge!": {
+                "genero": "Puzles y casuales",
+                "saga": "Zuma"
+            },
+            "Super Hexagon": {
+                "genero": "Puzles y casuales"
+            },
+            "Silent Hill: Homecoming": {
+                "genero": "Terror",
+                "saga": "Silent Hill"
+            },
+            "Dead Space": {
+                "genero": "Terror",
+                "saga": "Dead Space"
+            },
+            "Friday Night Funkin'": {
+                "genero": "Puzles y casuales"
+            },
+            "Crazy Taxi (Dreamcast)": {
+                "genero": "Carreras",
+                "saga": "Crazy Taxi"
+            },
+            "Alice: Madness Returns": {
+                "genero": "Acción",
+                "saga": "Alice"
+            },
+            "Mario Party 4 (Party Board)": {
+                "genero": "Puzles y casuales",
+                "saga": "Mario"
+            },
+            "Backstab": {
+                "genero": "Acción"
+            },
+            "American McGee's Alice": {
+                "genero": "Acción",
+                "saga": "Alice"
+            },
+            "Buckshot Roulette": {
+                "genero": "Terror"
+            },
+            "Manhunt": {
+                "genero": "Terror"
+            },
+            "Dishonored": {
+                "genero": "Acción"
+            },
+            "Pokémon Oro, Plata y Cristal (Gen2Recomped)": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Road Rash": {
+                "genero": "Carreras"
+            },
+            "Mario Kart: Super Circuit": {
+                "genero": "Carreras",
+                "saga": "Mario Kart"
+            },
+            "Granny 3": {
+                "genero": "Terror"
+            },
+            "Sonic the Hedgehog 4: Episode I": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Crazy Taxi 3: High Roller": {
+                "genero": "Carreras",
+                "saga": "Crazy Taxi"
+            },
+            "Resident Evil: Code Veronica X": {
+                "genero": "Terror",
+                "saga": "Resident Evil"
+            },
+            "Dragon Ball Z: Budokai 3": {
+                "genero": "Pelea",
+                "saga": "Dragon Ball"
+            },
+            "Bejeweled Deluxe": {
+                "genero": "Puzles y casuales"
+            },
+            "Medabots (Metabee y Rokusho)": {
+                "genero": "Rol"
+            },
+            "Titan Souls": {
+                "genero": "Acción"
+            },
+            "Amateur Surgeon 3": {
+                "genero": "Puzles y casuales",
+                "saga": "Amateur Surgeon"
+            },
+            "SoulCalibur": {
+                "genero": "Pelea"
+            },
+            "Vector": {
+                "genero": "Plataformas"
+            },
+            "The Simpsons (Arcade)": {
+                "genero": "Pelea",
+                "saga": "Los Simpson"
+            },
+            "Wangan Midnight Maximum Tune 3DX+": {
+                "genero": "Carreras"
+            },
+            "The Warriors": {
+                "genero": "Pelea"
+            },
+            "Sleeping Dogs": {
+                "genero": "Acción"
+            },
+            "Zuma Deluxe": {
+                "genero": "Puzles y casuales",
+                "saga": "Zuma"
+            },
+            "Kyujo Trilogy (Pokémon Stadium 1 y 2)": {
+                "genero": "Estrategia",
+                "saga": "Pokémon"
+            },
+            "Call of Duty: Modern Warfare 3": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Mirror's Edge": {
+                "genero": "Plataformas"
+            },
+            "Fight Night Champion": {
+                "genero": "Deportes"
+            },
+            "Tony Hawk's Underground 2": {
+                "genero": "Deportes",
+                "saga": "Tony Hawk's"
+            },
+            "Pokémon Omega Ruby": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Pro Evolution Soccer 6": {
+                "genero": "Deportes"
+            },
+            "NBA Street V3": {
+                "genero": "Deportes",
+                "saga": "NBA Street"
+            },
+            "Tom Clancy's H.A.W.X": {
+                "genero": "Disparos"
+            },
+            "Pokémon Y": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "UFC Undisputed 3": {
+                "genero": "Deportes"
+            },
+            "Pokémon Alpha Sapphire": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Pokémon Ultra Sun": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Gravity Rush": {
+                "genero": "Acción"
+            },
+            "The Oracles Project": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "Max Payne": {
+                "genero": "Disparos",
+                "saga": "Max Payne"
+            },
+            "Dragon Ball: Raging Blast 2": {
+                "genero": "Pelea",
+                "saga": "Dragon Ball"
+            },
+            "The Witcher 2: Assassins of Kings": {
+                "genero": "Rol"
+            },
+            "Angry Birds Epic": {
+                "genero": "Rol",
+                "saga": "Angry Birds"
+            },
+            "Half-Life 2": {
+                "genero": "Disparos",
+                "saga": "Half-Life"
+            },
+            "Prototype 2": {
+                "genero": "Acción",
+                "saga": "Prototype"
+            },
+            "Geometry Dash Meltdown": {
+                "genero": "Puzles y casuales",
+                "saga": "Geometry Dash"
+            },
+            "Geometry Dash SubZero": {
+                "genero": "Puzles y casuales",
+                "saga": "Geometry Dash"
+            },
+            "Geometry Dash World": {
+                "genero": "Puzles y casuales",
+                "saga": "Geometry Dash"
+            },
+            "Dead Space 2": {
+                "genero": "Terror",
+                "saga": "Dead Space"
+            },
+            "Need For Speed: Underground": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            },
+            "Ultra Street Fighter IV": {
+                "genero": "Pelea"
+            },
+            "Spec Ops: The Line": {
+                "genero": "Disparos"
+            },
+            "Naruto: Rise of a Ninja": {
+                "genero": "Pelea"
+            },
+            "Pure": {
+                "genero": "Carreras"
+            },
+            "Tekken 6": {
+                "genero": "Pelea",
+                "saga": "Tekken"
+            },
+            "Fallout: New Vegas": {
+                "genero": "Rol",
+                "saga": "Fallout"
+            },
+            "Ben 10: Protector of Earth": {
+                "genero": "Acción"
+            },
+            "Futurama": {
+                "genero": "Plataformas"
+            },
+            "Minecraft Java (Horizon)": {
+                "genero": "Aventura"
+            },
+            "Mario Kart Wii (KartPadNX)": {
+                "genero": "Carreras",
+                "saga": "Mario Kart"
+            },
+            "Asura's Wrath": {
+                "genero": "Acción"
+            },
+            "Call of Duty: Black Ops II Online (Multijugador y Zombies)": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Crash Twinsanity (reNsanity)": {
+                "genero": "Plataformas",
+                "saga": "Crash Bandicoot"
+            },
+            "God of War Collection (1 + 2)": {
+                "genero": "Acción",
+                "saga": "God of War"
+            },
+            "The King of Fighters 2002: Ultimate Match": {
+                "genero": "Pelea"
+            },
+            "Shadow of the Colossus": {
+                "genero": "Aventura"
+            },
+            "Metroid: Samus Returns": {
+                "genero": "Acción",
+                "saga": "Metroid"
+            },
+            "Metroid Fusion": {
+                "genero": "Acción",
+                "saga": "Metroid"
+            },
+            "Metroid: Zero Mission": {
+                "genero": "Acción",
+                "saga": "Metroid"
+            },
+            "GoldenEye 007": {
+                "genero": "Disparos"
+            },
+            "StarCraft 64": {
+                "genero": "Estrategia"
+            },
+            "Need For Speed: Carbon": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            },
+            "Need For Speed: Underground 2": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            },
+            "Need For Speed: Most Wanted": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            },
+            "Bloody Roar Extreme": {
+                "genero": "Pelea"
+            },
+            "Guitar Hero 3": {
+                "genero": "Puzles y casuales"
+            },
+            "Sheep, Dog 'n' Wolf": {
+                "genero": "Puzles y casuales"
+            },
+            "Harvest Moon: Magical Melody": {
+                "genero": "Rol"
+            },
+            "Fallout 1": {
+                "genero": "Rol",
+                "saga": "Fallout"
+            },
+            "Fallout 2": {
+                "genero": "Rol",
+                "saga": "Fallout"
+            },
+            "Max Payne 2": {
+                "genero": "Disparos",
+                "saga": "Max Payne"
+            },
+            "F.E.A.R.": {
+                "genero": "Disparos"
+            },
+            "Pokémon X": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Downhill Domination": {
+                "genero": "Carreras"
+            },
+            "Sonic All Stars Racing Transformed": {
+                "genero": "Carreras",
+                "saga": "Sonic"
+            },
+            "Fifa Street": {
+                "genero": "Deportes",
+                "saga": "FIFA Street"
+            },
+            "Fifa Street 2": {
+                "genero": "Deportes",
+                "saga": "FIFA Street"
+            },
+            "TLOZ: Wind Waker (GAMECUBE)": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "TLOZ: Wind Waker (HD WII U)": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "Tekken 3": {
+                "genero": "Pelea",
+                "saga": "Tekken"
+            },
+            "Black": {
+                "genero": "Disparos"
+            },
+            "Castlevania: Symphony of the Night": {
+                "genero": "Acción",
+                "saga": "Castlevania"
+            },
+            "Star Fox Adventures": {
+                "genero": "Aventura"
+            },
+            "Super Mario Strikers": {
+                "genero": "Deportes",
+                "saga": "Mario Strikers"
+            },
+            "Burnout 3: Takedown": {
+                "genero": "Carreras"
+            },
+            "Skate 3": {
+                "genero": "Deportes"
+            },
+            "Def Jam: Fight For NY": {
+                "genero": "Pelea"
+            },
+            "Ultimate Spider-Man": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
+            },
+            "Driver 2": {
+                "genero": "Carreras"
+            },
+            "Mario Kart Double Dash": {
+                "genero": "Carreras",
+                "saga": "Mario Kart"
+            },
+            "Mario Kart 64": {
+                "genero": "Carreras",
+                "saga": "Mario Kart"
+            },
+            "Halo: Combat Evolved": {
+                "genero": "Disparos",
+                "saga": "Halo"
+            },
+            "FlatOut 2": {
+                "genero": "Carreras"
+            },
+            "Midnight Club 3: DUB Edition": {
+                "genero": "Carreras",
+                "saga": "Midnight Club"
+            },
+            "Geometry Dash": {
+                "genero": "Puzles y casuales",
+                "saga": "Geometry Dash"
+            },
+            "Hitman Go": {
+                "genero": "Puzles y casuales"
+            },
+            "Super Mario World Remastered": {
+                "genero": "Plataformas",
+                "saga": "Mario"
+            },
+            "Super Mario Bros Remastered": {
+                "genero": "Plataformas",
+                "saga": "Mario"
+            },
+            "Grand Theft Auto: Chinatown Wars": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
+            },
+            "Grand Theft Auto: Liberty City Stories": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
+            },
+            "Animal Crossing (Gamecube)": {
+                "genero": "Puzles y casuales",
+                "saga": "Animal Crossing"
+            },
+            "Animal Crossing: Pocket Camp": {
+                "genero": "Puzles y casuales",
+                "saga": "Animal Crossing"
+            },
+            "After Burner Climax": {
+                "genero": "Disparos"
+            },
+            "Crazy Taxi": {
+                "genero": "Carreras",
+                "saga": "Crazy Taxi"
+            },
+            "Dead Space: Sabotage": {
+                "genero": "Terror",
+                "saga": "Dead Space"
+            },
+            "Celeste 64": {
+                "genero": "Plataformas"
+            },
+            "Dr. Mario Mania": {
+                "genero": "Puzles y casuales",
+                "saga": "Mario"
+            },
+            "Final Fantasy III: 3D Remake": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "TLOZ: Twilight Princess": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "TLOZ: Majoras Mask": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "TLOZ: Ocarina of Time": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
+            "Final Fantasy: Dimensions": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "Final Fantasy: Dimensions II": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "Final Fantasy IV: 3D Remake": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "Final Fantasy IV: The After Years": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "Asphalt 8: Airborne": {
+                "genero": "Carreras"
+            },
+            "Angry Birds 1": {
+                "genero": "Puzles y casuales",
+                "saga": "Angry Birds"
+            },
+            "Angry Birds Journey": {
+                "genero": "Puzles y casuales",
+                "saga": "Angry Birds"
+            },
+            "Angry Birds 2": {
+                "genero": "Puzles y casuales",
+                "saga": "Angry Birds"
+            },
+            "Castle of Illusion": {
+                "genero": "Plataformas",
+                "saga": "Disney"
+            },
+            "Bad Piggies": {
+                "genero": "Puzles y casuales",
+                "saga": "Angry Birds"
+            },
+            "The Simpsons: The Game": {
+                "genero": "Acción",
+                "saga": "Los Simpson"
+            },
+            "The Simpsons: Hit & Run": {
+                "genero": "Acción",
+                "saga": "Los Simpson"
+            },
+            "Sonic and Sega All Stars Racing": {
+                "genero": "Carreras",
+                "saga": "Sonic"
+            },
+            "Mass Effect": {
+                "genero": "Rol"
+            },
+            "Blur": {
+                "genero": "Carreras"
+            },
+            "Ultimate Marvel vs Capcom 3": {
+                "genero": "Pelea"
+            },
+            "DmC: Devil May Cry": {
+                "genero": "Acción"
+            },
+            "Forza Horizon 1": {
+                "genero": "Carreras"
+            },
+            "X-Men Origins: Wolverine": {
+                "genero": "Acción"
+            },
+            "Deadpool": {
+                "genero": "Acción"
+            },
+            "Gears of War 1": {
+                "genero": "Disparos",
+                "saga": "Gears of War"
+            },
+            "Gears of War 2": {
+                "genero": "Disparos",
+                "saga": "Gears of War"
+            },
+            "Metal Gear Rising": {
+                "genero": "Acción"
+            },
+            "Dante's Inferno": {
+                "genero": "Acción"
+            },
+            "Call of Duty 4: Modern Warfare": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Call of Duty: Black Ops Zombies": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Call of Duty: Black Ops 2 Zombies": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Final Fantasy XIII": {
+                "genero": "Rol",
+                "saga": "Final Fantasy"
+            },
+            "Street Fighter X Tekken": {
+                "genero": "Pelea",
+                "saga": "Tekken"
+            },
+            "Super Mario 64": {
+                "genero": "Plataformas",
+                "saga": "Mario"
+            },
+            "Sega vs. Capcom: The Next Level (Demo)": {
+                "genero": "Pelea"
+            },
+            "Aladdin (SNES)": {
+                "genero": "Plataformas",
+                "saga": "Disney"
+            },
+            "Initial D Arcade Stage 3": {
+                "genero": "Carreras"
+            },
+            "Brutal Legend": {
+                "genero": "Acción"
+            },
+            "Mafia": {
+                "genero": "Acción"
+            },
+            "Super Bomberman (SNES)": {
+                "genero": "Puzles y casuales"
+            },
+            "WWE SmackDown vs. Raw 2011": {
+                "genero": "Pelea"
+            },
+            "Call of Duty: Modern Warfare 2": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Ultrakill": {
+                "genero": "Disparos"
+            },
+            "OutRunners": {
+                "genero": "Carreras"
+            },
+            "Call of Duty: Advanced Warfare": {
+                "genero": "Disparos",
+                "saga": "Call of Duty"
+            },
+            "Metal Gear Solid V: The Phantom Pain": {
+                "genero": "Acción"
+            },
+            "Shadow the Hedgehog": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "SSX Tricky": {
+                "genero": "Deportes",
+                "saga": "SSX"
+            },
+            "SSX": {
+                "genero": "Deportes",
+                "saga": "SSX"
+            },
+            "SSX 3": {
+                "genero": "Deportes",
+                "saga": "SSX"
+            },
+            "Castlevania: The Adventure ReBirth": {
+                "genero": "Acción",
+                "saga": "Castlevania"
+            },
+            "Need for Speed: Most Wanted (2012)": {
+                "genero": "Carreras",
+                "saga": "Need for Speed"
+            }
+        }
+    },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
