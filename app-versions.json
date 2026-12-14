@@ -7728,16 +7728,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/51208447cb5b.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.zip": {
-        "fecha": "2026-12-11T20:14:44Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NV.zip": {
+        "fecha": "2026-12-14T01:11:57Z",
         "version": "",
         "marcas": [
             "/switch/mw12/mw12.nro",
             "/switch/mw12/game_root/$SystemUpdate/AvatarEditor.xex",
             "/switch/mw12/game_root/$SystemUpdate/BiometricSetup.xex"
         ],
-        "bytes": 3960033819,
-        "descomprimido": 3959246411,
+        "bytes": 3959777927,
+        "descomprimido": 3959136211,
         "icono": "d50f69f7de93.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
