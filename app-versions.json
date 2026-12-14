@@ -763,7 +763,11 @@
         ],
         "bytes": 2536472055,
         "descomprimido": 3564822005,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "eeffbb53266c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ac709a42a18.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": {
         "fecha": "2026-12-14T21:35:24Z",
@@ -775,7 +779,11 @@
         ],
         "bytes": 2879725630,
         "descomprimido": 3564759610,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "eeffbb53266c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ac709a42a18.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BK.zip": {
         "fecha": "2026-12-14T21:40:28Z",
@@ -787,7 +795,11 @@
         ],
         "bytes": 3424993587,
         "descomprimido": 4031240391,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "bcf5f9f66900.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/boku-no-natsuyasumi-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3b38e73bab87.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/KT.zip": {
         "fecha": "2026-12-14T21:17:31Z",
