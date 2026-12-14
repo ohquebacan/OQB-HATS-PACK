@@ -753,6 +753,34 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/M3.zip": {
+        "fecha": "2026-12-14T22:33:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mm3dre/mm3d_native_game.nro",
+            "/switch/mm3dre/Legend of Zelda, The - Majora's Mask 3D (Europe) (En,Fr,De,Es,It) (Rev 1).3ds",
+            "/switch/mm3dre/config/deko3d_present_mailbox"
+        ],
+        "bytes": 804212947,
+        "descomprimido": 1641331376,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TZ.zip": {
+        "fecha": "2026-12-14T22:34:19Z",
+        "version": "new",
+        "marcas": [
+            "/switch/3ds-nx/thelegendofzeldatriforce.nro",
+            "/3ds-nx/cache/0004000000176f00/shaders.bin",
+            "/3ds-nx/cache/0004000000176f00/shaders.idx"
+        ],
+        "bytes": 509175027,
+        "descomprimido": 674367556,
+        "icono": "dc988e19c828.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": {
         "fecha": "2026-12-14T22:22:35Z",
         "version": "",
@@ -7873,16 +7901,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": {
-        "fecha": "2026-12-11T20:15:45Z",
-        "version": "",
-        "bytes": 1459928,
-        "icono": "dc988e19c828.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
-        "revisado": 6
-    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
@@ -8185,22 +8203,6 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58308676ee5e.jpg",
-        "revisado": 6
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": {
-        "fecha": "2026-12-11T20:15:01Z",
-        "version": "",
-        "marcas": [
-            "/switch/3ds-nx/thelegendofzeldatriforce.nro",
-            "/3ds-nx/cache/0004000000176f00/shaders.bin",
-            "/3ds-nx/cache/0004000000176f00/shaders.idx"
-        ],
-        "bytes": 674317328,
-        "descomprimido": 674314884,
-        "icono": "dc988e19c828.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
         "revisado": 6
     }
 }

@@ -186,6 +186,8 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
+        "TLOZ: Majora's Mask 3D": "https://github.com/erobles546/apps/releases/download/new/M3.zip",
+        "The Legend of Zelda: Tri Force Heroes": "https://github.com/erobles546/apps/releases/download/new/TZ.zip",
         "Psychonauts": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip",
@@ -5967,6 +5969,26 @@
             "creditos": "Ligux01",
             "version": "0.5.5",
             "actualizado": "2026-12-14"
+        },
+        "TLOZ: Majora's Mask 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/M3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
+            "creditos": "Gustavo Henrique Rocha & TriAevum",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14",
+            "reemplaza": [
+                "TLOZ: Majoras Mask (3DS)"
+            ]
+        },
+        "The Legend of Zelda: Tri Force Heroes": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6226,14 +6248,6 @@
                     ]
                 }
             }
-        },
-        "The Legend of Zelda: Tri Force Heroes": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-            "actualizado": "2026-12-11"
         }
     },
     "ports_desactivados": {
@@ -6531,6 +6545,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/M3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psychonauts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
@@ -7013,9 +7029,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CV.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-adventure-rebirth-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg"
     },
     "ports": {
         "Shank 2": {
@@ -7047,6 +7061,21 @@
             ],
             "creditos": "Eladerino + josiahg2502-glitch",
             "version": "0.5.4",
+            "actualizado": "2026-12-14"
+        },
+        "TLOZ: Majora's Mask 3D": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/M3.zip"
+            ],
+            "creditos": "Gustavo Henrique Rocha & TriAevum",
+            "version": "0.1.0",
+            "actualizado": "2026-12-14"
+        },
+        "The Legend of Zelda: Tri Force Heroes": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TZ.zip"
+            ],
+            "version": "1.0.0",
             "actualizado": "2026-12-14"
         },
         "Psychonauts": {
