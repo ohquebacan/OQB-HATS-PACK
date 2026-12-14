@@ -186,6 +186,11 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
+        "Beautiful Katamari": "https://github.com/erobles546/apps/releases/download/new/KT.zip",
+        "Project Gotham Racing 4 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip",
+        "Project Gotham Racing 4 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip",
+        "Spider-Man: Edge of Time (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip",
+        "Spider-Man: Edge of Time (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip",
         "Crash Bash": "https://github.com/erobles546/apps/releases/download/new/CB.zip",
         "Hard Corps: Uprising": "https://github.com/erobles546/apps/releases/download/new/HU.zip",
         "Mickey & Donald Collection": "https://github.com/erobles546/apps/releases/download/new/MY.zip",
@@ -5879,6 +5884,35 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/world-of-demons-portada.jpg",
             "version": "1.0",
             "actualizado": "2026-12-14"
+        },
+        "Beautiful Katamari": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KT.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beautiful-katamari-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.1",
+            "actualizado": "2026-12-14"
+        },
+        "Project Gotham Racing 4": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Spider-Man: Edge of Time": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-edge-of-time-portada.jpg",
+            "creditos": "EOT NX",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6443,6 +6477,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beautiful-katamari-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/project-gotham-racing-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-edge-of-time-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-edge-of-time-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-bash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hard-corps-uprising-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mickey-donald-collection-portada.jpg",
@@ -6949,6 +6988,32 @@
             ],
             "creditos": "Eladerino + josiahg2502-glitch",
             "version": "0.5.4",
+            "actualizado": "2026-12-14"
+        },
+        "Beautiful Katamari": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/KT.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.1",
+            "actualizado": "2026-12-14"
+        },
+        "Project Gotham Racing 4": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip"
+            ],
+            "creditos": "ChanseyIsTheBest",
+            "version": "1.0.0",
+            "actualizado": "2026-12-14"
+        },
+        "Spider-Man: Edge of Time": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip"
+            ],
+            "creditos": "EOT NX",
+            "version": "1.0.0",
             "actualizado": "2026-12-14"
         },
         "Crash Bash": {

@@ -753,6 +753,66 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/KT.zip": {
+        "fecha": "2026-12-14T21:17:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/katamari-nx/katamari-nx.nro",
+            "/switch/katamari-nx/LICENSES.txt",
+            "/switch/katamari-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 1603296079,
+        "descomprimido": 2939070709,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-1.zip": {
+        "fecha": "2026-12-14T21:19:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/pgr4-nx/pgr4-nx.nro",
+            "/switch/pgr4-nx/LICENSES.txt",
+            "/switch/pgr4-nx/cache/vfs_index_game_root.bin"
+        ],
+        "bytes": 2728739043,
+        "descomprimido": 2848760082,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/P4-2.zip": {
+        "fecha": "2026-12-14T21:22:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/pgr4-nx/deko3d_glsl.bin",
+            "/switch/pgr4-nx/game_root/Camera/Camera_FrontEnd.bin",
+            "/switch/pgr4-nx/game_root/Camera/Cams_Graphical_00.bin"
+        ],
+        "bytes": 2816419094,
+        "descomprimido": 2848752487,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip": {
+        "fecha": "2026-12-14T21:25:30Z",
+        "version": "",
+        "marcas": [
+            "/switch/edge-of-time-nx/eot_native_deko.nro",
+            "/switch/edge-of-time-nx/deko-profiles/audio-profile.toml",
+            "/switch/edge-of-time-nx/deko-profiles/benchmark.toml"
+        ],
+        "bytes": 2850218056,
+        "descomprimido": 3020136502,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip": {
+        "fecha": "2026-12-14T21:28:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/edge-of-time-nx/deko-profiles/540p.toml",
+            "/switch/edge-of-time-nx/deko-profiles/combat-profile.toml",
+            "/switch/edge-of-time-nx/deko-profiles/gpu-profile.toml"
+        ],
+        "bytes": 2547916438,
+        "descomprimido": 3020127917,
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/CB.zip": {
         "fecha": "2026-12-14T20:13:14Z",
         "version": "new",
