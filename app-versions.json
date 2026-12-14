@@ -763,7 +763,11 @@
         ],
         "bytes": 804212947,
         "descomprimido": 1641331376,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "5da68676d9b9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efe8405d2fcf.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/TZ.zip": {
         "fecha": "2026-12-14T22:34:19Z",
