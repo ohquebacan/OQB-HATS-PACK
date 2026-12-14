@@ -124,9 +124,9 @@
         "revisado": 6
     },
     "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro": {
-        "fecha": "2026-12-04T05:53:04Z",
-        "version": "2.30",
-        "nro_version": "2.30",
+        "fecha": "2026-12-14T05:20:21Z",
+        "version": "2.31",
+        "nro_version": "2.31",
         "icono": "8ee50788cdee.jpg",
         "revisado": 6
     },
@@ -178,9 +178,9 @@
         "revisado": 6
     },
     "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro": {
-        "fecha": "2026-12-10T22:27:22Z",
-        "version": "v1.0.8",
-        "nro_version": "1.0.8",
+        "fecha": "2026-12-14T11:15:32Z",
+        "version": "v1.0.9",
+        "nro_version": "1.0.9",
         "icono": "f280a4bed424.jpg",
         "revisado": 6
     },
@@ -4985,32 +4985,48 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7bf5168481d2.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-1.zip": {
-        "fecha": "2026-11-24T04:57:39Z",
+    "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip": {
+        "fecha": "2026-12-14T11:41:16Z",
         "version": "new",
         "marcas": [
             "/switch/mkw-launcher.nro",
-            "/switch/kartpad/retro-rewind/RetroRewind6/UI/English.szs",
-            "/switch/kartpad/retro-rewind/RetroRewind6/UI/Race_U.szs"
+            "/switch/kartpad/retro-rewind/RetroRewind6/version.txt",
+            "/switch/kartpad/retro-rewind/RetroRewind6/Assets/CommonAssets.szs"
         ],
-        "bytes": 1879958807,
-        "descomprimido": 2134187888,
+        "bytes": 1218503274,
+        "descomprimido": 1217607424,
         "icono": "dab11eb2afb6.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edcda94abacf.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/KP-PARTE-2.zip": {
-        "fecha": "2026-11-24T04:58:51Z",
+    "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip": {
+        "fecha": "2026-12-14T11:41:07Z",
         "version": "new",
         "marcas": [
-            "/switch/kartpad/retro-rewind/RetroRewind6/strm/119_N.brstm",
-            "/switch/kartpad/retro-rewind/RetroRewind6/strm/uRR_N.brstm",
-            "/switch/kartpad/retro-rewind/RetroRewind6/strm/gpDC_N.brstm"
+            "/switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/91_150.rkg",
+            "/switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/92_150.rkg",
+            "/switch/kartpad/retro-rewind/RetroRewind6/Ghosts/ExpertsCT/93_150.rkg"
         ],
-        "bytes": 1750211318,
-        "descomprimido": 1778522301,
+        "bytes": 1162551322,
+        "descomprimido": 1162378198,
+        "icono": "dab11eb2afb6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edcda94abacf.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/KQ-3.zip": {
+        "fecha": "2026-12-14T11:41:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/kartpad/data/sys/bi2.bin",
+            "/switch/kartpad/data/sys/boot.bin",
+            "/switch/kartpad/data/sys/fst.bin"
+        ],
+        "bytes": 1666826802,
+        "descomprimido": 1666813756,
         "icono": "dab11eb2afb6.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
