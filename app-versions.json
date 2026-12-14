@@ -1037,9 +1037,9 @@
         "descomprimido": 802145613,
         "icono": "88055b90b31a.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/364cf46372f3.jpg",
-        "revisado": 6
+        "revisado": 6,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/PC.zip": {
         "fecha": "2026-12-14T20:36:02Z",
@@ -1712,11 +1712,11 @@
         ],
         "bytes": 734300810,
         "descomprimido": 734298138,
-        "icono": "a4cefa700e8c.jpg",
+        "icono": "5101acd61bbd.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/36d76959892a.jpg",
-        "revisado": 6
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f1a663cb7b1f.jpg",
+        "revisado": 6,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": {
         "fecha": "2026-12-12T09:48:45Z",
