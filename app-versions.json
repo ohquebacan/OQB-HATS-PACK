@@ -721,90 +721,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/202fc4d4fb4d.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/CB.zip": {
-        "fecha": "2026-12-14T20:13:14Z",
-        "version": "new",
-        "marcas": [
-            "/switch/crashbash-nx/crashbash-nx.nro",
-            "/switch/crashbash-nx/Crash Bash (USA).bin",
-            "/switch/crashbash-nx/Crash Bash (USA).cue"
-        ],
-        "bytes": 79215469,
-        "descomprimido": 195338278,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/HU.zip": {
-        "fecha": "2026-12-14T20:19:24Z",
-        "version": "new",
-        "marcas": [
-            "/switch/hcu/hcu.nro",
-            "/switch/hcu/deko3d",
-            "/switch/hcu/game/ArcadeInfo.xml"
-        ],
-        "bytes": 541168494,
-        "descomprimido": 1120814469,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/MY.zip": {
-        "fecha": "2026-12-14T20:21:47Z",
-        "version": "new",
-        "marcas": [
-            "/switch/MickeyDonald_nx/MickeyDonald_nx.nro",
-            "/switch/MickeyDonald_nx/roms/Castle of Illusion Starring Mickey Mouse (USA, Europe).md",
-            "/switch/MickeyDonald_nx/roms/QuackShot Starring Donald Duck (World).md"
-        ],
-        "bytes": 393930820,
-        "descomprimido": 436826175,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/MW.zip": {
-        "fecha": "2026-12-14T20:26:09Z",
-        "version": "new",
-        "marcas": [
-            "/switch/warband_nx/warband_nx.nro",
-            "/switch/warband_nx/obb/main.40.com.taleworlds.mbwarband.obb",
-            "/switch/warband_nx/obb/patch.60.com.taleworlds.mbwarband.obb"
-        ],
-        "bytes": 846022827,
-        "descomprimido": 847501144,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/ON.zip": {
-        "fecha": "2026-12-14T20:28:41Z",
-        "version": "new",
-        "marcas": [
-            "/switch/oni_nx/oni_nx.nro",
-            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport1_level_logic.bsl",
-            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport_cutscene.bsl"
-        ],
-        "bytes": 354112633,
-        "descomprimido": 645009556,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/RM.zip": {
-        "fecha": "2026-12-14T20:34:46Z",
-        "version": "new",
-        "marcas": [
-            "/switch/3ds-nx/residentevilthemercenari.nro",
-            "/3ds-nx/cache/0004000000035900/shaders.bin",
-            "/3ds-nx/cache/0004000000035900/shaders.idx"
-        ],
-        "bytes": 541500915,
-        "descomprimido": 802144573,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/PC.zip": {
-        "fecha": "2026-12-14T20:36:02Z",
-        "version": "new",
-        "marcas": [
-            "/switch/pacman-nx/pacman-nx.nro",
-            "/switch/pacman-nx/LICENSES.txt",
-            "/switch/pacman-nx/deko3d_glsl.bin"
-        ],
-        "bytes": 417927583,
-        "descomprimido": 469572138,
-        "revisado": 6
-    },
     "https://github.com/erobles546/apps/releases/download/new/CH.zip": {
         "fecha": "2026-12-14T20:36:51Z",
         "version": "new",
@@ -815,43 +731,11 @@
         ],
         "bytes": 219063200,
         "descomprimido": 453054689,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/O3.zip": {
-        "fecha": "2026-12-14T20:39:06Z",
-        "version": "new",
-        "marcas": [
-            "/switch/oot3dre/oot3d_native_game.nro",
-            "/switch/oot3dre/Legend of Zelda, The - Ocarina of Time 3D (USA) (En,Fr,Es).3ds",
-            "/switch/oot3dre/config/anisotropy"
-        ],
-        "bytes": 741371514,
-        "descomprimido": 1100504936,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/DX.zip": {
-        "fecha": "2026-12-14T20:42:55Z",
-        "version": "new",
-        "marcas": [
-            "/switch/sadx/sadx.nro",
-            "/switch/sadx/sonic.exe",
-            "/SADX/sonicDX.ini"
-        ],
-        "bytes": 1098100243,
-        "descomprimido": 1663363278,
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/WI.zip": {
-        "fecha": "2026-12-14T20:55:30Z",
-        "version": "new",
-        "marcas": [
-            "/switch/wiisports-launcher.nro",
-            "/switch/wiisports.nro",
-            "/switch/wiisportsresort.nro"
-        ],
-        "bytes": 987159149,
-        "descomprimido": 1183258202,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "22d40f24db57.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6303cab06c6c.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/PM.zip": {
         "fecha": "2026-12-14T20:56:19Z",
@@ -863,7 +747,171 @@
         ],
         "bytes": 280277672,
         "descomprimido": 461279762,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "8535143e6894.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CB.zip": {
+        "fecha": "2026-12-14T20:13:14Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crashbash-nx/crashbash-nx.nro",
+            "/switch/crashbash-nx/Crash Bash (USA).bin",
+            "/switch/crashbash-nx/Crash Bash (USA).cue"
+        ],
+        "bytes": 79215469,
+        "descomprimido": 195338278,
+        "revisado": 6,
+        "icono": "63ad88979abf.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crash-bash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8292b120033.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HU.zip": {
+        "fecha": "2026-12-14T20:19:24Z",
+        "version": "new",
+        "marcas": [
+            "/switch/hcu/hcu.nro",
+            "/switch/hcu/deko3d",
+            "/switch/hcu/game/ArcadeInfo.xml"
+        ],
+        "bytes": 541168494,
+        "descomprimido": 1120814469,
+        "revisado": 6,
+        "icono": "83639f214f19.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hard-corps-uprising-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/663634c4167f.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MY.zip": {
+        "fecha": "2026-12-14T20:21:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MickeyDonald_nx/MickeyDonald_nx.nro",
+            "/switch/MickeyDonald_nx/roms/Castle of Illusion Starring Mickey Mouse (USA, Europe).md",
+            "/switch/MickeyDonald_nx/roms/QuackShot Starring Donald Duck (World).md"
+        ],
+        "bytes": 393930820,
+        "descomprimido": 436826175,
+        "revisado": 6,
+        "icono": "0c351829e0c9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mickey-donald-collection-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8fd1ad334de9.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MW.zip": {
+        "fecha": "2026-12-14T20:26:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/warband_nx/warband_nx.nro",
+            "/switch/warband_nx/obb/main.40.com.taleworlds.mbwarband.obb",
+            "/switch/warband_nx/obb/patch.60.com.taleworlds.mbwarband.obb"
+        ],
+        "bytes": 846022827,
+        "descomprimido": 847501144,
+        "revisado": 6,
+        "icono": "a4bc4ebe10d3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mount-blade-warband-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4e71827c2fb4.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ON.zip": {
+        "fecha": "2026-12-14T20:28:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/oni_nx/oni_nx.nro",
+            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport1_level_logic.bsl",
+            "/switch/oni_nx/GameDataFolder/IGMD/Airport/airport_cutscene.bsl"
+        ],
+        "bytes": 354112633,
+        "descomprimido": 645009556,
+        "revisado": 6,
+        "icono": "4d126728dee2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/oni-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ddc43df0bde3.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RM.zip": {
+        "fecha": "2026-12-14T20:34:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/3ds-nx/residentevilthemercenari.nro",
+            "/3ds-nx/cache/0004000000035900/shaders.bin",
+            "/3ds-nx/cache/0004000000035900/shaders.idx"
+        ],
+        "bytes": 541500915,
+        "descomprimido": 802144573,
+        "revisado": 6,
+        "icono": "3768773d3f44.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/resident-evil-mercenaries-3d-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0229d8445195.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PC.zip": {
+        "fecha": "2026-12-14T20:36:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/pacman-nx/pacman-nx.nro",
+            "/switch/pacman-nx/LICENSES.txt",
+            "/switch/pacman-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 417927583,
+        "descomprimido": 469572138,
+        "revisado": 6,
+        "icono": "8fdb0e90a6db.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pac-man-ce-dx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/93f9522d11c8.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/O3.zip": {
+        "fecha": "2026-12-14T20:39:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/oot3dre/oot3d_native_game.nro",
+            "/switch/oot3dre/Legend of Zelda, The - Ocarina of Time 3D (USA) (En,Fr,Es).3ds",
+            "/switch/oot3dre/config/anisotropy"
+        ],
+        "bytes": 741371514,
+        "descomprimido": 1100504936,
+        "revisado": 6,
+        "icono": "69b179e1473d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-ocarina-of-time-3d-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bed9fdb59b62.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DX.zip": {
+        "fecha": "2026-12-14T20:42:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sadx/sadx.nro",
+            "/switch/sadx/sonic.exe",
+            "/SADX/sonicDX.ini"
+        ],
+        "bytes": 1098100243,
+        "descomprimido": 1663363278,
+        "revisado": 6,
+        "icono": "b9da09efd072.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-adventure-dx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8b9ee30c600c.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WI.zip": {
+        "fecha": "2026-12-14T20:55:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/wiisports-launcher.nro",
+            "/switch/wiisports.nro",
+            "/switch/wiisportsresort.nro"
+        ],
+        "bytes": 987159149,
+        "descomprimido": 1183258202,
+        "revisado": 6,
+        "icono": "8f5cea77b16f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wii-sports-resort-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fc265fe50459.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/RA.zip": {
         "fecha": "2026-12-14T21:00:43Z",
@@ -875,7 +923,11 @@
         ],
         "bytes": 1460336730,
         "descomprimido": 1893163062,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "fb817c01c4c5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/red-alert-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/915b96b9b0f4.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/GZ.zip": {
         "fecha": "2026-12-14T21:01:16Z",
@@ -886,7 +938,11 @@
         ],
         "bytes": 89524876,
         "descomprimido": 93430646,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "a419015ee142.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gambonanza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6caf0ae47ed8.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip": {
         "fecha": "2026-12-14T21:04:32Z",
@@ -898,7 +954,11 @@
         ],
         "bytes": 2019512263,
         "descomprimido": 3227109768,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "590328bc09e4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/world-of-demons-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9946feee9c7a.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": {
         "fecha": "2026-12-14T02:19:24Z",
