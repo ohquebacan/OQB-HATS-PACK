@@ -4914,7 +4914,7 @@
             "creditos": "BanhMi93P",
             "version": "1.0.0",
             "actualizado": "2026-12-13",
-            "nota": "Ábrelo desde su acceso del HOME, no desde el Álbum: ahí le falta memoria y la consola puede caerse. La primera vez ábrelo y ciérralo; desde la segunda corre con los 4 núcleos y va mejor. Si hiciste otro acceso con Sphaira, bórralo para no tenerlo repetido."
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
         }
     },
     "ports_cambios": {
@@ -5949,7 +5949,7 @@
             "creditos": "BanhMi93P",
             "version": "1.0.0",
             "actualizado": "2026-12-13",
-            "nota": "Ábrelo desde su acceso del HOME, no desde el Álbum: ahí le falta memoria y la consola puede caerse. La primera vez ábrelo y ciérralo; desde la segunda corre con los 4 núcleos y va mejor. Si hiciste otro acceso con Sphaira, bórralo para no tenerlo repetido."
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
         },
         "Mewgenics": {
             "partes": [
