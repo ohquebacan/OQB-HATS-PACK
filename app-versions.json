@@ -753,6 +753,66 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip": {
+        "fecha": "2026-12-15T00:35:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/conker/conker.nro",
+            "/switch/conker/game/.ok",
+            "/switch/conker/game/dashupdate.xbe"
+        ],
+        "bytes": 4290563134,
+        "descomprimido": 4832377220,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip": {
+        "fecha": "2026-12-15T00:42:17Z",
+        "version": "",
+        "marcas": [
+            "/switch/scbl/scbl.nro",
+            "/switch/scbl/game/content/Default/AnimationsBundle/NoExtra/CAFE/Auto/002/Animations.bundleDebugInfo",
+            "/switch/scbl/game/content/Default/AnimationsBundle/NoExtra/CAFE/Auto/01_0180A_GPA/Animations.bundleDebugInfo"
+        ],
+        "bytes": 3778334355,
+        "descomprimido": 4199626043,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip": {
+        "fecha": "2026-12-15T00:47:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/scbl/game/code/Blacklist.rpx",
+            "/switch/scbl/game/code/app.xml",
+            "/switch/scbl/game/content/BlacklistUser.ini"
+        ],
+        "bytes": 3823431353,
+        "descomprimido": 4199589662,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip": {
+        "fecha": "2026-12-15T00:52:26Z",
+        "version": "",
+        "marcas": [
+            "/switch/scbl/game/.extracted",
+            "/switch/scbl/game/code/cos.xml",
+            "/switch/scbl/game/content/Default/Animations/MoveMgr.bin"
+        ],
+        "bytes": 3915065266,
+        "descomprimido": 4199589657,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip": {
+        "fecha": "2026-12-15T00:57:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/scbl/game/content/Default/AnimationsBundle/NoExtra/CAFE/Auto/002/Animations.bundle",
+            "/switch/scbl/game/content/Default/AnimationsBundle/NoExtra/CAFE/Auto/01_0075B_SE/Animations.bundle",
+            "/switch/scbl/game/content/Default/AnimationsBundle/NoExtra/CAFE/Auto/01_0075_SE/Animations.bundleDebugInfo"
+        ],
+        "bytes": 3814927769,
+        "descomprimido": 4199589702,
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/M3.zip": {
         "fecha": "2026-12-14T22:33:02Z",
         "version": "new",
@@ -1703,20 +1763,20 @@
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC.zip": {
-        "fecha": "2026-12-11T20:15:19Z",
+        "fecha": "2026-12-15T00:28:04Z",
         "version": "",
         "marcas": [
             "/switch/3ds-nx/acecombatassaulthorizonl.nro",
             "/3ds-nx/cache/0004000000064900/shaders.bin",
             "/3ds-nx/cache/0004000000064900/shaders.idx"
         ],
-        "bytes": 734300810,
-        "descomprimido": 734298138,
-        "icono": "5101acd61bbd.jpg",
+        "bytes": 716087856,
+        "descomprimido": 734331940,
+        "icono": "55a9c9c92566.jpg",
         "icono_v": 3,
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f1a663cb7b1f.jpg",
-        "revisado": 6,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg"
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-ah-legacy-cuadrada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a88ade7c7433.jpg",
+        "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip": {
         "fecha": "2026-12-12T09:48:45Z",
@@ -7913,6 +7973,12 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": {
+        "fecha": "2026-12-15T00:43:11Z",
+        "version": "",
+        "bytes": 9020236314,
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {

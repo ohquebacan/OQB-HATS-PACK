@@ -186,6 +186,11 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
+        "Conker: Live & Reloaded": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip",
+        "Splinter Cell: Blacklist (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip",
+        "Splinter Cell: Blacklist (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip",
+        "Splinter Cell: Blacklist (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip",
+        "Splinter Cell: Blacklist (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip",
         "TLOZ: Majora's Mask 3D": "https://github.com/erobles546/apps/releases/download/new/M3.zip",
         "The Legend of Zelda: Tri Force Heroes": "https://github.com/erobles546/apps/releases/download/new/TZ.zip",
         "Psychonauts": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip",
@@ -5981,6 +5986,26 @@
             "reemplaza": [
                 "TLOZ: Majoras Mask (3DS)"
             ]
+        },
+        "Conker: Live & Reloaded": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
+            "version": "0.8",
+            "actualizado": "2026-12-14"
+        },
+        "Splinter Cell: Blacklist": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
+            "creditos": "itouchdennis",
+            "version": "0.7.3",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_cambios": {
@@ -6248,6 +6273,13 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
             "actualizado": "2026-12-11"
+        },
+        "Devil May Cry 4": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+            "actualizado": "2026-12-14"
         }
     },
     "ports_desactivados": {
@@ -6627,6 +6659,14 @@
                 "genero": "Plataformas",
                 "saga": "Mario"
             },
+            "Conker: Live & Reloaded": {
+                "genero": "Acción",
+                "saga": "Conker"
+            },
+            "Splinter Cell: Blacklist": {
+                "genero": "Acción",
+                "saga": "Splinter Cell"
+            },
             "TLOZ: Majora's Mask 3D": {
                 "genero": "Aventura",
                 "saga": "The Legend of Zelda"
@@ -6825,7 +6865,8 @@
                 "saga": "Fallout"
             },
             "Conker's Bad Fur Day": {
-                "genero": "Plataformas"
+                "genero": "Plataformas",
+                "saga": "Conker"
             },
             "Project Zomboid": {
                 "genero": "Terror"
@@ -7598,7 +7639,8 @@
                 "genero": "Pelea"
             },
             "DmC: Devil May Cry": {
-                "genero": "Acción"
+                "genero": "Acción",
+                "saga": "Devil May Cry"
             },
             "Forza Horizon 1": {
                 "genero": "Carreras"
@@ -7709,6 +7751,10 @@
             "Need for Speed: Most Wanted (2012)": {
                 "genero": "Carreras",
                 "saga": "Need for Speed"
+            },
+            "Devil May Cry 4": {
+                "genero": "Acción",
+                "saga": "Devil May Cry"
             }
         }
     },
@@ -7717,6 +7763,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/M3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psychonauts-portada.jpg",
@@ -8203,7 +8254,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
         "Shank 2": {
@@ -8235,6 +8287,24 @@
             ],
             "creditos": "Eladerino + josiahg2502-glitch",
             "version": "0.5.4",
+            "actualizado": "2026-12-14"
+        },
+        "Conker: Live & Reloaded": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip"
+            ],
+            "version": "0.8",
+            "actualizado": "2026-12-14"
+        },
+        "Splinter Cell: Blacklist": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip"
+            ],
+            "creditos": "itouchdennis",
+            "version": "0.7.3",
             "actualizado": "2026-12-14"
         },
         "TLOZ: Majora's Mask 3D": {
