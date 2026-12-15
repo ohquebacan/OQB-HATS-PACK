@@ -368,9 +368,9 @@
         "revisado": 6
     },
     "https://github.com/NaGaa95/NetherSX2_nx/releases/latest/download/NetherSX2.nro": {
-        "fecha": "2026-11-02T22:28:34Z",
-        "version": "1.4.1",
-        "nro_version": "1.4.1",
+        "fecha": "2026-12-15T19:11:47Z",
+        "version": "1.4.2",
+        "nro_version": "1.4.2",
         "icono": "6089b40b9560.jpg",
         "revisado": 6
     },
@@ -576,10 +576,10 @@
         "revisado": 6
     },
     "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro": {
-        "fecha": "2026-10-24T08:11:40Z",
-        "version": "v1.3.0",
-        "nro_version": "1.3.0",
-        "icono": "a6a098c76ce0.jpg",
+        "fecha": "2026-12-15T17:45:41Z",
+        "version": "v1.4.0",
+        "nro_version": "1.4.0",
+        "icono": "b702acf44b83.jpg",
         "revisado": 6
     },
     "https://github.com/PalindromicBreadLoaf/nezumiiruka/releases/latest/download/nezumiiruka.nro": {
@@ -686,12 +686,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-13T13:30:51Z",
-        "version": "v0.34.1",
+        "fecha": "2026-12-15T20:42:53Z",
+        "version": "v0.35.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.34.1"
+                "version": "0.35.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -714,6 +714,118 @@
         "version": "v0.3.1",
         "nro_version": "0.3.1",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": {
+        "fecha": "2026-12-15T21:34:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak1/jak1.nro",
+            "/switch/jak1/data/custom_assets/README.md",
+            "/switch/jak1/data/custom_assets/blender_plugins/gltf2_blender_extract.py"
+        ],
+        "bytes": 2214494606,
+        "descomprimido": 3443071474,
+        "icono": "26c8bee540f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f10c1e4f813.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip": {
+        "fecha": "2026-12-15T21:38:38Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak2/jak2.nro",
+            "/switch/jak2/data/custom_assets/jak1/models/custom_levels/test-actor.glb",
+            "/switch/jak2/data/custom_assets/jak3/levels/test-zone/test-zone2.glb"
+        ],
+        "bytes": 2512223907,
+        "descomprimido": 3452213496,
+        "icono": "c5f32d4240a7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/987e2502785c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip": {
+        "fecha": "2026-12-15T21:42:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak2/data/custom_assets/README.md",
+            "/switch/jak2/data/custom_assets/blender_plugins/gltf2_blender_extract.py",
+            "/switch/jak2/data/custom_assets/jak1/levels/test-zone/test-zone.jsonc"
+        ],
+        "bytes": 2514051364,
+        "descomprimido": 3435578583,
+        "icono": "c5f32d4240a7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/987e2502785c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-3.zip": {
+        "fecha": "2026-12-15T21:47:11Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak2/data/custom_assets/blender_plugins/opengoal.py",
+            "/switch/jak2/data/custom_assets/jak2/levels/test-zone/test-zone2.glb",
+            "/switch/jak2/data/custom_assets/jak2/models/custom_levels/test-actor.glb"
+        ],
+        "bytes": 2269020775,
+        "descomprimido": 3435578559,
+        "icono": "c5f32d4240a7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/987e2502785c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip": {
+        "fecha": "2026-12-15T21:50:43Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak3/jak3.nro",
+            "/switch/jak3/data/custom_assets/README.md",
+            "/switch/jak3/data/custom_assets/jak1/levels/test-zone/test-zone.jsonc"
+        ],
+        "bytes": 2389821718,
+        "descomprimido": 3636821720,
+        "icono": "ed9e40c5ce29.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e822dad2716.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-2.zip": {
+        "fecha": "2026-12-15T21:54:30Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak3/data/custom_assets/blender_plugins/opengoal.py",
+            "/switch/jak3/data/custom_assets/jak2/levels/test-zone/test-zone2.glb",
+            "/switch/jak3/data/custom_assets/jak3/models/custom_levels/test-actor.glb"
+        ],
+        "bytes": 2529266858,
+        "descomprimido": 3620197959,
+        "icono": "ed9e40c5ce29.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e822dad2716.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip": {
+        "fecha": "2026-12-15T21:58:00Z",
+        "version": "",
+        "marcas": [
+            "/switch/jak3/data/custom_assets/blender_plugins/gltf2_blender_extract.py",
+            "/switch/jak3/data/custom_assets/jak1/levels/test-zone/test-zone2.glb",
+            "/switch/jak3/data/custom_assets/jak1/levels/test-zone/testzone.gd"
+        ],
+        "bytes": 2293237628,
+        "descomprimido": 3620197981,
+        "icono": "ed9e40c5ce29.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e822dad2716.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/RS.zip": {

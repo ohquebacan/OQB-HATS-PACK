@@ -190,6 +190,13 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Jak and Daxter: The Precursor Legacy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip",
+        "Jak II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
+        "Jak II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
+        "Jak II (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-3.zip",
+        "Jak 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip",
+        "Jak 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-2.zip",
+        "Jak 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip",
         "Ridge Racer Slipstream": "https://github.com/erobles546/apps/releases/download/new/RS.zip",
         "F-Zero GX": "https://github.com/erobles546/apps/releases/download/new/FZ.zip",
         "Donkey Kong Bananza (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
@@ -6114,6 +6121,37 @@
             "version": "0.1.4.1",
             "actualizado": "2026-12-15",
             "destacado": true
+        },
+        "Jak and Daxter: The Precursor Legacy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
+        },
+        "Jak II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
+        },
+        "Jak 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
         }
     },
     "ports_cambios": {
@@ -6468,6 +6506,18 @@
             ]
         },
         "ports": {
+            "Jak and Daxter: The Precursor Legacy": {
+                "genero": "Plataformas",
+                "saga": "Jak and Daxter"
+            },
+            "Jak II": {
+                "genero": "Plataformas",
+                "saga": "Jak and Daxter"
+            },
+            "Jak 3": {
+                "genero": "Plataformas",
+                "saga": "Jak and Daxter"
+            },
             "Ridge Racer Slipstream": {
                 "genero": "Carreras"
             },
@@ -7600,6 +7650,13 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/RS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-slipstream-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/f-zero-gx-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
@@ -8112,6 +8169,34 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Jak and Daxter: The Precursor Legacy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip"
+            ],
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
+        },
+        "Jak II": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-3.zip"
+            ],
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
+        },
+        "Jak 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip"
+            ],
+            "creditos": "fildicio",
+            "version": "1.0.0",
+            "actualizado": "2026-12-15"
+        },
         "Ridge Racer Slipstream": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/RS.zip"
