@@ -192,7 +192,6 @@
         "Splinter Cell: Blacklist (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip",
         "Splinter Cell: Blacklist (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip",
         "TLOZ: Majora's Mask 3D": "https://github.com/erobles546/apps/releases/download/new/M3.zip",
-        "The Legend of Zelda: Tri Force Heroes": "https://github.com/erobles546/apps/releases/download/new/TZ.zip",
         "Psychonauts": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip",
         "Banjo-Kazooie: Nuts & Bolts (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip",
@@ -7769,7 +7768,6 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/M3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/TZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/psychonauts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/banjo-kazooie-nuts-bolts-portada.jpg",
@@ -8314,11 +8312,6 @@
             "creditos": "Gustavo Henrique Rocha & TriAevum",
             "version": "0.1.0",
             "actualizado": "2026-12-14"
-        },
-        "The Legend of Zelda: Tri Force Heroes": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/TZ.zip"
-            ]
         },
         "Psychonauts": {
             "partes": [

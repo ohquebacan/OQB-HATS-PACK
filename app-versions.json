@@ -849,22 +849,6 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-majoras-mask-3d-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efe8405d2fcf.jpg"
     },
-    "https://github.com/erobles546/apps/releases/download/new/TZ.zip": {
-        "fecha": "2026-12-14T22:34:19Z",
-        "version": "new",
-        "marcas": [
-            "/switch/3ds-nx/thelegendofzeldatriforce.nro",
-            "/3ds-nx/cache/0004000000176f00/shaders.bin",
-            "/3ds-nx/cache/0004000000176f00/shaders.idx"
-        ],
-        "bytes": 509175027,
-        "descomprimido": 674367556,
-        "icono": "dc988e19c828.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7db965c61b39.jpg",
-        "revisado": 6
-    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PY.zip": {
         "fecha": "2026-12-14T22:22:35Z",
         "version": "",
