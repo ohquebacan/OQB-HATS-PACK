@@ -1,4 +1,31 @@
 {
+    "https://github.com/alonewman/stremio-nx/releases/latest/download/stremio-nx.nro": {
+        "fecha": "2026-12-15T02:18:41Z",
+        "version": "v1.0.0",
+        "nro_version": "1.0.0",
+        "icono": "12a63f6102f6.jpg",
+        "revisado": 6
+    },
+    "https://github.com/denpingus/StremNX/releases/latest/download/stremnx.nro": {
+        "fecha": "2026-11-16T22:42:35Z",
+        "version": "v0.3.2",
+        "nro_version": "0.3.2",
+        "icono": "f8f2ec1a5d89.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ThugTVSwitch.nro": {
+        "fecha": "2026-12-15T07:25:27Z",
+        "version": "new",
+        "nro_version": "1.0.0",
+        "icono": "cc349fad16e5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AniPMSwitch.nro": {
+        "fecha": "2026-12-15T07:25:27Z",
+        "version": "new",
+        "icono": "265c10b80eac.jpg",
+        "revisado": 6
+    },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro": {
         "fecha": "2026-10-01T18:55:20Z",
         "version": "1.0",
