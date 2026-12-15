@@ -716,6 +716,38 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-1.zip": {
+        "fecha": "2026-12-15T08:24:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/InfiniteFusionAtmosphere.nro",
+            "/switch/mkxp-z/Games/InfiniteFusion/Audio/BGM/Azalea Town.mp3",
+            "/switch/mkxp-z/Games/InfiniteFusion/Audio/BGM/BattleTrainerK.ogg"
+        ],
+        "bytes": 2630132348,
+        "descomprimido": 2760346961,
+        "icono": "946ac180d879.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-infinite-fusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/05f4e3a07216.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-2.zip": {
+        "fecha": "2026-12-15T08:26:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/mkxp-z/Games/InfiniteFusion/Audio/BGM/BW2_Ghetsis Battle.mp3",
+            "/switch/mkxp-z/Games/InfiniteFusion/Audio/BGM/BW2_K_leader.mp3",
+            "/switch/mkxp-z/Games/InfiniteFusion/Audio/BGM/BattleTrainerK.mp3"
+        ],
+        "bytes": 2593676649,
+        "descomprimido": 2760346959,
+        "icono": "946ac180d879.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-infinite-fusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/05f4e3a07216.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": {
         "fecha": "2026-12-07T04:53:50Z",
         "version": "",
