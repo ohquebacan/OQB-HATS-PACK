@@ -8889,6 +8889,10 @@
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/PW.zip": {
                     "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
                     ],
                     "archivos": [
