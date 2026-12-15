@@ -38,6 +38,10 @@
         "hekate_ipl.ini": "https://raw.githubusercontent.com/HamletDuFromage/nx-links/master/resources/hekate_ipl.ini"
     },
     "apps": {
+        "Stremio NX (Stremio)": "https://github.com/alonewman/stremio-nx/releases/latest/download/stremio-nx.nro",
+        "StremNX (Stremio, con descargas)": "https://github.com/denpingus/StremNX/releases/latest/download/stremnx.nro",
+        "ThugTV (películas y series)": "https://github.com/erobles546/apps/releases/download/new/ThugTVSwitch.nro",
+        "AniPM (anime)": "https://github.com/erobles546/apps/releases/download/new/AniPMSwitch.nro",
         "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro",
         "Prelude (Nextendo Network)": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases/download/latest/nextendo.nro",
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
@@ -162,6 +166,10 @@
         "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip"
     },
     "apps_sistema": {
+        "Stremio NX (Stremio)": "https://github.com/alonewman/stremio-nx/releases/latest/download/stremio-nx.nro",
+        "StremNX (Stremio, con descargas)": "https://github.com/denpingus/StremNX/releases/latest/download/stremnx.nro",
+        "ThugTV (películas y series)": "https://github.com/erobles546/apps/releases/download/new/ThugTVSwitch.nro",
+        "AniPM (anime)": "https://github.com/erobles546/apps/releases/download/new/AniPMSwitch.nro",
         "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro",
         "Prelude (Nextendo Network)": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases/download/latest/nextendo.nro",
         "Akira": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro",
@@ -725,7 +733,11 @@
         "SaltyNX-Tool": "Ajustes de SaltyNX desde una app: por ejemplo, quitar el logo de SaltyNX que sale al abrir cada juego. Se abre en modo applet (desde el Álbum).",
         "Greeny (logros)": "Logros para tus juegos de Switch: te avisa en pleno juego cuando consigues uno, con medallas, puntos, nivel y rankings con amigos. Instala un servicio en segundo plano; reinicia la consola después de instalarlo y ábrelo desde el menú Homebrew. Proyecto nuevo de JhondyDario.",
         "LocalSend (pasar archivos)": "Pasa archivos y texto entre la consola y tu celular o computadora por Wi-Fi, sin cables. Funciona con la app LocalSend (Android, iPhone, Windows, Mac y Linux) en la misma red.",
-        "TrophyNX (logros)": "Logros para tus juegos de Switch (unos 80): lee tus estadísticas y partidas sin modificarlas y te avisa en pleno juego cuando consigues uno. Todo queda en la SD, sin cuentas ni internet. Instala un servicio en segundo plano; reinicia la consola después de instalarlo. Proyecto de Imp3r1us."
+        "TrophyNX (logros)": "Logros para tus juegos de Switch (unos 80): lee tus estadísticas y partidas sin modificarlas y te avisa en pleno juego cuando consigues uno. Todo queda en la SD, sin cuentas ni internet. Instala un servicio en segundo plano; reinicia la consola después de instalarlo. Proyecto de Imp3r1us.",
+        "Stremio NX (Stremio)": "Cliente de Stremio para ver películas y series en la Switch.",
+        "StremNX (Stremio, con descargas)": "Cliente de Stremio con complementos, sincroniza tu cuenta y descarga a la SD para ver sin conexión.",
+        "ThugTV (películas y series)": "Películas y series en la Switch.",
+        "AniPM (anime)": "Anime gratis y sin anuncios en la Switch, subtitulado y doblado."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
