@@ -186,7 +186,7 @@
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
         "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
-        "Conker: Live & Reloaded": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip",
+        "Conker: Live & Reloaded": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip",
         "Splinter Cell: Blacklist (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip",
         "Splinter Cell: Blacklist (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip",
         "Splinter Cell: Blacklist (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip",
@@ -5988,11 +5988,12 @@
         },
         "Conker: Live & Reloaded": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
-            "version": "0.8",
-            "actualizado": "2026-12-14"
+            "version": "0.57",
+            "actualizado": "2026-12-15",
+            "creditos": "rashevskyv"
         },
         "Splinter Cell: Blacklist": {
             "partes": [
@@ -6667,10 +6668,6 @@
                 "saga": "Splinter Cell"
             },
             "TLOZ: Majora's Mask 3D": {
-                "genero": "Aventura",
-                "saga": "The Legend of Zelda"
-            },
-            "The Legend of Zelda: Tri Force Heroes": {
                 "genero": "Aventura",
                 "saga": "The Legend of Zelda"
             },
@@ -7751,6 +7748,10 @@
                 "genero": "Carreras",
                 "saga": "Need for Speed"
             },
+            "The Legend of Zelda: Tri Force Heroes": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
             "Devil May Cry 4": {
                 "genero": "Acción",
                 "saga": "Devil May Cry"
@@ -7762,7 +7763,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
@@ -8289,10 +8290,11 @@
         },
         "Conker: Live & Reloaded": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip"
             ],
-            "version": "0.8",
-            "actualizado": "2026-12-14"
+            "creditos": "rashevskyv",
+            "version": "0.57",
+            "actualizado": "2026-12-15"
         },
         "Splinter Cell: Blacklist": {
             "partes": [

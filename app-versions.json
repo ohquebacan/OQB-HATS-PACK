@@ -753,21 +753,21 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2703c53d00ea.jpg"
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CL.zip": {
-        "fecha": "2026-12-15T00:35:41Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip": {
+        "fecha": "2026-12-15T06:13:37Z",
         "version": "",
         "marcas": [
-            "/switch/conker/conker.nro",
-            "/switch/conker/game/.ok",
-            "/switch/conker/game/dashupdate.xbe"
+            "/switch/clx/clx-vulkan.nro",
+            "/switch/clx/clx_env.txt",
+            "/switch/clx/clx_options.txt"
         ],
-        "bytes": 4290563134,
-        "descomprimido": 4832377220,
-        "revisado": 6,
+        "bytes": 4286629622,
+        "descomprimido": 4824553284,
         "icono": "ebaad3d5b06b.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/209dd74953d8.jpg"
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/209dd74953d8.jpg",
+        "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip": {
         "fecha": "2026-12-15T00:42:17Z",
