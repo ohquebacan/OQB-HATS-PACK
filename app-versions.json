@@ -716,6 +716,145 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/RS.zip": {
+        "fecha": "2026-12-15T17:13:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ridgeracer_nx/ridgeracer_nx.nro",
+            "/switch/ridgeracer_nx/RRSP.apk",
+            "/switch/ridgeracer_nx/obb/main.2314.com.namcobandaigames.ridgeracerss.obb"
+        ],
+        "bytes": 1032167233,
+        "descomprimido": 1037641525,
+        "icono": "2f2d1be97135.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-slipstream-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6c1f2a567697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FZ.zip": {
+        "fecha": "2026-12-15T17:13:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fzerogx/fzerogx.nro",
+            "/switch/fzerogx/F-Zero GX (USA).iso"
+        ],
+        "bytes": 1466445343,
+        "descomprimido": 1495730541,
+        "icono": "e6bfbb9947a3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/f-zero-gx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/95e4606e0f5c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DK-1.zip": {
+        "fecha": "2026-12-15T17:15:01Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/bananza/game.ini",
+            "/switch/ounce2nx/games/bananza/movies.pack",
+            "/switch/ounce2nx/games/bananza/shaders.gsfold"
+        ],
+        "bytes": 781378845,
+        "descomprimido": 1024383605,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip": {
+        "fecha": "2026-12-15T17:18:45Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/0"
+        ],
+        "bytes": 3875156766,
+        "descomprimido": 4294901760,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip": {
+        "fecha": "2026-12-15T17:23:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/1"
+        ],
+        "bytes": 3996328547,
+        "descomprimido": 4294901760,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DN.nsp": {
+        "fecha": "2026-12-15T17:23:07Z",
+        "version": "new",
+        "bytes": 2407128,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": {
+        "fecha": "2026-12-15T17:17:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/kart_worldigital/MarioKartWorldConfig.nro",
+            "/switch/kart_worldigital/games/mkw/base/exefs/.listing",
+            "/switch/kart_worldigital/games/mkw/base/exefs/main"
+        ],
+        "bytes": 1403005929,
+        "descomprimido": 1515663704,
+        "icono": "4c9262f36969.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": {
+        "fecha": "2026-12-15T17:19:45Z",
+        "version": "",
+        "marcas": [
+            "/switch/kart_worldigital/games/mkw/base/romfs/romfs.img.o2n-parts-hybrid/0"
+        ],
+        "bytes": 3696482377,
+        "descomprimido": 3758096384,
+        "icono": "4c9262f36969.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip": {
+        "fecha": "2026-12-15T17:23:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/kart_worldigital/games/mkw/base/romfs/romfs.img.o2n-parts-hybrid/1"
+        ],
+        "bytes": 3600556350,
+        "descomprimido": 3758096384,
+        "icono": "4c9262f36969.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MJ.nsp": {
+        "fecha": "2026-12-15T17:23:37Z",
+        "version": "new",
+        "bytes": 2958552,
+        "icono": "4c9262f36969.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-1.zip": {
         "fecha": "2026-12-15T08:24:57Z",
         "version": "",
@@ -2359,10 +2498,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp": {
-        "fecha": "2026-12-13T02:06:27Z",
-        "version": "",
-        "bytes": 1384152,
+    "https://github.com/erobles546/apps/releases/download/new/PW.zip": {
+        "fecha": "2026-12-15T17:24:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/game.ini"
+        ],
+        "bytes": 1127769,
+        "descomprimido": 2830003,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PW.nsp": {
+        "fecha": "2026-12-15T17:24:29Z",
+        "version": "new",
+        "bytes": 1522392,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -2411,24 +2564,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.zip": {
-        "fecha": "2026-12-13T02:06:21Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/FQ.zip": {
+        "fecha": "2026-12-15T17:24:19Z",
+        "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/fast-fusion/game.ini"
         ],
-        "bytes": 1127076,
-        "descomprimido": 2792967,
+        "bytes": 1122822,
+        "descomprimido": 2793980,
         "icono": "0eb0b25aa8e0.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.nsp": {
-        "fecha": "2026-12-13T02:06:23Z",
-        "version": "",
-        "bytes": 1367768,
+    "https://github.com/erobles546/apps/releases/download/new/FQ.nsp": {
+        "fecha": "2026-12-15T17:24:23Z",
+        "version": "new",
+        "bytes": 1506008,
         "icono": "0eb0b25aa8e0.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -2480,24 +2633,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.zip": {
-        "fecha": "2026-12-13T02:06:18Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/TI.zip": {
+        "fecha": "2026-12-15T17:24:13Z",
+        "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/mariotennis/game.ini"
         ],
-        "bytes": 1128103,
-        "descomprimido": 2796470,
+        "bytes": 1127400,
+        "descomprimido": 2814218,
         "icono": "c11369183117.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.nsp": {
-        "fecha": "2026-12-13T02:06:20Z",
-        "version": "",
-        "bytes": 1400536,
+    "https://github.com/erobles546/apps/releases/download/new/TI.nsp": {
+        "fecha": "2026-12-15T17:24:16Z",
+        "version": "new",
+        "bytes": 1538776,
         "icono": "c11369183117.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
