@@ -6947,6 +6947,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e507341fe81.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/AK.zip": {
+        "fecha": "2026-12-15T06:34:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dusklight-aleks/dusklight.nro",
+            "/switch/dusklight/discs/game.rvz",
+            "/switch/dusklight/mods/luau_runtime/mod.json"
+        ],
+        "bytes": 1040522899,
+        "descomprimido": 1110315589,
+        "icono": "0e28dcb36017.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e507341fe81.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": {
         "fecha": "2026-12-05T22:30:54Z",
         "version": "",

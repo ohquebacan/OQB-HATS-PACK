@@ -584,7 +584,8 @@
         "Dr. Mario Mania": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip",
         "Final Fantasy III: 3D Remake": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip",
         "TLOZ: Twilight Princess (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip",
-        "TLOZ: Twilight Princess (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip",
+        "TLOZ: Twilight Princess (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/AK.zip",
+        "TLOZ: Twilight Princess (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip",
         "TLOZ: Majoras Mask": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip",
         "TLOZ: Ocarina of Time (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SOH.zip",
         "TLOZ: Ocarina of Time (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SOH-HD.zip",
@@ -3243,14 +3244,23 @@
         "TLOZ: Twilight Princess": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip",
+                "https://github.com/erobles546/apps/releases/download/new/AK.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip"
             ],
             "secciones": [
                 {
-                    "nombre": "Juego base",
+                    "nombre": "Dusk (original)",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip"
-                    ]
+                    ],
+                    "grupo": "Versión"
+                },
+                {
+                    "nombre": "Alek's Ultimate NX Edition (mods)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/AK.zip"
+                    ],
+                    "grupo": "Versión"
                 },
                 {
                     "nombre": "Texturas HD",
@@ -3262,7 +3272,7 @@
                 }
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
-            "creditos": "Twilit Realm, givethesourceplox, HayatoG",
+            "creditos": "Twilit Realm, givethesourceplox, HayatoG · Alek's: Alexgg1014",
             "version": "1.4.3",
             "actualizado": "2026-12-06",
             "parches": {
@@ -8161,6 +8171,7 @@
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/drm.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dr-mario-mania-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ff3d.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-3-3d-v2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DUSK-HD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dusk-twilight-princess.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Majoras2s2h.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majoras-mask-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SOH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ocarina-of-time-portada.jpg",
@@ -12082,10 +12093,18 @@
             ],
             "secciones": [
                 {
-                    "nombre": "Juego base",
+                    "nombre": "Dusk (original)",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ZI.zip"
-                    ]
+                    ],
+                    "grupo": "Versión"
+                },
+                {
+                    "nombre": "Alek's Ultimate NX Edition (mods)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/AK.zip"
+                    ],
+                    "grupo": "Versión"
                 },
                 {
                     "nombre": "Texturas HD",
@@ -12097,7 +12116,7 @@
                 }
             ],
             "destacado": true,
-            "creditos": "Twilit Realm, givethesourceplox, HayatoG",
+            "creditos": "Twilit Realm, givethesourceplox, HayatoG · Alek's: Alexgg1014",
             "version": "1.4.3",
             "actualizado": "2026-12-06",
             "parches": {
