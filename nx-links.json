@@ -320,8 +320,8 @@
         "Pokémon Pokopia (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
         "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-        "Pokémon Pokopia (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-        "Pokémon Pokopia (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/PW.nsp",
+        "Pokémon Pokopia (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PV.zip",
+        "Pokémon Pokopia (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/PV.nsp",
         "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
@@ -5285,8 +5285,8 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/PV.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PV.nsp"
             ],
             "secciones": [
                 {
@@ -5296,8 +5296,8 @@
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/PV.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PV.nsp"
                     ]
                 },
                 {
@@ -5310,20 +5310,21 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.5",
-            "actualizado": "2026-12-15",
+            "version": "0.1.4.1",
+            "actualizado": "2026-12-16",
             "destacado": true,
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PW.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/PV.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
                     ],
                     "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
                         "switch/ounce2nx/games/pokopia/game.ini"
                     ]
                 }
@@ -7809,8 +7810,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PV.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -8997,8 +8998,8 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/PV.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PV.nsp"
             ],
             "secciones": [
                 {
@@ -9008,8 +9009,8 @@
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/PV.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PV.nsp"
                     ]
                 },
                 {
@@ -9022,19 +9023,20 @@
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.5",
-            "actualizado": "2026-12-15",
+            "version": "0.1.4.1",
+            "actualizado": "2026-12-16",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PW.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/PV.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp"
                     ],
                     "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
                         "switch/ounce2nx/games/pokopia/game.ini"
                     ]
                 }
