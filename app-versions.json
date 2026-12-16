@@ -522,9 +522,9 @@
         "icono": "c0e7ab524d45.jpg",
         "revisado": 6
     },
-    "https://github.com/ad3333m/CardsNX/releases/download/latest/HomeNX-full.zip": {
-        "fecha": "2026-12-03T23:34:04Z",
-        "version": "latest",
+    "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip": {
+        "fecha": "2026-12-03T23:35:56Z",
+        "version": "v2.2",
         "nros": [
             {
                 "ruta": "/switch/CardsNX/bin/homenx-loader.nro",
