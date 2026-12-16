@@ -804,14 +804,14 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/OV.zip": {
-        "fecha": "2026-12-16T06:35:57Z",
+        "fecha": "2026-12-16T06:39:59Z",
         "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/oot-test/game.ini",
             "/switch/ounce2nx/games/oot-test/settings.ini"
         ],
-        "bytes": 3626,
-        "descomprimido": 8187,
+        "bytes": 3624,
+        "descomprimido": 8188,
         "icono": "03c2a60576f4.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
