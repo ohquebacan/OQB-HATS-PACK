@@ -347,23 +347,23 @@
         "revisado": 6
     },
     "https://github.com/NaGaa95/dolphin-nx/releases/latest/download/dolphin.nro": {
-        "fecha": "2026-11-24T14:01:34Z",
-        "version": "1.2.3",
-        "nro_version": "1.2.3",
+        "fecha": "2026-12-16T01:52:08Z",
+        "version": "1.2.4",
+        "nro_version": "1.2.4",
         "icono": "fbdccd736b32.jpg",
         "revisado": 6
     },
     "https://github.com/NaGaa95/Cemu-nx/releases/latest/download/cemu.nro": {
-        "fecha": "2026-11-24T15:26:21Z",
-        "version": "1.3.4",
-        "nro_version": "1.3.4",
+        "fecha": "2026-12-16T00:27:41Z",
+        "version": "1.3.5",
+        "nro_version": "1.3.5",
         "icono": "7a0ff244e083.jpg",
         "revisado": 6
     },
     "https://github.com/NaGaa95/DrasticDS_nx/releases/latest/download/DrasticDS.nro": {
-        "fecha": "2026-12-14T16:22:59Z",
-        "version": "1.3.0",
-        "nro_version": "1.3.0",
+        "fecha": "2026-12-16T02:24:02Z",
+        "version": "1.3.1",
+        "nro_version": "1.3.1",
         "icono": "b1a4f8b5290a.jpg",
         "revisado": 6
     },
@@ -714,6 +714,103 @@
         "version": "v0.3.1",
         "nro_version": "0.3.1",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip": {
+        "fecha": "2026-12-16T02:52:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/updates/131072/romfs.o2n-image/0"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip": {
+        "fecha": "2026-12-16T02:54:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/updates/131072/romfs.o2n-image/1"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip": {
+        "fecha": "2026-12-16T02:56:09Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/updates/131072/romfs.o2n-image/2"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip": {
+        "fecha": "2026-12-16T02:57:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/updates/131072/romfs.o2n-image/3"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip": {
+        "fecha": "2026-12-16T02:59:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/PROGRESS.md",
+            "/switch/ounce2nx/games/oot-test/README.md",
+            "/switch/ounce2nx/games/oot-test/custom_shaders/0e0e0e0e0e0e0001.glsl"
+        ],
+        "bytes": 1646065754,
+        "descomprimido": 1698855880,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip": {
+        "fecha": "2026-12-16T03:00:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/oot-test/movies.pack",
+            "/switch/ounce2nx/games/oot-test/shaders.pack"
+        ],
+        "bytes": 1955264792,
+        "descomprimido": 1955264448,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/OI.nsp": {
+        "fecha": "2026-12-16T03:00:22Z",
+        "version": "new",
+        "bytes": 2457816,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": {

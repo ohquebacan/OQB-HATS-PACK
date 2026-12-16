@@ -190,6 +190,13 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "TLOZ: Ocarina of Time Remake (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/OI.nsp",
         "Jak and Daxter: The Precursor Legacy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip",
         "Jak II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
         "Jak II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
@@ -6120,7 +6127,8 @@
             "creditos": "World Digital",
             "version": "0.1.4.1",
             "actualizado": "2026-12-15",
-            "destacado": true
+            "destacado": true,
+            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
         },
         "Jak and Daxter: The Precursor Legacy": {
             "partes": [
@@ -6152,6 +6160,23 @@
             "creditos": "fildicio",
             "version": "1.0.0",
             "actualizado": "2026-12-15"
+        },
+        "TLOZ: Ocarina of Time Remake": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OI.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+            "creditos": "arthur-moebios (Ounce2NX)",
+            "version": "0.1.144",
+            "actualizado": "2026-12-15",
+            "destacado": true,
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
         }
     },
     "ports_cambios": {
@@ -6506,6 +6531,10 @@
             ]
         },
         "ports": {
+            "TLOZ: Ocarina of Time Remake": {
+                "genero": "Aventura",
+                "saga": "The Legend of Zelda"
+            },
             "Jak and Daxter: The Precursor Legacy": {
                 "genero": "Plataformas",
                 "saga": "Jak and Daxter"
@@ -7650,6 +7679,13 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/OI.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
@@ -8169,6 +8205,22 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "TLOZ: Ocarina of Time Remake": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OI.nsp"
+            ],
+            "destacado": true,
+            "creditos": "arthur-moebios (Ounce2NX)",
+            "version": "0.1.144",
+            "actualizado": "2026-12-15",
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+        },
         "Jak and Daxter: The Precursor Legacy": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip"
@@ -8235,7 +8287,8 @@
             "destacado": true,
             "creditos": "World Digital",
             "version": "0.1.4.1",
-            "actualizado": "2026-12-15"
+            "actualizado": "2026-12-15",
+            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
         },
         "Pokémon Infinite Fusion": {
             "partes": [
