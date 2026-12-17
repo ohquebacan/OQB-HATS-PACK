@@ -716,6 +716,92 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": {
+        "fecha": "2026-12-17T04:35:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx-p3r/Ounce2NX.nro",
+            "/switch/ounce2nx/games/persona-3-reload/game.ini",
+            "/switch/ounce2nx/games/persona-3-reload/settings.ini"
+        ],
+        "bytes": 4454775095,
+        "descomprimido": 4657096853,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip": {
+        "fecha": "2026-12-17T04:40:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk0-Sage.pak.o2n-parts/1",
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk0-Sage.ucas"
+        ],
+        "bytes": 4381811713,
+        "descomprimido": 4391351090,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip": {
+        "fecha": "2026-12-17T04:44:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk1-Sage.pak.o2n-parts/0"
+        ],
+        "bytes": 4295464533,
+        "descomprimido": 4294901760,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip": {
+        "fecha": "2026-12-17T04:49:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk1-Sage.pak.o2n-parts/1",
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk1-Sage.ucas.o2n-parts/1"
+        ],
+        "bytes": 4571276486,
+        "descomprimido": 4570570888,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip": {
+        "fecha": "2026-12-17T04:54:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk1-Sage.ucas.o2n-parts/0",
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk2-Sage.pak",
+            "/switch/ounce2nx/games/persona-3-reload/updates/262144/romfs/xrd777/Content/Paks/pakchunk2-Sage.ucas"
+        ],
+        "bytes": 4827110125,
+        "descomprimido": 4830519392,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/QP.nsp": {
+        "fecha": "2026-12-17T04:54:46Z",
+        "version": "new",
+        "bytes": 3322584,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": {
         "fecha": "2026-12-17T04:20:59Z",
         "version": "",

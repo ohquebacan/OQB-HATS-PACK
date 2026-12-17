@@ -190,6 +190,12 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Persona 3 Reload (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
+        "Persona 3 Reload (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip",
+        "Persona 3 Reload (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
+        "Persona 3 Reload (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
+        "Persona 3 Reload (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
+        "Persona 3 Reload (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/QP.nsp",
         "Pro Evolution Soccer 2013 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
         "Pro Evolution Soccer 2013 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip",
         "El Chavo Kart": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip",
@@ -6234,6 +6240,22 @@
             "version": "0.8.0",
             "actualizado": "2026-12-17",
             "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
+        },
+        "Persona 3 Reload": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/QP.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+            "creditos": "P4rfa1t (Ounce2NX)",
+            "version": "0.1.5",
+            "actualizado": "2026-12-17",
+            "destacado": true,
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
         }
     },
     "ports_cambios": {
@@ -6588,6 +6610,9 @@
             ]
         },
         "ports": {
+            "Persona 3 Reload": {
+                "genero": "Rol"
+            },
             "Pro Evolution Soccer 2013": {
                 "genero": "Deportes",
                 "saga": "Pro Evolution Soccer"
@@ -7747,6 +7772,12 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/QP.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/el-chavo-kart-portada.jpg",
@@ -8279,6 +8310,21 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Persona 3 Reload": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/QP.nsp"
+            ],
+            "destacado": true,
+            "creditos": "P4rfa1t (Ounce2NX)",
+            "version": "0.1.5",
+            "actualizado": "2026-12-17",
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+        },
         "Pro Evolution Soccer 2013": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
