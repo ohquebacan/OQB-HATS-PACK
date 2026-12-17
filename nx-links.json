@@ -190,6 +190,11 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Pro Evolution Soccer 2013 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
+        "Pro Evolution Soccer 2013 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip",
+        "El Chavo Kart": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip",
+        "Marvel: Ultimate Alliance (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-1.zip",
+        "Marvel: Ultimate Alliance (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-2.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip",
@@ -1634,7 +1639,8 @@
         "OpenBLOPS-NX.nro",
         "OpenBLOPS-NX-MP.nro",
         "codwaw.nro",
-        "watchdogs_nx.nro"
+        "watchdogs_nx.nro",
+        "mua-nx.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -6198,6 +6204,36 @@
                     "bytes": 8187
                 }
             }
+        },
+        "Pro Evolution Soccer 2013": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
+            "creditos": "Erikssen04",
+            "version": "1.0.0",
+            "actualizado": "2026-12-17"
+        },
+        "El Chavo Kart": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/el-chavo-kart-portada.jpg",
+            "creditos": "chaves-kart-nx",
+            "version": "0.0.1",
+            "actualizado": "2026-12-17"
+        },
+        "Marvel: Ultimate Alliance": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-portada.jpg",
+            "creditos": "FurryLilManChild",
+            "version": "0.8.0",
+            "actualizado": "2026-12-17",
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
         }
     },
     "ports_cambios": {
@@ -6552,6 +6588,16 @@
             ]
         },
         "ports": {
+            "Pro Evolution Soccer 2013": {
+                "genero": "Deportes",
+                "saga": "Pro Evolution Soccer"
+            },
+            "El Chavo Kart": {
+                "genero": "Carreras"
+            },
+            "Marvel: Ultimate Alliance": {
+                "genero": "Rol"
+            },
             "TLOZ: Ocarina of Time Remake": {
                 "genero": "Aventura",
                 "saga": "The Legend of Zelda"
@@ -7185,7 +7231,8 @@
                 "saga": "Pokémon"
             },
             "Pro Evolution Soccer 6": {
-                "genero": "Deportes"
+                "genero": "Deportes",
+                "saga": "Pro Evolution Soccer"
             },
             "NBA Street V3": {
                 "genero": "Deportes",
@@ -7700,6 +7747,11 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/el-chavo-kart-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
@@ -8227,6 +8279,33 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Pro Evolution Soccer 2013": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip"
+            ],
+            "creditos": "Erikssen04",
+            "version": "1.0.0",
+            "actualizado": "2026-12-17"
+        },
+        "El Chavo Kart": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip"
+            ],
+            "creditos": "chaves-kart-nx",
+            "version": "0.0.1",
+            "actualizado": "2026-12-17"
+        },
+        "Marvel: Ultimate Alliance": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-2.zip"
+            ],
+            "creditos": "FurryLilManChild",
+            "version": "0.8.0",
+            "actualizado": "2026-12-17",
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con todo su rendimiento. No lo abras en modo applet, porque ahí no tiene la memoria completa."
+        },
         "TLOZ: Ocarina of Time Remake": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",

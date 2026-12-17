@@ -686,12 +686,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-16T15:41:58Z",
-        "version": "v0.35.1",
+        "fecha": "2026-12-16T23:46:56Z",
+        "version": "v0.36.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.35.1"
+                "version": "0.36.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -714,6 +714,86 @@
         "version": "v0.3.1",
         "nro_version": "0.3.1",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": {
+        "fecha": "2026-12-17T04:20:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes13-nx/pes13-nx.nro",
+            "/switch/pes13-nx/game_root/default.xex",
+            "/switch/pes13-nx/game_root/dt00_m.img.lz4b"
+        ],
+        "bytes": 2905460215,
+        "descomprimido": 3007898339,
+        "icono": "73993e4e18f9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ce59e9a6a7a7.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip": {
+        "fecha": "2026-12-17T04:24:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes13-nx/game_root/dt00_e.img.lz4b",
+            "/switch/pes13-nx/game_root/dt01.img.lz4b",
+            "/switch/pes13-nx/game_root/dt03.img.lz4b"
+        ],
+        "bytes": 2956984624,
+        "descomprimido": 3007298188,
+        "icono": "73993e4e18f9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ce59e9a6a7a7.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip": {
+        "fecha": "2026-12-17T04:15:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/chaves-nx/chaves.nro",
+            "/switch/chaves-nx/chaves.toml",
+            "/switch/chaves-nx/deko3d_glsl.bin"
+        ],
+        "bytes": 1936389389,
+        "descomprimido": 2020670284,
+        "icono": "4e557c81d928.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/el-chavo-kart-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/750806e548c4.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-1.zip": {
+        "fecha": "2026-12-17T04:28:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/mua-nx/mua-nx.nro",
+            "/switch/mua-nx/LICENSES.txt",
+            "/switch/mua-nx/README.md"
+        ],
+        "bytes": 2743084064,
+        "descomprimido": 3043277484,
+        "icono": "b00bf65cdfec.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/65e1887f2670.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MX-2.zip": {
+        "fecha": "2026-12-17T04:31:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/mua-nx/game_root/movies/hd/eng/e/1/e100.sfd",
+            "/switch/mua-nx/game_root/movies/hd/eng/e/1/e150.sfd",
+            "/switch/mua-nx/game_root/movies/hd/eng/e/2/e200.sfd"
+        ],
+        "bytes": 2971019956,
+        "descomprimido": 3043286098,
+        "icono": "b00bf65cdfec.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/65e1887f2670.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip": {
