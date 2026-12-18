@@ -190,6 +190,13 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Sonic Generations (3DS)": "https://github.com/erobles546/apps/releases/download/new/SG.zip",
+        "Test Drive Unlimited": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip",
+        "The Evil Within (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip",
+        "The Evil Within (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip",
+        "The Evil Within (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip",
+        "Marvel: Ultimate Alliance 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip",
+        "Marvel: Ultimate Alliance 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip",
         "Scarface: The World Is Yours": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip",
         "DoveZ: The Remastered Wave": "https://github.com/erobles546/apps/releases/download/new/DV.zip",
         "Persona 3 Reload (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
@@ -267,6 +274,7 @@
         "World of Demons": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip",
         "Halo 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
         "Halo 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+        "Halo 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/HZ.zip",
         "Halo 2 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HE.zip",
         "Halo 2 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HI.zip",
         "Watch Dogs (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip",
@@ -277,7 +285,8 @@
         "Mewgenics (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
         "Mewgenics (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/WN.zip",
         "Mewgenics (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/WN.nsp",
-        "Fuzion Frenzy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip",
+        "Fuzion Frenzy (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip",
+        "Fuzion Frenzy (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FB.zip",
         "Fire Emblem: Fortune's Weave (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
         "Fire Emblem: Fortune's Weave (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip",
         "Fire Emblem: Fortune's Weave (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip",
@@ -5844,12 +5853,24 @@
         },
         "Fuzion Frenzy": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FB.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
             "creditos": "fuzionfrenzy-nx",
-            "version": "0.1.0",
-            "actualizado": "2026-12-12"
+            "version": "0.1.4",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/FB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip"
+                    ],
+                    "archivos": [
+                        "switch/fuzionfrenzy/fuzionfrenzy.nro"
+                    ],
+                    "bytes": 18865196
+                }
+            }
         },
         "Watch Dogs": {
             "partes": [
@@ -5867,19 +5888,21 @@
         "Halo 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HZ.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
             "creditos": "dukeflywalker",
-            "version": "0.1.0 (14-dic)",
-            "actualizado": "2026-12-14",
+            "version": "1.0.4",
+            "actualizado": "2026-12-18",
             "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa.",
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/HZ.zip"
                     ]
                 },
                 {
@@ -5907,6 +5930,18 @@
                         "switch/h2nx/vk_pipeline.cache",
                         "switch/h2nx/vk_pipeline.cache.id"
                     ]
+                },
+                "https://github.com/erobles546/apps/releases/download/new/HZ.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/h2nx/vk_pipeline.cache",
+                        "switch/h2nx/vk_pipeline.cache.id",
+                        "switch/h2nx/h2nx.nro"
+                    ],
+                    "bytes": 125446266
                 }
             }
         },
@@ -6404,6 +6439,52 @@
             "creditos": "Intergenies (port)",
             "version": "1.12",
             "actualizado": "2026-12-18"
+        },
+        "Sonic Generations (3DS)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SG.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg",
+            "accesos": [
+                {
+                    "nro": "/switch/3ds-nx/sonicgenerations.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg"
+                }
+            ],
+            "creditos": "3ds-nx",
+            "version": "1.0.0",
+            "actualizado": "2026-12-18"
+        },
+        "Test Drive Unlimited": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-portada.jpg",
+            "creditos": "cellux1002",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "The Evil Within": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+            "creditos": "Bánh Mì",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "Marvel: Ultimate Alliance 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-2-portada.jpg",
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-18",
+            "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa."
         }
     },
     "ports_cambios": {
@@ -7933,10 +8014,31 @@
             "Devil May Cry 4": {
                 "genero": "Acción",
                 "saga": "Devil May Cry"
+            },
+            "Sonic Generations (3DS)": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Test Drive Unlimited": {
+                "genero": "Carreras"
+            },
+            "The Evil Within": {
+                "genero": "Terror"
+            },
+            "Marvel: Ultimate Alliance 2": {
+                "genero": "Rol",
+                "saga": "Marvel"
             }
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/SG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/scarface-the-world-is-yours-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dovez-the-remastered-wave-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
@@ -8014,6 +8116,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/world-of-demons-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/HI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
@@ -8025,6 +8128,7 @@
         "https://github.com/erobles546/apps/releases/download/new/WN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/WN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
@@ -8484,6 +8588,48 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Sonic Generations (3DS)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SG.zip"
+            ],
+            "accesos": [
+                {
+                    "nro": "/switch/3ds-nx/sonicgenerations.nro",
+                    "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg"
+                }
+            ],
+            "creditos": "3ds-nx",
+            "version": "1.0.0",
+            "actualizado": "2026-12-18"
+        },
+        "Test Drive Unlimited": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip"
+            ],
+            "creditos": "cellux1002",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "The Evil Within": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip"
+            ],
+            "creditos": "Bánh Mì",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "Marvel: Ultimate Alliance 2": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip"
+            ],
+            "creditos": "FurryLilManChild",
+            "version": "0.5.0",
+            "actualizado": "2026-12-18",
+            "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa."
+        },
         "Scarface: The World Is Yours": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip"
@@ -8948,6 +9094,7 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HZ.zip",
                 "https://github.com/erobles546/apps/releases/download/new/HE.zip"
             ],
             "secciones": [
@@ -8955,7 +9102,8 @@
                     "nombre": "Juego base",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/HZ.zip"
                     ]
                 },
                 {
@@ -8974,8 +9122,8 @@
                 }
             ],
             "creditos": "dukeflywalker",
-            "version": "0.1.0 (14-dic)",
-            "actualizado": "2026-12-14",
+            "version": "1.0.4",
+            "actualizado": "2026-12-18",
             "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa.",
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip": {
@@ -8987,6 +9135,18 @@
                         "switch/h2nx/vk_pipeline.cache",
                         "switch/h2nx/vk_pipeline.cache.id"
                     ]
+                },
+                "https://github.com/erobles546/apps/releases/download/new/HZ.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HC-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HB-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/h2nx/vk_pipeline.cache",
+                        "switch/h2nx/vk_pipeline.cache.id",
+                        "switch/h2nx/h2nx.nro"
+                    ],
+                    "bytes": 125446266
                 }
             }
         },
@@ -9029,11 +9189,23 @@
         },
         "Fuzion Frenzy": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FB.zip"
             ],
             "creditos": "fuzionfrenzy-nx",
-            "version": "0.1.0",
-            "actualizado": "2026-12-12"
+            "version": "0.1.4",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/FB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip"
+                    ],
+                    "archivos": [
+                        "switch/fuzionfrenzy/fuzionfrenzy.nro"
+                    ],
+                    "bytes": 18865196
+                }
+            }
         },
         "Fire Emblem: Fortune's Weave": {
             "partes": [

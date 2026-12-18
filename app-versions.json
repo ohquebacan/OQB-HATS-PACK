@@ -716,6 +716,90 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/SG.zip": {
+        "fecha": "2026-12-18T07:51:27Z",
+        "version": "new",
+        "marcas": [
+            "/switch/3ds-nx/sonicgenerations.nro",
+            "/3ds-nx/cache/0004000000062300/shaders.bin",
+            "/3ds-nx/cache/0004000000062300/shaders.idx"
+        ],
+        "bytes": 602163938,
+        "descomprimido": 683766453,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip": {
+        "fecha": "2026-12-18T07:59:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/tdu-nx.nro",
+            "/switch/tdu-nx/Atari - TDU.url",
+            "/switch/tdu-nx/Euro/Bnk/Avatar/BARB.BNK"
+        ],
+        "bytes": 3633005118,
+        "descomprimido": 7745946172,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip": {
+        "fecha": "2026-12-18T08:02:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/evil_within-nx/evil_within-nx.nro",
+            "/switch/evil_within-nx/dlc/5A649DF1DCE6C0A165032B4A9A3DABCF0BC2D39742",
+            "/switch/evil_within-nx/dlc/A6140B9EAD6478B1427E09B920EE6E055443274C42"
+        ],
+        "bytes": 3666910493,
+        "descomprimido": 4051121488,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip": {
+        "fecha": "2026-12-18T08:05:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/evil_within-nx/game/$SystemUpdate/AvatarEditor.xex",
+            "/switch/evil_within-nx/game/$SystemUpdate/Dash.NetworkStorage.lex",
+            "/switch/evil_within-nx/game/$SystemUpdate/FFFE07DF00000001"
+        ],
+        "bytes": 3700417262,
+        "descomprimido": 4051131701,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip": {
+        "fecha": "2026-12-18T08:08:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/evil_within-nx/deko3d_shaders.bin",
+            "/switch/evil_within-nx/dlc/69DE38002B05CA2F7CF7EB43CE5E9F2E01DF02DE42",
+            "/switch/evil_within-nx/game/$SystemUpdate/Dash.Kiosk.lex"
+        ],
+        "bytes": 3553625626,
+        "descomprimido": 4051131742,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip": {
+        "fecha": "2026-12-18T08:11:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/mua2-nx/mua2-nx.nro",
+            "/switch/mua2-nx/LICENSES.txt",
+            "/switch/mua2-nx/cache/vfs_index_game_root.bin"
+        ],
+        "bytes": 3568603509,
+        "descomprimido": 3762351676,
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip": {
+        "fecha": "2026-12-18T08:13:50Z",
+        "version": "",
+        "marcas": [
+            "/switch/mua2-nx/README.md",
+            "/switch/mua2-nx/deko3d_glsl.bin",
+            "/switch/mua2-nx/deko3d_prepare.txt"
+        ],
+        "bytes": 3576451331,
+        "descomprimido": 3762320288,
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip": {
         "fecha": "2026-12-18T05:37:28Z",
         "version": "",
@@ -1898,6 +1982,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/70665122fe4d.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/HZ.zip": {
+        "fecha": "2026-12-18T08:01:00Z",
+        "version": "new",
+        "marcas": [
+            "/switch/h2nx/h2nx.nro",
+            "/switch/h2nx/vk_pipeline.cache",
+            "/switch/h2nx/vk_pipeline.cache.id"
+        ],
+        "bytes": 30957599,
+        "descomprimido": 125446266,
+        "icono": "ef6aebebae01.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/70665122fe4d.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/HE.zip": {
         "fecha": "2026-12-14T02:17:54Z",
         "version": "new",
@@ -2054,6 +2154,20 @@
         ],
         "bytes": 2102743479,
         "descomprimido": 2102720329,
+        "icono": "6bfdfa428126.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/391ad3111cd8.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FB.zip": {
+        "fecha": "2026-12-18T07:29:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fuzionfrenzy/fuzionfrenzy.nro"
+        ],
+        "bytes": 8301283,
+        "descomprimido": 18865196,
         "icono": "6bfdfa428126.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
