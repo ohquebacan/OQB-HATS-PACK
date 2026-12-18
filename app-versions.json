@@ -726,7 +726,11 @@
         ],
         "bytes": 2242278070,
         "descomprimido": 3394025811,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "a167f911dfa3.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/scarface-the-world-is-yours-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3cd5242bb9d9.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/DV.zip": {
         "fecha": "2026-12-18T05:36:25Z",
@@ -738,7 +742,11 @@
         ],
         "bytes": 956782161,
         "descomprimido": 986496557,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "3b1ffd1447cb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dovez-the-remastered-wave-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d3d6a061cb33.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": {
         "fecha": "2026-12-17T04:35:56Z",
