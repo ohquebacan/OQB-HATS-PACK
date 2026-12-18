@@ -190,6 +190,9 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Warhammer 40,000: Space Marine (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",
+        "Warhammer 40,000: Space Marine (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip",
+        "Mario vs Luigi Online": "https://github.com/erobles546/apps/releases/download/new/ML.zip",
         "Sonic Generations (3DS)": "https://github.com/erobles546/apps/releases/download/new/SG.zip",
         "Test Drive Unlimited": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip",
         "The Evil Within (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip",
@@ -227,11 +230,10 @@
         "Jak 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip",
         "Ridge Racer Slipstream": "https://github.com/erobles546/apps/releases/download/new/RS.zip",
         "F-Zero GX": "https://github.com/erobles546/apps/releases/download/new/FZ.zip",
-        "Donkey Kong Bananza (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
-        "Donkey Kong Bananza (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
-        "Donkey Kong Bananza (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
-        "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
-        "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/DQ.nsp",
+        "Donkey Kong Bananza (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+        "Donkey Kong Bananza (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+        "Donkey Kong Bananza (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+        "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
         "Mario Kart World (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
         "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
         "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
@@ -1666,7 +1668,8 @@
         "codwaw.nro",
         "watchdogs_nx.nro",
         "mua-nx.nro",
-        "dishonored.nro"
+        "dishonored.nro",
+        "spacemarine-nx.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -6296,32 +6299,16 @@
         },
         "Donkey Kong Bananza": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
-                "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6",
             "actualizado": "2026-12-18",
-            "destacado": true,
-            "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/DQ.zip": {
-                    "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp"
-                    ],
-                    "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
-                        "switch/ounce2nx/games/bananza/game.ini"
-                    ],
-                    "bytes": 2854341
-                }
-            }
+            "destacado": true
         },
         "Mario Kart World": {
             "partes": [
@@ -6514,6 +6501,26 @@
             "version": "0.5.0",
             "actualizado": "2026-12-18",
             "nota": "No lo abras en modo applet, porque ahí no tiene la memoria completa."
+        },
+        "Warhammer 40,000: Space Marine": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
+            "creditos": "Bánh Mì",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18",
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con 4 núcleos."
+        },
+        "Mario vs Luigi Online": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ML.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-vs-luigi-online-portada.jpg",
+            "creditos": "ipodtouch0218 (game) / Jonathan8520 (Switch port)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-18"
         }
     },
     "ports_cambios": {
@@ -6885,6 +6892,33 @@
             ]
         },
         "ports": {
+            "Warhammer 40,000: Space Marine": {
+                "genero": "Disparos"
+            },
+            "Mario vs Luigi Online": {
+                "genero": "Plataformas",
+                "saga": "Mario"
+            },
+            "Sonic Generations (3DS)": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Test Drive Unlimited": {
+                "genero": "Carreras"
+            },
+            "The Evil Within": {
+                "genero": "Terror"
+            },
+            "Marvel: Ultimate Alliance 2": {
+                "genero": "Rol",
+                "saga": "Marvel"
+            },
+            "Scarface: The World Is Yours": {
+                "genero": "Acción"
+            },
+            "DoveZ: The Remastered Wave": {
+                "genero": "Acción"
+            },
             "Persona 3 Reload": {
                 "genero": "Rol"
             },
@@ -6896,7 +6930,8 @@
                 "genero": "Carreras"
             },
             "Marvel: Ultimate Alliance": {
-                "genero": "Rol"
+                "genero": "Rol",
+                "saga": "Marvel"
             },
             "TLOZ: Ocarina of Time Remake": {
                 "genero": "Aventura",
@@ -8043,24 +8078,13 @@
             "Devil May Cry 4": {
                 "genero": "Acción",
                 "saga": "Devil May Cry"
-            },
-            "Sonic Generations (3DS)": {
-                "genero": "Plataformas",
-                "saga": "Sonic"
-            },
-            "Test Drive Unlimited": {
-                "genero": "Carreras"
-            },
-            "The Evil Within": {
-                "genero": "Terror"
-            },
-            "Marvel: Ultimate Alliance 2": {
-                "genero": "Rol",
-                "saga": "Marvel"
             }
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ML.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-vs-luigi-online-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
@@ -8098,11 +8122,10 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/RS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-slipstream-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/f-zero-gx-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
@@ -8619,6 +8642,24 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Warhammer 40,000: Space Marine": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip"
+            ],
+            "creditos": "Bánh Mì",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18",
+            "nota": "La primera vez que lo abras desde el HOME, ciérralo y vuelve a abrirlo: desde la segunda corre con 4 núcleos."
+        },
+        "Mario vs Luigi Online": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ML.zip"
+            ],
+            "creditos": "ipodtouch0218 (game) / Jonathan8520 (Switch port)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-18"
+        },
         "Sonic Generations (3DS)": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SG.zip"
@@ -8801,31 +8842,15 @@
         },
         "Donkey Kong Bananza": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
-                "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6",
-            "actualizado": "2026-12-18",
-            "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/DQ.zip": {
-                    "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp"
-                    ],
-                    "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
-                        "switch/ounce2nx/games/bananza/game.ini"
-                    ],
-                    "bytes": 2854341
-                }
-            }
+            "actualizado": "2026-12-18"
         },
         "Mario Kart World": {
             "partes": [
