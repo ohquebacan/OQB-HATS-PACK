@@ -186,9 +186,9 @@
         "revisado": 6
     },
     "https://github.com/NaGaa95/Vita3K-nx/releases/latest/download/Vita3K.nro": {
-        "fecha": "2026-12-09T01:13:20Z",
-        "version": "1.5.1",
-        "nro_version": "1.5.1",
+        "fecha": "2026-12-18T00:13:08Z",
+        "version": "1.5.2",
+        "nro_version": "1.5.2",
         "icono": "0aa8456d1d88.jpg",
         "revisado": 6
     },
@@ -243,8 +243,8 @@
         "revisado": 6
     },
     "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip": {
-        "fecha": "2026-11-03T16:21:32Z",
-        "version": "2.1.4",
+        "fecha": "2026-12-18T04:18:03Z",
+        "version": "2.1.5",
         "marcas": [
             "/atmosphere/contents/0000000000534C56/exefs.nsp",
             "/atmosphere/contents/0000000000534C56/flags/boot2.flag",
@@ -347,28 +347,28 @@
         "revisado": 6
     },
     "https://github.com/NaGaa95/dolphin-nx/releases/latest/download/dolphin.nro": {
-        "fecha": "2026-12-17T21:02:42Z",
+        "fecha": "2026-12-17T22:22:39Z",
         "version": "1.2.5",
         "nro_version": "1.2.5",
         "icono": "fbdccd736b32.jpg",
         "revisado": 6
     },
     "https://github.com/NaGaa95/Cemu-nx/releases/latest/download/cemu.nro": {
-        "fecha": "2026-12-17T19:20:48Z",
+        "fecha": "2026-12-17T22:23:08Z",
         "version": "1.3.6",
         "nro_version": "1.3.6",
         "icono": "7a0ff244e083.jpg",
         "revisado": 6
     },
     "https://github.com/NaGaa95/DrasticDS_nx/releases/latest/download/DrasticDS.nro": {
-        "fecha": "2026-12-17T19:41:37Z",
+        "fecha": "2026-12-17T22:22:09Z",
         "version": "1.3.2",
         "nro_version": "1.3.2",
         "icono": "b1a4f8b5290a.jpg",
         "revisado": 6
     },
     "https://github.com/NaGaa95/NetherSX2_nx/releases/latest/download/NetherSX2.nro": {
-        "fecha": "2026-12-17T20:09:05Z",
+        "fecha": "2026-12-17T22:22:20Z",
         "version": "1.4.3",
         "nro_version": "1.4.3",
         "icono": "6089b40b9560.jpg",
