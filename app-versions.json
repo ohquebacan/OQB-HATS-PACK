@@ -3803,6 +3803,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a6f70ec5d99.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/UV.zip": {
+        "fecha": "2026-12-18T09:10:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/scpt/scpt.nro"
+        ],
+        "bytes": 13040580,
+        "descomprimido": 40744007,
+        "icono": "cbc96fad8e79.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5a6f70ec5d99.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/IF.zip": {
         "fecha": "2026-12-07T00:05:26Z",
         "version": "new",
@@ -8470,6 +8484,20 @@
         ],
         "bytes": 6708076776,
         "descomprimido": 7271119479,
+        "icono": "e9aa30b2c686.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e86de899eb0b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GX.zip": {
+        "fecha": "2026-12-18T08:59:29Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gears2-nx/gears2-nx.nro"
+        ],
+        "bytes": 33700944,
+        "descomprimido": 64723672,
         "icono": "e9aa30b2c686.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",

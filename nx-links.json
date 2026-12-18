@@ -391,7 +391,8 @@
         "Silent Hill 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DU.zip",
         "Zuma Deluxe (ChanseyIsTheBest)": "https://github.com/erobles546/apps/releases/download/new/BM.zip",
         "Midnight Club II": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip",
-        "Splinter Cell: Pandora Tomorrow": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+        "Splinter Cell: Pandora Tomorrow (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+        "Splinter Cell: Pandora Tomorrow (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/UV.zip",
         "Splinter Cell: Pandora Tomorrow [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/IF.zip",
         "Splinter Cell: Pandora Tomorrow [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FI.zip",
         "TimeShift (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip",
@@ -689,7 +690,8 @@
         "Gears of War 1 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-2.zip",
         "Gears of War 1 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip",
         "Gears of War 1 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip",
-        "Gears of War 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+        "Gears of War 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+        "Gears of War 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GX.zip",
         "Gears of War 2 [Español] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip",
         "Gears of War 2 [Inglés] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip",
         "Metal Gear Rising (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/XE-1.zip",
@@ -1861,13 +1863,15 @@
         },
         "Gears of War 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GX.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GX.zip"
                     ]
                 },
                 {
@@ -1887,7 +1891,19 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
             "creditos": "VasilkovND",
-            "version": "1.0.0"
+            "version": "1.1.0",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/GX.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                    ],
+                    "archivos": [
+                        "switch/gears2-nx/gears2-nx.nro"
+                    ],
+                    "bytes": 64723672
+                }
+            },
+            "actualizado": "2026-12-18"
         },
         "F.E.A.R.": {
             "partes": [
@@ -4924,17 +4940,19 @@
         },
         "Splinter Cell: Pandora Tomorrow": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UV.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
             "creditos": "scpt-nx",
-            "version": "0.3.4",
-            "actualizado": "2026-12-06",
+            "version": "0.4.1",
+            "actualizado": "2026-12-18",
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/UV.zip"
                     ]
                 },
                 {
@@ -4951,7 +4969,18 @@
                     ],
                     "grupo": "Idioma"
                 }
-            ]
+            ],
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/UV.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                    ],
+                    "archivos": [
+                        "switch/scpt/scpt.nro"
+                    ],
+                    "bytes": 40744007
+                }
+            }
         },
         "Call of Duty: Black Ops": {
             "partes": [
@@ -8234,6 +8263,7 @@
         "https://github.com/erobles546/apps/releases/download/new/BM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zuma-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/UV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-pandora-tomorrow-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HH-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/timeshift-portada.jpg",
@@ -8532,6 +8562,7 @@
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GW1-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-1-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gears-of-war-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-rising-portada.jpg",
@@ -10008,13 +10039,15 @@
         "Splinter Cell: Pandora Tomorrow": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UV.zip",
                 "https://github.com/erobles546/apps/releases/download/new/IF.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/UV.zip"
                     ]
                 },
                 {
@@ -10033,8 +10066,19 @@
                 }
             ],
             "creditos": "scpt-nx",
-            "version": "0.3.4",
-            "actualizado": "2026-12-06"
+            "version": "0.4.1",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/UV.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UF.zip"
+                    ],
+                    "archivos": [
+                        "switch/scpt/scpt.nro"
+                    ],
+                    "bytes": 40744007
+                }
+            }
         },
         "TimeShift": {
             "partes": [
@@ -13064,13 +13108,15 @@
         "Gears of War 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GX.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2-ES.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GX.zip"
                     ]
                 },
                 {
@@ -13089,7 +13135,19 @@
                 }
             ],
             "creditos": "VasilkovND",
-            "version": "1.0.0"
+            "version": "1.1.0",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/GX.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G2.zip"
+                    ],
+                    "archivos": [
+                        "switch/gears2-nx/gears2-nx.nro"
+                    ],
+                    "bytes": 64723672
+                }
+            }
         },
         "Metal Gear Rising": {
             "partes": [
