@@ -726,7 +726,11 @@
         ],
         "bytes": 602163938,
         "descomprimido": 683766453,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "cfaa2b4a05ab.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-generations-3ds-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f6f537a9507e.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TU.zip": {
         "fecha": "2026-12-18T07:59:34Z",
@@ -738,7 +742,11 @@
         ],
         "bytes": 3633005118,
         "descomprimido": 7745946172,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "794cbc5d6af5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/59593c997042.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-1.zip": {
         "fecha": "2026-12-18T08:02:57Z",
@@ -750,7 +758,11 @@
         ],
         "bytes": 3666910493,
         "descomprimido": 4051121488,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "cd7d2fd4cd36.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8eeeaf7ceb1.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-2.zip": {
         "fecha": "2026-12-18T08:05:56Z",
@@ -762,7 +774,11 @@
         ],
         "bytes": 3700417262,
         "descomprimido": 4051131701,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "cd7d2fd4cd36.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8eeeaf7ceb1.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EW-3.zip": {
         "fecha": "2026-12-18T08:08:59Z",
@@ -774,7 +790,11 @@
         ],
         "bytes": 3553625626,
         "descomprimido": 4051131742,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "cd7d2fd4cd36.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-evil-within-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c8eeeaf7ceb1.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-1.zip": {
         "fecha": "2026-12-18T08:11:22Z",
@@ -786,7 +806,11 @@
         ],
         "bytes": 3568603509,
         "descomprimido": 3762351676,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "da430f4d7ef2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/657ddb5b8201.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UA-2.zip": {
         "fecha": "2026-12-18T08:13:50Z",
@@ -798,7 +822,11 @@
         ],
         "bytes": 3576451331,
         "descomprimido": 3762320288,
-        "revisado": 6
+        "revisado": 6,
+        "icono": "da430f4d7ef2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-ultimate-alliance-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/657ddb5b8201.jpg"
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip": {
         "fecha": "2026-12-18T05:37:28Z",
