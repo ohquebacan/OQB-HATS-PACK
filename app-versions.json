@@ -8875,6 +8875,22 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/286122dba08e.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/MV.zip": {
+        "fecha": "2026-12-18T06:15:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mgsv-nx/mgsv-nx.nro",
+            "/switch/mgsv-nx/deko3d_glsl.bin",
+            "/switch/mgsv-nx/deko3d_shaders.bin"
+        ],
+        "bytes": 116353231,
+        "descomprimido": 239743058,
+        "icono": "ffeaec902e09.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/286122dba08e.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SD.zip": {
         "fecha": "2026-12-10T21:32:42Z",
         "version": "",

@@ -6510,12 +6510,29 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MV.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
-            "version": "0.1.0",
-            "actualizado": "2026-12-10",
-            "destacado": true
+            "version": "0.2.0",
+            "actualizado": "2026-12-18",
+            "destacado": true,
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/MV.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip"
+                    ],
+                    "archivos": [
+                        "switch/mgsv-nx/mgsv-nx.nro",
+                        "switch/mgsv-nx/deko3d_glsl.bin",
+                        "switch/mgsv-nx/deko3d_shaders.bin",
+                        "switch/mgsv-nx/mgsv.toml"
+                    ],
+                    "bytes": 239718152
+                }
+            }
         },
         "Shadow the Hedgehog": {
             "partes": [
@@ -8360,6 +8377,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-the-hedgehog-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SD.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shadow-the-hedgehog-cuadrada.jpg",
