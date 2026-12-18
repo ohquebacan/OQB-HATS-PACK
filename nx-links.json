@@ -233,7 +233,8 @@
         "Pokémon Infinite Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-2.zip",
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
         "Jet Set Radio Future": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip",
-        "Castlevania: Harmony of Despair": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
+        "Castlevania: Harmony of Despair (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/CH.zip",
+        "Castlevania: Harmony of Despair (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/CJ.zip",
         "Super Paper Mario": "https://github.com/erobles546/apps/releases/download/new/PM.zip",
         "Conker: Live & Reloaded": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip",
         "Splinter Cell: Blacklist (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip",
@@ -434,6 +435,7 @@
         "Peggle 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KN.zip",
         "Silent Hill 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
         "Silent Hill 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip",
+        "Silent Hill 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/SJ.zip",
         "Tom and Jerry in War of the Whiskers": "https://github.com/erobles546/apps/releases/download/new/TJ.zip",
         "Speed Racer: The Great Plan": "https://github.com/erobles546/apps/releases/download/new/SR.zip",
         "Fear & Hunger": "https://github.com/erobles546/apps/releases/download/new/FH.zip",
@@ -464,7 +466,8 @@
         "American McGee's Alice": "https://github.com/erobles546/apps/releases/download/new/AMA.zip",
         "Buckshot Roulette": "https://github.com/erobles546/apps/releases/download/new/BKR.zip",
         "Manhunt": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip",
-        "Dishonored": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip",
+        "Dishonored (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip",
+        "Dishonored (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DB.zip",
         "Pokémon Oro, Plata y Cristal (Gen2Recomped)": "https://github.com/erobles546/apps/releases/download/new/PG2.zip",
         "Road Rash": "https://github.com/erobles546/apps/releases/download/new/RR.zip",
         "Mario Kart: Super Circuit": "https://github.com/erobles546/apps/releases/download/new/MSC.zip",
@@ -587,7 +590,8 @@
         "Fallout 1": "https://github.com/erobles546/apps/releases/download/new/f1s.zip",
         "Fallout 2": "https://github.com/erobles546/apps/releases/download/new/f2s.zip",
         "Max Payne 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip",
-        "F.E.A.R.": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
+        "F.E.A.R. (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
+        "F.E.A.R. (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FN.zip",
         "Pokémon X": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip",
         "Downhill Domination (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip",
         "Downhill Domination (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip",
@@ -1650,7 +1654,8 @@
         "OpenBLOPS-NX-MP.nro",
         "codwaw.nro",
         "watchdogs_nx.nro",
-        "mua-nx.nro"
+        "mua-nx.nro",
+        "dishonored.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -1877,14 +1882,28 @@
         },
         "F.E.A.R.": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FN.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
             "reemplaza": [
                 "F.E.A.R"
             ],
             "creditos": "fear-nx contributors",
-            "version": "0.1.0"
+            "version": "0.2.1",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/FN.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
+                    ],
+                    "archivos": [
+                        "switch/fear-nx/fear_nx.nro",
+                        "switch/fear-nx/LICENSES.txt"
+                    ],
+                    "bytes": 91721768
+                }
+            }
         },
         "Midnight Club 3: DUB Edition": {
             "partes": [
@@ -4132,12 +4151,24 @@
         },
         "Dishonored": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DB.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-v2-portada.jpg",
             "creditos": "dishonored-nx",
-            "version": "0.20",
-            "actualizado": "2026-12-06"
+            "version": "0.50",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/DB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+                    ],
+                    "archivos": [
+                        "switch/dishonored-nx/dishonored.nro"
+                    ],
+                    "bytes": 118452569
+                }
+            }
         },
         "Mario Party 4 (Party Board)": {
             "partes": [
@@ -4516,15 +4547,28 @@
         "Silent Hill 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SJ.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
             "creditos": "sh2-nx",
-            "version": "0.55",
-            "actualizado": "2026-12-06",
+            "version": "1.03",
+            "actualizado": "2026-12-18",
             "reemplaza": [
                 "Silent Hill 2: Enhanced Edition"
-            ]
+            ],
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/SJ.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/sh2-nx/sh2-nx.nro"
+                    ],
+                    "bytes": 39309044
+                }
+            }
         },
         "Left 4 Dead": {
             "partes": [
@@ -5929,12 +5973,52 @@
         },
         "Castlevania: Harmony of Despair": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+                "https://github.com/erobles546/apps/releases/download/new/CH.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CJ.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
             "creditos": "cvhd-recomp",
-            "version": "0.295",
-            "actualizado": "2026-12-14"
+            "version": "0.316",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/CJ.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+                    ],
+                    "archivos": [
+                        "switch/cvhd/deko3d",
+                        "switch/cvhd/shaders/shader_D524834C7D497544.frag.dksh",
+                        "switch/cvhd/shaders/shader_4AF443BC48F62D38.frag.dksh",
+                        "switch/cvhd/shaders/shader_7B9C607C9BBB2E1A.vert.dksh",
+                        "switch/cvhd/shaders/shader_5211879D08E4F67E.geom.dksh",
+                        "switch/cvhd/shaders/shader_430B7499374DB49F.frag.dksh",
+                        "switch/cvhd/shaders/shader_7D64CA4C3C5FF6CD.frag.dksh",
+                        "switch/cvhd/shaders/present.frag.dksh",
+                        "switch/cvhd/shaders/shader_5782B410D6BC7335.frag.dksh",
+                        "switch/cvhd/shaders/shader_9DC6ADB3E4AA3763.vert.dksh",
+                        "switch/cvhd/shaders/shader_D5A8AAF7EDC85E5D.geom.dksh",
+                        "switch/cvhd/shaders/shader_E02C034A7816611D.frag.dksh",
+                        "switch/cvhd/shaders/shader_49FDCDF9632F8772.geom.dksh",
+                        "switch/cvhd/shaders/shader_7B7C787BDB5CE03E.vert.dksh",
+                        "switch/cvhd/shaders/shader_F839F5C6ABF9A216.vert.dksh",
+                        "switch/cvhd/shaders/shader_E66E371EA23144FD.vert.dksh",
+                        "switch/cvhd/shaders/shader_95304161F300020E.frag.dksh",
+                        "switch/cvhd/shaders/shader_E66E371EA23144FD.geom.dksh",
+                        "switch/cvhd/shaders/shader_7B7C787BDB5CE03E.geom.dksh",
+                        "switch/cvhd/shaders/shader_49FDCDF9632F8772.vert.dksh",
+                        "switch/cvhd/shaders/shader_B3EC630B32280C8C.frag.dksh",
+                        "switch/cvhd/shaders/shader_F839F5C6ABF9A216.geom.dksh",
+                        "switch/cvhd/shaders/shader_9DC6ADB3E4AA3763.geom.dksh",
+                        "switch/cvhd/shaders/shader_D5A8AAF7EDC85E5D.vert.dksh",
+                        "switch/cvhd/shaders/shader_AA0707ED9EC260E7.frag.dksh",
+                        "switch/cvhd/shaders/shader_7B9C607C9BBB2E1A.geom.dksh",
+                        "switch/cvhd/shaders/shader_5211879D08E4F67E.vert.dksh",
+                        "switch/cvhd/shaders/present.vert.dksh",
+                        "switch/cvhd/cvhd.nro"
+                    ],
+                    "bytes": 151287401
+                }
+            }
         },
         "TLOZ: Ocarina of Time 3D": {
             "partes": [
@@ -7897,6 +7981,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jet-set-radio-future-portada-c.jpg",
         "https://github.com/erobles546/apps/releases/download/new/CH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-paper-mario-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/conker-live-reloaded-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-blacklist-portada.jpg",
@@ -8097,6 +8182,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/peggle-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tom-and-jerry-war-of-the-whiskers-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/speed-racer-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-and-hunger-portada.jpg",
@@ -8128,6 +8214,7 @@
         "https://github.com/erobles546/apps/releases/download/new/BKR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/buckshot-roulette-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MANHUNT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/manhunt-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-v2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-v2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/PG2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-oro-plata-cristal-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/RR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/road-rash-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MSC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-super-circuit-v2-portada.jpg",
@@ -8251,6 +8338,7 @@
         "https://github.com/erobles546/apps/releases/download/new/f2s.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MAXPAYNE2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-2-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-x-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DH-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/downhill-domination.jpg",
@@ -8601,11 +8689,51 @@
         },
         "Castlevania: Harmony of Despair": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+                "https://github.com/erobles546/apps/releases/download/new/CH.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CJ.zip"
             ],
             "creditos": "cvhd-recomp",
-            "version": "0.295",
-            "actualizado": "2026-12-14"
+            "version": "0.316",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/CJ.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/CH.zip"
+                    ],
+                    "archivos": [
+                        "switch/cvhd/deko3d",
+                        "switch/cvhd/shaders/shader_D524834C7D497544.frag.dksh",
+                        "switch/cvhd/shaders/shader_4AF443BC48F62D38.frag.dksh",
+                        "switch/cvhd/shaders/shader_7B9C607C9BBB2E1A.vert.dksh",
+                        "switch/cvhd/shaders/shader_5211879D08E4F67E.geom.dksh",
+                        "switch/cvhd/shaders/shader_430B7499374DB49F.frag.dksh",
+                        "switch/cvhd/shaders/shader_7D64CA4C3C5FF6CD.frag.dksh",
+                        "switch/cvhd/shaders/present.frag.dksh",
+                        "switch/cvhd/shaders/shader_5782B410D6BC7335.frag.dksh",
+                        "switch/cvhd/shaders/shader_9DC6ADB3E4AA3763.vert.dksh",
+                        "switch/cvhd/shaders/shader_D5A8AAF7EDC85E5D.geom.dksh",
+                        "switch/cvhd/shaders/shader_E02C034A7816611D.frag.dksh",
+                        "switch/cvhd/shaders/shader_49FDCDF9632F8772.geom.dksh",
+                        "switch/cvhd/shaders/shader_7B7C787BDB5CE03E.vert.dksh",
+                        "switch/cvhd/shaders/shader_F839F5C6ABF9A216.vert.dksh",
+                        "switch/cvhd/shaders/shader_E66E371EA23144FD.vert.dksh",
+                        "switch/cvhd/shaders/shader_95304161F300020E.frag.dksh",
+                        "switch/cvhd/shaders/shader_E66E371EA23144FD.geom.dksh",
+                        "switch/cvhd/shaders/shader_7B7C787BDB5CE03E.geom.dksh",
+                        "switch/cvhd/shaders/shader_49FDCDF9632F8772.vert.dksh",
+                        "switch/cvhd/shaders/shader_B3EC630B32280C8C.frag.dksh",
+                        "switch/cvhd/shaders/shader_F839F5C6ABF9A216.geom.dksh",
+                        "switch/cvhd/shaders/shader_9DC6ADB3E4AA3763.geom.dksh",
+                        "switch/cvhd/shaders/shader_D5A8AAF7EDC85E5D.vert.dksh",
+                        "switch/cvhd/shaders/shader_AA0707ED9EC260E7.frag.dksh",
+                        "switch/cvhd/shaders/shader_7B9C607C9BBB2E1A.geom.dksh",
+                        "switch/cvhd/shaders/shader_5211879D08E4F67E.vert.dksh",
+                        "switch/cvhd/shaders/present.vert.dksh",
+                        "switch/cvhd/cvhd.nro"
+                    ],
+                    "bytes": 151287401
+                }
+            }
         },
         "Super Paper Mario": {
             "partes": [
@@ -10113,11 +10241,24 @@
         "Silent Hill 2": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SJ.zip"
             ],
             "creditos": "sh2-nx",
-            "version": "0.55",
-            "actualizado": "2026-12-06"
+            "version": "1.03",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/SJ.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WT-2.zip"
+                    ],
+                    "archivos": [
+                        "switch/sh2-nx/sh2-nx.nro"
+                    ],
+                    "bytes": 39309044
+                }
+            }
         },
         "Tom and Jerry in War of the Whiskers": {
             "partes": [
@@ -10390,11 +10531,23 @@
         },
         "Dishonored": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DB.zip"
             ],
             "creditos": "dishonored-nx",
-            "version": "0.20",
-            "actualizado": "2026-12-06"
+            "version": "0.50",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/DB.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DISHONORED.zip"
+                    ],
+                    "archivos": [
+                        "switch/dishonored-nx/dishonored.nro"
+                    ],
+                    "bytes": 118452569
+                }
+            }
         },
         "Pokémon Oro, Plata y Cristal (Gen2Recomped)": {
             "partes": [
@@ -12094,10 +12247,24 @@
         },
         "F.E.A.R.": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FN.zip"
             ],
             "creditos": "fear-nx contributors",
-            "version": "0.1.0"
+            "version": "0.2.1",
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/FN.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FEAR.zip"
+                    ],
+                    "archivos": [
+                        "switch/fear-nx/fear_nx.nro",
+                        "switch/fear-nx/LICENSES.txt"
+                    ],
+                    "bytes": 91721768
+                }
+            }
         },
         "Pokémon X": {
             "partes": [

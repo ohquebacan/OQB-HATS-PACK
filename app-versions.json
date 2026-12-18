@@ -1371,6 +1371,22 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6303cab06c6c.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/CJ.zip": {
+        "fecha": "2026-12-18T07:15:57Z",
+        "version": "new",
+        "marcas": [
+            "/switch/cvhd/cvhd.nro",
+            "/switch/cvhd/deko3d",
+            "/switch/cvhd/shaders/shader_D524834C7D497544.frag.dksh"
+        ],
+        "bytes": 52776909,
+        "descomprimido": 151287401,
+        "icono": "22d40f24db57.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/castlevania-harmony-of-despair-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6303cab06c6c.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/PM.zip": {
         "fecha": "2026-12-14T20:56:19Z",
         "version": "new",
@@ -4460,6 +4476,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c71de2848439.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/SJ.zip": {
+        "fecha": "2026-12-18T07:15:52Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sh2-nx/sh2-nx.nro"
+        ],
+        "bytes": 18181141,
+        "descomprimido": 39309044,
+        "icono": "82d448c35a0c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/silent-hill-2-nx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c71de2848439.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/TJ.zip": {
         "fecha": "2026-12-06T18:19:20Z",
         "version": "new",
@@ -4938,6 +4968,20 @@
         ],
         "bytes": 4107265111,
         "descomprimido": 4263884666,
+        "icono": "3c2a1d6c6723.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2f88b4f0003f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DB.zip": {
+        "fecha": "2026-12-18T07:15:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dishonored-nx/dishonored.nro"
+        ],
+        "bytes": 78059628,
+        "descomprimido": 118452569,
         "icono": "3c2a1d6c6723.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dishonored-v2-portada.jpg",
@@ -6858,6 +6902,21 @@
         ],
         "bytes": 3630041803,
         "descomprimido": 4083847914,
+        "icono": "00d0afcfebfe.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/edd24f96b93a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FN.zip": {
+        "fecha": "2026-12-18T07:15:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear-nx/fear_nx.nro",
+            "/switch/fear-nx/LICENSES.txt"
+        ],
+        "bytes": 34609734,
+        "descomprimido": 91721768,
         "icono": "00d0afcfebfe.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-portada.jpg",
