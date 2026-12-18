@@ -716,6 +716,30 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip": {
+        "fecha": "2026-12-18T05:37:28Z",
+        "version": "",
+        "marcas": [
+            "/switch/scarfacenx/scarfacenx.nro",
+            "/switch/scarfacenx/game/cement.rcf",
+            "/switch/scarfacenx/game/char_snd1.rcf"
+        ],
+        "bytes": 2242278070,
+        "descomprimido": 3394025811,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DV.zip": {
+        "fecha": "2026-12-18T05:36:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/DoveZ/DoveZ.nro",
+            "/switch/DoveZ/COPIE AQUI OS ARQUIVOS DO JOGO.txt",
+            "/switch/DoveZ/Data/Epilog.dfp"
+        ],
+        "bytes": 956782161,
+        "descomprimido": 986496557,
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": {
         "fecha": "2026-12-17T04:35:56Z",
         "version": "",

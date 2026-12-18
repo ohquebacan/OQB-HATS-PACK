@@ -190,6 +190,8 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Scarface: The World Is Yours": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip",
+        "DoveZ: The Remastered Wave": "https://github.com/erobles546/apps/releases/download/new/DV.zip",
         "Persona 3 Reload (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
         "Persona 3 Reload (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip",
         "Persona 3 Reload (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
@@ -6257,6 +6259,24 @@
             "actualizado": "2026-12-17",
             "destacado": true,
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+        },
+        "Scarface: The World Is Yours": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/scarface-the-world-is-yours-portada.jpg",
+            "creditos": "scarface-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "DoveZ: The Remastered Wave": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DV.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dovez-the-remastered-wave-portada.jpg",
+            "creditos": "Intergenies (port)",
+            "version": "1.12",
+            "actualizado": "2026-12-18"
         }
     },
     "ports_cambios": {
@@ -7773,6 +7793,8 @@
         }
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/scarface-the-world-is-yours-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dovez-the-remastered-wave-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
@@ -8311,6 +8333,22 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Scarface: The World Is Yours": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SF.zip"
+            ],
+            "creditos": "scarface-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-18"
+        },
+        "DoveZ: The Remastered Wave": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DV.zip"
+            ],
+            "creditos": "Intergenies (port)",
+            "version": "1.12",
+            "actualizado": "2026-12-18"
+        },
         "Persona 3 Reload": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-1.zip",
