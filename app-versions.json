@@ -2949,13 +2949,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/PG.zip": {
-        "fecha": "2026-12-18T05:50:18Z",
+        "fecha": "2026-12-18T06:51:23Z",
         "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/pokopia/game.ini"
         ],
-        "bytes": 1160013,
-        "descomprimido": 2885782,
+        "bytes": 1159993,
+        "descomprimido": 2885781,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -2963,7 +2963,7 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/PG.nsp": {
-        "fecha": "2026-12-18T05:50:19Z",
+        "fecha": "2026-12-18T06:51:24Z",
         "version": "new",
         "bytes": 2770648,
         "icono": "ea5f21757db8.jpg",
