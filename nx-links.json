@@ -190,6 +190,12 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Mega Man X DiVE": "https://github.com/erobles546/apps/releases/download/new/XD.zip",
+        "Pokémon Colosseum y XD (Orre Launcher)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip",
+        "Remember Me (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-1.zip",
+        "Remember Me (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip",
+        "WWE All Stars (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
+        "WWE All Stars (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip",
         "Warhammer 40,000: Space Marine (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",
         "Warhammer 40,000: Space Marine (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip",
         "Mario vs Luigi Online": "https://github.com/erobles546/apps/releases/download/new/ML.zip",
@@ -1670,7 +1676,8 @@
         "watchdogs_nx.nro",
         "mua-nx.nro",
         "dishonored.nro",
-        "spacemarine-nx.nro"
+        "spacemarine-nx.nro",
+        "remember-me-nx.nro"
     ],
     "ports_propios": {
         "Dead Space 2": {
@@ -6607,6 +6614,44 @@
             "creditos": "ipodtouch0218 (game) / Jonathan8520 (Switch port)",
             "version": "1.0.0",
             "actualizado": "2026-12-18"
+        },
+        "Mega Man X DiVE": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-dive-portada.jpg",
+            "creditos": "naga",
+            "version": "1.0.0",
+            "actualizado": "2026-12-19"
+        },
+        "Pokémon Colosseum y XD (Orre Launcher)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/orre-launcher-portada.jpg",
+            "creditos": "Orre Launcher",
+            "version": "0.7.1",
+            "actualizado": "2026-12-19"
+        },
+        "Remember Me": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
+            "creditos": "remember-me-nx",
+            "version": "0.3.0",
+            "actualizado": "2026-12-19"
+        },
+        "WWE All Stars": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+            "creditos": "Kabba536",
+            "version": "0.1.0",
+            "actualizado": "2026-12-19"
         }
     },
     "ports_cambios": {
@@ -6978,6 +7023,19 @@
             ]
         },
         "ports": {
+            "Mega Man X DiVE": {
+                "genero": "Plataformas"
+            },
+            "Pokémon Colosseum y XD (Orre Launcher)": {
+                "genero": "Rol",
+                "saga": "Pokémon"
+            },
+            "Remember Me": {
+                "genero": "Acción"
+            },
+            "WWE All Stars": {
+                "genero": "Pelea"
+            },
             "Warhammer 40,000: Space Marine": {
                 "genero": "Disparos"
             },
@@ -8168,6 +8226,12 @@
         }
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/XD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-dive-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/orre-launcher-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ML.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-vs-luigi-online-portada.jpg",
@@ -8729,6 +8793,40 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Mega Man X DiVE": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/XD.zip"
+            ],
+            "creditos": "naga",
+            "version": "1.0.0",
+            "actualizado": "2026-12-19"
+        },
+        "Pokémon Colosseum y XD (Orre Launcher)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip"
+            ],
+            "creditos": "Orre Launcher",
+            "version": "0.7.1",
+            "actualizado": "2026-12-19"
+        },
+        "Remember Me": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip"
+            ],
+            "creditos": "remember-me-nx",
+            "version": "0.3.0",
+            "actualizado": "2026-12-19"
+        },
+        "WWE All Stars": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+            ],
+            "creditos": "Kabba536",
+            "version": "0.1.0",
+            "actualizado": "2026-12-19"
+        },
         "Warhammer 40,000: Space Marine": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",

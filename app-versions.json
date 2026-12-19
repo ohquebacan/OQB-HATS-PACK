@@ -251,7 +251,7 @@
             "/atmosphere/contents/0000000000534C56/toolbox.json"
         ],
         "revisado": 6,
-        "icono": "4db6c3b77845.jpg"
+        "icono": "a97c9a4f0d0f.jpg"
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ReverseNX-RT.zip": {
         "fecha": "2026-11-25T19:32:14Z",
@@ -260,7 +260,7 @@
             "/switch/.overlays/ReverseNX-RT-ovl.ovl"
         ],
         "revisado": 6,
-        "icono": "497a87d3940f.jpg"
+        "icono": "6a96947513f1.jpg"
     },
     "https://github.com/masagrator/SaltyNX-Tool/releases/latest/download/SaltyNX-Tool.nro": {
         "fecha": "2026-10-03T13:01:27Z",
@@ -631,7 +631,7 @@
             "/atmosphere/contents/05003A400C3DA000/exefs/main.npdm"
         ],
         "revisado": 6,
-        "icono": "7561f8fe3b6d.jpg"
+        "icono": "c7fdaa15897c.jpg"
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip": {
         "fecha": "2026-11-17T02:46:24Z",
@@ -642,7 +642,7 @@
                 "version": "0.2.0"
             }
         ],
-        "icono": "f5d61510402f.jpg",
+        "icono": "7771040d64ef.jpg",
         "revisado": 6
     },
     "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro": {
@@ -714,6 +714,96 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/XD.zip": {
+        "fecha": "2026-12-19T21:46:05Z",
+        "version": "new",
+        "marcas": [
+            "/switch/xdive/xdive_nx.nro",
+            "/switch/xdive/0isOf74I1Fxt6ouG",
+            "/switch/xdive/Android"
+        ],
+        "bytes": 1866420301,
+        "descomprimido": 2226025626,
+        "icono": "0c52703996e6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-dive-portada.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": {
+        "fecha": "2026-12-19T21:48:28Z",
+        "version": "",
+        "marcas": [
+            "/switch/orre-launcher/colosseum/colosseum.nro",
+            "/switch/orre-launcher/orre-launcher.nro",
+            "/switch/orre-launcher/pokemon-xd/xd.nro"
+        ],
+        "bytes": 2973325720,
+        "descomprimido": 3006832877,
+        "icono": "39bbb1189743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/orre-launcher-portada.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-1.zip": {
+        "fecha": "2026-12-19T21:51:55Z",
+        "version": "",
+        "marcas": [
+            "/switch/remember-me-nx/remember-me-nx.nro",
+            "/switch/remember-me-nx/deko3d_shaders.bin",
+            "/switch/remember-me-nx/deko3d_shaders.bin.idx"
+        ],
+        "bytes": 3202770365,
+        "descomprimido": 3609497569,
+        "icono": "ebe1d9df18d6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip": {
+        "fecha": "2026-12-19T21:54:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/remember-me-nx/game_root/AvatarAwards",
+            "/switch/remember-me-nx/game_root/ExampleGame/CookedXbox360Final/AkAudio.xxx",
+            "/switch/remember-me-nx/game_root/ExampleGame/CookedXbox360Final/AkAudio.xxx.uncompressed_size"
+        ],
+        "bytes": 3561309620,
+        "descomprimido": 3609470181,
+        "icono": "ebe1d9df18d6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip": {
+        "fecha": "2026-12-19T21:57:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/wwenx/wwenx.nro",
+            "/switch/wwenx/CREDITOS.txt",
+            "/switch/wwenx/LEIA-ME.txt"
+        ],
+        "bytes": 2821238036,
+        "descomprimido": 3204404699,
+        "icono": "afc7699f7214.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip": {
+        "fecha": "2026-12-19T22:00:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/wwenx/game_root/AvatarAssetPack",
+            "/switch/wwenx/game_root/Game/Config/Xenon/Cooked/Coalesced.ini",
+            "/switch/wwenx/game_root/Game/Content/XML/CAP_UI_Mesh_Control.xml"
+        ],
+        "bytes": 2878981016,
+        "descomprimido": 3204373609,
+        "icono": "afc7699f7214.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip": {
@@ -985,10 +1075,9 @@
         "fecha": "2026-12-17T04:54:46Z",
         "version": "new",
         "bytes": 3322584,
-        "icono": "2cb7bfe65399.jpg",
+        "icono": "cfcb5d1db31f.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": {
@@ -1177,10 +1266,9 @@
         "fecha": "2026-12-18T05:22:12Z",
         "version": "new",
         "bytes": 2464984,
-        "icono": "03c2a60576f4.jpg",
+        "icono": "b8c978a9f00c.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": {
@@ -1384,10 +1472,9 @@
         "fecha": "2026-12-19T19:24:35Z",
         "version": "new",
         "bytes": 2774232,
-        "icono": "693def17836f.jpg",
+        "icono": "9264ce831c16.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": {
@@ -1438,10 +1525,9 @@
         "fecha": "2026-12-15T17:23:37Z",
         "version": "new",
         "bytes": 2958552,
-        "icono": "4c9262f36969.jpg",
+        "icono": "2640f547249e.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-1.zip": {
@@ -2206,10 +2292,9 @@
         "fecha": "2026-12-19T19:24:28Z",
         "version": "new",
         "bytes": 2118872,
-        "icono": "db038a4d55bc.jpg",
+        "icono": "ac64869eef0f.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": {
@@ -2446,10 +2531,9 @@
         "fecha": "2026-12-13T01:59:17Z",
         "version": "",
         "bytes": 1421528,
-        "icono": "ae1c8caf736d.jpg",
+        "icono": "4b55415ae1dd.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": {
@@ -3163,20 +3247,18 @@
         "fecha": "2026-12-19T19:24:21Z",
         "version": "new",
         "bytes": 2774232,
-        "icono": "ea5f21757db8.jpg",
+        "icono": "1fea629f9032.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": {
         "fecha": "2026-12-13T05:35:06Z",
         "version": "",
         "bytes": 121504,
-        "icono": "ea5f21757db8.jpg",
+        "icono": "1fea629f9032.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": {
@@ -3228,10 +3310,9 @@
         "fecha": "2026-12-19T19:24:14Z",
         "version": "new",
         "bytes": 2282712,
-        "icono": "0eb0b25aa8e0.jpg",
+        "icono": "d9c3fc46eb24.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": {
@@ -3296,10 +3377,9 @@
         "fecha": "2026-12-19T19:24:07Z",
         "version": "new",
         "bytes": 2872536,
-        "icono": "c11369183117.jpg",
+        "icono": "29de8aba7f41.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": {
