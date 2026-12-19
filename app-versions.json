@@ -686,12 +686,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-18T21:26:57Z",
-        "version": "v0.38.0",
+        "fecha": "2026-12-18T22:51:21Z",
+        "version": "v0.38.1",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.38.0"
+                "version": "0.38.1"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
