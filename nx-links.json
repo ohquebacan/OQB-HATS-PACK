@@ -233,7 +233,8 @@
         "Donkey Kong Bananza (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
         "Donkey Kong Bananza (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
         "Donkey Kong Bananza (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
-        "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
+        "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+        "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
         "Mario Kart World (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
         "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
         "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
@@ -285,8 +286,8 @@
         "Watch Dogs (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-4.zip",
         "Mewgenics (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip",
         "Mewgenics (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
-        "Mewgenics (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/WN.zip",
-        "Mewgenics (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/WN.nsp",
+        "Mewgenics (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/WO.zip",
+        "Mewgenics (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/WO.nsp",
         "Fuzion Frenzy (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip",
         "Fuzion Frenzy (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FB.zip",
         "Fire Emblem: Fortune's Weave (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip",
@@ -348,18 +349,18 @@
         "Pokémon Pokopia (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
         "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
         "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-        "Pokémon Pokopia (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-        "Pokémon Pokopia (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/PG.nsp",
+        "Pokémon Pokopia (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PK.zip",
+        "Pokémon Pokopia (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/PK.nsp",
         "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-        "Fast Fusion (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FR.zip",
-        "Fast Fusion (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FR.nsp",
+        "Fast Fusion (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FL.zip",
+        "Fast Fusion (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FL.nsp",
         "Mario Tennis Fever (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
         "Mario Tennis Fever (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
         "Mario Tennis Fever (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-        "Mario Tennis Fever (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TM.zip",
-        "Mario Tennis Fever (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/TM.nsp",
+        "Mario Tennis Fever (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TX.zip",
+        "Mario Tennis Fever (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/TX.nsp",
         "Prince of Persia: Las Arenas del Tiempo": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip",
         "Left 4 Dead 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip",
         "Left 4 Dead 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip",
@@ -5317,20 +5318,22 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TM.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TM.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/TX.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TX.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "destacado": true,
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/TM.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/TX.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TM.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TM.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/TI.zip",
                         "https://github.com/erobles546/apps/releases/download/new/TI.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.nsp",
@@ -5359,18 +5362,20 @@
         "Fast Fusion": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-                "https://github.com/erobles546/apps/releases/download/new/FR.zip",
-                "https://github.com/erobles546/apps/releases/download/new/FR.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/FL.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FL.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "destacado": true,
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/FR.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/FL.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/FR.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/FR.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/FQ.zip",
                         "https://github.com/erobles546/apps/releases/download/new/FQ.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.nsp",
@@ -5393,8 +5398,8 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PG.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/PK.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
             ],
             "secciones": [
                 {
@@ -5404,8 +5409,8 @@
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/PK.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
                     ]
                 },
                 {
@@ -5418,16 +5423,18 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "destacado": true,
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PG.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/PK.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/PV.zip",
                         "https://github.com/erobles546/apps/releases/download/new/PV.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
@@ -5861,18 +5868,20 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/WN.zip",
-                "https://github.com/erobles546/apps/releases/download/new/WN.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/WO.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WO.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/WN.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/WO.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/WN.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/WN.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW.nsp"
                     ],
                     "archivos": [
@@ -6302,12 +6311,13 @@
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "destacado": true,
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
@@ -6364,6 +6374,25 @@
                         "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/1"
                     ],
                     "bytes": 4294901760
+                },
+                "https://github.com/erobles546/apps/releases/download/new/XB.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/bananza/game.ini"
+                    ],
+                    "bytes": 2854341
                 }
             }
         },
@@ -8182,7 +8211,8 @@
         "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XB.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
@@ -8234,8 +8264,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/watch-dogs-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/WN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/WN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WO.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WO.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fuzion-frenzy-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
@@ -8297,18 +8327,18 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PG.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PK.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/FR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/FR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FL.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/TM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/TM.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TX.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-sands-of-time-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
@@ -8902,12 +8932,13 @@
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
                     "de": [
@@ -8963,6 +8994,25 @@
                         "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/1"
                     ],
                     "bytes": 4294901760
+                },
+                "https://github.com/erobles546/apps/releases/download/new/XB.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/games/bananza/game.ini"
+                    ],
+                    "bytes": 2854341
                 }
             }
         },
@@ -9336,17 +9386,19 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/WN.zip",
-                "https://github.com/erobles546/apps/releases/download/new/WN.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/WO.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WO.nsp"
             ],
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/WN.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/WO.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/WN.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/WN.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MEW.nsp"
                     ],
                     "archivos": [
@@ -9767,8 +9819,8 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PG.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/PK.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
             ],
             "secciones": [
                 {
@@ -9778,8 +9830,8 @@
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/PK.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
                     ]
                 },
                 {
@@ -9792,15 +9844,17 @@
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PG.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/PK.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/PV.zip",
                         "https://github.com/erobles546/apps/releases/download/new/PV.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
@@ -9826,17 +9880,19 @@
         "Fast Fusion": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
-                "https://github.com/erobles546/apps/releases/download/new/FR.zip",
-                "https://github.com/erobles546/apps/releases/download/new/FR.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/FL.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FL.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/FR.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/FL.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/FR.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/FR.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/FQ.zip",
                         "https://github.com/erobles546/apps/releases/download/new/FQ.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FY.nsp",
@@ -9858,19 +9914,21 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TM.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TM.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/TX.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TX.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6",
-            "actualizado": "2026-12-18",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-19",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/TM.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/TX.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-2.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TM.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TM.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/TI.zip",
                         "https://github.com/erobles546/apps/releases/download/new/TI.nsp",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TH.nsp",
