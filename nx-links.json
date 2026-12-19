@@ -6308,7 +6308,64 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6",
             "actualizado": "2026-12-18",
-            "destacado": true
+            "destacado": true,
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/card-id",
+                        "switch/ounce2nx/games/bananza/dlc/040074a01bf13001/romfs.o2n-pack/0",
+                        "switch/ounce2nx/games/bananza/dlc/040074a01bf13001/romfs.o2n-pack/index",
+                        "switch/ounce2nx/games/bananza/game.ini",
+                        "switch/ounce2nx/games/bananza/movies.pack",
+                        "switch/ounce2nx/games/bananza/shaders.gsfold",
+                        "switch/ounce2nx/games/bananza/shaders.pack",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/main",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/main.npdm",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/rtld",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/sdk",
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/2",
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/index"
+                    ],
+                    "bytes": 1862481183
+                },
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/0"
+                    ],
+                    "bytes": 4294901760
+                },
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/1"
+                    ],
+                    "bytes": 4294901760
+                }
+            }
         },
         "Mario Kart World": {
             "partes": [
@@ -8850,7 +8907,64 @@
             "destacado": true,
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6",
-            "actualizado": "2026-12-18"
+            "actualizado": "2026-12-18",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/Ounce2NX.nro",
+                        "switch/ounce2nx/card-id",
+                        "switch/ounce2nx/games/bananza/dlc/040074a01bf13001/romfs.o2n-pack/0",
+                        "switch/ounce2nx/games/bananza/dlc/040074a01bf13001/romfs.o2n-pack/index",
+                        "switch/ounce2nx/games/bananza/game.ini",
+                        "switch/ounce2nx/games/bananza/movies.pack",
+                        "switch/ounce2nx/games/bananza/shaders.gsfold",
+                        "switch/ounce2nx/games/bananza/shaders.pack",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/main",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/main.npdm",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/rtld",
+                        "switch/ounce2nx/games/bananza/updates/458752/exefs/sdk",
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/2",
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/index"
+                    ],
+                    "bytes": 1862481183
+                },
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/0"
+                    ],
+                    "bytes": 4294901760
+                },
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/updates/458752/romfs.o2n-pack/1"
+                    ],
+                    "bytes": 4294901760
+                }
+            }
         },
         "Mario Kart World": {
             "partes": [
