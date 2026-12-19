@@ -240,7 +240,8 @@
         "Donkey Kong Bananza (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
         "Donkey Kong Bananza (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
         "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XB.zip",
-        "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
+        "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/BX.zip",
+        "Donkey Kong Bananza (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
         "Mario Kart World (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
         "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
         "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
@@ -6319,6 +6320,7 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BX.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
@@ -6400,6 +6402,25 @@
                         "switch/ounce2nx/games/bananza/game.ini"
                     ],
                     "bytes": 2854341
+                },
+                "https://github.com/erobles546/apps/releases/download/new/BX.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/shaders.pack"
+                    ],
+                    "bytes": 206608256
                 }
             }
         },
@@ -8276,6 +8297,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XB.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
@@ -9031,6 +9053,7 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                "https://github.com/erobles546/apps/releases/download/new/BX.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
             ],
             "destacado": true,
@@ -9111,6 +9134,25 @@
                         "switch/ounce2nx/games/bananza/game.ini"
                     ],
                     "bytes": 2854341
+                },
+                "https://github.com/erobles546/apps/releases/download/new/BX.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/XB.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DK-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DK-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/DN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/DQ.nsp"
+                    ],
+                    "archivos": [
+                        "switch/ounce2nx/games/bananza/shaders.pack"
+                    ],
+                    "bytes": 206608256
                 }
             }
         },
