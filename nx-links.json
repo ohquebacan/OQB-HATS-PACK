@@ -46,7 +46,7 @@
         "Prelude (Nextendo Network)": "https://git.nextendo.network/NextendoNetwork/Prelude-Nextendo/releases/download/latest/nextendo.nro",
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
         "Tico + Cores/Bios": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/tico-0.8.0-cores.zip",
-        "PipenSX": "https://gitlab.com/pipensx-group/pipensx/-/releases/permalink/latest/downloads/pipensx.nro",
+        "PipenSX": "https://github.com/i3sey/pipensx/releases/latest/download/pipensx.nro",
         "TorrentShopNX": "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro",
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
         "FreeShop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/freeshop-client.nro",
@@ -155,7 +155,7 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip"
     },
     "apps_instaladores": {
-        "PipenSX": "https://gitlab.com/pipensx-group/pipensx/-/releases/permalink/latest/downloads/pipensx.nro",
+        "PipenSX": "https://github.com/i3sey/pipensx/releases/latest/download/pipensx.nro",
         "TorrentShopNX": "https://github.com/Langegen/TorrentShopNX/releases/latest/download/TorrentShopNX.nro",
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
         "FreeShop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/freeshop-client.nro",
