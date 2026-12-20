@@ -5913,7 +5913,8 @@
             },
             "requisitos": {
                 "firmware": "23.5.0"
-            }
+            },
+            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando."
         },
         "Fuzion Frenzy": {
             "partes": [
@@ -9599,6 +9600,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.2",
             "actualizado": "2026-12-19",
+            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
