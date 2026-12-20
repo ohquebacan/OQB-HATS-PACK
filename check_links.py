@@ -9,8 +9,11 @@ silencio, hasta que alguien la prueba.
 Uso:
     python3 check_links.py [ruta/a/nx-links.json]
 
-Devuelve 0 si todos responden y 1 si alguno no, que es lo que hace fallar el
-workflow y manda el aviso.
+Devuelve 1 si algún enlace está roto (404, otro error del cliente, sin red),
+que es lo que hace fallar el workflow y manda el aviso. Un servidor caído
+(5xx, p. ej. el 521 de Cloudflare) no lo hace fallar: sale como aviso en el
+resumen, porque no es un enlace que podamos arreglar y fallar por eso cada vez
+hacía que los avisos de verdad se perdieran (Nextendo, desde el 14-dic-2026).
 """
 
 import json
@@ -58,31 +61,36 @@ def pedir(url, metodo):
 
 
 def comprobar(url):
-    """(ok, detalle). Sigue los redirects, que es lo que hace la propia app."""
+    """(estado, detalle): "ok", "roto" o "caido" (el servidor responde con 5xx).
+    Sigue los redirects, que es lo que hace la propia app."""
     ultimo = "sin respuesta"
+    servidor = False
     for intento in range(1, INTENTOS + 1):
         for metodo in ("HEAD", "GET"):
             try:
                 codigo = pedir(url, metodo)
                 if 200 <= codigo < 300:
-                    return True, f"HTTP {codigo}"
+                    return "ok", f"HTTP {codigo}"
                 ultimo = f"HTTP {codigo}"
+                servidor = False
             except urllib.error.HTTPError as error:
                 ultimo = f"HTTP {error.code}"
+                servidor = error.code >= 500
                 # 404 es definitivo: el archivo no está. No hay por qué insistir
                 # ni probar el otro método.
                 if error.code == 404:
-                    return False, ultimo
+                    return "roto", ultimo
                 # 403 y 405 suelen ser que el servidor no admite HEAD; se
                 # reintenta con GET antes de darlo por malo.
                 if error.code not in (403, 405):
                     break
             except Exception as error:  # red, DNS, TLS, timeout
                 ultimo = f"{type(error).__name__}: {error}"
+                servidor = False
                 break
         if intento < INTENTOS:
             time.sleep(ESPERA_ENTRE_INTENTOS)
-    return False, ultimo
+    return ("caido" if servidor else "roto"), ultimo
 
 
 def main():
@@ -102,18 +110,23 @@ def main():
 
     print(f"{len(donde)} enlaces distintos para comprobar (sin los ports)\n")
 
-    rotos = []
+    rotos, caidos = [], []
     for numero, (url, sitios) in enumerate(sorted(donde.items()), start=1):
-        ok, detalle = comprobar(url)
-        marca = "ok  " if ok else "ROTO"
+        estado, detalle = comprobar(url)
+        marca = {"ok": "ok  ", "roto": "ROTO", "caido": "CAÍDO"}[estado]
         print(f"{marca} [{numero:>2}/{len(donde)}] {sitios[0]} — {detalle}")
-        if not ok:
+        if estado == "roto":
             rotos.append((sitios, url, detalle))
+        elif estado == "caido":
+            caidos.append((sitios, url, detalle))
         time.sleep(PAUSA)
 
     print()
+    for sitios, url, detalle in caidos:
+        # Anotación de GitHub: se ve en el resumen del job sin hacerlo fallar.
+        print(f"::warning title=Servidor caído::{', '.join(sitios)} — {url} ({detalle})")
     if not rotos:
-        print(f"Todos responden ({len(donde)} enlaces).")
+        print(f"Ningún enlace roto ({len(donde)} enlaces, {len(caidos)} con el servidor caído).")
     else:
         print(f"{len(rotos)} enlaces no responden:")
         for sitios, url, detalle in rotos:
@@ -126,7 +139,7 @@ def main():
     if resumen:
         with open(resumen, "a", encoding="utf-8") as salida:
             if not rotos:
-                salida.write(f"### Catálogo correcto\n\nLos {len(donde)} enlaces responden.\n")
+                salida.write(f"### Catálogo correcto\n\nNingún enlace roto ({len(donde)} enlaces).\n")
             else:
                 salida.write(f"### {len(rotos)} enlaces rotos\n\n")
                 salida.write("| Entrada | Enlace | Motivo |\n|---|---|---|\n")
@@ -137,6 +150,12 @@ def main():
                     "significar que el autor renombró su archivo: hay que mirar su "
                     "último release y actualizar el nombre en `nx-links.json`.\n"
                 )
+
+            if caidos:
+                salida.write(f"\n### {len(caidos)} con el servidor caído (no hace fallar)\n\n")
+                salida.write("| Entrada | Enlace | Motivo |\n|---|---|---|\n")
+                for sitios, url, detalle in caidos:
+                    salida.write(f"| {', '.join(sitios)} | `{url}` | {detalle} |\n")
 
     return 1 if rotos else 0
 
