@@ -243,6 +243,17 @@ def main(base=None):
             for campo in ("version", "actualizado", "nota"):
                 if isinstance(datos.get(campo), str) and datos[campo].strip():
                     nuevo["ports"][nombre][campo] = datos[campo].strip()
+            # "requisitos": firmware mínimo y overclock; la ficha avisa antes de
+            # bajar algo que no va a abrir (6.1.0).
+            req = datos.get("requisitos")
+            if isinstance(req, dict):
+                limpio = OrderedDict()
+                if isinstance(req.get("firmware"), str) and req["firmware"].strip():
+                    limpio["firmware"] = req["firmware"].strip()
+                if req.get("overclock") is True:
+                    limpio["overclock"] = True
+                if limpio:
+                    nuevo["ports"][nombre]["requisitos"] = limpio
             # "parches": por zip nuevo, de qué subidas viene y qué archivos
             # cambiaron; la app baja solo esos si tenía la de antes (5.4.0).
             parches = datos.get("parches")
@@ -254,7 +265,7 @@ def main(base=None):
                 validos = OrderedDict((u, OrderedDict(de=list(v["de"]), archivos=list(v["archivos"]),
                                                       **({"bytes": v["bytes"]} if isinstance(v.get("bytes"), int) else {})))
                                       for u, v in parches.items()
-                                      if u in partes_port and isinstance(v, dict) and isinstance(v.get("de"), list) and isinstance(v.get("archivos"), list) and v["archivos"])
+                                      if u in partes_port and isinstance(v, dict) and isinstance(v.get("de"), list) and isinstance(v.get("archivos"), list) and (v["archivos"] or u.lower().endswith(".nsp")))
                 if validos:
                     nuevo["ports"][nombre]["parches"] = validos
 

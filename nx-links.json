@@ -5356,6 +5356,9 @@
                     ],
                     "bytes": 2869996
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "Infinity Blade": {
@@ -5398,6 +5401,9 @@
                     ],
                     "bytes": 2849756
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "Pokémon Pokopia": {
@@ -5455,6 +5461,9 @@
                     ],
                     "bytes": 2885781
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "WWE 2K14": {
@@ -5870,6 +5879,9 @@
                         "switch/ounce2nx/games/fire-emblem-fortune-s-weave/game.ini"
                     ]
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "Mewgenics": {
@@ -5898,6 +5910,9 @@
                     ],
                     "bytes": 2841479
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "Fuzion Frenzy": {
@@ -6421,7 +6436,18 @@
                         "switch/ounce2nx/games/bananza/shaders.pack"
                     ],
                     "bytes": 206608256
+                },
+                "https://github.com/erobles546/apps/releases/download/new/XC.nsp": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
+                    ],
+                    "archivos": []
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0",
+                "overclock": true
             }
         },
         "Mario Kart World": {
@@ -6505,6 +6531,9 @@
                     ],
                     "bytes": 2879803
                 }
+            },
+            "requisitos": {
+                "firmware": "23.5.0"
             }
         },
         "Pro Evolution Soccer 2013": {
@@ -6551,7 +6580,10 @@
             "version": "0.1.5",
             "actualizado": "2026-12-17",
             "destacado": true,
-            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
+            "requisitos": {
+                "firmware": "23.5.0"
+            }
         },
         "Scarface: The World Is Yours": {
             "partes": [
@@ -8955,7 +8987,10 @@
             "creditos": "P4rfa1t (Ounce2NX)",
             "version": "0.1.5",
             "actualizado": "2026-12-17",
-            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+            "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
+            "requisitos": {
+                "firmware": "23.5.0"
+            }
         },
         "Pro Evolution Soccer 2013": {
             "partes": [
@@ -9000,6 +9035,9 @@
             "version": "0.1.216",
             "actualizado": "2026-12-20",
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/OW.zip": {
                     "de": [
@@ -9078,6 +9116,10 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.3",
             "actualizado": "2026-12-20",
+            "requisitos": {
+                "firmware": "23.5.0",
+                "overclock": true
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
                     "de": [
@@ -9171,6 +9213,13 @@
                         "switch/ounce2nx/games/bananza/shaders.pack"
                     ],
                     "bytes": 206608256
+                },
+                "https://github.com/erobles546/apps/releases/download/new/XC.nsp": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/BZ.nsp"
+                    ],
+                    "archivos": []
                 }
             }
         },
@@ -9550,6 +9599,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.2",
             "actualizado": "2026-12-19",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/WO.zip": {
                     "de": [
@@ -9608,6 +9660,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.4.1",
             "actualizado": "2026-12-12",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FX.zip": {
                     "de": [
@@ -10004,6 +10059,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.2",
             "actualizado": "2026-12-19",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/PK.zip": {
                     "de": [
@@ -10045,6 +10103,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.2",
             "actualizado": "2026-12-19",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/FL.zip": {
                     "de": [
@@ -10079,6 +10140,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.6.2",
             "actualizado": "2026-12-19",
+            "requisitos": {
+                "firmware": "23.5.0"
+            },
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/TX.zip": {
                     "de": [
