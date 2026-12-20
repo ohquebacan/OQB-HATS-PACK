@@ -6482,8 +6482,8 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
             "creditos": "arthur-moebios (Ounce2NX)",
-            "version": "0.1.204",
-            "actualizado": "2026-12-18",
+            "version": "0.1.216",
+            "actualizado": "2026-12-20",
             "destacado": true,
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
             "parches": {
@@ -6502,7 +6502,7 @@
                         "switch/ounce2nx/games/oot-test/game.ini",
                         "switch/ounce2nx/games/oot-test/settings.ini"
                     ],
-                    "bytes": 12929
+                    "bytes": 21083
                 }
             }
         },
@@ -8980,8 +8980,8 @@
             ],
             "destacado": true,
             "creditos": "arthur-moebios (Ounce2NX)",
-            "version": "0.1.204",
-            "actualizado": "2026-12-18",
+            "version": "0.1.216",
+            "actualizado": "2026-12-20",
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/OW.zip": {
@@ -8999,7 +8999,7 @@
                         "switch/ounce2nx/games/oot-test/game.ini",
                         "switch/ounce2nx/games/oot-test/settings.ini"
                     ],
-                    "bytes": 12929
+                    "bytes": 21083
                 }
             }
         },
