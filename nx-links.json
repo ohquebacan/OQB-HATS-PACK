@@ -241,7 +241,7 @@
         "Donkey Kong Bananza (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
         "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XB.zip",
         "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/BX.zip",
-        "Donkey Kong Bananza (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/XB.nsp",
+        "Donkey Kong Bananza (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/XC.nsp",
         "Mario Kart World (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
         "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
         "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
@@ -6321,12 +6321,12 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.zip",
                 "https://github.com/erobles546/apps/releases/download/new/BX.zip",
-                "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/XC.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6.2",
-            "actualizado": "2026-12-19",
+            "version": "0.1.6.3",
+            "actualizado": "2026-12-20",
             "destacado": true,
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
@@ -6500,9 +6500,10 @@
                     ],
                     "archivos": [
                         "switch/ounce2nx/games/oot-test/game.ini",
-                        "switch/ounce2nx/games/oot-test/settings.ini"
+                        "switch/ounce2nx/games/oot-test/settings.ini",
+                        "switch/ounce2nx-oot/Ounce2NX.nro"
                     ],
-                    "bytes": 21083
+                    "bytes": 2879803
                 }
             }
         },
@@ -6850,13 +6851,28 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-2.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AW.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
             "creditos": "yassinsolim",
-            "version": "0.3.2",
-            "actualizado": "2026-12-10",
-            "destacado": true
+            "version": "0.3.4",
+            "actualizado": "2026-12-20",
+            "destacado": true,
+            "parches": {
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-4.zip"
+                    ],
+                    "archivos": [
+                        "aw-nx/bin/aw.nro",
+                        "aw-nx/bin/awmp.nro",
+                        "switch/aw-nx/aw-nx.nro"
+                    ],
+                    "bytes": 83166106
+                }
+            }
         },
         "Metal Gear Solid V: The Phantom Pain": {
             "partes": [
@@ -8298,7 +8314,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/XB.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/XC.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
@@ -8792,6 +8808,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AV-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/call-of-duty-aw-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MG-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metal-gear-solid-v-cuadrada2.jpg",
@@ -8997,9 +9014,10 @@
                     ],
                     "archivos": [
                         "switch/ounce2nx/games/oot-test/game.ini",
-                        "switch/ounce2nx/games/oot-test/settings.ini"
+                        "switch/ounce2nx/games/oot-test/settings.ini",
+                        "switch/ounce2nx-oot/Ounce2NX.nro"
                     ],
-                    "bytes": 21083
+                    "bytes": 2879803
                 }
             }
         },
@@ -9054,12 +9072,12 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BZ-3.zip",
                 "https://github.com/erobles546/apps/releases/download/new/XB.zip",
                 "https://github.com/erobles546/apps/releases/download/new/BX.zip",
-                "https://github.com/erobles546/apps/releases/download/new/XB.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/XC.nsp"
             ],
             "destacado": true,
             "creditos": "Ounce2NX contributors",
-            "version": "0.1.6.2",
-            "actualizado": "2026-12-19",
+            "version": "0.1.6.3",
+            "actualizado": "2026-12-20",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/BZ-1.zip": {
                     "de": [
