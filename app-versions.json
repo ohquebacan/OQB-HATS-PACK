@@ -511,15 +511,15 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OPEN-TV-SWITCH.zip": {
-        "fecha": "2026-12-20T19:54:08Z",
+        "fecha": "2026-12-21T08:24:37Z",
         "version": "1.0",
         "nros": [
             {
                 "ruta": "/switch/xuperswitch/xuperswitch.nro",
-                "version": "2.0.0"
+                "version": "2.0.1"
             }
         ],
-        "icono": "05277b68c62d.jpg",
+        "icono": "f06f31985072.jpg",
         "revisado": 6
     },
     "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip": {
