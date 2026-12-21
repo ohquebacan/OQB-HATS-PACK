@@ -523,11 +523,15 @@
         "revisado": 6
     },
     "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip": {
-        "fecha": "2026-12-03T23:35:56Z",
-        "version": "v2.2",
+        "fecha": "2026-12-20T22:50:59Z",
+        "version": "v2.5",
         "nros": [
             {
                 "ruta": "/switch/CardsNX/bin/homenx-loader.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/CardsNX/bin/homenx-toggle.nro",
                 "version": "1.2.0"
             },
             {
@@ -535,15 +539,11 @@
                 "version": "1.0.8"
             },
             {
-                "ruta": "/switch/CardsNX/bin/homenx-toggle.nro",
+                "ruta": "/switch/CardsNX/bin/cardsnx.nro",
                 "version": "1.2.0"
             },
             {
                 "ruta": "/switch/CardsNX/bin/homebrew-manager.nro",
-                "version": "1.2.0"
-            },
-            {
-                "ruta": "/switch/CardsNX/bin/cardsnx.nro",
                 "version": "1.2.0"
             },
             {
@@ -555,14 +555,14 @@
         "revisado": 6
     },
     "https://github.com/ad3333m/CardsNX/releases/download/latest/NXToggle.nro": {
-        "fecha": "2026-12-03T23:17:27Z",
+        "fecha": "2026-12-20T22:32:35Z",
         "version": "latest",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/ad3333m/CardsNX/releases/download/cardsnx/CardsNX.nro": {
-        "fecha": "2026-12-03T23:17:31Z",
+        "fecha": "2026-12-20T22:32:41Z",
         "version": "cardsnx",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
