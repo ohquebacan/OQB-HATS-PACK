@@ -104,7 +104,6 @@
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
-        "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip",
         "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip",
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
@@ -164,8 +163,7 @@
         "Scene eShop (5.8.1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/scene-eshop.zip",
         "NXDock (1.0.0)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0/NXDock-1.0.0-sd.zip",
         "JKSV BACAN": "https://github.com/ohquebacan/JKSV-BACAN/releases/latest/download/JKSV.nro",
-        "Checkpoint": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro",
-        "PortNX (2.2.0)": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip"
+        "Checkpoint": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro"
     },
     "apps_sistema": {
         "Stremio NX (Stremio)": "https://github.com/alonewman/stremio-nx/releases/latest/download/stremio-nx.nro",
@@ -808,7 +806,6 @@
         "noua nx (nuevo menú HOME)": "Reemplaza el menú HOME por uno de vidrio: tarjetas esmeriladas, pantalla de bloqueo, panel rápido, tiempo de juego y temas. Se actualiza solo desde la consola y se quita en Ajustes › Acerca de la consola › Desactivar noua nx. No se puede usar junto a Switch U, CardsNX ni sLaunch.",
         "Brewser (apps y juegos web)": "Plataforma de apps y juegos hechos con tecnología web, con su propio catálogo (brewser.io). No es un navegador para cualquier página. Para que vaya mejor, ábrelo manteniendo R al abrir un juego.",
         "RadioNX (radio por internet)": "Escucha radio por internet con emisoras de todo el mundo.",
-        "PortNX (2.2.0)": "Descarga e instala ports de juegos de PC para Switch desde su catálogo, con ficha de cada port antes de instalarlo.",
         "Chromium NX (navegador)": "Navegador Chromium completo: pestañas, YouTube, descargas a la SD y teclado USB. Experimental. Cuando la app pregunte, crea su acceso directo del menú HOME: se abre desde ahí, no desde el menú Homebrew. La primera vez baja su imagen de unos 411 MB.",
         "sys-con (mandos con cable) (2.1.3)": "Para usar mandos de Xbox, PlayStation y otros conectados por cable USB a la consola. Trae su app para configurarlos. Versión mantenida por o0Zz.",
         "NXDock (1.0.0)": "Instalador de NSP, NSZ, XCI y XCZ: instala tus copias desde la red (Switch Library Manager Web), la SD, un disco USB, MTP o NS-USBloader, y revisa cada parte antes de registrarla.",
