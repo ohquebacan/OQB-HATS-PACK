@@ -249,10 +249,16 @@
         "Donkey Kong Bananza (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/XB.zip",
         "Donkey Kong Bananza (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/BX.zip",
         "Donkey Kong Bananza (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/XC.nsp",
-        "Mario Kart World (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
-        "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
-        "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
-        "Mario Kart World (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/MJ.nsp",
+        "Mario Kart World (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip",
+        "Mario Kart World (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip",
+        "Mario Kart World (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip",
+        "Mario Kart World (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip",
+        "Mario Kart World (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip",
+        "Mario Kart World (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip",
+        "Mario Kart World (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/KW-7.zip",
+        "Mario Kart World (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/KJ.nsp",
+        "Mario Kart World (PARTE 9)": "https://github.com/erobles546/apps/releases/download/new/KE.zip",
+        "Mario Kart World (PARTE 10)": "https://github.com/erobles546/apps/releases/download/new/KI.zip",
         "Pokémon Infinite Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-1.zip",
         "Pokémon Infinite Fusion (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-2.zip",
         "Shank 2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip",
@@ -6460,17 +6466,60 @@
         },
         "Mario Kart World": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/MJ.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KW-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KJ.nsp",
+                "https://github.com/erobles546/apps/releases/download/new/KE.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KI.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/KW-7.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/KJ.nsp"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/KE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/KI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-            "creditos": "World Digital",
-            "version": "0.1.4.1",
-            "actualizado": "2026-12-15",
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-22",
             "destacado": true,
-            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/KJ.nsp": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/MJ.nsp"
+                    ],
+                    "archivos": []
+                }
+            }
         },
         "Jak and Daxter: The Precursor Legacy": {
             "partes": [
@@ -8428,10 +8477,16 @@
         "https://github.com/erobles546/apps/releases/download/new/XB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XC.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/MK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/MJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KW-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KJ.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/KI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-infinite-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PF-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokemon-infinite-fusion-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/shank-2-portada.jpg",
@@ -9348,16 +9403,58 @@
         },
         "Mario Kart World": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/MK-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MK-3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/MJ.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KW-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/KJ.nsp",
+                "https://github.com/erobles546/apps/releases/download/new/KE.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-6.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/KW-7.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/KJ.nsp"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/KE.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/KI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "destacado": true,
-            "creditos": "World Digital",
-            "version": "0.1.4.1",
-            "actualizado": "2026-12-15",
-            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él."
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.6.2",
+            "actualizado": "2026-12-22",
+            "nota": "Port en desarrollo temprano: puede tener bajones de rendimiento o detalles gráficos. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/KJ.nsp": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/MJ.nsp"
+                    ],
+                    "archivos": []
+                }
+            }
         },
         "Pokémon Infinite Fusion": {
             "partes": [
