@@ -652,6 +652,18 @@
         "icono": "666f741d5804.jpg",
         "revisado": 6
     },
+    "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/noua-nx.zip": {
+        "fecha": "2026-12-22T06:42:46Z",
+        "version": "1.0",
+        "nros": [
+            {
+                "ruta": "/switch/noua-nx/noua-nx.nro",
+                "version": "1.8.50"
+            }
+        ],
+        "icono": "5457b2e2da18.jpg",
+        "revisado": 6
+    },
     "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro": {
         "fecha": "2026-09-17T20:33:17Z",
         "version": "v0.1.1.31",
