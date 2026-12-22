@@ -192,7 +192,6 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
-        "Fused 240": "https://github.com/erobles546/apps/releases/download/new/FG.zip",
         "AstroDX": "https://github.com/erobles546/apps/releases/download/new/AX.zip",
         "Road Rash: Jailbreak": "https://github.com/erobles546/apps/releases/download/new/RJ.zip",
         "Driver: San Francisco (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NQ-1.zip",
@@ -6776,15 +6775,6 @@
             "version": "0.1.0",
             "actualizado": "2026-12-19"
         },
-        "Fused 240": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/FG.zip"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fused-240-portada.jpg",
-            "creditos": "Mike Klubnika & Wriks",
-            "version": "1.0.0",
-            "actualizado": "2026-12-21"
-        },
         "AstroDX": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/AX.zip"
@@ -7208,9 +7198,6 @@
             ]
         },
         "ports": {
-            "Fused 240": {
-                "genero": "Terror"
-            },
             "AstroDX": {
                 "genero": "Puzles y casuales"
             },
@@ -8430,7 +8417,6 @@
         }
     },
     "iconos_ports": {
-        "https://github.com/erobles546/apps/releases/download/new/FG.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fused-240-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/AX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/astrodx-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/RJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/road-rash-jailbreak-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-san-francisco-portada.jpg",
@@ -9012,14 +8998,6 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
-        "Fused 240": {
-            "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/FG.zip"
-            ],
-            "creditos": "Mike Klubnika & Wriks",
-            "version": "1.0.0",
-            "actualizado": "2026-12-21"
-        },
         "AstroDX": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/AX.zip"

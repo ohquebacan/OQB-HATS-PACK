@@ -728,20 +728,6 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/FG.zip": {
-        "fecha": "2026-12-22T03:03:39Z",
-        "version": "new",
-        "marcas": [
-            "/switch/fused_240/Fused240.nro"
-        ],
-        "bytes": 196078844,
-        "descomprimido": 326408370,
-        "icono": "40dea0ab3f78.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fused-240-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6376ea02a72e.jpg",
-        "revisado": 6
-    },
     "https://github.com/erobles546/apps/releases/download/new/AX.zip": {
         "fecha": "2026-12-22T03:03:47Z",
         "version": "new",
