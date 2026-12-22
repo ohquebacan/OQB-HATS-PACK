@@ -1010,6 +1010,11 @@
             "sLaunch (nuevo menú HOME)"
         ]
     ],
+    "apps_menu_home": [
+        "Switch U",
+        "CardsNX (nuevo menú HOME)",
+        "noua nx (nuevo menú HOME)"
+    ],
     "firmwares_etiquetas": {
         "Firmware 23.6.0": {
             "etiqueta": "Ya es seguro actualizar",
