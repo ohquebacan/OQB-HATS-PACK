@@ -13833,5 +13833,178 @@
             "creditos": "recomp-nx",
             "version": "1.0.0"
         }
-    }
+    },
+    "apps_recomendadas": [
+        "Bacán Shop",
+        "JKSV BACAN",
+        "XUPER TV SWITCH",
+        "CardsNX (nuevo menú HOME)",
+        "IconGrabber OQB",
+        "SimpleModManager",
+        "SimpleModDownloader",
+        "YouTube (NSP + parches)",
+        "SpotiBacán (Spotify, con descargas)",
+        "LocalSend (pasar archivos)"
+    ],
+    "apps_categorias": [
+        {
+            "nombre": "Películas, series y TV",
+            "en": "Movies, shows and TV",
+            "pt": "Filmes, séries e TV",
+            "apps": [
+                "XUPER TV SWITCH",
+                "YouTube (NSP + parches)",
+                "Stremio NX (Stremio)",
+                "StremNX (Stremio, con descargas)",
+                "SwitchStream (Stremio)",
+                "ThugTV (películas y series)",
+                "AniPM (anime)"
+            ]
+        },
+        {
+            "nombre": "Música y radio",
+            "en": "Music and radio",
+            "pt": "Música e rádio",
+            "apps": [
+                "SpotiBacán (Spotify, con descargas)",
+                "Switube (YouTube Music)",
+                "RadioNX (radio por internet)"
+            ]
+        },
+        {
+            "nombre": "Tiendas e instaladores",
+            "en": "Stores and installers",
+            "pt": "Lojas e instaladores",
+            "apps": [
+                "Bacán Shop",
+                "PipenSX",
+                "TorrentShopNX",
+                "FreeShop",
+                "Scene eShop (5.8.1)",
+                "NXDock (1.0.0)",
+                "CyberFoil"
+            ]
+        },
+        {
+            "nombre": "Partidas y editores",
+            "en": "Saves and editors",
+            "pt": "Saves e editores",
+            "apps": [
+                "JKSV BACAN",
+                "Checkpoint",
+                "ToTK Save Editor",
+                "ACNH Save Editor (1.4.0)",
+                "PKHeX-NX (0.9.5 beta)"
+            ]
+        },
+        {
+            "nombre": "Menú HOME e íconos",
+            "en": "HOME menu and icons",
+            "pt": "Menu HOME e ícones",
+            "apps": [
+                "CardsNX (nuevo menú HOME)",
+                "NXToggle (CardsNX)",
+                "CardsNX (como app)",
+                "noua nx (nuevo menú HOME)",
+                "sLaunch (nuevo menú HOME)",
+                "Switch U",
+                "Nexvyn OS (escritorio, como app)",
+                "IconGrabber OQB",
+                "sys-icon"
+            ]
+        },
+        {
+            "nombre": "Mods",
+            "en": "Mods",
+            "pt": "Mods",
+            "apps": [
+                "SimpleModDownloader",
+                "SimpleModManager",
+                "ARCropolis y Skyline"
+            ]
+        },
+        {
+            "nombre": "Emuladores",
+            "en": "Emulators",
+            "pt": "Emuladores",
+            "apps": [
+                "Tico installer",
+                "Tico + Cores/Bios",
+                "Dolphin (GameCube/Wii)",
+                "Porpoise (GameCube/Wii)",
+                "Cemu (Wii U)",
+                "DraStic (Nintendo DS)",
+                "DuckStation (PS1) (1.0.0)",
+                "NetherSX2 (PS2)",
+                "PPSSPP (PSP) (0.6.5)",
+                "VITA 3K",
+                "Autorun (juegos de PC) (test-build-4)"
+            ]
+        },
+        {
+            "nombre": "Juegos",
+            "en": "Games",
+            "pt": "Jogos",
+            "apps": [
+                "osu!stream",
+                "Switch Hero",
+                "Brewser (apps y juegos web)"
+            ]
+        },
+        {
+            "nombre": "Jugar a distancia y en la nube",
+            "en": "Remote and cloud play",
+            "pt": "Jogar remoto e na nuvem",
+            "apps": [
+                "LunarNX (Xbox y PlayStation a distancia)",
+                "Green (Xbox Cloud Gaming)",
+                "Akira",
+                "Chiaki",
+                "Switch Frame Tap (jugar en la PC) (0.7.26)",
+                "SysDVR"
+            ]
+        },
+        {
+            "nombre": "Rendimiento y pantalla",
+            "en": "Performance and display",
+            "pt": "Desempenho e tela",
+            "apps": [
+                "SaltyNX",
+                "SaltyNX-Tool",
+                "ReverseNX-RT (2.2.1+r1)",
+                "Horizon-OC",
+                "Fizeau (2.8.3)"
+            ]
+        },
+        {
+            "nombre": "Logros",
+            "en": "Achievements",
+            "pt": "Conquistas",
+            "apps": [
+                "TrophyNX (logros)",
+                "Greeny (logros)"
+            ]
+        },
+        {
+            "nombre": "En línea y red",
+            "en": "Online and network",
+            "pt": "Online e rede",
+            "apps": [
+                "Prelude (Nextendo Network)",
+                "90DNS Setter (OQB)",
+                "LocalSend (pasar archivos)",
+                "Chromium NX (navegador)"
+            ]
+        },
+        {
+            "nombre": "Utilidades",
+            "en": "Utilities",
+            "pt": "Utilitários",
+            "apps": [
+                "sys-con (mandos con cable) (2.1.3)",
+                "PlayGuard (control parental)",
+                "NX-MCP (control con IA)"
+            ]
+        }
+    ]
 }
