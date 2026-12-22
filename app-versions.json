@@ -554,25 +554,18 @@
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
-    "https://github.com/ad3333m/CardsNX/releases/download/latest/NXToggle.nro": {
-        "fecha": "2026-12-20T22:32:35Z",
-        "version": "latest",
+    "https://github.com/ad3333m/CardsNX/releases/latest/download/NXToggle.nro": {
+        "fecha": "2026-12-20T22:50:39Z",
+        "version": "v2.5",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
-    "https://github.com/ad3333m/CardsNX/releases/download/cardsnx/CardsNX.nro": {
-        "fecha": "2026-12-20T22:32:41Z",
-        "version": "cardsnx",
+    "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX.nro": {
+        "fecha": "2026-12-20T22:50:45Z",
+        "version": "v2.5",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
-        "revisado": 6
-    },
-    "https://github.com/ad3333m/HomeNX-Legacy/releases/download/final/HomeNX.nro": {
-        "fecha": "2026-11-29T13:27:05Z",
-        "version": "final",
-        "nro_version": "1.2.0",
-        "icono": "99aaaad6a52c.jpg",
         "revisado": 6
     },
     "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro": {
