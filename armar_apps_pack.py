@@ -56,7 +56,7 @@ GRUPOS = [
       "config/ultrahand/", "switch/Ultrahand-Reload/"], "switch/.overlays/ovlmenu.ovl"),
     ("noexes", "Noexes", "Sysmodule", True, ["atmosphere/contents/054e4f4558454000/"]),
     ("breeze", "Breeze", "Trucos", False, ["switch/breeze/", "atmosphere/contents/420000000000012B/"], "switch/breeze/Breeze.nro"),
-    ("breezehand", "Breezehand", "Overlay", False, ["switch/.overlays/breezehand.ovl", "switch/.overlays/breezehand_watch.ovl"]),
+    ("breezehand", "Breezehand", "Overlay", False, ["switch/.overlays/breezehand.ovl"]),
     ("edizon", "EdiZon SE", "Trucos", False, ["switch/EdiZon/", "switch/.overlays/ovlEdiZon.ovl"], "switch/EdiZon/EdiZon.nro"),
     ("nxthemes", "NXThemes Installer", "Temas", False, ["switch/NXThemesInstaller.nro", "themes/"], "switch/NXThemesInstaller.nro"),
     ("dbi", "DBI", "Instalador", False, ["switch/DBI/"], "switch/DBI/DBI.nro"),
@@ -95,6 +95,7 @@ FUERA = [
     "bootloader/", "boot.dat", "boot.ini", "fusee.bin", "payload.bin", "update.bin", "exosphere.ini", "warmboot_mariko/",
     "config/aio-switch-updater/", "config/fusecheck/", "config/lockpick_rcm_pro/", "NSP FORWARDERS NRO/",
     "switch/OQB-updater.nro", "switch/tinfoil/", "hekate_ctcaer",
+    "switch/.overlays/breezehand_watch.ovl",  # da error/crash: nunca va (13-dic-2026)
 ]
 
 # Nombre de la app en nx-links.json, para usar su ícono.

@@ -11,7 +11,7 @@
    "ultrahand-57110235",
    "noexes-f197e006",
    "breeze-8aa59a94",
-   "breezehand-350d09ec",
+   "breezehand-4fc170ed",
    "edizon-70381fc2",
    "nxthemes-f1a264b9",
    "dbi-6c1421f3",
@@ -45,7 +45,7 @@
    "ultrahand-57110235",
    "noexes-f197e006",
    "breeze-8aa59a94",
-   "breezehand-350d09ec",
+   "breezehand-4fc170ed",
    "edizon-70381fc2",
    "nxthemes-f1a264b9",
    "dbi-6c1421f3",
@@ -666,13 +666,13 @@
     ]
    ]
   },
-  "breezehand-350d09ec": {
+  "breezehand-4fc170ed": {
    "nombre": "Breezehand",
    "tipo": "Overlay",
    "version": "0.10.5",
    "principal": "switch/.overlays/breezehand.ovl",
-   "zip": "breezehand-350d09ec.zip",
-   "bytes": 1774937,
+   "zip": "breezehand-4fc170ed.zip",
+   "bytes": 921062,
    "reinicio": false,
    "archivos": [
     [
@@ -681,13 +681,6 @@
      1916988,
      0,
      "0.10.5"
-    ],
-    [
-     "switch/.overlays/breezehand_watch.ovl",
-     "1ff1c391",
-     1835068,
-     0,
-     "0.10.4"
     ]
    ]
   },
