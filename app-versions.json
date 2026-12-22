@@ -686,12 +686,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-21T15:16:31Z",
-        "version": "v0.41.0",
+        "fecha": "2026-12-22T01:10:42Z",
+        "version": "v0.42.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.41.0"
+                "version": "0.42.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -714,6 +714,116 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FG.zip": {
+        "fecha": "2026-12-22T03:03:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fused_240/Fused240.nro"
+        ],
+        "bytes": 196078844,
+        "descomprimido": 326408370,
+        "icono": "40dea0ab3f78.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fused-240-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6376ea02a72e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AX.zip": {
+        "fecha": "2026-12-22T03:03:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/astrodx220/astrodx_nx_pad+.nro",
+            "/switch/astrodx220/assets/aa/AddressablesLink/link.xml",
+            "/switch/astrodx220/assets/aa/Android/752233f4a113be63ac201a8b9490ce5d_monoscripts_2ba0b480194234c8585534c5b2ddfccc.bundle"
+        ],
+        "bytes": 74040502,
+        "descomprimido": 141286285,
+        "icono": "a411231c67ff.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/astrodx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a2471e2439ad.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RJ.zip": {
+        "fecha": "2026-12-22T03:04:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/rrj/rrj.nro",
+            "/switch/rrj/README.txt",
+            "/switch/rrj/Road Rash - Jailbreak (USA).bin"
+        ],
+        "bytes": 408369223,
+        "descomprimido": 593747743,
+        "icono": "85a0c4fc51ac.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/road-rash-jailbreak-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/45b78ccb3803.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NQ-1.zip": {
+        "fecha": "2026-12-22T03:14:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/drvsf-nx/drvsf-nx.nro",
+            "/switch/drvsf-nx/deko3d_shaders.bin",
+            "/switch/drvsf-nx/game_root/$SystemUpdate/Dash.FieldCalibration.lex"
+        ],
+        "bytes": 2545670181,
+        "descomprimido": 2695703112,
+        "icono": "ec371dcc620d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-san-francisco-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c299451917a3.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NQ-2.zip": {
+        "fecha": "2026-12-22T03:16:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/drvsf-nx/deko3d_shaders.bin.idx",
+            "/switch/drvsf-nx/drvsf-nx.toml",
+            "/switch/drvsf-nx/game_root/$SystemUpdate/AvatarEditor.xex"
+        ],
+        "bytes": 2630880292,
+        "descomprimido": 2695689278,
+        "icono": "ec371dcc620d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/driver-san-francisco-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c299451917a3.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DF-1.zip": {
+        "fecha": "2026-12-22T03:18:32Z",
+        "version": "",
+        "marcas": [
+            "/switch/di-nx/di-nx.nro",
+            "/switch/di-nx/README.txt",
+            "/switch/di-nx/di.toml"
+        ],
+        "bytes": 3007157525,
+        "descomprimido": 3126619235,
+        "icono": "8abef3e739b0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-island-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2fe2b3b61cc0.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DF-2.zip": {
+        "fecha": "2026-12-22T03:21:12Z",
+        "version": "",
+        "marcas": [
+            "/switch/di-nx/deko3d_glsl.bin",
+            "/switch/di-nx/di_padrao.toml",
+            "/switch/di-nx/game_root/AvatarAssetPack"
+        ],
+        "bytes": 3057930456,
+        "descomprimido": 3126592629,
+        "icono": "8abef3e739b0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dead-island-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2fe2b3b61cc0.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/XD.zip": {
@@ -5002,16 +5112,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54e405755669.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BULLY.zip": {
-        "fecha": "2026-12-06T17:04:41Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BY.zip": {
+        "fecha": "2026-12-22T03:13:01Z",
         "version": "",
         "marcas": [
             "/switch/bully/bully_nx.nro",
             "/switch/bully/assets/AVConfig.json",
             "/switch/bully/assets/data_0.zip"
         ],
-        "bytes": 2130164236,
-        "descomprimido": 3005155945,
+        "bytes": 3070131631,
+        "descomprimido": 3187224674,
         "icono": "3545e36cc19b.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bully-portada.jpg",
