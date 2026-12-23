@@ -158,9 +158,9 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro": {
-        "fecha": "2026-12-08T06:10:10Z",
+        "fecha": "2026-12-23T12:48:38Z",
         "version": "1.0",
-        "nro_version": "3.4.3",
+        "nro_version": "4.0.2",
         "icono": "876cfd6d6846.jpg",
         "revisado": 6
     },
@@ -193,21 +193,21 @@
         "revisado": 6
     },
     "https://github.com/PoloNX/SwitchU/releases/latest/download/SwitchU.zip": {
-        "fecha": "2026-12-21T18:35:11Z",
-        "version": "1.6.0",
+        "fecha": "2026-12-23T10:38:41Z",
+        "version": "1.6.1",
         "nros": [
             {
                 "ruta": "/switch/SwitchU-Manager/SwitchU-Manager.nro",
-                "version": "1.6.0"
+                "version": "1.6.1"
             }
         ],
         "icono": "e12edc01e094.jpg",
         "revisado": 6
     },
     "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro": {
-        "fecha": "2026-12-14T11:15:32Z",
-        "version": "v1.0.9",
-        "nro_version": "1.0.9",
+        "fecha": "2026-12-23T10:49:30Z",
+        "version": "v1.1.0",
+        "nro_version": "1.1.0",
         "icono": "f280a4bed424.jpg",
         "revisado": 6
     },
