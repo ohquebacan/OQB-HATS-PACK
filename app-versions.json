@@ -679,12 +679,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-22T19:16:24Z",
-        "version": "v0.50.1",
+        "fecha": "2026-12-23T18:46:44Z",
+        "version": "v0.52.1",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.50.1"
+                "version": "0.52.1"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -707,6 +707,264 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-1.zip": {
+        "fecha": "2026-12-23T19:47:22Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/injustice.nro",
+            "/switch/injustice-nx/deko3d_shaders.bin",
+            "/switch/injustice-nx/game/Asset/AAV_Cine_Transition_1.xxx"
+        ],
+        "bytes": 1447647631,
+        "descomprimido": 1698919730,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-2.zip": {
+        "fecha": "2026-12-23T19:51:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/game/Asset/AAV_Z1.xxx",
+            "/switch/injustice-nx/game/Asset/AA_Cine_Transition_2.xxx",
+            "/switch/injustice-nx/game/Asset/Aquaman_Intro.xxx"
+        ],
+        "bytes": 1571488072,
+        "descomprimido": 1698915041,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-3.zip": {
+        "fecha": "2026-12-23T19:56:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/deko3d_glsl.bin",
+            "/switch/injustice-nx/game/Asset/AA_Cine_Intro.xxx",
+            "/switch/injustice-nx/game/Asset/AA_Z4.xxx"
+        ],
+        "bytes": 1584904087,
+        "descomprimido": 1698945399,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-4.zip": {
+        "fecha": "2026-12-23T20:00:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/game/Asset/AAV_Cine_Transition_2.xxx",
+            "/switch/injustice-nx/game/Asset/AAV_Z4.xxx",
+            "/switch/injustice-nx/game/Asset/AA_Z1.xxx"
+        ],
+        "bytes": 1590565493,
+        "descomprimido": 1698928345,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-5.zip": {
+        "fecha": "2026-12-23T20:04:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/game/Asset/AAV_Cine_Intro.xxx",
+            "/switch/injustice-nx/game/Asset/AAV_Z2.xxx",
+            "/switch/injustice-nx/game/Asset/AA_Cine_Transition_1.xxx"
+        ],
+        "bytes": 1565118131,
+        "descomprimido": 1698944045,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-ES.zip": {
+        "fecha": "2026-12-23T19:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/injustice.toml"
+        ],
+        "bytes": 463,
+        "descomprimido": 485,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/IU-EN.zip": {
+        "fecha": "2026-12-23T19:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/injustice-nx/injustice.toml"
+        ],
+        "bytes": 463,
+        "descomprimido": 485,
+        "icono": "d30051187567.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/da09a011d65e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/F2-1.zip": {
+        "fecha": "2026-12-23T19:23:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear2-nx/fear2-nx.nro",
+            "/switch/fear2-nx/fear2_shaders.dslib",
+            "/switch/fear2-nx/game/$SystemUpdate/su20076000_00000000"
+        ],
+        "bytes": 1063748203,
+        "descomprimido": 1335710449,
+        "icono": "66f8a0f064ed.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1967ce339fb1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/F2-2.zip": {
+        "fecha": "2026-12-23T19:27:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear2-nx/game/Layer01.Arch01"
+        ],
+        "bytes": 1768971868,
+        "descomprimido": 1770091605,
+        "icono": "66f8a0f064ed.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1967ce339fb1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/F2-3.zip": {
+        "fecha": "2026-12-23T19:32:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear2-nx/game/Layer02.Arch01"
+        ],
+        "bytes": 1473475607,
+        "descomprimido": 1474377770,
+        "icono": "66f8a0f064ed.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1967ce339fb1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/F2-ES.zip": {
+        "fecha": "2026-12-23T19:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear2-nx/fear2-nx.toml"
+        ],
+        "bytes": 216,
+        "descomprimido": 60,
+        "icono": "66f8a0f064ed.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1967ce339fb1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/F2-EN.zip": {
+        "fecha": "2026-12-23T19:25:33Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fear2-nx/fear2-nx.toml"
+        ],
+        "bytes": 216,
+        "descomprimido": 60,
+        "icono": "66f8a0f064ed.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fear-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1967ce339fb1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CN-1.zip": {
+        "fecha": "2026-12-23T19:36:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/CarlNX/gta_sa.nro",
+            "/switch/CarlNX/anim/anim.img",
+            "/switch/CarlNX/anim/cuts.img"
+        ],
+        "bytes": 1370480747,
+        "descomprimido": 1641751043,
+        "icono": "7e7b98f22d02.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/carlnx-gta-san-andreas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/72e7a984b8c0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CN-2.zip": {
+        "fecha": "2026-12-23T19:41:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/CarlNX/audio/CONFIG/AudioEventHistory.txt",
+            "/switch/CarlNX/audio/CONFIG/BankSlot.dat",
+            "/switch/CarlNX/audio/CONFIG/EventVol.dat"
+        ],
+        "bytes": 1527816255,
+        "descomprimido": 1641734685,
+        "icono": "7e7b98f22d02.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/carlnx-gta-san-andreas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/72e7a984b8c0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CN-3.zip": {
+        "fecha": "2026-12-23T19:43:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/CarlNX/anim/ped.ifp",
+            "/switch/CarlNX/audio/CONFIG/BankLkup.dat",
+            "/switch/CarlNX/audio/sfx/GENRL"
+        ],
+        "bytes": 1139038923,
+        "descomprimido": 1641734586,
+        "icono": "7e7b98f22d02.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/carlnx-gta-san-andreas-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/72e7a984b8c0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AS.zip": {
+        "fecha": "2026-12-23T19:17:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/alien_shooter-nx/alien_shooter-nx.nro",
+            "/switch/alien_shooter-nx/config.cfg",
+            "/switch/alien_shooter-nx/game/AlienShooter.cfg"
+        ],
+        "bytes": 57982417,
+        "descomprimido": 108534407,
+        "icono": "7c6ba5bef4c9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/alien-shooter-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/322e32753389.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GY.zip": {
+        "fecha": "2026-12-23T19:17:38Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gravity-defied-nx/gravity-defied-nx.nro"
+        ],
+        "bytes": 4279121,
+        "descomprimido": 9918777,
+        "icono": "31d691d2db72.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gravity-defied-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d35692caba1c.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/AX.zip": {
@@ -7218,16 +7476,32 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97f1d4651c30.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NFSMW.zip": {
-        "fecha": "2026-12-05T16:26:04Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NM-1.zip": {
+        "fecha": "2026-12-22T04:16:15Z",
         "version": "",
         "marcas": [
             "/switch/nfsmw-nx/nfsmw-nx.nro",
-            "/switch/nfsmw-nx/game_root/Movies/attract_movie_spanish_pal.wmv",
-            "/switch/nfsmw-nx/game_root/Movies/blacklist_01_spanish_pal.wmv"
+            "/switch/nfsmw-nx/game_root/Movies/attract_movie_english_ntsc.wmv",
+            "/switch/nfsmw-nx/game_root/Movies/blacklist_02_english_ntsc.wmv"
         ],
-        "bytes": 5595765005,
-        "descomprimido": 7072123988,
+        "bytes": 2085636991,
+        "descomprimido": 2547771831,
+        "icono": "4589e8bf8805.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/449611cf4478.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NM-2.zip": {
+        "fecha": "2026-12-22T04:18:25Z",
+        "version": "",
+        "marcas": [
+            "/switch/nfsmw-nx/deko3d_glsl.bin",
+            "/switch/nfsmw-nx/game_root/Movies/blacklist_01_english_ntsc.wmv",
+            "/switch/nfsmw-nx/game_root/Movies/blacklist_04_english_ntsc.wmv"
+        ],
+        "bytes": 2021029012,
+        "descomprimido": 2547040064,
         "icono": "4589e8bf8805.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-portada.jpg",
@@ -8577,10 +8851,54 @@
         ],
         "bytes": 7075525968,
         "descomprimido": 7408692716,
-        "icono": "ce1ad189cdc0.jpg",
+        "icono": "b3de1641fe1e.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/511a9baff505.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16a4e1ca417b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FHP.zip": {
+        "fecha": "2026-12-23T19:21:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh1-nx/fh1nx.nro",
+            "/switch/fh1-nx/cache/fh1_dksh.bin",
+            "/switch/fh1-nx/cache/fh1_variants.txt"
+        ],
+        "bytes": 1639788262,
+        "descomprimido": 1742910025,
+        "icono": "b3de1641fe1e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16a4e1ca417b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FH-ES.zip": {
+        "fecha": "2026-12-23T19:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh1-nx/fh1nx.toml"
+        ],
+        "bytes": 9272,
+        "descomprimido": 21002,
+        "icono": "b3de1641fe1e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16a4e1ca417b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FH-EN.zip": {
+        "fecha": "2026-12-23T19:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh1-nx/fh1nx.toml"
+        ],
+        "bytes": 9270,
+        "descomprimido": 21002,
+        "icono": "b3de1641fe1e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16a4e1ca417b.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": {
