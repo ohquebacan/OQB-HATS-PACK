@@ -1978,8 +1978,7 @@
                     ],
                     "bytes": 3648203
                 }
-            },
-            "nota": "Ábrelo desde el menú de homebrew, manteniendo R al entrar a un juego. Desde el acceso directo del menú HOME se queda en pantalla negra."
+            }
         },
         "Mega Man W": {
             "partes": [
@@ -10298,7 +10297,6 @@
             "creditos": "Bánh Mì",
             "version": "1.0.3",
             "actualizado": "2026-12-24",
-            "nota": "Ábrelo desde el menú de homebrew, manteniendo R al entrar a un juego. Desde el acceso directo del menú HOME se queda en pantalla negra.",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/MB3.zip": {
                     "de": [
