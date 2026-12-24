@@ -188,6 +188,31 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Mass Effect 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip",
+        "Mass Effect 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip",
+        "Mass Effect 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip",
+        "Mass Effect 3 (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-4.zip",
+        "Mass Effect 3 (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-5.zip",
+        "Mass Effect 3 (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/ME3-6.zip",
+        "Mass Effect 3 (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/ME3-7.zip",
+        "Mass Effect 3 (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/ME3-8.zip",
+        "Mass Effect 3 (PARTE 9)": "https://github.com/erobles546/apps/releases/download/new/ME3-9.zip",
+        "Mass Effect 3 (PARTE 10)": "https://github.com/erobles546/apps/releases/download/new/ME3-10.zip",
+        "Mass Effect 3 (PARTE 11)": "https://github.com/erobles546/apps/releases/download/new/ME3-11.zip",
+        "Mass Effect 3 (PARTE 12)": "https://github.com/erobles546/apps/releases/download/new/ME3-12.zip",
+        "Mass Effect 3 (PARTE 13)": "https://github.com/erobles546/apps/releases/download/new/ME3-13.zip",
+        "Mass Effect 3 (PARTE 14)": "https://github.com/erobles546/apps/releases/download/new/ME3-14.zip",
+        "Dragon Age: Origins (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DAO-1.zip",
+        "Dragon Age: Origins (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DAO-2.zip",
+        "Dragon Age: Origins (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DAO-3.zip",
+        "Dragon Age: Origins (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/DAO-4.zip",
+        "Prince of Persia: Warrior Within (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PWW-1.zip",
+        "Prince of Persia: Warrior Within (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PWW-2.zip",
+        "Fate Seeker (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FSK-1.zip",
+        "Fate Seeker (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FSK-2.zip",
+        "Fate Seeker (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FSK-3.zip",
+        "Fate Seeker (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FSK-4.zip",
+        "Fate Seeker (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/FSK-5.zip",
         "The Amazing Spider-Man (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
         "The Amazing Spider-Man (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
         "The Amazing Spider-Man (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
@@ -1751,6 +1776,63 @@
         "remember-me-nx.nro"
     ],
     "ports_propios": {
+        "Mass Effect 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-8.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-9.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-10.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-11.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-12.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-13.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-14.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+            "creditos": "ME3-NX",
+            "version": "0.0.1",
+            "actualizado": "2026-12-24"
+        },
+        "Dragon Age: Origins": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DAO-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+            "creditos": "ReXGlue",
+            "version": "1.0.0",
+            "actualizado": "2026-12-24"
+        },
+        "Prince of Persia: Warrior Within": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PWW-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PWW-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-warrior-within-portada.jpg",
+            "creditos": "Barely A Gamer (reWW de FulGerNet)",
+            "version": "0.1",
+            "actualizado": "2026-12-24"
+        },
+        "Fate Seeker": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FSK-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+            "creditos": "Bánh Mì",
+            "version": "1.0",
+            "actualizado": "2026-12-24"
+        },
         "The Amazing Spider-Man": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
@@ -9177,6 +9259,18 @@
             },
             "Mega Man W": {
                 "genero": "Plataformas"
+            },
+            "Mass Effect 3": {
+                "genero": "Disparos"
+            },
+            "Dragon Age: Origins": {
+                "genero": "Rol"
+            },
+            "Prince of Persia: Warrior Within": {
+                "genero": "Acción"
+            },
+            "Fate Seeker": {
+                "genero": "Rol"
             }
         }
     },
@@ -9355,6 +9449,31 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-9.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-10.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-11.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-12.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-13.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ME3-14.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DAO-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DAO-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DAO-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DAO-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PWW-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-warrior-within-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PWW-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-warrior-within-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FSK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FSK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FSK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FSK-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FSK-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
@@ -9984,6 +10103,59 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Mass Effect 3": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-8.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-9.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-10.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-11.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-12.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-13.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ME3-14.zip"
+            ],
+            "creditos": "ME3-NX",
+            "version": "0.0.1",
+            "actualizado": "2026-12-24"
+        },
+        "Dragon Age: Origins": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DAO-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DAO-4.zip"
+            ],
+            "creditos": "ReXGlue",
+            "version": "1.0.0",
+            "actualizado": "2026-12-24"
+        },
+        "Prince of Persia: Warrior Within": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PWW-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PWW-2.zip"
+            ],
+            "creditos": "Barely A Gamer (reWW de FulGerNet)",
+            "version": "0.1",
+            "actualizado": "2026-12-24"
+        },
+        "Fate Seeker": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FSK-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FSK-5.zip"
+            ],
+            "creditos": "Bánh Mì",
+            "version": "1.0",
+            "actualizado": "2026-12-24"
+        },
         "The Amazing Spider-Man": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
