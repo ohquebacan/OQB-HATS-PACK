@@ -1531,16 +1531,16 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c69ff46c5b5b.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/MB3.zip": {
-        "fecha": "2026-12-24T13:21:49Z",
+    "https://github.com/erobles546/apps/releases/download/new/MBK.zip": {
+        "fecha": "2026-12-24T02:19:52Z",
         "version": "new",
         "marcas": [
             "/switch/megabonk_nx/megabonk_nx.nro",
             "/switch/megabonk_nx/assets/PublicSuffixDatabase.list",
             "/switch/megabonk_nx/assets/bin/Data/Managed/Metadata/global-metadata.dat"
         ],
-        "bytes": 504048837,
-        "descomprimido": 518458303,
+        "bytes": 428978856,
+        "descomprimido": 507688455,
         "icono": "2c216e3c7ae2.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
