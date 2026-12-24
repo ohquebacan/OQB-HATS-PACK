@@ -158,9 +158,9 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro": {
-        "fecha": "2026-12-23T21:13:26Z",
+        "fecha": "2026-12-24T09:49:55Z",
         "version": "1.0",
-        "nro_version": "4.0.3",
+        "nro_version": "4.1.0",
         "icono": "876cfd6d6846.jpg",
         "revisado": 6
     },
@@ -568,6 +568,60 @@
         "icono": "b06cc081f22c.jpg",
         "revisado": 6
     },
+    "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip": {
+        "fecha": "2026-12-23T00:13:00Z",
+        "version": "v1.0.7",
+        "nros": [
+            {
+                "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/homenx-video/homenx-video.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/TheLauncherNX.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/homenx-loader.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/homenx-toggle.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/sphaira.nro",
+                "version": "1.0.8"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/cardsnx.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/homebrew-manager.nro",
+                "version": "1.2.0"
+            }
+        ],
+        "icono": "36ac927e25b1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro": {
+        "fecha": "2026-12-23T00:12:02Z",
+        "version": "v1.0.7",
+        "nro_version": "1.2.0",
+        "icono": "36ac927e25b1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro": {
+        "fecha": "2026-12-23T00:12:18Z",
+        "version": "v1.0.7",
+        "nro_version": "1.2.0",
+        "icono": "b06cc081f22c.jpg",
+        "revisado": 6
+    },
     "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro": {
         "fecha": "2026-12-15T17:45:41Z",
         "version": "v1.4.0",
@@ -679,12 +733,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-24T08:28:01Z",
-        "version": "v0.54.0",
+        "fecha": "2026-12-24T10:32:24Z",
+        "version": "v0.55.1",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.54.0"
+                "version": "0.55.1"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
