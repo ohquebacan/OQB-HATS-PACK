@@ -188,6 +188,32 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "The Amazing Spider-Man (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
+        "The Amazing Spider-Man (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
+        "The Amazing Spider-Man (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
+        "The Amazing Spider-Man (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip",
+        "The Amazing Spider-Man (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip",
+        "The Amazing Spider-Man [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip",
+        "The Amazing Spider-Man [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TSM-EN.zip",
+        "Lost Planet 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/LP2-1.zip",
+        "Lost Planet 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/LP2-2.zip",
+        "Lost Planet 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/LP2-3.zip",
+        "Lost Planet 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/LP2-4.zip",
+        "Ace Combat 6: Fires of Liberation (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/AC6-1.zip",
+        "Ace Combat 6: Fires of Liberation (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC6-2.zip",
+        "Ace Combat 6: Fires of Liberation (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/AC6-3.zip",
+        "Ace Combat 6: Fires of Liberation (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/AC6-4.zip",
+        "WWE SmackDown! Here Comes the Pain (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/HCT-1.zip",
+        "WWE SmackDown! Here Comes the Pain (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/HCT-2.zip",
+        "Mortal Kombat: Deception": "https://github.com/erobles546/apps/releases/download/new/MKD.zip",
+        "Tenchu Z (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TZZ-1.zip",
+        "Tenchu Z (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TZZ-2.zip",
+        "Tenchu Z (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TZZ-3.zip",
+        "Senran Kagura: Estival Versus (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip",
+        "Senran Kagura: Estival Versus (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip",
+        "Splinter Cell: Conviction": "https://github.com/erobles546/apps/releases/download/new/SCC.zip",
+        "Megabonk": "https://github.com/erobles546/apps/releases/download/new/MBK.zip",
+        "Mega Man W": "https://github.com/erobles546/apps/releases/download/new/MMW.zip",
         "Injustice: Gods Among Us (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/IU-1.zip",
         "Injustice: Gods Among Us (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/IU-2.zip",
         "Injustice: Gods Among Us (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/IU-3.zip",
@@ -234,7 +260,8 @@
         "Persona 3 Reload (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
         "Persona 3 Reload (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
         "Persona 3 Reload (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
-        "Persona 3 Reload (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/QP.nsp",
+        "Persona 3 Reload (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/QPP.zip",
+        "Persona 3 Reload (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/QP.nsp",
         "Pro Evolution Soccer 2013 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip",
         "Pro Evolution Soccer 2013 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip",
         "El Chavo Kart": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CQ.zip",
@@ -1724,6 +1751,136 @@
         "remember-me-nx.nro"
     ],
     "ports_propios": {
+        "The Amazing Spider-Man": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+            "creditos": "DnD",
+            "version": "1.0.0",
+            "actualizado": "2026-12-23",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ]
+        },
+        "Lost Planet 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LP2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+            "creditos": "Houndbr",
+            "version": "1.0.2",
+            "actualizado": "2026-12-23"
+        },
+        "Ace Combat 6: Fires of Liberation": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AC6-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC6-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/AC6-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/AC6-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+            "creditos": "Wivi2013",
+            "version": "1.0.3",
+            "actualizado": "2026-12-23"
+        },
+        "WWE SmackDown! Here Comes the Pain": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HCT-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HCT-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smackdown-hctp-portada.jpg",
+            "creditos": "youla",
+            "version": "2.0.0",
+            "actualizado": "2026-12-23"
+        },
+        "Mortal Kombat: Deception": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MKD.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mortal-kombat-deception-portada.jpg",
+            "creditos": "youla",
+            "version": "0.1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Tenchu Z": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+            "creditos": "Ipungsx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-23"
+        },
+        "Senran Kagura: Estival Versus": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
+            "creditos": "SK-Recomp",
+            "version": "1.0.0",
+            "actualizado": "2026-12-23"
+        },
+        "Splinter Cell: Conviction": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SCC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-conviction-portada.jpg",
+            "creditos": "Iqbalriz",
+            "version": "0.1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Megabonk": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
+            "creditos": "Bánh Mì",
+            "version": "1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Mega Man W": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MMW.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-w-portada.jpg",
+            "creditos": "JDE and Team W",
+            "version": "3.5.2",
+            "actualizado": "2026-12-23"
+        },
         "Injustice: Gods Among Us": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/IU-1.zip",
@@ -7192,12 +7349,13 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/QPP.zip",
                 "https://github.com/erobles546/apps/releases/download/new/QP.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
             "creditos": "P4rfa1t (Ounce2NX)",
-            "version": "0.1.5",
-            "actualizado": "2026-12-17",
+            "version": "0.1.6.3",
+            "actualizado": "2026-12-23",
             "destacado": true,
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
             "requisitos": {
@@ -8981,6 +9139,38 @@
             },
             "Gravity Defied": {
                 "genero": "Carreras"
+            },
+            "The Amazing Spider-Man": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
+            },
+            "Lost Planet 2": {
+                "genero": "Disparos"
+            },
+            "Ace Combat 6: Fires of Liberation": {
+                "genero": "Acción"
+            },
+            "WWE SmackDown! Here Comes the Pain": {
+                "genero": "Pelea"
+            },
+            "Mortal Kombat: Deception": {
+                "genero": "Pelea"
+            },
+            "Tenchu Z": {
+                "genero": "Acción"
+            },
+            "Senran Kagura: Estival Versus": {
+                "genero": "Pelea"
+            },
+            "Splinter Cell: Conviction": {
+                "genero": "Acción",
+                "saga": "Splinter Cell"
+            },
+            "Megabonk": {
+                "genero": "Acción"
+            },
+            "Mega Man W": {
+                "genero": "Plataformas"
             }
         }
     },
@@ -9159,6 +9349,32 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TSM-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LP2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LP2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LP2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/LP2-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AC6-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC6-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AC6-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/AC6-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HCT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smackdown-hctp-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HCT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smackdown-hctp-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MKD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mortal-kombat-deception-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TZZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TZZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TZZ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SCC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-conviction-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MBK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MMW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-w-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IU-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IU-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IU-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
@@ -9205,6 +9421,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/QPP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/QP.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pro-evolution-soccer-2013-portada.jpg",
@@ -9761,6 +9978,127 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "The Amazing Spider-Man": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TSM-EN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "creditos": "DnD",
+            "version": "1.0.0",
+            "actualizado": "2026-12-23"
+        },
+        "Lost Planet 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/LP2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/LP2-4.zip"
+            ],
+            "creditos": "Houndbr",
+            "version": "1.0.2",
+            "actualizado": "2026-12-23"
+        },
+        "Ace Combat 6: Fires of Liberation": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/AC6-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC6-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/AC6-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/AC6-4.zip"
+            ],
+            "creditos": "Wivi2013",
+            "version": "1.0.3",
+            "actualizado": "2026-12-23"
+        },
+        "WWE SmackDown! Here Comes the Pain": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HCT-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/HCT-2.zip"
+            ],
+            "creditos": "youla",
+            "version": "2.0.0",
+            "actualizado": "2026-12-23"
+        },
+        "Mortal Kombat: Deception": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MKD.zip"
+            ],
+            "creditos": "youla",
+            "version": "0.1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Tenchu Z": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TZZ-3.zip"
+            ],
+            "creditos": "Ipungsx",
+            "version": "0.5.0",
+            "actualizado": "2026-12-23"
+        },
+        "Senran Kagura: Estival Versus": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip"
+            ],
+            "creditos": "SK-Recomp",
+            "version": "1.0.0",
+            "actualizado": "2026-12-23"
+        },
+        "Splinter Cell: Conviction": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SCC.zip"
+            ],
+            "creditos": "Iqbalriz",
+            "version": "0.1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Megabonk": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
+            ],
+            "creditos": "Bánh Mì",
+            "version": "1.0",
+            "actualizado": "2026-12-23"
+        },
+        "Mega Man W": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MMW.zip"
+            ],
+            "creditos": "JDE and Team W",
+            "version": "3.5.2",
+            "actualizado": "2026-12-23"
+        },
         "Injustice: Gods Among Us": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/IU-1.zip",
@@ -10012,12 +10350,13 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-3.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-4.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/QP-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/QPP.zip",
                 "https://github.com/erobles546/apps/releases/download/new/QP.nsp"
             ],
             "destacado": true,
             "creditos": "P4rfa1t (Ounce2NX)",
-            "version": "0.1.5",
-            "actualizado": "2026-12-17",
+            "version": "0.1.6.3",
+            "actualizado": "2026-12-23",
             "nota": "Port en desarrollo temprano: puede ir lento, verse incompleto o cerrarse en algunas zonas. Se irá actualizando y mejorando aquí mismo mientras su autor siga trabajando en él.",
             "requisitos": {
                 "firmware": "23.5.0"
