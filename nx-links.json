@@ -90,6 +90,9 @@
         "CardsNX (nuevo menú HOME)": "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip",
         "NXToggle (CardsNX)": "https://github.com/ad3333m/CardsNX/releases/latest/download/NXToggle.nro",
         "CardsNX (como app)": "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX.nro",
+        "TheLauncherNX (nuevo menú HOME)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip",
+        "TheLauncherNX Installer": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro",
+        "TheLauncherNX (como app)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro",
         "PlayGuard (control parental)": "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro",
         "Porpoise (GameCube/Wii)": "https://github.com/PalindromicBreadLoaf/nezumiiruka/releases/latest/download/nezumiiruka.nro",
         "Switch Frame Tap (jugar en la PC) (0.7.26)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.26/switch-frame-tap-0.7.26-switch.zip",
@@ -132,6 +135,9 @@
         "CardsNX (nuevo menú HOME)": "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip",
         "NXToggle (CardsNX)": "https://github.com/ad3333m/CardsNX/releases/latest/download/NXToggle.nro",
         "CardsNX (como app)": "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX.nro",
+        "TheLauncherNX (nuevo menú HOME)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip",
+        "TheLauncherNX Installer": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro",
+        "TheLauncherNX (como app)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro",
         "Nexvyn OS (escritorio, como app)": "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro",
         "ToTK Save Editor": "https://github.com/electrotamp/ToTK-Save-Editor-App/releases/latest/download/totk_save_editor.nro",
         "ACNH Save Editor (1.4.0)": "https://github.com/cbreezy210/ACNH-Save-Editor/releases/download/v.1.4.0/acnh_editor_v1.4.0.zip",
@@ -858,7 +864,7 @@
         "Switch Hero": "Juego de ritmo con guitarra, al estilo de Guitar Hero.",
         "SwitchStream (Stremio)": "Cliente de Stremio para ver películas y series en la Switch.",
         "XUPER TV SWITCH": "Televisión en vivo y contenido a la carta en la Switch.",
-        "CardsNX (nuevo menú HOME)": "Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a Switch U, sLaunch ni noua nx.",
+        "CardsNX (nuevo menú HOME)": "Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a TheLauncherNX, Switch U, sLaunch ni noua nx.",
         "PlayGuard (control parental)": "Control parental en la consola: límite de tiempo diario, PIN y restricciones, sin app del teléfono.",
         "Porpoise (GameCube/Wii)": "Otra versión de Dolphin, el emulador de GameCube y Wii.",
         "Switch Frame Tap (jugar en la PC) (0.7.26)": "Juega con tu Switch en la PC hasta en 1080p a 60 FPS y con sonido, por USB-C o por red, sin dock ni capturadora.",
@@ -887,7 +893,10 @@
         "Stremio NX (Stremio)": "Cliente de Stremio para ver películas y series en la Switch.",
         "StremNX (Stremio, con descargas)": "Cliente de Stremio con complementos, sincroniza tu cuenta y descarga a la SD para ver sin conexión.",
         "ThugTV (películas y series)": "Películas y series en la Switch.",
-        "AniPM (anime)": "Anime gratis y sin anuncios en la Switch, subtitulado y doblado."
+        "AniPM (anime)": "Anime gratis y sin anuncios en la Switch, subtitulado y doblado.",
+        "TheLauncherNX (nuevo menú HOME)": "Reemplaza el menú HOME por uno con varios estilos (Material 3, Big Picture, Xbox 360), páginas de cada juego, música de Spotify y YouTube Music de fondo y Discord. Está basado en CardsNX. No se puede usar junto a CardsNX, Switch U, sLaunch ni noua nx.",
+        "TheLauncherNX Installer": "Activa o desactiva TheLauncherNX y lo actualiza.",
+        "TheLauncherNX (como app)": "TheLauncherNX como app normal, para probarlo sin cambiar el menú HOME."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -959,6 +968,9 @@
                     "sLaunch (nuevo menú HOME)",
                     "noua nx (nuevo menú HOME)",
                     "CardsNX (como app)",
+                    "TheLauncherNX (nuevo menú HOME)",
+                    "TheLauncherNX Installer",
+                    "TheLauncherNX (como app)",
                     "Nexvyn OS (escritorio, como app)"
                 ]
             },
@@ -1080,13 +1092,15 @@
             "Switch U",
             "CardsNX (nuevo menú HOME)",
             "noua nx (nuevo menú HOME)",
-            "sLaunch (nuevo menú HOME)"
+            "sLaunch (nuevo menú HOME)",
+            "TheLauncherNX (nuevo menú HOME)"
         ]
     ],
     "apps_menu_home": [
         "Switch U",
         "CardsNX (nuevo menú HOME)",
-        "noua nx (nuevo menú HOME)"
+        "noua nx (nuevo menú HOME)",
+        "TheLauncherNX (nuevo menú HOME)"
     ],
     "firmwares_etiquetas": {
         "Firmware 23.6.0": {
@@ -9346,6 +9360,9 @@
                 "CardsNX (nuevo menú HOME)",
                 "NXToggle (CardsNX)",
                 "CardsNX (como app)",
+                "TheLauncherNX (nuevo menú HOME)",
+                "TheLauncherNX Installer",
+                "TheLauncherNX (como app)",
                 "noua nx (nuevo menú HOME)",
                 "sLaunch (nuevo menú HOME)",
                 "Switch U",
