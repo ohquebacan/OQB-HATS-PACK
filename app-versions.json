@@ -679,12 +679,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-24T05:54:40Z",
-        "version": "v0.53.0",
+        "fecha": "2026-12-24T08:28:01Z",
+        "version": "v0.54.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.53.0"
+                "version": "0.54.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -707,6 +707,396 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip": {
+        "fecha": "2026-12-24T08:41:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/me3.nro",
+            "/switch/me3-nx/game_root/$SystemUpdate/Dash.FieldCalibration.lex",
+            "/switch/me3-nx/game_root/$SystemUpdate/FFFE07DF00000002"
+        ],
+        "bytes": 1551962554,
+        "descomprimido": 1614460884,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip": {
+        "fecha": "2026-12-24T08:44:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/me3-nx/dlc/7C61F13CD8D45671A12EFF98E2D0BB91F6CFC8DD45/DLC_EXP_Pack003_Base/CookedXenon/Default.sfar"
+        ],
+        "bytes": 2110976394,
+        "descomprimido": 2134760027,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip": {
+        "fecha": "2026-12-24T08:49:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/me3-nx/dlc/9E1D9AC19E866C53B752DB268D21DE4B1CC9E75545/DLC_EXP_Pack002/CookedXenon/Default.sfar"
+        ],
+        "bytes": 2119342667,
+        "descomprimido": 2127980408,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-4.zip": {
+        "fecha": "2026-12-24T08:52:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/me3-nx/dlc/FFBA5FAE69818B5E803C5F53EBB99A7967808F3445/DLC_EXP_Pack003/CookedXenon/Default.sfar"
+        ],
+        "bytes": 2109079566,
+        "descomprimido": 2121617306,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-5.zip": {
+        "fecha": "2026-12-24T08:54:46Z",
+        "version": "",
+        "marcas": [
+            "/switch/me3-nx/dlc/BB3DC9398ECE6A5A59FF9ECDF44743F21C8CD7A045/DLC_CON_END/CookedXenon/Default.sfar"
+        ],
+        "bytes": 1955194907,
+        "descomprimido": 1972354018,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-6.zip": {
+        "fecha": "2026-12-24T08:58:16Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/82D5C5D9420757FB6CE995BC6467229D5DD27E4A45/DLC_EXP_Pack001/CookedXenon/Default.sfar"
+        ],
+        "bytes": 1748201573,
+        "descomprimido": 1764574499,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-7.zip": {
+        "fecha": "2026-12-24T09:01:08Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/5BF5191986B1D32C094D7338B9E5363B224609CE45/spa.bin",
+            "/switch/me3-nx/dlc/A9E21F8EBD218DBC3578129E4BD4AA9D069A061A45/DLC_LNG_English/CookedXenon/Default.sfar",
+            "/switch/me3-nx/game_root/$SystemUpdate/Guide.AvatarMiniCreator.xex"
+        ],
+        "bytes": 1598583656,
+        "descomprimido": 1614436676,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-8.zip": {
+        "fecha": "2026-12-24T09:04:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/5BF5191986B1D32C094D7338B9E5363B224609CE45/DLC_HEN_PR/CookedXenon/Default.sfar",
+            "/switch/me3-nx/dlc/9E1D9AC19E866C53B752DB268D21DE4B1CC9E75545/spa.bin",
+            "/switch/me3-nx/game_root/$SystemUpdate/dash.ExtraAVCodecs.xex"
+        ],
+        "bytes": 1601554511,
+        "descomprimido": 1614436666,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-9.zip": {
+        "fecha": "2026-12-24T09:11:04Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/7C61F13CD8D45671A12EFF98E2D0BB91F6CFC8DD45/spa.bin",
+            "/switch/me3-nx/dlc/9EC705C8005E3AC654A5EA581EC4451596EC88DB45/DLC_CON_GUN01/CookedXenon/Default.sfar",
+            "/switch/me3-nx/dlc/D9218D3E8E335BC8A6B35C94BE4CA07BB038161F45/DLC_OnlinePassHidCE/CookedXenon/Default.sfar"
+        ],
+        "bytes": 1605829055,
+        "descomprimido": 1614437452,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-10.zip": {
+        "fecha": "2026-12-24T09:14:07Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/deko3d_shaders.bin.idx",
+            "/switch/me3-nx/dlc/B0396657F9888A426215FAF5D42DC49E77AF66ED45/DLC_CON_PRO1/CookedXenon/Default.sfar",
+            "/switch/me3-nx/game_root/$SystemUpdate/AvatarEditor.xex"
+        ],
+        "bytes": 1612235182,
+        "descomprimido": 1614438077,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-11.zip": {
+        "fecha": "2026-12-24T09:16:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/deko3d_shaders.bin",
+            "/switch/me3-nx/dlc/82D5C5D9420757FB6CE995BC6467229D5DD27E4A45/spa.bin",
+            "/switch/me3-nx/game_root/$SystemUpdate/Dash.Kiosk.lex"
+        ],
+        "bytes": 1397454209,
+        "descomprimido": 1614438134,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-12.zip": {
+        "fecha": "2026-12-24T09:19:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/20ECA718A7D266BBADB885C054B133514D6472CC45/DLC_CON_PRO2/CookedXenon/Default.sfar",
+            "/switch/me3-nx/dlc/6F5C240BA6110B7BAA5F708D544BB22B3A30BB9C45/DLC_CON_DH1/CookedXenon/Default.sfar",
+            "/switch/me3-nx/game_root/$SystemUpdate/Dash.MP.Offline.lex"
+        ],
+        "bytes": 1609666600,
+        "descomprimido": 1614438131,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-13.zip": {
+        "fecha": "2026-12-24T09:22:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/deko3d_glsl.bin",
+            "/switch/me3-nx/game_root/$SystemUpdate/BiometricSetup.xex",
+            "/switch/me3-nx/game_root/$SystemUpdate/Dash.AttractionScreen.xex"
+        ],
+        "bytes": 1606237847,
+        "descomprimido": 1614437847,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ME3-14.zip": {
+        "fecha": "2026-12-24T09:25:37Z",
+        "version": "new",
+        "marcas": [
+            "/switch/me3-nx/dlc/060BB89AF084214455A96E6F10B4B8CC1A243B7F45/DLC_CON_APP01/CookedXenon/Default.sfar",
+            "/switch/me3-nx/dlc/AFC90B61E9985BEF4B58C005F260C996223C45AF45/DLC_CON_GUN02/CookedXenon/Default.sfar",
+            "/switch/me3-nx/game_root/$SystemUpdate/XimeDicCh.xex"
+        ],
+        "bytes": 1609172978,
+        "descomprimido": 1614436670,
+        "icono": "e767ac39f285.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a01f87f768ab.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DAO-1.zip": {
+        "fecha": "2026-12-24T08:01:08Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dao-horizon/dao.nro",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/abandoned_orphanage_pre.fsb",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/arl230cs_demon_reveal.fsb"
+        ],
+        "bytes": 1637672126,
+        "descomprimido": 1731324197,
+        "icono": "d2037fa77d73.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a22b8c2b0585.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DAO-2.zip": {
+        "fecha": "2026-12-24T08:05:04Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dao-horizon/game/$SystemUpdate/su20076000_00000000",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/46098_nelaros_bank01.fsb",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/arl220_connor_intro.fsb"
+        ],
+        "bytes": 1648558495,
+        "descomprimido": 1731302703,
+        "icono": "d2037fa77d73.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a22b8c2b0585.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DAO-3.zip": {
+        "fecha": "2026-12-24T08:08:59Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dao-horizon/game/default.xex",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/383239_well.fsb",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/bed200cs_farewell.fsb"
+        ],
+        "bytes": 1632258835,
+        "descomprimido": 1731302835,
+        "icono": "d2037fa77d73.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a22b8c2b0585.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DAO-4.zip": {
+        "fecha": "2026-12-24T08:12:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/dao-horizon/game/$SystemUpdate/system.manifest",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/43974_soris_throw.fsb",
+            "/switch/dao-horizon/game/modules/single player/audio/sound/arl100cs_redcliffe_end.fsb"
+        ],
+        "bytes": 1644796037,
+        "descomprimido": 1731302837,
+        "icono": "d2037fa77d73.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-age-origins-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a22b8c2b0585.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PWW-1.zip": {
+        "fecha": "2026-12-24T08:32:27Z",
+        "version": "new",
+        "marcas": [
+            "/switch/reWW/WarriorWithin.nro",
+            "/switch/reWW/INSTALL-REPORT.txt",
+            "/switch/reWW/game/MEDIA/ArialUni.ttf"
+        ],
+        "bytes": 1366872490,
+        "descomprimido": 1496124325,
+        "icono": "5ec4a31712b9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-warrior-within-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ba93c72d7f44.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PWW-2.zip": {
+        "fecha": "2026-12-24T08:35:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/reWW/game/MEDIA/OnlineFont.xpr",
+            "/switch/reWW/game/MEDIA/OnlineIconsFont.xpr",
+            "/switch/reWW/game/MEDIA/Sound.xsb"
+        ],
+        "bytes": 1279243849,
+        "descomprimido": 1496141188,
+        "icono": "5ec4a31712b9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-warrior-within-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ba93c72d7f44.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FSK-1.zip": {
+        "fecha": "2026-12-24T08:15:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fate_seeker_nx/fate_seeker_nx.nro",
+            "/switch/fate_seeker_nx/StandaloneWindows64/cutscenes",
+            "/switch/fate_seeker_nx/StandaloneWindows64/fx"
+        ],
+        "bytes": 1304511331,
+        "descomprimido": 1517315098,
+        "icono": "cc42e7436743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/917686b97697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FSK-2.zip": {
+        "fecha": "2026-12-24T08:18:52Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fate_seeker_nx/StandaloneWindows64/aidata",
+            "/switch/fate_seeker_nx/StandaloneWindows64/character_texture00",
+            "/switch/fate_seeker_nx/StandaloneWindows64/character_texture01"
+        ],
+        "bytes": 1290819428,
+        "descomprimido": 1517335043,
+        "icono": "cc42e7436743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/917686b97697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FSK-3.zip": {
+        "fecha": "2026-12-24T08:22:04Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fate_seeker_nx/StandaloneWindows64/character_texture03",
+            "/switch/fate_seeker_nx/StandaloneWindows64/map_001006",
+            "/switch/fate_seeker_nx/StandaloneWindows64/map_001030"
+        ],
+        "bytes": 1245358371,
+        "descomprimido": 1517335432,
+        "icono": "cc42e7436743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/917686b97697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FSK-4.zip": {
+        "fecha": "2026-12-24T08:25:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fate_seeker_nx/Config/UserSetting.ini",
+            "/switch/fate_seeker_nx/Config/Version.ini",
+            "/switch/fate_seeker_nx/StandaloneWindows64/initdata"
+        ],
+        "bytes": 1290719224,
+        "descomprimido": 1517333813,
+        "icono": "cc42e7436743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/917686b97697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FSK-5.zip": {
+        "fecha": "2026-12-24T08:29:59Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fate_seeker_nx/StandaloneWindows64/character",
+            "/switch/fate_seeker_nx/StandaloneWindows64/character_texture02",
+            "/switch/fate_seeker_nx/StandaloneWindows64/map_001000_navmesh"
+        ],
+        "bytes": 1282054369,
+        "descomprimido": 1517335433,
+        "icono": "cc42e7436743.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fate-seeker-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/917686b97697.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip": {
