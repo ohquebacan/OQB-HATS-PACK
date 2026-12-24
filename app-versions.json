@@ -709,6 +709,416 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-1.zip": {
+        "fecha": "2026-12-24T02:52:49Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/re_tasm-nx.nro",
+            "/switch/re_tasm-nx/game_root/Data/03_Manhattan_000.pkz",
+            "/switch/re_tasm-nx/game_root/Data/03_Manhattan_010_Destroyer01.pkz"
+        ],
+        "bytes": 1481970967,
+        "descomprimido": 1577902363,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-2.zip": {
+        "fecha": "2026-12-24T02:54:49Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/cache/vfs_index_game_root.bin",
+            "/switch/re_tasm-nx/game_root/Data/04_MentalInst_060_TherapyRoom.pkz",
+            "/switch/re_tasm-nx/game_root/Data/04_MentalInst_080_StorageRoom.pkz"
+        ],
+        "bytes": 1201907188,
+        "descomprimido": 1577933038,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-3.zip": {
+        "fecha": "2026-12-24T02:57:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/game_root/Data/01_Tower_060_PodsRooms.pkz",
+            "/switch/re_tasm-nx/game_root/Data/01_Tower_Main.pkz",
+            "/switch/re_tasm-nx/game_root/Data/04_MentalInst_040_Caf2Living.pkz"
+        ],
+        "bytes": 1544565823,
+        "descomprimido": 1577933684,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-4.zip": {
+        "fecha": "2026-12-24T02:59:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/dlc/3AB9BCD308F3F9CF452A490B286E6F05A46DAED741",
+            "/switch/re_tasm-nx/game_root/Data/01_Tower_010_Lobby.pkz",
+            "/switch/re_tasm-nx/game_root/Data/01_Tower_020_Office.pkz"
+        ],
+        "bytes": 1525049322,
+        "descomprimido": 1577933720,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-5.zip": {
+        "fecha": "2026-12-24T03:01:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/deko3d_shaders.bin",
+            "/switch/re_tasm-nx/dlc/45684BDAD083FCC04F252F41A25B67798519276A41",
+            "/switch/re_tasm-nx/dlc/C9A4D706BF9E7FD54C7C3129F9292E6BA9E6342F41"
+        ],
+        "bytes": 1421891090,
+        "descomprimido": 1577933880,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-ES.zip": {
+        "fecha": "2026-12-24T02:19:35Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/tasm.toml"
+        ],
+        "bytes": 1475,
+        "descomprimido": 2705,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TSM-EN.zip": {
+        "fecha": "2026-12-24T02:19:35Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm-nx/tasm.toml"
+        ],
+        "bytes": 1475,
+        "descomprimido": 2705,
+        "icono": "7a840e9c1dd1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8eeba264088f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LP2-1.zip": {
+        "fecha": "2026-12-24T02:41:57Z",
+        "version": "new",
+        "marcas": [
+            "/switch/lp2-nx/lp2-nx.nro",
+            "/switch/lp2-nx/README.txt",
+            "/switch/lp2-nx/game_root/nativeXenon/KazShader/Lp2Shader.mfx"
+        ],
+        "bytes": 1749509180,
+        "descomprimido": 1839502136,
+        "icono": "f4db9878561d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97bab9c6737e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LP2-2.zip": {
+        "fecha": "2026-12-24T02:44:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/lp2-nx/deko3d_glsl.bin",
+            "/switch/lp2-nx/game_root/default.xex",
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_1_11.arc"
+        ],
+        "bytes": 1806243021,
+        "descomprimido": 1839500511,
+        "icono": "f4db9878561d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97bab9c6737e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LP2-3.zip": {
+        "fecha": "2026-12-24T02:47:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_1_10.arc",
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_3_02.arc",
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_6_02.arc"
+        ],
+        "bytes": 1802550886,
+        "descomprimido": 1839500510,
+        "icono": "f4db9878561d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97bab9c6737e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LP2-4.zip": {
+        "fecha": "2026-12-24T02:50:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/lp2-nx/game_root/AvatarAssetPack",
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_1_03.arc",
+            "/switch/lp2-nx/game_root/nativeXenon/arcLp2Xml/ArcOnMemoryBGM/aArea_1_12.arc"
+        ],
+        "bytes": 1808461881,
+        "descomprimido": 1839500508,
+        "icono": "f4db9878561d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lost-planet-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/97bab9c6737e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AC6-1.zip": {
+        "fecha": "2026-12-24T03:02:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gracemeria-nx/ac6.nro",
+            "/switch/gracemeria-nx/ac6.toml",
+            "/switch/gracemeria-nx/dlc/00632739DB72A0459E8380C4047E4F7C6AFB884F4E"
+        ],
+        "bytes": 1059212932,
+        "descomprimido": 1127230370,
+        "icono": "cb253c38da53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/47eb3de66e86.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC6-2.zip": {
+        "fecha": "2026-12-24T03:04:24Z",
+        "version": "",
+        "marcas": [
+            "/switch/gracemeria-nx/game_root/DATA00.PAC"
+        ],
+        "bytes": 2263205055,
+        "descomprimido": 2266267648,
+        "icono": "cb253c38da53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/47eb3de66e86.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AC6-3.zip": {
+        "fecha": "2026-12-24T03:06:00Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gracemeria-nx/game_root/bgmpack.bin",
+            "/switch/gracemeria-nx/game_root/demopack_eng.bin",
+            "/switch/gracemeria-nx/game_root/demopack_jpn.bin"
+        ],
+        "bytes": 1145975457,
+        "descomprimido": 1193435136,
+        "icono": "cb253c38da53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/47eb3de66e86.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AC6-4.zip": {
+        "fecha": "2026-12-24T03:09:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gracemeria-nx/dlc/030F73D158A33F2329F8EF1249C4DB46507B84A94E",
+            "/switch/gracemeria-nx/dlc/153577472987769B59AE7CF4791DB44F31D04C5C4E",
+            "/switch/gracemeria-nx/dlc/272623DE7819948A05E9CB19222169592EF05AFC4E"
+        ],
+        "bytes": 1082921607,
+        "descomprimido": 1128759296,
+        "icono": "cb253c38da53.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ace-combat-6-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/47eb3de66e86.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HCT-1.zip": {
+        "fecha": "2026-12-24T02:25:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/HCTP/HCTP.nro",
+            "/switch/HCTP/disc/SLES_520.36",
+            "/switch/HCTP/disc/disc_info.json"
+        ],
+        "bytes": 1579341282,
+        "descomprimido": 1770750263,
+        "icono": "854c0adbcd39.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smackdown-hctp-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4b279feb0417.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HCT-2.zip": {
+        "fecha": "2026-12-24T02:28:27Z",
+        "version": "new",
+        "marcas": [
+            "/switch/HCTP/LICENSES.txt",
+            "/switch/HCTP/disc/layer0/BGM/BGM002.AFS",
+            "/switch/HCTP/disc/layer0/BGM/PBP000.AFS"
+        ],
+        "bytes": 1596520597,
+        "descomprimido": 1770735426,
+        "icono": "854c0adbcd39.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smackdown-hctp-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4b279feb0417.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MKD.zip": {
+        "fecha": "2026-12-24T02:21:53Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mkdeception/mkdeception.nro",
+            "/switch/mkdeception/data/.complete",
+            "/switch/mkdeception/data/files/art/arttool.ssf"
+        ],
+        "bytes": 1073704256,
+        "descomprimido": 1423507761,
+        "icono": "c3a1bce64f65.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mortal-kombat-deception-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/35de2f246098.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TZZ-1.zip": {
+        "fecha": "2026-12-24T02:34:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tenchu-nx/tenchu.nro",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS03_C2_B.xpr",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS04_C3_A.xpr"
+        ],
+        "bytes": 745973275,
+        "descomprimido": 1580719938,
+        "icono": "765e6800670b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58bc15ea66e2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TZZ-2.zip": {
+        "fecha": "2026-12-24T02:37:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS01_C1_B.xpr",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS02_C2_A.xpr",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS03_C1.xpr"
+        ],
+        "bytes": 940137309,
+        "descomprimido": 1580700970,
+        "icono": "765e6800670b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58bc15ea66e2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TZZ-3.zip": {
+        "fecha": "2026-12-24T02:38:56Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tenchu-nx/game/$SystemUpdate/su20076000_00000000",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS01_C1_A.xpr",
+            "/switch/tenchu-nx/game/DATA/CUTSCENE/ENGLISH/MS02_C1.xpr"
+        ],
+        "bytes": 682293635,
+        "descomprimido": 1580700947,
+        "icono": "765e6800670b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tenchu-z-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/58bc15ea66e2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip": {
+        "fecha": "2026-12-24T02:30:24Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sk_estival_versus/sk_estival_versus.nro",
+            "/switch/sk_estival_versus/game_data/addcont/CA0001AX00000000/sce_sys/clearsign",
+            "/switch/sk_estival_versus/game_data/addcont/CA0002ROUND00000/data.bin"
+        ],
+        "bytes": 1091026413,
+        "descomprimido": 1704124785,
+        "icono": "2c859c415f57.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e033addae1e6.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip": {
+        "fecha": "2026-12-24T02:32:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sk_estival_versus/game_data/addcont/CA0001AX00000000/data.bin",
+            "/switch/sk_estival_versus/game_data/addcont/CA0001AX00000000/sce_sys/keystone",
+            "/switch/sk_estival_versus/game_data/addcont/CA0001AX00000000/sce_sys/param.sfo"
+        ],
+        "bytes": 962689946,
+        "descomprimido": 1704124680,
+        "icono": "2c859c415f57.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e033addae1e6.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SCC.zip": {
+        "fecha": "2026-12-24T02:22:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/splintercell_nx/splintercell_nx.nro",
+            "/switch/splintercell_nx/Splinter Cell Conviction HD.apk",
+            "/switch/splintercell_nx/gameloft/games/SCHP/.nomedia"
+        ],
+        "bytes": 185887181,
+        "descomprimido": 434649000,
+        "icono": "6447718bc553.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-conviction-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c69ff46c5b5b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MBK.zip": {
+        "fecha": "2026-12-24T02:19:52Z",
+        "version": "new",
+        "marcas": [
+            "/switch/megabonk_nx/megabonk_nx.nro",
+            "/switch/megabonk_nx/assets/PublicSuffixDatabase.list",
+            "/switch/megabonk_nx/assets/bin/Data/Managed/Metadata/global-metadata.dat"
+        ],
+        "bytes": 428978856,
+        "descomprimido": 507688455,
+        "icono": "2c216e3c7ae2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bbe9d05d2cbe.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MMW.zip": {
+        "fecha": "2026-12-24T02:22:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MegaManW/MegaManW.nro",
+            "/switch/MegaManW/MegaManW.pck",
+            "/switch/MegaManW/cntrl.cnf"
+        ],
+        "bytes": 138240385,
+        "descomprimido": 199696691,
+        "icono": "03d7d0f3985c.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-w-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0a376e632c6d.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/IU-1.zip": {
         "fecha": "2026-12-23T19:47:22Z",
         "version": "new",
@@ -1412,6 +1822,22 @@
         ],
         "bytes": 4827110125,
         "descomprimido": 4830519392,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/QPP.zip": {
+        "fecha": "2026-12-24T02:19:16Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx-p3r/Ounce2NX.nro",
+            "/switch/ounce2nx/games/persona-3-reload/dlc/040091c0232ef001/romfs/dlc_01_p4_yasogami_costume",
+            "/switch/ounce2nx/games/persona-3-reload/dlc/040091c0232ef002/romfs/dlc_02_p5_syujin_costume"
+        ],
+        "bytes": 3462856,
+        "descomprimido": 9236798,
         "icono": "2cb7bfe65399.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
