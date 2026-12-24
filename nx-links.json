@@ -7595,6 +7595,12 @@
         "tamano": "11 MB",
         "atmosphere": "1.12.3"
     },
+    "openpak": {
+        "revisiones": [
+            "0fc0502e",
+            "28f5f87b"
+        ]
+    },
     "ports_nsp": {
         "Street Fighter X Tekken": {
             "partes": [
