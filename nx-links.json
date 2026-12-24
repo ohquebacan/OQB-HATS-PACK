@@ -243,7 +243,7 @@
         "Senran Kagura: Estival Versus (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip",
         "Senran Kagura: Estival Versus (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip",
         "Splinter Cell: Conviction": "https://github.com/erobles546/apps/releases/download/new/SCC.zip",
-        "Megabonk": "https://github.com/erobles546/apps/releases/download/new/MBK.zip",
+        "Megabonk": "https://github.com/erobles546/apps/releases/download/new/MB3.zip",
         "Mega Man W": "https://github.com/erobles546/apps/releases/download/new/MMW.zip",
         "Injustice: Gods Among Us (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/IU-1.zip",
         "Injustice: Gods Among Us (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/IU-2.zip",
@@ -1961,23 +1961,25 @@
         },
         "Megabonk": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MB3.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
             "creditos": "Bánh Mì",
-            "version": "1.0",
+            "version": "1.0.3",
             "actualizado": "2026-12-24",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/MBK.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/MB3.zip": {
                     "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/MB3.zip"
+                        "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
                     ],
                     "archivos": [
-                        "switch/megabonk_nx/megabonk_nx.nro"
+                        "switch/megabonk_nx/megabonk_nx.nro",
+                        "switch/megabonk_nx/shaders.dkpack"
                     ],
-                    "bytes": 3397189
+                    "bytes": 3648203
                 }
-            }
+            },
+            "nota": "Ábrelo desde el menú de homebrew, manteniendo R al entrar a un juego. Desde el acceso directo del menú HOME se queda en pantalla negra."
         },
         "Mega Man W": {
             "partes": [
@@ -9526,7 +9528,7 @@
         "https://github.com/erobles546/apps/releases/download/new/SKE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SKE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/senran-kagura-estival-versus-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SCC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-conviction-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/MBK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MB3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MMW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-w-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IU-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/IU-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/injustice-portada.jpg",
@@ -10291,20 +10293,22 @@
         },
         "Megabonk": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
+                "https://github.com/erobles546/apps/releases/download/new/MB3.zip"
             ],
             "creditos": "Bánh Mì",
-            "version": "1.0",
+            "version": "1.0.3",
             "actualizado": "2026-12-24",
+            "nota": "Ábrelo desde el menú de homebrew, manteniendo R al entrar a un juego. Desde el acceso directo del menú HOME se queda en pantalla negra.",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/MBK.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/MB3.zip": {
                     "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/MB3.zip"
+                        "https://github.com/erobles546/apps/releases/download/new/MBK.zip"
                     ],
                     "archivos": [
-                        "switch/megabonk_nx/megabonk_nx.nro"
+                        "switch/megabonk_nx/megabonk_nx.nro",
+                        "switch/megabonk_nx/shaders.dkpack"
                     ],
-                    "bytes": 3397189
+                    "bytes": 3648203
                 }
             }
         },
