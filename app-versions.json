@@ -324,12 +324,12 @@
         "revisado": 6
     },
     "https://github.com/Horizon-OC/Horizon-OC/releases/latest/download/dist_ext.zip": {
-        "fecha": "2026-12-13T17:25:35Z",
-        "version": "2.6.2",
+        "fecha": "2026-12-25T20:26:52Z",
+        "version": "2.7.0",
         "nros": [
             {
                 "ruta": "/switch/Benchmark-Toolbox.nro",
-                "version": "2.0.0"
+                "version": "3.0.0"
             }
         ],
         "icono": "037594cd0b12.jpg",
@@ -734,12 +734,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-25T11:25:04Z",
-        "version": "v0.58.0",
+        "fecha": "2026-12-25T22:48:11Z",
+        "version": "v0.58.1",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.58.0"
+                "version": "0.58.1"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
