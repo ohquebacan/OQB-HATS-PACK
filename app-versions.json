@@ -144,9 +144,9 @@
         "revisado": 6
     },
     "https://github.com/i3sey/pipensx/releases/latest/download/pipensx.nro": {
-        "fecha": "2026-12-14T14:54:03Z",
-        "version": "1.8.1",
-        "nro_version": "1.8.1",
+        "fecha": "2026-12-25T17:00:56Z",
+        "version": "2.0.1",
+        "nro_version": "2.0.1",
         "icono": "f62236170201.jpg",
         "revisado": 6
     },
@@ -233,14 +233,15 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ARCropolis.and.Skyline.zip": {
-        "fecha": "2026-05-08T06:20:29Z",
+        "fecha": "2026-12-25T17:37:58Z",
         "version": "1.0",
         "marcas": [
             "/atmosphere/contents/01006A800016E000/exefs/subsdk9",
             "/atmosphere/contents/01006A800016E000/exefs/main.npdm",
             "/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libarcropolis.nro"
         ],
-        "revisado": 6
+        "revisado": 6,
+        "icono": "65f41acc63f0.jpg"
     },
     "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip": {
         "fecha": "2026-12-18T04:18:03Z",
@@ -761,6 +762,102 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DES-1.zip": {
+        "fecha": "2026-12-25T17:30:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/demons-souls/demons-souls.nro",
+            "/switch/demons-souls/game/PS3_DISC.SFB",
+            "/switch/demons-souls/game/PS3_GAME/ICON1.PAM"
+        ],
+        "bytes": 1238508156,
+        "descomprimido": 1776524594,
+        "icono": "0e3a45e26924.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eadbf4f550c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DES-2.zip": {
+        "fecha": "2026-12-25T17:35:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.anibnd.dcx",
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.esd.dcx",
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.esd.dcx.sdat"
+        ],
+        "bytes": 1428349667,
+        "descomprimido": 1776531233,
+        "icono": "0e3a45e26924.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eadbf4f550c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DES-3.zip": {
+        "fecha": "2026-12-25T17:39:14Z",
+        "version": "new",
+        "marcas": [
+            "/switch/demons-souls/game/PS3_GAME/PARAM.SFO",
+            "/switch/demons-souls/game/PS3_GAME/PS3LOGO.DAT",
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.chrbnd"
+        ],
+        "bytes": 1328926785,
+        "descomprimido": 1776531246,
+        "icono": "0e3a45e26924.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eadbf4f550c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DES-4.zip": {
+        "fecha": "2026-12-25T17:43:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/demons-souls/EBOOT.elf",
+            "/switch/demons-souls/LICENSES.txt",
+            "/switch/demons-souls/game/PS3_GAME/ICON0.PNG"
+        ],
+        "bytes": 1363506593,
+        "descomprimido": 1776531243,
+        "icono": "0e3a45e26924.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eadbf4f550c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DES-5.zip": {
+        "fecha": "2026-12-25T17:47:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.anibnd",
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000.chrbnd.dcx",
+            "/switch/demons-souls/game/PS3_GAME/USRDIR/chr/c0000/c0000_a0x.anibnd.dcx"
+        ],
+        "bytes": 1376484343,
+        "descomprimido": 1776531246,
+        "icono": "0e3a45e26924.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/eadbf4f550c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/HPS.zip": {
+        "fecha": "2026-12-25T17:25:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/flipendo-nx/Flipendo-Switch.nro",
+            "/switch/flipendo-nx/games/HP/Maps/Entry.unr",
+            "/switch/flipendo-nx/games/HP/Maps/Lev2_Fire2.unr"
+        ],
+        "bytes": 309109210,
+        "descomprimido": 475805943,
+        "icono": "f71b8336e625.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-sorcerers-stone-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/76d5ce732347.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip": {
@@ -9737,6 +9834,22 @@
         ],
         "bytes": 1639788262,
         "descomprimido": 1742910025,
+        "icono": "b3de1641fe1e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/16a4e1ca417b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FH2.zip": {
+        "fecha": "2026-12-25T17:29:50Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh1-nx/fh1nx.nro",
+            "/switch/fh1-nx/fh1_shaders.nfsspv",
+            "/switch/fh1-nx/cache/fh1_variants.txt"
+        ],
+        "bytes": 100817491,
+        "descomprimido": 194641425,
         "icono": "b3de1641fe1e.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
