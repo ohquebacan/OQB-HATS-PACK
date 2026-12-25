@@ -569,8 +569,8 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip": {
-        "fecha": "2026-12-23T00:13:00Z",
-        "version": "v1.0.7",
+        "fecha": "2026-12-25T03:20:05Z",
+        "version": "v1.0.8",
         "nros": [
             {
                 "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
@@ -609,15 +609,15 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro": {
-        "fecha": "2026-12-23T00:12:02Z",
-        "version": "v1.0.7",
+        "fecha": "2026-12-25T03:19:48Z",
+        "version": "v1.0.8",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro": {
-        "fecha": "2026-12-23T00:12:18Z",
-        "version": "v1.0.7",
+        "fecha": "2026-12-25T03:19:53Z",
+        "version": "v1.0.8",
         "nro_version": "1.2.0",
         "icono": "b06cc081f22c.jpg",
         "revisado": 6
@@ -733,12 +733,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-24T21:08:15Z",
-        "version": "v0.56.0",
+        "fecha": "2026-12-24T23:40:22Z",
+        "version": "v0.57.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.56.0"
+                "version": "0.57.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
