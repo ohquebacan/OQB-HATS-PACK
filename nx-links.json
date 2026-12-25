@@ -194,6 +194,12 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Demon's Souls (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DES-1.zip",
+        "Demon's Souls (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DES-2.zip",
+        "Demon's Souls (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DES-3.zip",
+        "Demon's Souls (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/DES-4.zip",
+        "Demon's Souls (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/DES-5.zip",
+        "Harry Potter and the Sorcerer's Stone": "https://github.com/erobles546/apps/releases/download/new/HPS.zip",
         "Mass Effect 3 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip",
         "Mass Effect 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip",
         "Mass Effect 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip",
@@ -774,6 +780,7 @@
         "DmC: Devil May Cry": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip",
         "Forza Horizon 1 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip",
         "Forza Horizon 1 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FHP.zip",
+        "Forza Horizon 1 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FH2.zip",
         "Forza Horizon 1 [Español] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FH-ES.zip",
         "Forza Horizon 1 [Inglés] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FH-EN.zip",
         "X-Men Origins: Wolverine (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip",
@@ -2461,12 +2468,13 @@
         "Forza Horizon 1": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip",
-                "https://github.com/erobles546/apps/releases/download/new/FHP.zip"
+                "https://github.com/erobles546/apps/releases/download/new/FHP.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FH2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
             "creditos": "KazekiKitten",
-            "version": "0.2.0",
-            "actualizado": "2026-12-23",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/FHP.zip": {
                     "de": [
@@ -2866,6 +2874,22 @@
                         "switch/fh1-nx/title-update-v4/media.zip"
                     ],
                     "bytes": 1742923910
+                },
+                "https://github.com/erobles546/apps/releases/download/new/FH2.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/FHP.zip"
+                    ],
+                    "archivos": [
+                        "switch/fh1-nx/fh1nx.nro",
+                        "switch/fh1-nx/fh1nx.toml",
+                        "switch/fh1-nx/deko3d_glsl.bin",
+                        "switch/fh1-nx/fh1_shaders.nfsspv",
+                        "switch/fh1-nx/shadercache_dksh.bin",
+                        "switch/fh1-nx/cache/fh1_dksh.bin",
+                        "switch/fh1-nx/cache/fh1_variants.txt"
+                    ],
+                    "bytes": 100817491
                 }
             },
             "secciones": [
@@ -7629,6 +7653,28 @@
             "creditos": "Houndbr · ChanseyIsTheBest",
             "version": "1.0.0",
             "actualizado": "2026-12-21"
+        },
+        "Demon's Souls": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DES-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+            "creditos": "Liartes · Soulbrandt",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Harry Potter and the Sorcerer's Stone": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HPS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-sorcerers-stone-portada.jpg",
+            "creditos": "cyberpunkych",
+            "version": "1.11",
+            "actualizado": "2026-12-25"
         }
     },
     "ports_cambios": {
@@ -9297,6 +9343,12 @@
             },
             "Fate Seeker": {
                 "genero": "Rol"
+            },
+            "Demon's Souls": {
+                "genero": "Rol"
+            },
+            "Harry Potter and the Sorcerer's Stone": {
+                "genero": "Aventura"
             }
         }
     },
@@ -9478,6 +9530,12 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/DES-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DES-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DES-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DES-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/DES-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/HPS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/harry-potter-sorcerers-stone-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ME3-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-3-portada.jpg",
@@ -10058,6 +10116,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DMC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dmc-devil-may-cry-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FH1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FHP.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FH2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FH-ES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FH-EN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-1-v2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/XM-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/x-men-origins-wolverine.jpg",
@@ -10132,6 +10191,26 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Demon's Souls": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/DES-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/DES-5.zip"
+            ],
+            "creditos": "Liartes · Soulbrandt",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Harry Potter and the Sorcerer's Stone": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/HPS.zip"
+            ],
+            "creditos": "cyberpunkych",
+            "version": "1.11",
+            "actualizado": "2026-12-25"
+        },
         "Mass Effect 3": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ME3-1.zip",
@@ -15105,8 +15184,8 @@
                 }
             ],
             "creditos": "KazekiKitten",
-            "version": "0.2.0",
-            "actualizado": "2026-12-23",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25",
             "parches": {
                 "https://github.com/erobles546/apps/releases/download/new/FHP.zip": {
                     "de": [
