@@ -59,6 +59,7 @@
         "SimpleModDownloader": "https://github.com/ohquebacan/SimpleModDownloader/releases/latest/download/SimpleModDownloader.nro",
         "SimpleModManager": "https://github.com/ohquebacan/SimpleModManager-OQB/releases/latest/download/SimpleModManager.nro",
         "ARCropolis y Skyline": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ARCropolis.and.Skyline.zip",
+        "Ultimate Mod Changer (mods de Smash)": "https://github.com/Jullz-ajv/Ultimate-Mod-Changer/releases/latest/download/UltimateModChanger.nro",
         "SaltyNX": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
         "ReverseNX-RT (2.2.1+r1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ReverseNX-RT.zip",
         "SaltyNX-Tool": "https://github.com/masagrator/SaltyNX-Tool/releases/latest/download/SaltyNX-Tool.nro",
@@ -130,6 +131,7 @@
         "SimpleModDownloader": "https://github.com/ohquebacan/SimpleModDownloader/releases/latest/download/SimpleModDownloader.nro",
         "SimpleModManager": "https://github.com/ohquebacan/SimpleModManager-OQB/releases/latest/download/SimpleModManager.nro",
         "ARCropolis y Skyline": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/ARCropolis.and.Skyline.zip",
+        "Ultimate Mod Changer (mods de Smash)": "https://github.com/Jullz-ajv/Ultimate-Mod-Changer/releases/latest/download/UltimateModChanger.nro",
         "IconGrabber OQB": "https://github.com/ohquebacan/IconGrabber-OQB/releases/latest/download/IconGrabber-OQB.nro",
         "sys-icon": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/sys-icon.zip",
         "Switch U": "https://github.com/PoloNX/SwitchU/releases/latest/download/SwitchU.zip",
@@ -869,6 +871,7 @@
         "SimpleModDownloader": "Busca y descarga mods de GameBanana directamente en la consola.",
         "SimpleModManager": "Activa y desactiva los mods de tus juegos desde la consola.",
         "ARCropolis y Skyline": "Cargador de mods para Super Smash Bros. Ultimate.",
+        "Ultimate Mod Changer (mods de Smash)": "Ordena tus mods de Super Smash Bros. Ultimate: elige qué skin usa cada personaje, avisa si dos chocan en el mismo puesto y guarda perfiles para cambiar de un grupo de mods a otro. Necesita ARCropolis y haber abierto Smash una vez con mods. Con mods activos, jugar en línea en los servidores de Nintendo puede causar un baneo. Proyecto de Jullz, muy nuevo.",
         "SaltyNX": "Sysmodule para aplicar parches a los juegos, por ejemplo para desbloquear los FPS o cambiar la resolución.",
         "SysDVR": "Transmite la imagen y el sonido de los juegos a la PC por USB o por red.",
         "sys-icon": "Cambia íconos y nombres de los juegos en el menú HOME. Se usa con IconGrabber OQB. No funciona junto con Nexus Bacán: con los dos instalados, la consola se queda en el logo al encender.",
@@ -978,7 +981,8 @@
                 "apps": [
                     "SimpleModDownloader",
                     "SimpleModManager",
-                    "ARCropolis y Skyline"
+                    "ARCropolis y Skyline",
+                    "Ultimate Mod Changer (mods de Smash)"
                 ]
             },
             {
@@ -9573,7 +9577,8 @@
             "apps": [
                 "SimpleModDownloader",
                 "SimpleModManager",
-                "ARCropolis y Skyline"
+                "ARCropolis y Skyline",
+                "Ultimate Mod Changer (mods de Smash)"
             ]
         },
         {
