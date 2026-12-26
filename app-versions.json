@@ -804,6 +804,15 @@
         "revisado": 6,
         "icono": "dc029905062e.jpg"
     },
+    "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip": {
+        "fecha": "2026-12-26T18:43:00Z",
+        "version": "v2.6.5-oqb1",
+        "marcas": [
+            "/switch/.overlays/ovlmenu.ovl"
+        ],
+        "revisado": 6,
+        "icono": "f7d69cba4545.jpg"
+    },
     "https://github.com/erobles546/apps/releases/download/new/BH2.zip": {
         "fecha": "2026-12-26T03:25:27Z",
         "version": "new",
