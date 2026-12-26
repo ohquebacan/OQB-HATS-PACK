@@ -158,9 +158,9 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro": {
-        "fecha": "2026-12-24T09:49:55Z",
+        "fecha": "2026-12-26T08:31:35Z",
         "version": "1.0",
-        "nro_version": "4.1.0",
+        "nro_version": "4.2.0",
         "icono": "876cfd6d6846.jpg",
         "revisado": 6
     },
@@ -331,7 +331,7 @@
         "revisado": 6
     },
     "https://github.com/Horizon-OC/Horizon-OC/releases/latest/download/dist_ext.zip": {
-        "fecha": "2026-12-25T20:26:52Z",
+        "fecha": "2026-12-26T09:27:29Z",
         "version": "2.7.0",
         "nros": [
             {
@@ -499,6 +499,12 @@
         "icono": "c6b646e9caa7.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp": {
+        "fecha": "2026-12-26T10:55:06Z",
+        "version": "new",
+        "revisado": 6,
+        "icono": "d5bd468291d3.jpg"
+    },
     "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0/NXDock-1.0.0-sd.zip": {
         "fecha": "2026-12-08T06:42:39Z",
         "version": "1.0.0",
@@ -651,6 +657,13 @@
         "icono": "b702acf44b83.jpg",
         "revisado": 6
     },
+    "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/reset_parental_controls.nro": {
+        "fecha": "2026-12-26T10:54:50Z",
+        "version": "1.0",
+        "nro_version": "1.2.1",
+        "icono": "e4160f13d00b.jpg",
+        "revisado": 6
+    },
     "https://github.com/PalindromicBreadLoaf/nezumiiruka/releases/latest/download/nezumiiruka.nro": {
         "fecha": "2026-11-04T21:20:21Z",
         "version": "v1.1.1",
@@ -784,6 +797,12 @@
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
         "revisado": 6
+    },
+    "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp": {
+        "fecha": "2026-12-26T10:54:49Z",
+        "version": "1.0",
+        "revisado": 6,
+        "icono": "dc029905062e.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/BH2.zip": {
         "fecha": "2026-12-26T03:25:27Z",
@@ -3229,10 +3248,6 @@
         "fecha": "2026-12-26T04:15:11Z",
         "version": "new",
         "bytes": 3011800,
-        "icono": "693def17836f.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip": {
@@ -3339,10 +3354,6 @@
         "fecha": "2026-12-22T06:31:04Z",
         "version": "new",
         "bytes": 2674904,
-        "icono": "4c9262f36969.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/74926350b307.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/KE.zip": {
@@ -4137,10 +4148,6 @@
         "fecha": "2026-12-26T04:16:33Z",
         "version": "new",
         "bytes": 2356440,
-        "icono": "db038a4d55bc.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": {
@@ -5163,10 +5170,6 @@
         "fecha": "2026-12-26T04:15:20Z",
         "version": "new",
         "bytes": 2520280,
-        "icono": "0eb0b25aa8e0.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": {
@@ -5232,10 +5235,6 @@
         "fecha": "2026-12-26T04:15:27Z",
         "version": "new",
         "bytes": 3110104,
-        "icono": "c11369183117.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": {
