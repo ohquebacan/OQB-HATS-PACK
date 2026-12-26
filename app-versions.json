@@ -445,9 +445,9 @@
         "revisado": 6
     },
     "https://github.com/electrotamp/ToTK-Save-Editor-App/releases/latest/download/totk_save_editor.nro": {
-        "fecha": "2026-08-25T22:59:04Z",
-        "version": "v1.0.1",
-        "nro_version": "1.0.1",
+        "fecha": "2026-12-26T05:39:53Z",
+        "version": "v1.1.0",
+        "nro_version": "1.1.0",
         "icono": "5358274e5c6d.jpg",
         "revisado": 6
     },
@@ -1967,6 +1967,21 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bbe9d05d2cbe.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/MB4.zip": {
+        "fecha": "2026-12-26T05:22:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/megabonk_nx/megabonk_nx.nro",
+            "/switch/megabonk_nx/config.txt"
+        ],
+        "bytes": 2812240,
+        "descomprimido": 5286628,
+        "icono": "2c216e3c7ae2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megabonk-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/bbe9d05d2cbe.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/MMW.zip": {
         "fecha": "2026-12-24T02:22:43Z",
         "version": "new",
@@ -2352,6 +2367,20 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-dive-portada.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/XD1.zip": {
+        "fecha": "2026-12-26T05:23:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/xdive/xdive_nx.nro"
+        ],
+        "bytes": 2605989,
+        "descomprimido": 6338534,
+        "icono": "c2547b0f5c09.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mega-man-x-dive-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/87f1880c3d6e.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OR.zip": {
         "fecha": "2026-12-19T21:48:28Z",
         "version": "",
@@ -2455,6 +2484,22 @@
         "icono": "dce90312ebe1.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SN3.zip": {
+        "fecha": "2026-12-26T05:23:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/spacemarine-nx/spacemarine-nx.nro",
+            "/switch/spacemarine-nx/spacemarine-nx.toml",
+            "/switch/spacemarine-nx/deko3d_shaders_f77247.bin"
+        ],
+        "bytes": 61297735,
+        "descomprimido": 132705067,
+        "icono": "a8f5849621f0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/503d40fb8be1.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/ML.zip": {
@@ -2974,6 +3019,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/987e2502785c.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/JL2.zip": {
+        "fecha": "2026-12-26T05:23:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/jak2/jak2.nro"
+        ],
+        "bytes": 7421273,
+        "descomprimido": 16704545,
+        "icono": "c5f32d4240a7.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/987e2502785c.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JM-1.zip": {
         "fecha": "2026-12-15T21:50:43Z",
         "version": "",
@@ -3022,6 +3081,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e822dad2716.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/JM2.zip": {
+        "fecha": "2026-12-26T05:23:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/jak3/jak3.nro"
+        ],
+        "bytes": 7410338,
+        "descomprimido": 16693390,
+        "icono": "ed9e40c5ce29.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/5e822dad2716.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/RS.zip": {
         "fecha": "2026-12-15T17:13:09Z",
         "version": "new",
@@ -3032,6 +3105,20 @@
         ],
         "bytes": 1032167233,
         "descomprimido": 1037641525,
+        "icono": "2f2d1be97135.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-slipstream-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6c1f2a567697.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RS2.zip": {
+        "fecha": "2026-12-26T05:23:06Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ridgeracer_nx/ridgeracer_nx.nro"
+        ],
+        "bytes": 3685268,
+        "descomprimido": 9157968,
         "icono": "2f2d1be97135.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-slipstream-portada.jpg",
@@ -6720,6 +6807,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54e405755669.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/RMP.zip": {
+        "fecha": "2026-12-26T05:22:57Z",
+        "version": "new",
+        "marcas": [
+            "/switch/rampagere/rampage.nro"
+        ],
+        "bytes": 3326032,
+        "descomprimido": 7538735,
+        "icono": "5d0ef4a8c142.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rampage-total-destruction-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54e405755669.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BY.zip": {
         "fecha": "2026-12-22T03:13:01Z",
         "version": "",
@@ -7849,6 +7950,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/692ce4404f4e.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/GD4M.zip": {
+        "fecha": "2026-12-26T05:23:21Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gdash-mlt/gdash-mlt.nro"
+        ],
+        "bytes": 2645469,
+        "descomprimido": 6440596,
+        "icono": "4e5fbe878230.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-meltdown.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/692ce4404f4e.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/GD-SZ.zip": {
         "fecha": "2026-12-06T18:19:07Z",
         "version": "new",
@@ -7859,6 +7974,20 @@
         ],
         "bytes": 95798176,
         "descomprimido": 138742423,
+        "icono": "08c02b71b82f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/435a878167b8.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GD4S.zip": {
+        "fecha": "2026-12-26T05:23:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gdash-subz/gdash-subz.nro"
+        ],
+        "bytes": 2638596,
+        "descomprimido": 6433747,
         "icono": "08c02b71b82f.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-subzero.jpg",
@@ -8322,6 +8451,20 @@
         ],
         "bytes": 1676181103,
         "descomprimido": 1706550746,
+        "icono": "23e1df61d141.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1d8edefbbdb4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ASW.zip": {
+        "fecha": "2026-12-26T05:24:17Z",
+        "version": "new",
+        "marcas": [
+            "/switch/asura-nx/asurawrath_nx.nro"
+        ],
+        "bytes": 54692817,
+        "descomprimido": 101311356,
         "icono": "23e1df61d141.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/asuras-wrath.png",
@@ -9436,6 +9579,21 @@
         ],
         "bytes": 2263737433,
         "descomprimido": 2479443138,
+        "icono": "2c136de5a366.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/935bf5e13494.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FO21.zip": {
+        "fecha": "2026-12-26T05:23:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fo2x/fo2x-vulkan.nro",
+            "/switch/fo2x/fo2x_env.txt"
+        ],
+        "bytes": 12929085,
+        "descomprimido": 37592596,
         "icono": "2c136de5a366.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
@@ -10604,6 +10762,22 @@
         ],
         "bytes": 16017887184,
         "descomprimido": 16358953909,
+        "icono": "f682edb9f992.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a354bc429131.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FX13.zip": {
+        "fecha": "2026-12-26T05:22:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fnxf_xiii/fnxf_xiii_o3_lto.nro",
+            "/switch/fnxf_xiii/fnxf_xiii_o3_lto.sym",
+            "/switch/fnxf_xiii/lang/pl.zip"
+        ],
+        "bytes": 34931958,
+        "descomprimido": 67648149,
         "icono": "f682edb9f992.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
