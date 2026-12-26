@@ -85,7 +85,7 @@
         "PKHeX-NX (0.9.5 beta)": "https://github.com/cbreezy210/PKHeX-NX/releases/download/v0.9.5-beta/PKHeX-NX-Beta-v0.9.5.zip",
         "Switch Hero": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/switch-hero.zip",
         "Scene eShop (5.8.1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/scene-eshop.zip",
-        "Tinfoil (20.0)": "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp",
+        "Tinfoil (17.0)": "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp",
         "NXDock (1.0.0)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0/NXDock-1.0.0-sd.zip",
         "SwitchStream (Stremio)": "https://github.com/senkuObito/switchStream/releases/latest/download/switchstream.nro",
         "XUPER TV SWITCH": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OPEN-TV-SWITCH.zip",
@@ -174,7 +174,7 @@
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
         "FreeShop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/freeshop-client.nro",
         "Scene eShop (5.8.1)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/scene-eshop.zip",
-        "Tinfoil (20.0)": "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp",
+        "Tinfoil (17.0)": "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp",
         "NXDock (1.0.0)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0/NXDock-1.0.0-sd.zip",
         "JKSV BACAN": "https://github.com/ohquebacan/JKSV-BACAN/releases/latest/download/JKSV.nro",
         "Checkpoint": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro"
@@ -952,7 +952,7 @@
         "TheLauncherNX (como app)": "TheLauncherNX como app normal, para probarlo sin cambiar el menú HOME.",
         "HeliumNX (menú de juegos)": "Un menú para tus juegos y apps que pone primero sus carátulas y fondos (de SteamGridDB, con tu clave gratis), con cuatro estilos, grupos, tiempo de juego e instalador de NSP. Se abre como app normal; si quieres, en sus ajustes puedes activarlo como menú HOME, y guarda el anterior para volver. En ese caso, no actives a la vez CardsNX, TheLauncherNX, Switch U, sLaunch ni noua nx. Versión temprana: puede tener fallas.",
         "2on1 UI (estilo Switch 2)": "Cambia el aspecto del sistema para que se parezca al de la Switch 2: inicio, bloqueo, configuración, ajustes rápidos, avisos y sonidos. Eliges qué pantallas cambiar, y se arma con los archivos de tu propia consola. Solo para firmware 22.5.0, 23.0.1, 23.5.0 y 23.6.0. No lo mezcles con temas de NXThemes ni con otros menús HOME (CardsNX, TheLauncherNX, Switch U, sLaunch, noua nx): quítalos antes. Para volver, usa «Remove 2on1» dentro de la app y reinicia, antes de borrarla. Está en inglés.",
-        "Tinfoil (20.0)": "Instala juegos desde la SD, un disco USB o la red. Queda como app en el menú HOME. Esta versión no se actualiza desde aquí.",
+        "Tinfoil (17.0)": "Instala juegos desde la SD, un disco USB o la red. Queda como app en el menú HOME. Esta versión no se actualiza desde aquí.",
         "HBmenu (acceso en el menú HOME)": "Pone en el menú HOME un acceso al menú de homebrew (hbmenu.nro), para abrirlo en modo completo sin entrar por el Álbum. Necesita el hbmenu.nro del pack en la raíz de la SD.",
         "Reset Parental Controls (quitar el control parental)": "Quita el control parental cuando olvidaste el PIN. Ábrela en la consola donde está puesto."
     },
@@ -1081,7 +1081,7 @@
                     "Bacán Shop",
                     "FreeShop",
                     "Scene eShop (5.8.1)",
-                    "Tinfoil (20.0)",
+                    "Tinfoil (17.0)",
                     "NXDock (1.0.0)"
                 ]
             },
@@ -9800,7 +9800,7 @@
                 "TorrentShopNX",
                 "FreeShop",
                 "Scene eShop (5.8.1)",
-                "Tinfoil (20.0)",
+                "Tinfoil (17.0)",
                 "NXDock (1.0.0)",
                 "CyberFoil"
             ]
