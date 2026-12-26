@@ -140,6 +140,13 @@ def icono_nro(nro):
 # para reemplazar el ícono que trae el .nro cuando no nos gusta.
 PROPIOS = "iconos-propios"
 
+# Un zip que reemplaza un archivo de otra app (el ovlmenu.ovl de Ultrahand) saldría
+# instalado a quien tiene la otra: aquí va, por el nombre del archivo publicado, lo
+# que solo trae el nuestro.
+MARCAS_PROPIAS = {
+    "Ultrahand-OQB.zip": ["/config/ultrahand/themes/Miami.ini"],
+}
+
 
 def icono_propio(url):
     base = url.rsplit("/", 1)[-1]
@@ -533,6 +540,9 @@ def main():
         propio = icono_propio(url)
         if propio:
             datos["icono"] = propio
+        marcas = MARCAS_PROPIAS.get(url.rsplit("/", 1)[-1])
+        if marcas:
+            datos["marcas"] = marcas
         nuevo[url] = datos
 
     iconos_cambiaron = False if solo_comprobar else armar_zip_de_iconos(nuevo)
