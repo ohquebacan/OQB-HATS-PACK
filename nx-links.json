@@ -9755,6 +9755,7 @@
     "apps_recomendadas": [
         "Bacán Shop",
         "JKSV BACAN",
+        "HBmenu (acceso en el menú HOME)",
         "XUPER TV SWITCH",
         "CardsNX (nuevo menú HOME)",
         "IconGrabber OQB",
@@ -9765,6 +9766,67 @@
         "LocalSend (pasar archivos)",
         "PlayGuard (control parental)"
     ],
+    "apps_temas": {
+        "recomendadas": [
+            {
+                "nombre": {
+                    "es": "Para empezar",
+                    "en": "Start here",
+                    "pt": "Para começar"
+                },
+                "apps": [
+                    "Bacán Shop",
+                    "JKSV BACAN",
+                    "HBmenu (acceso en el menú HOME)"
+                ]
+            },
+            {
+                "nombre": {
+                    "es": "Ver y escuchar",
+                    "en": "Watch and listen",
+                    "pt": "Ver e ouvir"
+                },
+                "apps": [
+                    "XUPER TV SWITCH",
+                    "YouTube (NSP + parches)",
+                    "SpotiBacán (Spotify, con descargas)"
+                ]
+            },
+            {
+                "nombre": {
+                    "es": "Tu menú HOME",
+                    "en": "Your HOME menu",
+                    "pt": "Seu menu HOME"
+                },
+                "apps": [
+                    "CardsNX (nuevo menú HOME)",
+                    "IconGrabber OQB"
+                ]
+            },
+            {
+                "nombre": {
+                    "es": "Mods para tus juegos",
+                    "en": "Mods for your games",
+                    "pt": "Mods para seus jogos"
+                },
+                "apps": [
+                    "SimpleModManager",
+                    "SimpleModDownloader"
+                ]
+            },
+            {
+                "nombre": {
+                    "es": "Utilidades",
+                    "en": "Utilities",
+                    "pt": "Utilitários"
+                },
+                "apps": [
+                    "LocalSend (pasar archivos)",
+                    "PlayGuard (control parental)"
+                ]
+            }
+        ]
+    },
     "apps_categorias": [
         {
             "nombre": "Películas, series y TV",
