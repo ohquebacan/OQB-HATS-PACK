@@ -114,7 +114,8 @@
         "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip",
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro",
-        "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
+        "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp",
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
     },
     "apps_emuladores": {
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
@@ -166,7 +167,8 @@
         "CyberFoil": "https://github.com/luketanti/CyberFoil/releases/latest/download/cyberfoil.zip",
         "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
         "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
-        "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip"
+        "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip",
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
     },
     "apps_instaladores": {
         "PipenSX": "https://github.com/i3sey/pipensx/releases/latest/download/pipensx.nro",
@@ -863,7 +865,8 @@
         "SimpleModDownloader": "https://github.com/ohquebacan/SimpleModDownloader/releases/latest/download/SimpleModDownloader.nro",
         "SpotiBacán (Spotify, con descargas)": "https://github.com/ohquebacan/SpotiBacan-NX/releases/latest/download/SpotiBacan.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
-        "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro"
+        "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro",
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
     },
     "cfws_detalle": {
         "OQB HATS PACK 23.6 · AMS 1.12.3": {
@@ -954,7 +957,8 @@
         "2on1 UI (estilo Switch 2)": "Cambia el aspecto del sistema para que se parezca al de la Switch 2: inicio, bloqueo, configuración, ajustes rápidos, avisos y sonidos. Eliges qué pantallas cambiar, y se arma con los archivos de tu propia consola. Solo para firmware 22.5.0, 23.0.1, 23.5.0 y 23.6.0. No lo mezcles con temas de NXThemes ni con otros menús HOME (CardsNX, TheLauncherNX, Switch U, sLaunch, noua nx): quítalos antes. Para volver, usa «Remove 2on1» dentro de la app y reinicia, antes de borrarla. Está en inglés.",
         "Tinfoil (20.0)": "Instala juegos desde la SD, un disco USB o la red. Queda como app en el menú HOME. Esta versión no se actualiza desde aquí.",
         "HBmenu (acceso en el menú HOME)": "Pone en el menú HOME un acceso al menú de homebrew (hbmenu.nro), para abrirlo en modo completo sin entrar por el Álbum. Necesita el hbmenu.nro del pack en la raíz de la SD.",
-        "Reset Parental Controls (quitar el control parental)": "Quita el control parental cuando olvidaste el PIN. Ábrela en la consola donde está puesto."
+        "Reset Parental Controls (quitar el control parental)": "Quita el control parental cuando olvidaste el PIN. Ábrela en la consola donde está puesto.",
+        "Ultrahand OQB": "El menú de overlays con nuestro diseño: ves el juego abierto con su CPU, GPU y RAM, y cambias brillo, volumen o apagas la consola sin salir del juego. Trae 10 temas de color. Necesita tener Ultrahand instalado (viene en el pack); no borra tus ajustes. Basado en Ultrahand Overlay de ppkantorski."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -1068,7 +1072,8 @@
                     "CyberFoil",
                     "NX-MCP (control con IA)",
                     "TrophyNX (logros)",
-                    "Greeny (logros)"
+                    "Greeny (logros)",
+                    "Ultrahand OQB"
                 ]
             }
         ],
@@ -9993,7 +9998,8 @@
                 "PlayGuard (control parental)",
                 "Reset Parental Controls (quitar el control parental)",
                 "NX-MCP (control con IA)",
-                "HBmenu (acceso en el menú HOME)"
+                "HBmenu (acceso en el menú HOME)",
+                "Ultrahand OQB"
             ]
         }
     ],
