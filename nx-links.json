@@ -95,6 +95,7 @@
         "TheLauncherNX Installer": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro",
         "TheLauncherNX (como app)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro",
         "HeliumNX (menú de juegos)": "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro",
+        "2on1 UI (estilo Switch 2)": "https://github.com/natsumecy/2on1-installer/releases/latest/download/2on1-installer.nro",
         "PlayGuard (control parental)": "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro",
         "Porpoise (GameCube/Wii)": "https://github.com/PalindromicBreadLoaf/nezumiiruka/releases/latest/download/nezumiiruka.nro",
         "Switch Frame Tap (jugar en la PC) (0.7.26)": "https://github.com/TomasUribe/switch-frame-tap/releases/download/v0.7.26/switch-frame-tap-0.7.26-switch.zip",
@@ -142,6 +143,7 @@
         "TheLauncherNX Installer": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro",
         "TheLauncherNX (como app)": "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro",
         "HeliumNX (menú de juegos)": "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro",
+        "2on1 UI (estilo Switch 2)": "https://github.com/natsumecy/2on1-installer/releases/latest/download/2on1-installer.nro",
         "Nexvyn OS (escritorio, como app)": "https://github.com/sonerx7/Nexvyn-OS-NX/releases/latest/download/NexvynOS.nro",
         "ToTK Save Editor": "https://github.com/electrotamp/ToTK-Save-Editor-App/releases/latest/download/totk_save_editor.nro",
         "ACNH Save Editor (1.4.0)": "https://github.com/cbreezy210/ACNH-Save-Editor/releases/download/v.1.4.0/acnh_editor_v1.4.0.zip",
@@ -928,7 +930,8 @@
         "TheLauncherNX (nuevo menú HOME)": "Reemplaza el menú HOME por uno con varios estilos (Material 3, Big Picture, Xbox 360), páginas de cada juego, música de Spotify y YouTube Music de fondo y Discord. Está basado en CardsNX. No se puede usar junto a CardsNX, Switch U, sLaunch ni noua nx.",
         "TheLauncherNX Installer": "Activa o desactiva TheLauncherNX y lo actualiza.",
         "TheLauncherNX (como app)": "TheLauncherNX como app normal, para probarlo sin cambiar el menú HOME.",
-        "HeliumNX (menú de juegos)": "Un menú para tus juegos y apps que pone primero sus carátulas y fondos (de SteamGridDB, con tu clave gratis), con cuatro estilos, grupos, tiempo de juego e instalador de NSP. Se abre como app normal; si quieres, en sus ajustes puedes activarlo como menú HOME, y guarda el anterior para volver. En ese caso, no actives a la vez CardsNX, TheLauncherNX, Switch U, sLaunch ni noua nx. Versión temprana: puede tener fallas."
+        "HeliumNX (menú de juegos)": "Un menú para tus juegos y apps que pone primero sus carátulas y fondos (de SteamGridDB, con tu clave gratis), con cuatro estilos, grupos, tiempo de juego e instalador de NSP. Se abre como app normal; si quieres, en sus ajustes puedes activarlo como menú HOME, y guarda el anterior para volver. En ese caso, no actives a la vez CardsNX, TheLauncherNX, Switch U, sLaunch ni noua nx. Versión temprana: puede tener fallas.",
+        "2on1 UI (estilo Switch 2)": "Cambia el aspecto del sistema para que se parezca al de la Switch 2: inicio, bloqueo, configuración, ajustes rápidos, avisos y sonidos. Eliges qué pantallas cambiar, y se arma con los archivos de tu propia consola. Solo para firmware 22.5.0, 23.0.1, 23.5.0 y 23.6.0. No lo mezcles con temas de NXThemes ni con otros menús HOME (CardsNX, TheLauncherNX, Switch U, sLaunch, noua nx): quítalos antes. Para volver, usa «Remove 2on1» dentro de la app y reinicia, antes de borrarla. Está en inglés."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -1005,6 +1008,7 @@
                     "TheLauncherNX Installer",
                     "TheLauncherNX (como app)",
                     "HeliumNX (menú de juegos)",
+                    "2on1 UI (estilo Switch 2)",
                     "Nexvyn OS (escritorio, como app)"
                 ]
             },
@@ -9600,6 +9604,7 @@
                 "TheLauncherNX Installer",
                 "TheLauncherNX (como app)",
                 "HeliumNX (menú de juegos)",
+                "2on1 UI (estilo Switch 2)",
                 "noua nx (nuevo menú HOME)",
                 "sLaunch (nuevo menú HOME)",
                 "Switch U",
