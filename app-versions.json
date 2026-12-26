@@ -2456,6 +2456,34 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/WAES.zip": {
+        "fecha": "2026-12-26T05:56:45Z",
+        "version": "new",
+        "marcas": [
+            "/switch/wwenx/wwenx.toml"
+        ],
+        "bytes": 1060,
+        "descomprimido": 1401,
+        "icono": "12fcc0e00531.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/602f7fd3e158.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WAEN.zip": {
+        "fecha": "2026-12-26T05:56:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/wwenx/wwenx.toml"
+        ],
+        "bytes": 1060,
+        "descomprimido": 1401,
+        "icono": "12fcc0e00531.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/602f7fd3e158.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip": {
         "fecha": "2026-12-18T18:48:00Z",
         "version": "",
