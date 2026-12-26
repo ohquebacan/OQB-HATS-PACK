@@ -6258,7 +6258,8 @@
             },
             "requisitos": {
                 "firmware": "23.5.0"
-            }
+            },
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
         },
         "Infinity Blade": {
             "partes": [
@@ -6312,7 +6313,8 @@
             },
             "requisitos": {
                 "firmware": "23.5.0"
-            }
+            },
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
         },
         "Pokémon Pokopia": {
             "partes": [
@@ -6381,7 +6383,8 @@
             },
             "requisitos": {
                 "firmware": "23.5.0"
-            }
+            },
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
         },
         "WWE 2K14": {
             "partes": [
@@ -6840,7 +6843,7 @@
             "requisitos": {
                 "firmware": "23.5.0"
             },
-            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando."
+            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando. Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
         },
         "Fuzion Frenzy": {
             "partes": [
@@ -7362,7 +7365,8 @@
             "requisitos": {
                 "firmware": "23.5.0",
                 "overclock": true
-            }
+            },
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
         },
         "Mario Kart World": {
             "partes": [
@@ -11055,6 +11059,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.7.1",
             "actualizado": "2026-12-26",
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
             "requisitos": {
                 "firmware": "23.5.0",
                 "overclock": true
@@ -11568,7 +11573,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.7.1",
             "actualizado": "2026-12-26",
-            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando.",
+            "nota": "Al abrir puede quedarse varios minutos con la pantalla en negro, sobre todo la primera vez: prepara unos 3.8 GB de archivos. No lo cierres; lo más probable es que siga cargando. Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
@@ -12038,6 +12043,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.7.1",
             "actualizado": "2026-12-26",
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
@@ -12091,6 +12097,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.7.1",
             "actualizado": "2026-12-26",
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
@@ -12137,6 +12144,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.7.1",
             "actualizado": "2026-12-26",
+            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
