@@ -778,6 +778,22 @@
         "icono": "0b452a68630b.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/BH2.zip": {
+        "fecha": "2026-12-26T03:25:27Z",
+        "version": "new",
+        "marcas": [
+            "/switch/BH2002-NX/BH2002-NX.nro",
+            "/switch/BH2002-NX/data/BH2Game/APC.t24",
+            "/switch/BH2002-NX/data/BH2Game/AntiAir.wav"
+        ],
+        "bytes": 32599464,
+        "descomprimido": 89169095,
+        "icono": "07d4a3c42bb6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beachhead-2002-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29e6d75eb97b.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/Q3N.zip": {
         "fecha": "2026-12-26T00:07:34Z",
         "version": "new",
