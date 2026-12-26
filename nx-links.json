@@ -196,6 +196,25 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro"
     },
     "apps_ports": {
+        "Quake III Arena": "https://github.com/erobles546/apps/releases/download/new/Q3N.zip",
+        "Freekstyle": "https://github.com/erobles546/apps/releases/download/new/FKS.zip",
+        "Bishi Bashi Special": "https://github.com/erobles546/apps/releases/download/new/BBS.zip",
+        "MegaMan Fan Legacy Collection (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MMF-1.zip",
+        "MegaMan Fan Legacy Collection (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MMF-2.zip",
+        "Splinter Cell": "https://github.com/erobles546/apps/releases/download/new/SC1.zip",
+        "Far Cry 3: Blood Dragon (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FC3-1.zip",
+        "Far Cry 3: Blood Dragon (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC3-2.zip",
+        "Far Cry 3: Blood Dragon (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FC3-3.zip",
+        "Far Cry 3: Blood Dragon (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FC3-4.zip",
+        "Far Cry 3: Blood Dragon (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/FC3-5.zip",
+        "Far Cry 4 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FC4-1.zip",
+        "Far Cry 4 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC4-2.zip",
+        "Far Cry 4 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FC4-3.zip",
+        "Far Cry 4 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FC4-4.zip",
+        "Test Drive Unlimited 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TDU2-1.zip",
+        "Test Drive Unlimited 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-2.zip",
+        "Test Drive Unlimited 2 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-3.zip",
+        "Test Drive Unlimited 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TDU2-4.zip",
         "Demon's Souls (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/DES-1.zip",
         "Demon's Souls (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/DES-2.zip",
         "Demon's Souls (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/DES-3.zip",
@@ -7679,6 +7698,89 @@
             "creditos": "cyberpunkych",
             "version": "1.11",
             "actualizado": "2026-12-25"
+        },
+        "Quake III Arena": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/Q3N.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/quake-iii-arena-portada.jpg",
+            "creditos": "fgsfds",
+            "version": "0.4.4",
+            "actualizado": "2026-12-25"
+        },
+        "Freekstyle": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FKS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/freekstyle-portada.jpg",
+            "creditos": "AlexMonroy69",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
+        },
+        "Bishi Bashi Special": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BBS.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bishi-bashi-special-portada.jpg",
+            "creditos": "Javscode",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
+        },
+        "MegaMan Fan Legacy Collection": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MMF-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MMF-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megaman-fan-legacy-collection-portada.jpg",
+            "creditos": "Fan Collection",
+            "version": "1.1.1",
+            "actualizado": "2026-12-25"
+        },
+        "Splinter Cell": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SC1.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-portada.jpg",
+            "creditos": "homebrew",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Far Cry 3: Blood Dragon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC3-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+            "creditos": "fc3-nx",
+            "version": "0.1",
+            "actualizado": "2026-12-25"
+        },
+        "Far Cry 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC4-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC4-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC4-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC4-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+            "creditos": "fc3-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Test Drive Unlimited 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TDU2-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TDU2-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+            "creditos": "YottaImoto",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
         }
     },
     "ports_cambios": {
@@ -9353,6 +9455,30 @@
             },
             "Harry Potter and the Sorcerer's Stone": {
                 "genero": "Aventura"
+            },
+            "Quake III Arena": {
+                "genero": "Disparos"
+            },
+            "Freekstyle": {
+                "genero": "Carreras"
+            },
+            "Bishi Bashi Special": {
+                "genero": "Puzles y casuales"
+            },
+            "MegaMan Fan Legacy Collection": {
+                "genero": "Plataformas"
+            },
+            "Splinter Cell": {
+                "genero": "Acción"
+            },
+            "Far Cry 3: Blood Dragon": {
+                "genero": "Disparos"
+            },
+            "Far Cry 4": {
+                "genero": "Disparos"
+            },
+            "Test Drive Unlimited 2": {
+                "genero": "Carreras"
             }
         }
     },
@@ -9535,6 +9661,25 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/Q3N.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/quake-iii-arena-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FKS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/freekstyle-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/BBS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bishi-bashi-special-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MMF-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megaman-fan-legacy-collection-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MMF-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megaman-fan-legacy-collection-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SC1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC3-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC3-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC3-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC4-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC4-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC4-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FC4-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TDU2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TDU2-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DES-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DES-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DES-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/demons-souls-portada.jpg",
@@ -10196,6 +10341,81 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Quake III Arena": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/Q3N.zip"
+            ],
+            "creditos": "fgsfds",
+            "version": "0.4.4",
+            "actualizado": "2026-12-25"
+        },
+        "Freekstyle": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FKS.zip"
+            ],
+            "creditos": "AlexMonroy69",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
+        },
+        "Bishi Bashi Special": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/BBS.zip"
+            ],
+            "creditos": "Javscode",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
+        },
+        "MegaMan Fan Legacy Collection": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MMF-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MMF-2.zip"
+            ],
+            "creditos": "Fan Collection",
+            "version": "1.1.1",
+            "actualizado": "2026-12-25"
+        },
+        "Splinter Cell": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SC1.zip"
+            ],
+            "creditos": "homebrew",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Far Cry 3: Blood Dragon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC3-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC3-5.zip"
+            ],
+            "creditos": "fc3-nx",
+            "version": "0.1",
+            "actualizado": "2026-12-25"
+        },
+        "Far Cry 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FC4-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC4-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC4-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FC4-4.zip"
+            ],
+            "creditos": "fc3-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-25"
+        },
+        "Test Drive Unlimited 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TDU2-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TDU2-4.zip"
+            ],
+            "creditos": "YottaImoto",
+            "version": "1.0.0",
+            "actualizado": "2026-12-25"
+        },
         "Demon's Souls": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/DES-1.zip",
