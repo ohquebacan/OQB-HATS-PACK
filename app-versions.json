@@ -243,6 +243,13 @@
         "revisado": 6,
         "icono": "65f41acc63f0.jpg"
     },
+    "https://github.com/Jullz-ajv/Ultimate-Mod-Changer/releases/latest/download/UltimateModChanger.nro": {
+        "fecha": "2026-12-12T16:08:33Z",
+        "version": "v3.1.3",
+        "nro_version": "3.1.3",
+        "icono": "a0241558e051.jpg",
+        "revisado": 6
+    },
     "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip": {
         "fecha": "2026-12-18T04:18:03Z",
         "version": "2.1.5",
@@ -769,6 +776,292 @@
         "version": "v0.4.0",
         "nro_version": "0.4.0",
         "icono": "0b452a68630b.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/Q3N.zip": {
+        "fecha": "2026-12-26T00:07:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/quake3/ioquake3nx.nro",
+            "/switch/quake3/baseq3/pak0.pk3",
+            "/switch/quake3/baseq3/pak1.pk3"
+        ],
+        "bytes": 641540058,
+        "descomprimido": 674788336,
+        "icono": "209c82c03cbc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/quake-iii-arena-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/d7c370b07673.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FKS.zip": {
+        "fecha": "2026-12-26T00:09:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/freekstyle/freekstyle.nro",
+            "/switch/freekstyle/FREEKDAT.PS2",
+            "/switch/freekstyle/LEEME.txt"
+        ],
+        "bytes": 811502949,
+        "descomprimido": 1303724950,
+        "icono": "9489678dbf31.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/freekstyle-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/61aeebe5d0b4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BBS.zip": {
+        "fecha": "2026-12-26T00:10:07Z",
+        "version": "new",
+        "marcas": [
+            "/switch/bishi-bashi-special-nx/bishi-bashi-special-nx.nro",
+            "/switch/bishi-bashi-special-nx/assets/psxrecomp.png",
+            "/switch/bishi-bashi-special-nx/bios/OpenBIOS.LICENSE"
+        ],
+        "bytes": 164911075,
+        "descomprimido": 238776523,
+        "icono": "4d597ac248f2.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/bishi-bashi-special-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/dfcdc37e41d7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MMF-1.zip": {
+        "fecha": "2026-12-26T00:12:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MegaManFanLegacy/MegaManFanLegacy.nro",
+            "/switch/MegamixNX/games/MMRF/MMRF.nro",
+            "/switch/MegamixNX/games/MMSFR/MMSFR.nro"
+        ],
+        "bytes": 971501672,
+        "descomprimido": 1509117075,
+        "icono": "81c14122a925.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megaman-fan-legacy-collection-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e9b647635a5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MMF-2.zip": {
+        "fecha": "2026-12-26T00:14:28Z",
+        "version": "new",
+        "marcas": [
+            "/switch/MegamixNX/games/MMRF/Change Log.txt",
+            "/switch/MegamixNX/games/MMRF/Mega Man Rock Force.exe",
+            "/switch/MegamixNX/games/MMRF/Ogg/circuitstage.ogg"
+        ],
+        "bytes": 1139524268,
+        "descomprimido": 1508913139,
+        "icono": "81c14122a925.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/megaman-fan-legacy-collection-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7e9b647635a5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SC1.zip": {
+        "fecha": "2026-12-26T00:09:25Z",
+        "version": "new",
+        "marcas": [
+            "/switch/splintercell/SplinterCellNX.nro",
+            "/switch/splintercell/.disc.ok",
+            "/switch/splintercell/disc/files/ReverbSettingDolbyPl2.bin"
+        ],
+        "bytes": 1306987923,
+        "descomprimido": 1475921987,
+        "icono": "ec7216e44284.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2235df9cc6d1.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC3-1.zip": {
+        "fecha": "2026-12-26T00:09:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fcbd-nx/fcbd.nro"
+        ],
+        "bytes": 55160665,
+        "descomprimido": 125339631,
+        "icono": "3ee500cab49b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29f1baad0a3c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC3-2.zip": {
+        "fecha": "2026-12-26T00:13:06Z",
+        "version": "",
+        "marcas": [
+            "/switch/fcbd-nx/Far Cry 3 - Blood Dragon (USA).iso"
+        ],
+        "bytes": 7838695736,
+        "descomprimido": 7838695424,
+        "icono": "3ee500cab49b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29f1baad0a3c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC3-3.zip": {
+        "fecha": "2026-12-26T00:13:37Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fcbd-nx/fcbddk_shaders.dslib"
+        ],
+        "bytes": 52106790,
+        "descomprimido": 160073240,
+        "icono": "3ee500cab49b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29f1baad0a3c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC3-4.zip": {
+        "fecha": "2026-12-26T00:13:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fcbd-nx/shadercache_dksh.bin"
+        ],
+        "bytes": 34026894,
+        "descomprimido": 138472704,
+        "icono": "3ee500cab49b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29f1baad0a3c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC3-5.zip": {
+        "fecha": "2026-12-26T00:13:51Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fcbd-nx/fcbd.toml"
+        ],
+        "bytes": 1703,
+        "descomprimido": 4172,
+        "icono": "3ee500cab49b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-3-blood-dragon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/29f1baad0a3c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC4-1.zip": {
+        "fecha": "2026-12-26T00:15:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fc4-nx/fc4.nro",
+            "/switch/fc4-nx/fc4dk_shaders.dslib",
+            "/switch/fc4-nx/game_root/$SystemUpdate/AvatarEditor.xex"
+        ],
+        "bytes": 1119753821,
+        "descomprimido": 1340005111,
+        "icono": "b014484ff624.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9ca5de5179e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FC4-2.zip": {
+        "fecha": "2026-12-26T00:17:14Z",
+        "version": "",
+        "marcas": [
+            "/switch/fc4-nx/game_root/installation1/worlds/fcc_main/fcc_main.dat"
+        ],
+        "bytes": 2201951536,
+        "descomprimido": 2233553801,
+        "icono": "b014484ff624.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9ca5de5179e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC4-3.zip": {
+        "fecha": "2026-12-26T00:19:12Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fc4-nx/game_root/sound.dat"
+        ],
+        "bytes": 1368828551,
+        "descomprimido": 1531007620,
+        "icono": "b014484ff624.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9ca5de5179e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FC4-4.zip": {
+        "fecha": "2026-12-26T00:21:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fc4-nx/fc4.toml",
+            "/switch/fc4-nx/game_root/$SystemUpdate/Dash.FieldCalibration.lex",
+            "/switch/fc4-nx/game_root/$SystemUpdate/Dash.NetworkStorage.lex"
+        ],
+        "bytes": 1302883671,
+        "descomprimido": 1339984843,
+        "icono": "b014484ff624.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/far-cry-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9ca5de5179e.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TDU2-1.zip": {
+        "fecha": "2026-12-26T00:21:38Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tdu2-nx/tdu2-nx.nro",
+            "/switch/tdu2-nx/deko3d_shaders.bin.idx",
+            "/switch/tdu2-nx/game_root/$SystemUpdate/su20076000_00000000"
+        ],
+        "bytes": 166738547,
+        "descomprimido": 212285685,
+        "icono": "ef009eaab10a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4000c98acc74.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-2.zip": {
+        "fecha": "2026-12-26T00:24:10Z",
+        "version": "",
+        "marcas": [
+            "/switch/tdu2-nx/game_root/bigfile2.big"
+        ],
+        "bytes": 3561659080,
+        "descomprimido": 3563082558,
+        "icono": "ef009eaab10a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4000c98acc74.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TDU2-3.zip": {
+        "fecha": "2026-12-26T00:26:15Z",
+        "version": "",
+        "marcas": [
+            "/switch/tdu2-nx/game_root/bigfile1.big"
+        ],
+        "bytes": 3206673871,
+        "descomprimido": 3207974671,
+        "icono": "ef009eaab10a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4000c98acc74.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TDU2-4.zip": {
+        "fecha": "2026-12-26T00:26:43Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tdu2-nx/deko3d_shaders.bin",
+            "/switch/tdu2-nx/game_root/$SystemUpdate/system.manifest",
+            "/switch/tdu2-nx/game_root/AvatarAssetPack"
+        ],
+        "bytes": 196190911,
+        "descomprimido": 212238999,
+        "icono": "ef009eaab10a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/test-drive-unlimited-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4000c98acc74.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/DES-1.zip": {
