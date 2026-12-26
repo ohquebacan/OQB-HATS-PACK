@@ -874,7 +874,7 @@
             "grupo": "Recomendado"
         },
         "OVERCLOCK HATSPACK 23.6 · AMS 1.12.3": {
-            "desc": "Para firmware 23.6 o inferior. Es el pack oficial más overclock con Horizon-OC 2.6.1: desde su overlay subes CPU, GPU y RAM. Va en las entradas EMUNAND CFW y SEMI-STOCK CFW de Hekate. Incluye SaltyNX. Ideal para usuarios avanzados.",
+            "desc": "Para firmware 23.6 o inferior. Es el pack oficial más overclock con Horizon-OC 2.7.0: desde su overlay subes CPU, GPU y RAM. Va en las entradas EMUNAND CFW y SEMI-STOCK CFW de Hekate. Incluye SaltyNX. Ideal para usuarios avanzados.",
             "grupo": "Variantes",
             "etiqueta": "Usuarios avanzados"
         }

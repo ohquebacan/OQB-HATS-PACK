@@ -3,99 +3,86 @@
  "base": "https://github.com/ohquebacan/OQB-HATS-PACK/releases/download/apps-pack/",
  "packs": {
   "OQB-HATS-PACK-23.0.zip": [
-   "sphaira-2b02e091",
+   "sphaira-77aaee71",
    "sys-clk-4d7f6fbe",
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
-   "sys-patch-1d2b01f9",
-   "ultrahand-57110235",
-   "noexes-f197e006",
-   "breeze-8aa59a94",
-   "breezehand-4fc170ed",
+   "sys-patch-8369603c",
+   "ultrahand-4720fa7b",
+   "breezehand-81e5bd0a",
    "edizon-70381fc2",
-   "nxthemes-f1a264b9",
+   "nxthemes-435ca4b7",
    "dbi-6c1421f3",
    "goldleaf-4a17a450",
-   "appstore-539ab19e",
    "quickntp-20537488",
    "status-monitor-7aaafc2e",
-   "fpslocker-b3fb593f",
    "ovl-sysmodules-6ec94c3d",
-   "akira-e69bdb14",
    "jksv-6ff12ae8",
-   "checkpoint-7675064d",
    "linkalho-4a4bba46",
-   "themezer-7643be28",
+   "themezer-10540e05",
    "daybreak-0ebd24a2",
    "haze-c61ba672",
    "battery-desync-d7d6f209",
    "90dns-b7574a8f",
    "90dns-tester-a3c2c563",
    "reboot-hekate-7161796e",
-   "reboot-payload-4a2b8302",
-   "reset-parental-bd0feea0"
+   "reboot-payload-4a2b8302"
   ],
   "OQB-HATS-PACK-OC-23.0.zip": [
-   "sphaira-2b02e091",
+   "sphaira-77aaee71",
    "horizon-oc-6d020620",
-   "saltynx-4aca4277",
+   "saltynx-97b0768a",
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
-   "sys-patch-1d2b01f9",
-   "ultrahand-57110235",
-   "noexes-f197e006",
-   "breeze-8aa59a94",
-   "breezehand-4fc170ed",
+   "sys-patch-8369603c",
+   "ultrahand-4720fa7b",
+   "breezehand-81e5bd0a",
    "edizon-70381fc2",
-   "nxthemes-f1a264b9",
+   "nxthemes-435ca4b7",
    "dbi-6c1421f3",
    "goldleaf-4a17a450",
-   "appstore-539ab19e",
    "quickntp-20537488",
    "status-monitor-7aaafc2e",
    "fpslocker-b3fb593f",
    "reversenx-rt-d484a062",
    "saltynx-tool-bca7f6b0",
    "ovl-sysmodules-6ec94c3d",
-   "akira-e69bdb14",
    "jksv-6ff12ae8",
-   "checkpoint-7675064d",
    "linkalho-4a4bba46",
-   "themezer-7643be28",
+   "themezer-10540e05",
    "daybreak-ad966abd",
    "haze-c61ba672",
-   "benchmark-toolbox-86e28e53",
+   "benchmark-toolbox-1a989e39",
    "battery-desync-d7d6f209",
    "90dns-b7574a8f",
    "90dns-tester-a3c2c563",
    "reboot-hekate-7161796e",
-   "reboot-payload-4a2b8302",
-   "reset-parental-bd0feea0"
+   "reboot-payload-4a2b8302"
   ]
  },
  "apps": {
-  "sphaira-2b02e091": {
+  "sphaira-77aaee71": {
    "nombre": "sphaira",
    "tipo": "Menú Homebrew",
-   "version": "1.1.3",
+   "version": "1.1.6",
    "principal": "switch/sphaira/sphaira.nro",
-   "zip": "sphaira-2b02e091.zip",
-   "bytes": 5030626,
+   "zip": "sphaira-77aaee71.zip",
+   "bytes": 5656050,
    "reinicio": false,
    "archivos": [
     [
      "hbmenu.nro",
-     "8d54c888",
-     5750017,
+     "dd6daefb",
+     5311713,
      0,
-     "1.1.3"
+     "1.1.6"
     ],
     [
      "switch/sphaira/sphaira.nro",
-     "8d54c888",
-     5750017,
+     "dd6daefb",
+     5311713,
      0,
-     "1.1.3"
+     "1.1.6"
     ]
    ]
   },
@@ -300,19 +287,19 @@
     ]
    ]
   },
-  "sys-patch-1d2b01f9": {
+  "sys-patch-8369603c": {
    "nombre": "sys-patch",
    "tipo": "Sysmodule y overlay",
-   "version": "1.6.3.0",
+   "version": "1.6.3.1",
    "principal": "switch/.overlays/sys-patch-overlay.ovl",
-   "zip": "sys-patch-1d2b01f9.zip",
-   "bytes": 176058,
+   "zip": "sys-patch-8369603c.zip",
+   "bytes": 475229,
    "reinicio": true,
    "archivos": [
     [
      "atmosphere/contents/420000000000000B/exefs.nsp",
-     "cefe40ca",
-     50692,
+     "8c6d9ec9",
+     50857,
      0,
      ""
     ],
@@ -332,20 +319,20 @@
     ],
     [
      "switch/.overlays/sys-patch-overlay.ovl",
-     "124de521",
-     299064,
+     "ea50f246",
+     729148,
      0,
-     "1.6.3.0"
+     "1.6.3.1"
     ]
    ]
   },
-  "ultrahand-57110235": {
+  "ultrahand-4720fa7b": {
    "nombre": "Ultrahand",
    "tipo": "Menú de overlays",
    "version": "2.6.5",
    "principal": "switch/.overlays/ovlmenu.ovl",
-   "zip": "ultrahand-57110235.zip",
-   "bytes": 755361,
+   "zip": "ultrahand-4720fa7b.zip",
+   "bytes": 934655,
    "reinicio": true,
    "archivos": [
     [
@@ -378,15 +365,85 @@
     ],
     [
      "config/ultrahand/config.ini",
-     "ccf39c89",
-     62,
+     "b1027396",
+     101,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Amatista.ini",
+     "bdf6276a",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Ambar.ini",
+     "1c5e6330",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Bosque.ini",
+     "92aba71f",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Grafito.ini",
+     "74def9c2",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Lima.ini",
+     "18337ecc",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Miami.ini",
+     "79fc690f",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Neon.ini",
+     "6f5189cb",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Oscuro.ini",
+     "b3233569",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Rojo.ini",
+     "c7e44ee1",
+     3054,
+     1,
+     ""
+    ],
+    [
+     "config/ultrahand/themes/Verde OQB.ini",
+     "4ee6377c",
+     3054,
      1,
      ""
     ],
     [
      "switch/.overlays/ovlmenu.ovl",
-     "c16a8f88",
-     1175612,
+     "ff1fd78e",
+     1511484,
      0,
      "2.6.5"
     ],
@@ -399,288 +456,21 @@
     ]
    ]
   },
-  "noexes-f197e006": {
-   "nombre": "Noexes",
-   "tipo": "Sysmodule",
-   "version": "",
-   "principal": "",
-   "zip": "noexes-f197e006.zip",
-   "bytes": 94727,
-   "reinicio": true,
-   "archivos": [
-    [
-     "atmosphere/contents/054e4f4558454000/exefs.nsp",
-     "aa1402bb",
-     124309,
-     0,
-     ""
-    ],
-    [
-     "atmosphere/contents/054e4f4558454000/toolbox.json",
-     "3ef9d82c",
-     85,
-     0,
-     ""
-    ]
-   ]
-  },
-  "breeze-8aa59a94": {
-   "nombre": "Breeze",
-   "tipo": "Trucos",
-   "version": "beta129.06",
-   "principal": "switch/breeze/Breeze.nro",
-   "zip": "breeze-8aa59a94.zip",
-   "bytes": 7597900,
-   "reinicio": false,
-   "archivos": [
-    [
-     "atmosphere/contents/420000000000012B/exefs.nsp",
-     "23766302",
-     206020,
-     0,
-     ""
-    ],
-    [
-     "atmosphere/contents/420000000000012B/toolbox.json",
-     "06361c74",
-     104,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/.Breeze.nro.star",
-     "00000000",
-     0,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/054e4f4558454000_18.zip",
-     "cc806fae",
-     98669,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/Breeze.nro",
-     "8d7b9305",
-     8973786,
-     0,
-     "beta129.06"
-    ],
-    [
-     "switch/breeze/BreezeOptions.default",
-     "bc1790ca",
-     28434,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/alt_color.ini.template",
-     "0f746c12",
-     42,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/asm.txt",
-     "69ac7d15",
-     343,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/asm0.txt",
-     "ae011924",
-     52,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/asm1.txt",
-     "8df27d0e",
-     820,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/cheat_url_txt.template",
-     "785894c0",
-     94,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/config.ini.template",
-     "26ee8bc7",
-     1973,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/configs.zip",
-     "83fe926c",
-     1786,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/eazy_mode_buttons.default",
-     "5413f67e",
-     27030,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/gen2_19.zip",
-     "08268be4",
-     173677,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/gold 1M others 1000.txt",
-     "30b4ce67",
-     340,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/hbl.nsp",
-     "d765a7ed",
-     41655,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/hbmenu.nro",
-     "db537af0",
-     1665011,
-     0,
-     "3.5.1-2c53af5"
-    ],
-    [
-     "switch/breeze/home_daemon.zip",
-     "8d8bae4a",
-     523173,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/nitro.txt",
-     "972905d6",
-     807,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/override_config.zip",
-     "70416adf",
-     728,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile.zip",
-     "60531bb2",
-     32524,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile_18.zip",
-     "090ff743",
-     32525,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile_arm32.zip",
-     "6a82cd57",
-     32720,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile_arm32_18.zip",
-     "4772c2a7",
-     32545,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile_hbl.zip",
-     "b4a43667",
-     32525,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profile_hbl_18.zip",
-     "6e5b06a3",
-     32525,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/profilehbm.zip",
-     "14288ac1",
-     32814,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/qlaunch.zip",
-     "0cf0cf34",
-     159814,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/setptr.txt",
-     "86f9f123",
-     203,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/x30.txt",
-     "410d7b8f",
-     145,
-     0,
-     ""
-    ],
-    [
-     "switch/breeze/reeze/ftpexe.nro",
-     "92b376bb",
-     915653,
-     0,
-     "1.2.2"
-    ],
-    [
-     "switch/breeze/reeze/hbmenu.nro",
-     "7e5c4e99",
-     1501171,
-     0,
-     "3.4.0"
-    ]
-   ]
-  },
-  "breezehand-4fc170ed": {
+  "breezehand-81e5bd0a": {
    "nombre": "Breezehand",
    "tipo": "Overlay",
-   "version": "0.10.5",
+   "version": "0.10.6",
    "principal": "switch/.overlays/breezehand.ovl",
-   "zip": "breezehand-4fc170ed.zip",
-   "bytes": 921062,
+   "zip": "breezehand-81e5bd0a.zip",
+   "bytes": 914207,
    "reinicio": false,
    "archivos": [
     [
      "switch/.overlays/breezehand.ovl",
-     "03e24d45",
-     1916988,
+     "68ce3940",
+     1896508,
      0,
-     "0.10.5"
+     "0.10.6"
     ]
    ]
   },
@@ -716,13 +506,13 @@
     ]
    ]
   },
-  "nxthemes-f1a264b9": {
+  "nxthemes-435ca4b7": {
    "nombre": "NXThemes Installer",
    "tipo": "Temas",
    "version": "3.99.1",
    "principal": "switch/NXThemesInstaller.nro",
-   "zip": "nxthemes-f1a264b9.zip",
-   "bytes": 5452004,
+   "zip": "nxthemes-435ca4b7.zip",
+   "bytes": 5452279,
    "reinicio": false,
    "archivos": [
     [
@@ -791,6 +581,13 @@
     [
      "themes/systemPatches/6A9C94CDD7D065A95C081AAB947236D16045088D000000000000000000000000.ips",
      "cc3a1e8d",
+     19,
+     0,
+     ""
+    ],
+    [
+     "themes/systemPatches/6CEB80BBEF9CE2E91B6C135B0635816FE2CE4188000000000000000000000000.ips",
+     "28926249",
      19,
      0,
      ""
@@ -938,24 +735,6 @@
     ]
    ]
   },
-  "appstore-539ab19e": {
-   "nombre": "Homebrew App Store",
-   "tipo": "Tienda",
-   "version": "2.3.2",
-   "principal": "switch/appstore/appstore.nro",
-   "zip": "appstore-539ab19e.zip",
-   "bytes": 12555341,
-   "reinicio": false,
-   "archivos": [
-    [
-     "switch/appstore/appstore.nro",
-     "6010d0e0",
-     24134184,
-     0,
-     "2.3.2"
-    ]
-   ]
-  },
   "quickntp-20537488": {
    "nombre": "QuickNTP",
    "tipo": "Overlay",
@@ -1006,24 +785,6 @@
     ]
    ]
   },
-  "fpslocker-b3fb593f": {
-   "nombre": "FPSLocker",
-   "tipo": "Overlay",
-   "version": "3.5.1",
-   "principal": "switch/.overlays/FPSLocker.ovl",
-   "zip": "fpslocker-b3fb593f.zip",
-   "bytes": 702633,
-   "reinicio": false,
-   "archivos": [
-    [
-     "switch/.overlays/FPSLocker.ovl",
-     "55b7375e",
-     1486904,
-     0,
-     "3.5.1"
-    ]
-   ]
-  },
   "ovl-sysmodules-6ec94c3d": {
    "nombre": "Sysmodules (overlay)",
    "tipo": "Overlay",
@@ -1041,25 +802,6 @@
      "1.5.3"
     ]
    ]
-  },
-  "akira-e69bdb14": {
-   "nombre": "Akira",
-   "tipo": "App",
-   "version": "1.0.8",
-   "principal": "switch/akira.nro",
-   "zip": "akira-e69bdb14.zip",
-   "bytes": 11914590,
-   "reinicio": false,
-   "archivos": [
-    [
-     "switch/akira.nro",
-     "235b79d1",
-     24559768,
-     0,
-     "1.0.8"
-    ]
-   ],
-   "catalogo": "https://github.com/chiaki-ng/akira/releases/latest/download/akira.nro"
   },
   "jksv-6ff12ae8": {
    "nombre": "JKSV BACÁN",
@@ -1080,25 +822,6 @@
    ],
    "catalogo": "https://github.com/ohquebacan/JKSV-BACAN/releases/latest/download/JKSV.nro"
   },
-  "checkpoint-7675064d": {
-   "nombre": "Checkpoint",
-   "tipo": "Partidas",
-   "version": "5.3.0",
-   "principal": "switch/Checkpoint.nro",
-   "zip": "checkpoint-7675064d.zip",
-   "bytes": 2421780,
-   "reinicio": false,
-   "archivos": [
-    [
-     "switch/Checkpoint.nro",
-     "2eccc3d6",
-     5047633,
-     0,
-     "5.3.0"
-    ]
-   ],
-   "catalogo": "https://github.com/BernardoGiordano/Checkpoint/releases/latest/download/Checkpoint.nro"
-  },
   "linkalho-4a4bba46": {
    "nombre": "Linkalho",
    "tipo": "App",
@@ -1117,21 +840,21 @@
     ]
    ]
   },
-  "themezer-7643be28": {
+  "themezer-10540e05": {
    "nombre": "Themezer-NX",
    "tipo": "Temas",
-   "version": "4.0.0",
+   "version": "4.0.3",
    "principal": "switch/themezer-nx.nro",
-   "zip": "themezer-7643be28.zip",
-   "bytes": 9558794,
+   "zip": "themezer-10540e05.zip",
+   "bytes": 9564431,
    "reinicio": false,
    "archivos": [
     [
      "switch/themezer-nx.nro",
-     "d2ffc57b",
-     16388012,
+     "94166723",
+     16393756,
      0,
-     "4.0.0"
+     "4.0.3"
     ]
    ]
   },
@@ -1258,24 +981,6 @@
      225189,
      0,
      "1.0.0"
-    ]
-   ]
-  },
-  "reset-parental-bd0feea0": {
-   "nombre": "Reset Parental Controls",
-   "tipo": "Sistema",
-   "version": "1.2.1",
-   "principal": "switch/reset_parental_controls.nro",
-   "zip": "reset-parental-bd0feea0.zip",
-   "bytes": 3903509,
-   "reinicio": false,
-   "archivos": [
-    [
-     "switch/reset_parental_controls.nro",
-     "ac9c5608",
-     10185654,
-     0,
-     "1.2.1"
     ]
    ]
   },
@@ -1466,13 +1171,13 @@
    ],
    "catalogo": "https://github.com/Horizon-OC/Horizon-OC/releases/latest/download/dist_ext.zip"
   },
-  "saltynx-4aca4277": {
+  "saltynx-97b0768a": {
    "nombre": "SaltyNX",
    "tipo": "Sysmodule",
    "version": "",
    "principal": "",
-   "zip": "saltynx-4aca4277.zip",
-   "bytes": 253240,
+   "zip": "saltynx-97b0768a.zip",
+   "bytes": 253828,
    "reinicio": true,
    "archivos": [
     [
@@ -1491,22 +1196,22 @@
     ],
     [
      "SaltySD/saltynx_bootstrap32.elf",
-     "c15cad06",
+     "4f22de45",
      5704,
      0,
      ""
     ],
     [
      "SaltySD/saltynx_core.elf",
-     "1af824b5",
+     "0150ee51",
      199528,
      0,
      ""
     ],
     [
      "SaltySD/saltynx_core32.elf",
-     "dce1bcfc",
-     170752,
+     "ca31a9dc",
+     174848,
      0,
      ""
     ],
@@ -1519,14 +1224,14 @@
     ],
     [
      "atmosphere/contents/0000000000534C56/exefs.nsp",
-     "eefb3f14",
-     92152,
+     "9b6bd08b",
+     92158,
      0,
      ""
     ],
     [
      "atmosphere/contents/0000000000534C56/toolbox.json",
-     "b3a6e5d1",
+     "8ec6cc61",
      110,
      0,
      ""
@@ -1540,6 +1245,24 @@
     ]
    ],
    "catalogo": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip"
+  },
+  "fpslocker-b3fb593f": {
+   "nombre": "FPSLocker",
+   "tipo": "Overlay",
+   "version": "3.5.1",
+   "principal": "switch/.overlays/FPSLocker.ovl",
+   "zip": "fpslocker-b3fb593f.zip",
+   "bytes": 702633,
+   "reinicio": false,
+   "archivos": [
+    [
+     "switch/.overlays/FPSLocker.ovl",
+     "55b7375e",
+     1486904,
+     0,
+     "3.5.1"
+    ]
+   ]
   },
   "reversenx-rt-d484a062": {
    "nombre": "ReverseNX-RT",
@@ -1597,21 +1320,21 @@
     ]
    ]
   },
-  "benchmark-toolbox-86e28e53": {
+  "benchmark-toolbox-1a989e39": {
    "nombre": "Benchmark Toolbox",
    "tipo": "Rendimiento",
-   "version": "2.0.0",
+   "version": "3.0.0",
    "principal": "switch/Benchmark-Toolbox.nro",
-   "zip": "benchmark-toolbox-86e28e53.zip",
-   "bytes": 6815479,
+   "zip": "benchmark-toolbox-1a989e39.zip",
+   "bytes": 6837416,
    "reinicio": false,
    "archivos": [
     [
      "switch/Benchmark-Toolbox.nro",
-     "9849e30a",
-     11505145,
+     "bedcfa23",
+     11553961,
      0,
-     "2.0.0"
+     "3.0.0"
     ]
    ]
   }
