@@ -308,6 +308,8 @@
         "Remember Me (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip",
         "WWE All Stars (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
         "WWE All Stars (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip",
+        "WWE All Stars (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/WAES.zip",
+        "WWE All Stars (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/WAEN.zip",
         "Warhammer 40,000: Space Marine (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip",
         "Warhammer 40,000: Space Marine (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip",
         "Warhammer 40,000: Space Marine (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/SN3.zip",
@@ -7846,12 +7848,37 @@
         "WWE All Stars": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WAES.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WAEN.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
             "creditos": "Kabba536",
             "version": "0.1.0",
-            "actualizado": "2026-12-19"
+            "actualizado": "2026-12-26",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/WAES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/WAEN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ]
         },
         "AstroDX": {
             "partes": [
@@ -9997,6 +10024,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/RE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/remember-me-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WAES.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WAEN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-all-stars-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SN-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SN3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/warhammer-40000-space-marine-portada.jpg",
@@ -11056,11 +11085,35 @@
         "WWE All Stars": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WAES.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WA-2.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/WAES.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/WAEN.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "creditos": "Kabba536",
             "version": "0.1.0",
-            "actualizado": "2026-12-19"
+            "actualizado": "2026-12-26"
         },
         "Warhammer 40,000: Space Marine": {
             "partes": [
