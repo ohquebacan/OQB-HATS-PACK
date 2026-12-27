@@ -208,6 +208,10 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "The Amazing Spider-Man 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
+        "The Amazing Spider-Man 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip",
+        "The Amazing Spider-Man 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip",
+        "The Amazing Spider-Man 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TS2-4.zip",
         "Mafia II (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip",
         "Mafia II (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip",
         "Mafia II (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip",
@@ -8121,6 +8125,18 @@
             "creditos": "Zumoly",
             "version": "0.1.28",
             "actualizado": "2026-12-26"
+        },
+        "The Amazing Spider-Man 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+            "creditos": "DnD",
+            "version": "1.0.0",
+            "actualizado": "2026-12-27"
         }
     },
     "ports_cambios": {
@@ -9839,6 +9855,10 @@
             "Spider-Man: Web of Shadows": {
                 "genero": "Acción",
                 "saga": "Spider-Man"
+            },
+            "The Amazing Spider-Man 2": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
             }
         }
     },
@@ -10089,6 +10109,10 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TS2-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
@@ -10797,6 +10821,17 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "The Amazing Spider-Man 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TS2-4.zip"
+            ],
+            "creditos": "DnD",
+            "version": "1.0.0",
+            "actualizado": "2026-12-27"
+        },
         "Mafia II": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip",
