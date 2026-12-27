@@ -833,6 +833,9 @@
         "The Simpsons: The Game (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
         "The Simpsons: The Game (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
         "The Simpsons: The Game (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip",
+        "The Simpsons: The Game (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip",
+        "The Simpsons: The Game (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip",
+        "The Simpsons: The Game (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/SGI.zip",
         "The Simpsons: Hit & Run": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip",
         "Sonic and Sega All Stars Racing": "https://github.com/erobles546/apps/releases/download/new/SAR.zip",
         "Mass Effect": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip",
@@ -3269,11 +3272,40 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SGI.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
             "creditos": "Rodrigo Ferreira (R-drg)",
-            "version": "1.0.1"
+            "version": "1.0.1",
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SGI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
+            ],
+            "actualizado": "2026-12-27"
         },
         "Fallout 1": {
             "partes": [
@@ -10734,6 +10766,9 @@
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SGI.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-simpsons-game.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SIMPSONSHAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/simpsons-hit-and-run-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SAR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-sega-all-stars-racing-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MASSEFFECT.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mass-effect-portada.jpg",
@@ -16080,10 +16115,38 @@
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
                 "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
+                "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TS-PARTE-3.zip"
+                    ]
+                },
+                {
+                    "nombre": "Español",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SGE-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/SGE-2.zip"
+                    ],
+                    "grupo": "Idioma"
+                },
+                {
+                    "nombre": "Inglés",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/SGI.zip"
+                    ],
+                    "grupo": "Idioma"
+                }
             ],
             "creditos": "Rodrigo Ferreira (R-drg)",
-            "version": "1.0.1"
+            "version": "1.0.1",
+            "actualizado": "2026-12-27"
         },
         "The Simpsons: Hit & Run": {
             "partes": [
