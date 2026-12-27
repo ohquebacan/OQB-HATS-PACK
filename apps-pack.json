@@ -8,7 +8,7 @@
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
    "sys-patch-8369603c",
-   "ultrahand-4720fa7b",
+   "ultrahand-47932fb2",
    "breezehand-81e5bd0a",
    "edizon-70381fc2",
    "nxthemes-435ca4b7",
@@ -35,7 +35,7 @@
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
    "sys-patch-8369603c",
-   "ultrahand-4720fa7b",
+   "ultrahand-47932fb2",
    "breezehand-81e5bd0a",
    "edizon-70381fc2",
    "nxthemes-435ca4b7",
@@ -326,13 +326,13 @@
     ]
    ]
   },
-  "ultrahand-4720fa7b": {
+  "ultrahand-47932fb2": {
    "nombre": "Ultrahand",
    "tipo": "Menú de overlays",
-   "version": "2.6.5",
+   "version": "2.6.5-2",
    "principal": "switch/.overlays/ovlmenu.ovl",
-   "zip": "ultrahand-4720fa7b.zip",
-   "bytes": 934655,
+   "zip": "ultrahand-47932fb2.zip",
+   "bytes": 941408,
    "reinicio": true,
    "archivos": [
     [
@@ -442,10 +442,10 @@
     ],
     [
      "switch/.overlays/ovlmenu.ovl",
-     "ff1fd78e",
-     1511484,
+     "2b562202",
+     1527868,
      0,
-     "2.6.5"
+     "2.6.5-2"
     ],
     [
      "switch/Ultrahand-Reload/Ultrahand-Reload.nro",
