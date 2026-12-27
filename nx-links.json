@@ -208,6 +208,12 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Max Payne 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip",
+        "Max Payne 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip",
+        "Max Payne 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip",
+        "Max Payne 3 (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-4.zip",
+        "True Crime: New York City": "https://github.com/erobles546/apps/releases/download/new/TCN.zip",
+        "New Poké Pinball Ruby & Sapphire": "https://github.com/erobles546/apps/releases/download/new/PPR.zip",
         "Beachhead 2002": "https://github.com/erobles546/apps/releases/download/new/BH2.zip",
         "Quake III Arena": "https://github.com/erobles546/apps/releases/download/new/Q3N.zip",
         "Freekstyle": "https://github.com/erobles546/apps/releases/download/new/FKS.zip",
@@ -8053,6 +8059,36 @@
             "creditos": "Bonano",
             "version": "1.0",
             "actualizado": "2026-12-25"
+        },
+        "Max Payne 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+            "creditos": "maafeu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-26"
+        },
+        "True Crime: New York City": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TCN.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/true-crime-nyc-portada.jpg",
+            "creditos": "homebrew",
+            "version": "0.1.1",
+            "actualizado": "2026-12-26"
+        },
+        "New Poké Pinball Ruby & Sapphire": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PPR.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/new-poke-pinball-ruby-sapphire-portada.jpg",
+            "creditos": "ZallaxDev",
+            "version": "2.0.1",
+            "actualizado": "2026-12-26"
         }
     },
     "ports_cambios": {
@@ -9754,6 +9790,16 @@
             },
             "Beachhead 2002": {
                 "genero": "Disparos"
+            },
+            "Max Payne 3": {
+                "genero": "Disparos"
+            },
+            "True Crime: New York City": {
+                "genero": "Acción"
+            },
+            "New Poké Pinball Ruby & Sapphire": {
+                "genero": "Puzles y casuales",
+                "saga": "Pokémon"
             }
         }
     },
@@ -10004,6 +10050,12 @@
         }
     ],
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TCN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/true-crime-nyc-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PPR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/new-poke-pinball-ruby-sapphire-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BH2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/beachhead-2002-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/Q3N.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/quake-iii-arena-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FKS.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/freekstyle-portada.jpg",
@@ -10698,6 +10750,33 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Max Payne 3": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-4.zip"
+            ],
+            "creditos": "maafeu",
+            "version": "0.1.0",
+            "actualizado": "2026-12-26"
+        },
+        "True Crime: New York City": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TCN.zip"
+            ],
+            "creditos": "homebrew",
+            "version": "0.1.1",
+            "actualizado": "2026-12-26"
+        },
+        "New Poké Pinball Ruby & Sapphire": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PPR.zip"
+            ],
+            "creditos": "ZallaxDev",
+            "version": "2.0.1",
+            "actualizado": "2026-12-26"
+        },
         "Beachhead 2002": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/BH2.zip"
