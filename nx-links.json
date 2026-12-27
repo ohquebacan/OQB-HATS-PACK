@@ -378,7 +378,7 @@
         "TLOZ: Ocarina of Time Remake (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/OGD.zip",
-        "TLOZ: Ocarina of Time Remake (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/OGD.nsp",
+        "TLOZ: Ocarina of Time Remake (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp",
         "Jak and Daxter: The Precursor Legacy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip",
         "Jak II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
         "Jak II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
@@ -7708,7 +7708,7 @@
                 "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
                 "https://github.com/erobles546/apps/releases/download/new/OGD.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
             "creditos": "sthifen y gonplop (Ounce2NX)",
@@ -10353,7 +10353,7 @@
         "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/OGD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/OGD.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
@@ -11642,7 +11642,7 @@
                 "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
                 "https://github.com/erobles546/apps/releases/download/new/OGD.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp"
             ],
             "destacado": true,
             "creditos": "sthifen y gonplop (Ounce2NX)",
