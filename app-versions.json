@@ -813,6 +813,70 @@
         "revisado": 6,
         "icono": "f7d69cba4545.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": {
+        "fecha": "2026-12-27T05:17:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm2-nx/re_tasm2-nx.nro",
+            "/switch/re_tasm2-nx/cache/vfs_index_game_root.bin",
+            "/switch/re_tasm2-nx/dlc/C9A91D71A2714D512C9DBB0F495D54FD4C7811C241"
+        ],
+        "bytes": 1694929672,
+        "descomprimido": 1808237647,
+        "icono": "bc459af04318.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fd6d4a59a814.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip": {
+        "fecha": "2026-12-27T05:19:37Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm2-nx/game_root/Data/Bombs_03.pkz",
+            "/switch/re_tasm2-nx/game_root/Data/Bombs_06.pkz",
+            "/switch/re_tasm2-nx/game_root/Data/Bombs_07.pkz"
+        ],
+        "bytes": 1463058257,
+        "descomprimido": 1808237904,
+        "icono": "bc459af04318.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fd6d4a59a814.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip": {
+        "fecha": "2026-12-27T05:22:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm2-nx/dlc/1FFA57D1B3A2C16451176769748B273BE31ED94641",
+            "/switch/re_tasm2-nx/game_root/Data/BaseAudio.pkz",
+            "/switch/re_tasm2-nx/game_root/Data/BaseGameplay.pkz"
+        ],
+        "bytes": 1784061317,
+        "descomprimido": 1808237600,
+        "icono": "bc459af04318.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fd6d4a59a814.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TS2-4.zip": {
+        "fecha": "2026-12-27T05:25:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/re_tasm2-nx/deko3d_shaders.bin",
+            "/switch/re_tasm2-nx/dlc/43429C0AAC30E01F307726D6202DC7B941647A7F41",
+            "/switch/re_tasm2-nx/game_root/Data/BaseCity.pkz"
+        ],
+        "bytes": 1767570054,
+        "descomprimido": 1808238790,
+        "icono": "bc459af04318.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fd6d4a59a814.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip": {
         "fecha": "2026-12-27T04:24:03Z",
         "version": "new",
