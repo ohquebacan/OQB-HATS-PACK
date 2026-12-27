@@ -824,6 +824,134 @@
         "revisado": 6,
         "icono": "802c7a5b5b8b.jpg"
     },
+    "https://github.com/erobles546/apps/releases/download/new/MGZ.zip": {
+        "fecha": "2026-12-27T09:15:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mgsgz-nx/mgsgz-nx.nro",
+            "/switch/mgsgz-nx/deko3d_glsl.bin",
+            "/switch/mgsgz-nx/deko3d_shaders.bin"
+        ],
+        "bytes": 1601225200,
+        "descomprimido": 1770984419,
+        "icono": "2cbced5f22e5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgsv-ground-zeroes.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1b224c7e2786.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip": {
+        "fecha": "2026-12-27T09:20:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/tlou-nx.nro",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/hom-intro.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/lak-get-medicine.bsf"
+        ],
+        "bytes": 3577655793,
+        "descomprimido": 3947610154,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip": {
+        "fecha": "2026-12-27T09:23:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/bin.psarc.lz4b",
+            "/switch/tlou-nx/game/build/ps4/main/core.psarc.lz4b",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/bil-get-guns.bsf"
+        ],
+        "bytes": 3792792034,
+        "descomprimido": 3939526407,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip": {
+        "fecha": "2026-12-27T09:26:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/banks.txt",
+            "/switch/tlou-nx/game/build/ps4/main/chunks.txt",
+            "/switch/tlou-nx/game/build/ps4/main/gallery1.psarc.lz4b"
+        ],
+        "bytes": 3697154344,
+        "descomprimido": 3939526405,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip": {
+        "fecha": "2026-12-27T09:30:37Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/movie1/hun-ellie-rifle.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/hun-overlook-camp.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/lak-ellie-captured-joel-alive-japan.bsf"
+        ],
+        "bytes": 3652473115,
+        "descomprimido": 3939528395,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip": {
+        "fecha": "2026-12-27T09:33:59Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/movie1/bil-enter-safehouse.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/lak-kill-david-titles.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/mal-dlc-intro.bsf"
+        ],
+        "bytes": 3742395094,
+        "descomprimido": 3949475010,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip": {
+        "fecha": "2026-12-27T09:37:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/common.psarc.lz4b",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/end-credits-commentary.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/end-credits.bsf"
+        ],
+        "bytes": 3729015840,
+        "descomprimido": 3942271956,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip": {
+        "fecha": "2026-12-27T09:41:04Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/movie1/bil-find-truck.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/grounded-bts.bsf",
+            "/switch/tlou-nx/game/build/ps4/main/movie1/hun-ellie-gun.bsf"
+        ],
+        "bytes": 3723453963,
+        "descomprimido": 3940193087,
+        "icono": "4724529d031b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6ed88e10cd41.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": {
         "fecha": "2026-12-27T05:17:15Z",
         "version": "new",
