@@ -54,6 +54,7 @@ GRUPOS = [
     ("ultrahand", "Ultrahand", "Menú de overlays", True,
      ["switch/.overlays/ovlmenu.ovl", "atmosphere/contents/420000000007E51A/", "atmosphere/contents/420000000007E51B/",
       "config/ultrahand/", "switch/Ultrahand-Reload/"], "switch/.overlays/ovlmenu.ovl"),
+    ("perfiles-oqb", "Perfiles OQB Horizon OC", "Paquete de Ultrahand", False, ["switch/.packages/Perfiles OQB/"]),
     ("noexes", "Noexes", "Sysmodule", True, ["atmosphere/contents/054e4f4558454000/"]),
     ("breeze", "Breeze", "Trucos", False, ["switch/breeze/", "atmosphere/contents/420000000000012B/"], "switch/breeze/Breeze.nro"),
     ("breezehand", "Breezehand", "Overlay", False, ["switch/.overlays/breezehand.ovl"]),

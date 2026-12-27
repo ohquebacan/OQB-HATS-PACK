@@ -115,7 +115,8 @@
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip",
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro",
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp",
-        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip",
+        "Perfiles OQB Horizon OC": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip"
     },
     "apps_emuladores": {
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
@@ -168,7 +169,8 @@
         "NX-MCP (control con IA)": "https://github.com/CompSciOrBust/NX-MCP/releases/latest/download/launcher.nro",
         "TrophyNX (logros)": "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip",
         "Greeny (logros)": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.4/greeny-1.0.4.zip",
-        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip",
+        "Perfiles OQB Horizon OC": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip"
     },
     "apps_instaladores": {
         "PipenSX": "https://github.com/i3sey/pipensx/releases/latest/download/pipensx.nro",
@@ -887,7 +889,8 @@
         "SpotiBacán (Spotify, con descargas)": "https://github.com/ohquebacan/SpotiBacan-NX/releases/latest/download/SpotiBacan.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
         "90DNS Setter (OQB)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OQB-90DNS.nro",
-        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip"
+        "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip",
+        "Perfiles OQB Horizon OC": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip"
     },
     "cfws_detalle": {
         "OQB HATS PACK 23.6 · AMS 1.12.3": {
@@ -979,7 +982,8 @@
         "Tinfoil (20.0)": "Instala juegos desde la SD, un disco USB o la red. Queda como app en el menú HOME. Esta versión no se actualiza desde aquí.",
         "HBmenu (acceso en el menú HOME)": "Pone en el menú HOME un acceso al menú de homebrew (hbmenu.nro), para abrirlo en modo completo sin entrar por el Álbum. Necesita el hbmenu.nro del pack en la raíz de la SD.",
         "Reset Parental Controls (quitar el control parental)": "Quita el control parental cuando olvidaste el PIN. Ábrela en la consola donde está puesto.",
-        "Ultrahand OQB": "El menú de overlays con nuestro diseño: ves el juego abierto con su CPU, GPU y RAM, y cambias brillo, volumen o apagas la consola sin salir del juego. Trae 10 temas de color. Necesita tener Ultrahand instalado (viene en el pack); no borra tus ajustes. Basado en Ultrahand Overlay de ppkantorski."
+        "Ultrahand OQB": "El menú de overlays con nuestro diseño: ves el juego abierto con su CPU, GPU y RAM, y cambias brillo, volumen o apagas la consola sin salir del juego. Trae 10 temas de color. Necesita tener Ultrahand instalado (viene en el pack); no borra tus ajustes. Basado en Ultrahand Overlay de ppkantorski.",
+        "Perfiles OQB Horizon OC": "Elige la velocidad de cada juego desde Ultrahand: Ahorro, Equilibrado, Rendimiento o Normal. Se guarda para ese juego y se aplica al momento. Necesita Horizon-OC 2.6.1 o más nuevo y se ve mejor con Ultrahand OQB. No toca el voltaje. Rendimiento calienta más y gasta más batería."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -1077,6 +1081,7 @@
                     "ReverseNX-RT (2.2.1+r1)",
                     "SaltyNX-Tool",
                     "Horizon-OC",
+                    "Perfiles OQB Horizon OC",
                     "Fizeau (2.8.3)"
                 ]
             },
@@ -10103,6 +10108,7 @@
                 "SaltyNX-Tool",
                 "ReverseNX-RT (2.2.1+r1)",
                 "Horizon-OC",
+                "Perfiles OQB Horizon OC",
                 "Fizeau (2.8.3)"
             ]
         },

@@ -8,7 +8,7 @@
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
    "sys-patch-8369603c",
-   "ultrahand-47932fb2",
+   "ultrahand-c582c7b9",
    "breezehand-81e5bd0a",
    "edizon-70381fc2",
    "nxthemes-435ca4b7",
@@ -35,7 +35,8 @@
    "emuiibo-c7afd7a9",
    "missioncontrol-c40717ed",
    "sys-patch-8369603c",
-   "ultrahand-47932fb2",
+   "ultrahand-c582c7b9",
+   "perfiles-oqb-e35ef4fa",
    "breezehand-81e5bd0a",
    "edizon-70381fc2",
    "nxthemes-435ca4b7",
@@ -326,13 +327,13 @@
     ]
    ]
   },
-  "ultrahand-47932fb2": {
+  "ultrahand-c582c7b9": {
    "nombre": "Ultrahand",
    "tipo": "Menú de overlays",
-   "version": "2.6.5-2",
+   "version": "2.6.5-3",
    "principal": "switch/.overlays/ovlmenu.ovl",
-   "zip": "ultrahand-47932fb2.zip",
-   "bytes": 941408,
+   "zip": "ultrahand-c582c7b9.zip",
+   "bytes": 944508,
    "reinicio": true,
    "archivos": [
     [
@@ -442,10 +443,10 @@
     ],
     [
      "switch/.overlays/ovlmenu.ovl",
-     "2b562202",
-     1527868,
+     "c680bf21",
+     1531964,
      0,
-     "2.6.5-2"
+     "2.6.5-3"
     ],
     [
      "switch/Ultrahand-Reload/Ultrahand-Reload.nro",
@@ -453,6 +454,38 @@
      90906,
      0,
      "1.0.1"
+    ]
+   ]
+  },
+  "perfiles-oqb-e35ef4fa": {
+   "nombre": "Perfiles OQB Horizon OC",
+   "tipo": "Paquete de Ultrahand",
+   "version": "",
+   "principal": "",
+   "zip": "perfiles-oqb-e35ef4fa.zip",
+   "bytes": 3196,
+   "reinicio": false,
+   "archivos": [
+    [
+     "switch/.packages/Perfiles OQB/package.ini",
+     "719ba4f1",
+     5801,
+     0,
+     ""
+    ],
+    [
+     "switch/.packages/Perfiles OQB/ordenes.ini",
+     "f9035bea",
+     3425,
+     0,
+     ""
+    ],
+    [
+     "switch/.packages/Perfiles OQB/lang/en.json",
+     "9e8a1bb8",
+     1418,
+     0,
+     ""
     ]
    ]
   },
