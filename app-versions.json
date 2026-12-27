@@ -583,8 +583,8 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip": {
-        "fecha": "2026-12-25T03:20:05Z",
-        "version": "v1.0.8",
+        "fecha": "2026-12-27T04:50:40Z",
+        "version": "v1.0.9",
         "nros": [
             {
                 "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
@@ -623,17 +623,17 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro": {
-        "fecha": "2026-12-25T03:19:48Z",
-        "version": "v1.0.8",
+        "fecha": "2026-12-27T04:43:26Z",
+        "version": "v1.0.9",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro": {
-        "fecha": "2026-12-25T03:19:53Z",
-        "version": "v1.0.8",
+        "fecha": "2026-12-27T04:46:30Z",
+        "version": "v1.0.9",
         "nro_version": "1.2.0",
-        "icono": "b06cc081f22c.jpg",
+        "icono": "cbb6e9e623c3.jpg",
         "revisado": 6
     },
     "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro": {
@@ -812,6 +812,134 @@
         ],
         "revisado": 6,
         "icono": "f7d69cba4545.jpg"
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip": {
+        "fecha": "2026-12-27T04:24:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mf2_nx/mf2_nx_o3_lto.nro",
+            "/switch/mf2_nx/assets/EDIT/games/Menu_Carcyclopedia.bin",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1.dds"
+        ],
+        "bytes": 1705515907,
+        "descomprimido": 1794766969,
+        "icono": "b693dc983cbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9b641feeddb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip": {
+        "fecha": "2026-12-27T04:26:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mf2_nx/assets/AvatarAssetPack",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1_Italian.dds",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText2_Czech.dds"
+        ],
+        "bytes": 1738852001,
+        "descomprimido": 1794766979,
+        "icono": "b693dc983cbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9b641feeddb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip": {
+        "fecha": "2026-12-27T04:29:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1_French.dds",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1_Spanish.dds",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText2_Italian.dds"
+        ],
+        "bytes": 1743602330,
+        "descomprimido": 1794766989,
+        "icono": "b693dc983cbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9b641feeddb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MF2-4.zip": {
+        "fecha": "2026-12-27T04:32:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mf2_nx/assets/$SystemUpdate/system.manifest",
+            "/switch/mf2_nx/assets/EDIT/games/FirstCity.bin",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1_German.dds"
+        ],
+        "bytes": 1743095172,
+        "descomprimido": 1794766979,
+        "icono": "b693dc983cbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9b641feeddb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MF2-5.zip": {
+        "fecha": "2026-12-27T04:35:16Z",
+        "version": "new",
+        "marcas": [
+            "/switch/mf2_nx/assets/$SystemUpdate/su20076000_00000000",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreen.dds",
+            "/switch/mf2_nx/assets/EDIT/maps/loading/LoadingScreenText1_Czech.dds"
+        ],
+        "bytes": 1744603706,
+        "descomprimido": 1794766977,
+        "icono": "b693dc983cbd.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a9b641feeddb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WOS-1.zip": {
+        "fecha": "2026-12-27T04:37:48Z",
+        "version": "new",
+        "marcas": [
+            "/switch/smwos-nx/smwos-nx.nro",
+            "/switch/smwos-nx/game_root/amalga.toc",
+            "/switch/smwos-nx/game_root/default.xex"
+        ],
+        "bytes": 1802982740,
+        "descomprimido": 1883816731,
+        "icono": "91aa394d33aa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c2e541008cfe.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WOS-2.zip": {
+        "fecha": "2026-12-27T04:40:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/smwos-nx/game_root/movies/Black_03.bik",
+            "/switch/smwos-nx/game_root/movies/Red_01.bik",
+            "/switch/smwos-nx/game_root/movies/Red_02.bik"
+        ],
+        "bytes": 1682722111,
+        "descomprimido": 1883810590,
+        "icono": "91aa394d33aa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c2e541008cfe.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WOS-3.zip": {
+        "fecha": "2026-12-27T04:43:18Z",
+        "version": "new",
+        "marcas": [
+            "/switch/smwos-nx/game_root/game_shared.ini",
+            "/switch/smwos-nx/game_root/movies/ALLIES_BLACK_CAT.bik",
+            "/switch/smwos-nx/game_root/movies/ALLIES_ELECTRO.bik"
+        ],
+        "bytes": 1845190376,
+        "descomprimido": 1883809504,
+        "icono": "91aa394d33aa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c2e541008cfe.jpg",
+        "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip": {
         "fecha": "2026-12-27T03:12:44Z",
