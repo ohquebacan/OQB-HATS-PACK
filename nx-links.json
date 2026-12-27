@@ -208,6 +208,14 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Mafia II (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip",
+        "Mafia II (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip",
+        "Mafia II (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip",
+        "Mafia II (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/MF2-4.zip",
+        "Mafia II (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/MF2-5.zip",
+        "Spider-Man: Web of Shadows (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/WOS-1.zip",
+        "Spider-Man: Web of Shadows (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/WOS-2.zip",
+        "Spider-Man: Web of Shadows (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/WOS-3.zip",
         "Max Payne 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip",
         "Max Payne 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip",
         "Max Payne 3 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip",
@@ -8089,6 +8097,30 @@
             "creditos": "ZallaxDev",
             "version": "2.0.1",
             "actualizado": "2026-12-26"
+        },
+        "Mafia II": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+            "creditos": "recomp-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-26"
+        },
+        "Spider-Man: Web of Shadows": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/WOS-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WOS-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WOS-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+            "creditos": "Zumoly",
+            "version": "0.1.28",
+            "actualizado": "2026-12-26"
         }
     },
     "ports_cambios": {
@@ -9800,6 +9832,13 @@
             "New Poké Pinball Ruby & Sapphire": {
                 "genero": "Puzles y casuales",
                 "saga": "Pokémon"
+            },
+            "Mafia II": {
+                "genero": "Acción"
+            },
+            "Spider-Man: Web of Shadows": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
             }
         }
     },
@@ -10050,6 +10089,14 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MF2-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MF2-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mafia-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WOS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WOS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/WOS-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-web-of-shadows-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
@@ -10750,6 +10797,28 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Mafia II": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MF2-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MF2-5.zip"
+            ],
+            "creditos": "recomp-nx",
+            "version": "0.1.0",
+            "actualizado": "2026-12-26"
+        },
+        "Spider-Man: Web of Shadows": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/WOS-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WOS-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/WOS-3.zip"
+            ],
+            "creditos": "Zumoly",
+            "version": "0.1.28",
+            "actualizado": "2026-12-26"
+        },
         "Max Payne 3": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip",
