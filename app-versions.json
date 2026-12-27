@@ -637,9 +637,9 @@
         "revisado": 6
     },
     "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro": {
-        "fecha": "2026-12-26T21:57:00Z",
-        "version": "v0.9.17",
-        "nro_version": "0.9.17",
+        "fecha": "2026-12-26T23:08:31Z",
+        "version": "v0.9.18",
+        "nro_version": "0.9.18",
         "icono": "2e5e682b275a.jpg",
         "revisado": 6
     },
@@ -768,12 +768,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-25T22:48:11Z",
-        "version": "v0.58.1",
+        "fecha": "2026-12-27T01:23:24Z",
+        "version": "v0.58.2",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.58.1"
+                "version": "0.58.2"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
@@ -812,6 +812,102 @@
         ],
         "revisado": 6,
         "icono": "f7d69cba4545.jpg"
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-1.zip": {
+        "fecha": "2026-12-27T03:12:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/MPayne3/MPayne3.nro",
+            "/switch/MPayne3/LICENSES.txt",
+            "/switch/MPayne3/deko3d_glsl.bin"
+        ],
+        "bytes": 3385404929,
+        "descomprimido": 4031019421,
+        "icono": "bcf4288c5d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b9794e040c24.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-2.zip": {
+        "fecha": "2026-12-27T03:14:55Z",
+        "version": "",
+        "marcas": [
+            "/switch/MPayne3/deko3d_shaders.bin",
+            "/switch/MPayne3/disc2/audio_amb.rpf",
+            "/switch/MPayne3/disc2/common/data/pt/paynethresholds_mp.rpf"
+        ],
+        "bytes": 3647177755,
+        "descomprimido": 4031021548,
+        "icono": "bcf4288c5d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b9794e040c24.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-3.zip": {
+        "fecha": "2026-12-27T03:16:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/MPayne3/disc2/audio_cut.rpf",
+            "/switch/MPayne3/disc2/audio_mus.rpf",
+            "/switch/MPayne3/disc2/audio_str.rpf"
+        ],
+        "bytes": 3757515806,
+        "descomprimido": 4031019688,
+        "icono": "bcf4288c5d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b9794e040c24.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MP3-4.zip": {
+        "fecha": "2026-12-27T03:18:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/MPayne3/disc2/common/disc2.txt",
+            "/switch/MPayne3/disc2/common/movies/death_screen_dead_v01.bik",
+            "/switch/MPayne3/disc2/common/movies/death_screen_outoftime.bik"
+        ],
+        "bytes": 3689282698,
+        "descomprimido": 4031019566,
+        "icono": "bcf4288c5d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/max-payne-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b9794e040c24.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TCN.zip": {
+        "fecha": "2026-12-27T03:10:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tcnyc-gc/TrueCrimeNYC-GC.nro",
+            "/switch/tcnyc-gc/disc/files/Animals/Bat.ngc",
+            "/switch/tcnyc-gc/disc/files/Animals/Pigeon_Lowres.ngc"
+        ],
+        "bytes": 1038400957,
+        "descomprimido": 1290879700,
+        "icono": "3e6eb0157021.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/true-crime-nyc-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3c75014556c5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PPR.zip": {
+        "fecha": "2026-12-27T03:09:04Z",
+        "version": "new",
+        "marcas": [
+            "/switch/new-pokepinball-import.nro",
+            "/roms/Pokemon Pinball (USA, Australia) (Rumble Version) (SGB Enhanced) (GB Compatible).gbc",
+            "/roms/Pokemon Pinball - Ruby & Sapphire (USA).gba"
+        ],
+        "bytes": 81006020,
+        "descomprimido": 211428382,
+        "icono": "0ef7129497f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/new-poke-pinball-ruby-sapphire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f1048a2d8b8d.jpg",
+        "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/BH2.zip": {
         "fecha": "2026-12-26T03:25:27Z",
