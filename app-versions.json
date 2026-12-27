@@ -637,9 +637,9 @@
         "revisado": 6
     },
     "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro": {
-        "fecha": "2026-12-26T23:08:31Z",
-        "version": "v0.9.18",
-        "nro_version": "0.9.18",
+        "fecha": "2026-12-27T07:47:57Z",
+        "version": "v0.9.19",
+        "nro_version": "0.9.19",
         "icono": "2e5e682b275a.jpg",
         "revisado": 6
     },
@@ -805,13 +805,24 @@
         "icono": "dc029905062e.jpg"
     },
     "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip": {
-        "fecha": "2026-12-27T05:18:51Z",
-        "version": "v2.6.5-oqb2",
+        "fecha": "2026-12-27T08:20:44Z",
+        "version": "v2.6.5-oqb3",
         "marcas": [
             "/config/ultrahand/themes/Miami.ini"
         ],
         "revisado": 6,
         "icono": "f7d69cba4545.jpg"
+    },
+    "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip": {
+        "fecha": "2026-12-27T08:20:44Z",
+        "version": "v2.6.5-oqb3",
+        "marcas": [
+            "/switch/.packages/Perfiles OQB/package.ini",
+            "/switch/.packages/Perfiles OQB/ordenes.ini",
+            "/switch/.packages/Perfiles OQB/lang/en.json"
+        ],
+        "revisado": 6,
+        "icono": "802c7a5b5b8b.jpg"
     },
     "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": {
         "fecha": "2026-12-27T05:17:15Z",
@@ -3101,6 +3112,10 @@
         "fecha": "2026-12-17T04:54:46Z",
         "version": "new",
         "bytes": 3322584,
+        "icono": "2cb7bfe65399.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/persona-3-reload-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/ed5af6e52de4.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/EZ-1.zip": {
@@ -3289,6 +3304,10 @@
         "fecha": "2026-12-20T06:14:53Z",
         "version": "new",
         "bytes": 2790616,
+        "icono": "03c2a60576f4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": {
@@ -3537,6 +3556,10 @@
         "fecha": "2026-12-26T04:15:11Z",
         "version": "new",
         "bytes": 3011800,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KW-1.zip": {
@@ -4441,6 +4464,10 @@
         "fecha": "2026-12-26T04:16:33Z",
         "version": "new",
         "bytes": 2356440,
+        "icono": "db038a4d55bc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FUZION.zip": {
@@ -5406,6 +5433,10 @@
         "fecha": "2026-12-13T05:35:06Z",
         "version": "",
         "bytes": 121504,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": {
@@ -5528,6 +5559,10 @@
         "fecha": "2026-12-26T04:15:27Z",
         "version": "new",
         "bytes": 3110104,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": {
