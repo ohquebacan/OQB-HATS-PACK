@@ -210,6 +210,14 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Metal Gear Solid V: Ground Zeroes": "https://github.com/erobles546/apps/releases/download/new/MGZ.zip",
+        "The Last of Us Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+        "The Last of Us Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+        "The Last of Us Remastered (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+        "The Last of Us Remastered (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+        "The Last of Us Remastered (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+        "The Last of Us Remastered (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+        "The Last of Us Remastered (PARTE 7)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
         "The Amazing Spider-Man 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
         "The Amazing Spider-Man 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip",
         "The Amazing Spider-Man 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip",
@@ -8174,6 +8182,30 @@
             "creditos": "DnD",
             "version": "1.0.0",
             "actualizado": "2026-12-27"
+        },
+        "Metal Gear Solid V: Ground Zeroes": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MGZ.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgsv-ground-zeroes.jpg",
+            "creditos": "mgsgz-nx (renut_nx_ultimate_base)",
+            "version": "0.1.0",
+            "actualizado": "2026-12-27"
+        },
+        "The Last of Us Remastered": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+            "creditos": "LoLrD",
+            "version": "0.1.0",
+            "actualizado": "2026-12-27"
         }
     },
     "ports_cambios": {
@@ -9896,6 +9928,12 @@
             "The Amazing Spider-Man 2": {
                 "genero": "Acción",
                 "saga": "Spider-Man"
+            },
+            "Metal Gear Solid V: Ground Zeroes": {
+                "genero": "Acción"
+            },
+            "The Last of Us Remastered": {
+                "genero": "Acción"
             }
         }
     },
@@ -10147,6 +10185,14 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/MGZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgsv-ground-zeroes.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
@@ -10862,6 +10908,28 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
     },
     "ports": {
+        "Metal Gear Solid V: Ground Zeroes": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MGZ.zip"
+            ],
+            "creditos": "mgsgz-nx (renut_nx_ultimate_base)",
+            "version": "0.1.0",
+            "actualizado": "2026-12-27"
+        },
+        "The Last of Us Remastered": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+            ],
+            "creditos": "LoLrD",
+            "version": "0.1.0",
+            "actualizado": "2026-12-27"
+        },
         "The Amazing Spider-Man 2": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
