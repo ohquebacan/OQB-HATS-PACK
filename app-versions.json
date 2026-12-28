@@ -583,23 +583,15 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip": {
-        "fecha": "2026-12-28T02:05:08Z",
-        "version": "v1.0.10",
+        "fecha": "2026-12-28T02:50:51Z",
+        "version": "v1.0.11",
         "nros": [
-            {
-                "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
-                "version": "1.2.0"
-            },
             {
                 "ruta": "/switch/homenx-video/homenx-video.nro",
                 "version": "1.2.0"
             },
             {
                 "ruta": "/switch/TheLauncherNX/TheLauncherNX.nro",
-                "version": "1.2.0"
-            },
-            {
-                "ruta": "/switch/TheLauncherNX/bin/homenx-loader.nro",
                 "version": "1.2.0"
             },
             {
@@ -617,21 +609,29 @@
             {
                 "ruta": "/switch/TheLauncherNX/bin/homebrew-manager.nro",
                 "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX/bin/homenx-loader.nro",
+                "version": "1.2.0"
+            },
+            {
+                "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
+                "version": "1.2.0"
             }
         ],
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro": {
-        "fecha": "2026-12-28T02:04:27Z",
-        "version": "v1.0.10",
+        "fecha": "2026-12-28T02:50:19Z",
+        "version": "v1.0.11",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro": {
-        "fecha": "2026-12-28T02:04:37Z",
-        "version": "v1.0.10",
+        "fecha": "2026-12-28T02:50:26Z",
+        "version": "v1.0.11",
         "nro_version": "1.2.0",
         "icono": "cbb6e9e623c3.jpg",
         "revisado": 6
@@ -11332,6 +11332,135 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/final-fantasy-xiii-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a354bc429131.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SFX-1.zip": {
+        "fecha": "2026-12-28T06:09:04Z",
+        "version": "new",
+        "marcas": [
+            "/atmosphere/contents/0100839f67bb0000/exefs/main",
+            "/switch/ounce2nx/games/star-fox/files.sha256",
+            "/switch/ounce2nx/games/star-fox/game.ini"
+        ],
+        "bytes": 143721952,
+        "descomprimido": 178337064,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFX-2.zip": {
+        "fecha": "2026-12-28T06:14:13Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/star-fox/updates/131072/romfs/data.zip.o2n-parts/0"
+        ],
+        "bytes": 3658821870,
+        "descomprimido": 4294901760,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFX-3.zip": {
+        "fecha": "2026-12-28T06:20:08Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/star-fox/updates/131072/romfs/data.zip.o2n-parts/1"
+        ],
+        "bytes": 3953317213,
+        "descomprimido": 4294901760,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFX-4.zip": {
+        "fecha": "2026-12-28T06:25:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/star-fox/updates/131072/romfs/data.zip.o2n-parts/2"
+        ],
+        "bytes": 3937892918,
+        "descomprimido": 4294901760,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFX-5.zip": {
+        "fecha": "2026-12-28T06:29:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/star-fox/updates/131072/romfs/data.zip.o2n-parts/3"
+        ],
+        "bytes": 2566391451,
+        "descomprimido": 2726868144,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SFX.nsp": {
+        "fecha": "2026-12-28T06:08:32Z",
+        "version": "new",
+        "bytes": 1817816,
+        "icono": "3dfeacce1f17.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-1.zip": {
+        "fecha": "2026-12-28T06:05:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/defjamx_re/defjamx.nro",
+            "/switch/defjamx_re/defjamx_env.txt",
+            "/switch/defjamx_re/game/assets/ai/ai.viv"
+        ],
+        "bytes": 2043838041,
+        "descomprimido": 2525009533,
+        "icono": "7b7291c18c9e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f1a62b099815.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-2.zip": {
+        "fecha": "2026-12-28T06:08:26Z",
+        "version": "",
+        "marcas": [
+            "/switch/defjamx_re/LICENSES.txt",
+            "/switch/defjamx_re/game/assets/blingfx.viv",
+            "/switch/defjamx_re/game/assets/cinema/gf1a.viv"
+        ],
+        "bytes": 2124596592,
+        "descomprimido": 2525009512,
+        "icono": "7b7291c18c9e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-remastered-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f1a62b099815.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/DDZ.zip": {
+        "fecha": "2026-12-28T06:02:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/drilldozer/drilldozer.nro",
+            "/switch/drilldozer/Drill Dozer (Europe) (En,Fr,De,Es,It) (Virtual Console).gba"
+        ],
+        "bytes": 11591558,
+        "descomprimido": 46448498,
+        "icono": "1cdfc54a3dc6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/drill-dozer-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/308f14c77a12.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": {
