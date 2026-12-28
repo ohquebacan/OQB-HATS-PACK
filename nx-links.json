@@ -902,7 +902,12 @@
         "Grand Theft Auto V (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
         "Grand Theft Auto V (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
         "Grand Theft Auto V (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
-        "Grand Theft Auto V (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
+        "Grand Theft Auto V (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip",
+        "ICO": "https://github.com/erobles546/apps/releases/download/new/ICX.zip",
+        "007: From Russia With Love (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip",
+        "007: From Russia With Love (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip",
+        "Metroid Prime Trilogy (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip",
+        "Metroid Prime Trilogy (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip"
     },
     "apps_oqb": {
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
@@ -8269,6 +8274,35 @@
             "creditos": "JJ (João) (lossantos-nx)",
             "version": "2.0.0",
             "actualizado": "2026-12-28"
+        },
+        "ICO": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ICX.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ico-portada.jpg",
+            "creditos": "thcolin",
+            "version": "0.1.0",
+            "actualizado": "2026-12-28"
+        },
+        "007: From Russia With Love": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
+            "creditos": "thcolin",
+            "version": "0.1.0",
+            "actualizado": "2026-12-28"
+        },
+        "Metroid Prime Trilogy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg",
+            "creditos": "Metroid Prime Trilogy (port nativo)",
+            "version": "0.2",
+            "actualizado": "2026-12-28"
         }
     },
     "ports_cambios": {
@@ -10011,6 +10045,16 @@
             "Grand Theft Auto V": {
                 "genero": "Acción",
                 "saga": "Grand Theft Auto"
+            },
+            "ICO": {
+                "genero": "Aventura"
+            },
+            "007: From Russia With Love": {
+                "genero": "Disparos"
+            },
+            "Metroid Prime Trilogy": {
+                "genero": "Acción",
+                "saga": "Metroid"
             }
         }
     },
@@ -10997,7 +11041,12 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ICX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ico-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -17021,6 +17070,32 @@
             ],
             "creditos": "JJ (João) (lossantos-nx)",
             "version": "2.0.0",
+            "actualizado": "2026-12-28"
+        },
+        "ICO": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/ICX.zip"
+            ],
+            "creditos": "thcolin",
+            "version": "0.1.0",
+            "actualizado": "2026-12-28"
+        },
+        "007: From Russia With Love": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip"
+            ],
+            "creditos": "thcolin",
+            "version": "0.1.0",
+            "actualizado": "2026-12-28"
+        },
+        "Metroid Prime Trilogy": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip"
+            ],
+            "creditos": "Metroid Prime Trilogy (port nativo)",
+            "version": "0.2",
             "actualizado": "2026-12-28"
         }
     }
