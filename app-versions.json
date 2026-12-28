@@ -583,8 +583,8 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-full.zip": {
-        "fecha": "2026-12-27T04:50:40Z",
-        "version": "v1.0.9",
+        "fecha": "2026-12-28T02:05:08Z",
+        "version": "v1.0.10",
         "nros": [
             {
                 "ruta": "/switch/TheLauncherNX-Installer/TheLauncherNX-Installer.nro",
@@ -623,15 +623,15 @@
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX-Installer.nro": {
-        "fecha": "2026-12-27T04:43:26Z",
-        "version": "v1.0.9",
+        "fecha": "2026-12-28T02:04:27Z",
+        "version": "v1.0.10",
         "nro_version": "1.2.0",
         "icono": "36ac927e25b1.jpg",
         "revisado": 6
     },
     "https://github.com/noesio582/TheLauncherNX/releases/latest/download/TheLauncherNX.nro": {
-        "fecha": "2026-12-27T04:46:30Z",
-        "version": "v1.0.9",
+        "fecha": "2026-12-28T02:04:37Z",
+        "version": "v1.0.10",
         "nro_version": "1.2.0",
         "icono": "cbb6e9e623c3.jpg",
         "revisado": 6
@@ -5730,64 +5730,64 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7cadd184cbc6.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": {
-        "fecha": "2026-12-07T07:37:46Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/L4N-1.zip": {
+        "fecha": "2026-12-28T02:01:34Z",
+        "version": "new",
         "marcas": [
-            "/switch/left4dead2/wine-nx-runtime.nro",
-            "/switch/left4dead2/drive_c/dxvk64/d3d8.dll",
-            "/switch/left4dead2/drive_c/LEEME.txt"
+            "/switch/l4d2-visor/l4d2-visor.nro",
+            "/switch/l4d2-visor/c10m2_drainage.l4dpak",
+            "/switch/l4d2-visor/c10m3_ranchhouse.l4dpak"
         ],
-        "bytes": 1851122027,
-        "descomprimido": 3394119627,
+        "bytes": 1820030308,
+        "descomprimido": 3397543297,
         "icono": "4cb0bdee29dc.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cf795756ebc1.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip": {
-        "fecha": "2026-12-07T06:47:54Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/L4N-2.zip": {
+        "fecha": "2026-12-28T02:05:16Z",
         "version": "",
         "marcas": [
-            "/switch/left4dead2/drive_c/dxvk/dxvk.conf",
-            "/switch/left4dead2/drive_c/dxvk64/d3d9.dll",
-            "/switch/left4dead2/drive_c/Left 4 Dead 2/bin/bsppack.dll"
+            "/switch/l4d2-visor/c11m1_greenhouse.l4dpak",
+            "/switch/l4d2-visor/c11m2_offices.l4dpak",
+            "/switch/l4d2-visor/c12m1_hilltop.l4dpak"
         ],
-        "bytes": 1933962413,
-        "descomprimido": 3394099865,
+        "bytes": 1954770067,
+        "descomprimido": 3411083430,
         "icono": "4cb0bdee29dc.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cf795756ebc1.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip": {
-        "fecha": "2026-12-07T06:51:52Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/L4N-3.zip": {
+        "fecha": "2026-12-28T02:10:02Z",
+        "version": "new",
         "marcas": [
-            "/switch/left4dead2/config/settings.json",
-            "/switch/left4dead2/drive_c/dxvk/d3d9.dll",
-            "/switch/left4dead2/drive_c/dxvk64/d3d10core.dll"
+            "/switch/l4d2-visor/c10m1_caves.l4dpak",
+            "/switch/l4d2-visor/c12m3_bridge.l4dpak",
+            "/switch/l4d2-visor/c12m4_barn.l4dpak"
         ],
-        "bytes": 1861126564,
-        "descomprimido": 3394099865,
+        "bytes": 1795428489,
+        "descomprimido": 3325096168,
         "icono": "4cb0bdee29dc.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cf795756ebc1.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip": {
-        "fecha": "2026-12-07T06:55:14Z",
-        "version": "",
+    "https://github.com/erobles546/apps/releases/download/new/L4N-4.zip": {
+        "fecha": "2026-12-28T02:14:59Z",
+        "version": "new",
         "marcas": [
-            "/switch/left4dead2/config/keys.txt",
-            "/switch/left4dead2/drive_c/dxvk64/d3d11.dll",
-            "/switch/left4dead2/drive_c/Left 4 Dead 2/bin/addoninstaller.exe"
+            "/switch/l4d2-visor/c10m4_mainstreet.l4dpak",
+            "/switch/l4d2-visor/c11m3_garage.l4dpak",
+            "/switch/l4d2-visor/c1m2_streets.l4dpak"
         ],
-        "bytes": 1869477431,
-        "descomprimido": 3394099865,
+        "bytes": 1821932222,
+        "descomprimido": 3397858855,
         "icono": "4cb0bdee29dc.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
