@@ -244,9 +244,9 @@
         "icono": "65f41acc63f0.jpg"
     },
     "https://github.com/Jullz-ajv/Ultimate-Mod-Changer/releases/latest/download/UltimateModChanger.nro": {
-        "fecha": "2026-12-12T16:08:33Z",
-        "version": "v3.1.3",
-        "nro_version": "3.1.3",
+        "fecha": "2026-12-28T18:48:34Z",
+        "version": "v3.2.0",
+        "nro_version": "3.2.0",
         "icono": "a0241558e051.jpg",
         "revisado": 6
     },
@@ -4853,10 +4853,6 @@
         "fecha": "2026-12-13T01:59:17Z",
         "version": "",
         "bytes": 1421528,
-        "icono": "ae1c8caf736d.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fire-emblem-fortunes-weave-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0ba4dca8bd90.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip": {
@@ -5639,10 +5635,6 @@
         "fecha": "2026-12-26T04:15:20Z",
         "version": "new",
         "bytes": 2520280,
-        "icono": "0eb0b25aa8e0.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF-1.zip": {
@@ -11410,10 +11402,6 @@
         "fecha": "2026-12-28T06:08:32Z",
         "version": "new",
         "bytes": 1817816,
-        "icono": "3dfeacce1f17.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-fox-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2b5834fd518c.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-1.zip": {
@@ -11538,6 +11526,79 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ICX.zip": {
+        "fecha": "2026-12-28T19:19:05Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ico/ico.nro",
+            "/switch/ico/ico.iso"
+        ],
+        "bytes": 911955508,
+        "descomprimido": 920025285,
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip": {
+        "fecha": "2026-12-28T19:19:13Z",
+        "version": "new",
+        "marcas": [
+            "/switch/frwl/frwl.nro",
+            "/switch/frwl/LICENSES.txt",
+            "/switch/frwl/cache/shaders.cache"
+        ],
+        "bytes": 16373546,
+        "descomprimido": 46521068,
+        "icono": "96407623bc0b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8c31cdfd5346.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip": {
+        "fecha": "2026-12-28T19:21:11Z",
+        "version": "",
+        "marcas": [
+            "/switch/frwl/game/frwl.iso"
+        ],
+        "bytes": 2669805832,
+        "descomprimido": 2669805568,
+        "icono": "96407623bc0b.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/8c31cdfd5346.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip": {
+        "fecha": "2026-12-28T19:25:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/primetrilogy/programs/mp1native.nro",
+            "/switch/primetrilogy/programs/mp2native.nro",
+            "/switch/primetrilogy/programs/mp3.nro"
+        ],
+        "bytes": 3553074099,
+        "descomprimido": 4008836743,
+        "icono": "24be4c4f6cfb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c50d26b23ecb.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip": {
+        "fecha": "2026-12-28T19:31:02Z",
+        "version": "",
+        "marcas": [
+            "/switch/prime2native/env.txt",
+            "/switch/prime2native/initial_dksh_cache.bin",
+            "/switch/primetrilogy/disc/.complete"
+        ],
+        "bytes": 3622971260,
+        "descomprimido": 4008836735,
+        "icono": "24be4c4f6cfb.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c50d26b23ecb.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": {
