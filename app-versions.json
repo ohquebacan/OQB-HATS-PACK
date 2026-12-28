@@ -11463,6 +11463,83 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/308f14c77a12.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip": {
+        "fecha": "2026-12-28T08:03:05Z",
+        "version": "",
+        "marcas": [
+            "/switch/lossantos-nx/lossantos-nx.nro",
+            "/switch/lossantos-nx/data/game/xbox360b.rpf",
+            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000003/part3.rpf"
+        ],
+        "bytes": 3263473249,
+        "descomprimido": 3325371401,
+        "icono": "0a1c02b2600f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip": {
+        "fecha": "2026-12-28T08:08:03Z",
+        "version": "",
+        "marcas": [
+            "/switch/lossantos-nx/data/game/sfx/audio_cs.rpf",
+            "/switch/lossantos-nx/data/game/sfx/audio_misc.rpf"
+        ],
+        "bytes": 2933877586,
+        "descomprimido": 3428472832,
+        "icono": "0a1c02b2600f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip": {
+        "fecha": "2026-12-28T08:10:07Z",
+        "version": "",
+        "marcas": [
+            "/switch/lossantos-nx/data/game/audio_rel.rpf",
+            "/switch/lossantos-nx/data/game/common.rpf",
+            "/switch/lossantos-nx/data/game/common/data/installpartitions.meta"
+        ],
+        "bytes": 2970491059,
+        "descomprimido": 3054679206,
+        "icono": "0a1c02b2600f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip": {
+        "fecha": "2026-12-28T08:12:36Z",
+        "version": "",
+        "marcas": [
+            "/switch/lossantos-nx/data/game/sfx/audio_music.rpf",
+            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000002/part2.rpf"
+        ],
+        "bytes": 3173756675,
+        "descomprimido": 3276115968,
+        "icono": "0a1c02b2600f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip": {
+        "fecha": "2026-12-28T08:15:00Z",
+        "version": "",
+        "marcas": [
+            "/switch/lossantos-nx/data/game/sfx/audio_radio.rpf",
+            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000000/part0.rpf"
+        ],
+        "bytes": 3255469517,
+        "descomprimido": 3524286464,
+        "icono": "0a1c02b2600f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9986f1a24775.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": {
         "fecha": "2026-12-05T17:08:32Z",
         "version": "",
