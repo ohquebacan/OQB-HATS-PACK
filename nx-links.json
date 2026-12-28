@@ -116,7 +116,8 @@
         "LocalSend (pasar archivos)": "https://github.com/azselim/localsend-nx/releases/latest/download/localsend-nx.nro",
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp",
         "Ultrahand OQB": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Ultrahand-OQB.zip",
-        "Perfiles OQB Horizon OC": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip"
+        "Perfiles OQB Horizon OC": "https://github.com/ohquebacan/Ultrahand-OQB/releases/latest/download/Perfiles-OQB-Horizon-OC.zip",
+        "Chrysalis NX (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Chrysalis-NX.zip"
     },
     "apps_emuladores": {
         "Tico installer": "https://github.com/ticohq/tico/releases/latest/download/tico.nro",
@@ -154,7 +155,8 @@
         "ACNH Save Editor (1.4.0)": "https://github.com/cbreezy210/ACNH-Save-Editor/releases/download/v.1.4.0/acnh_editor_v1.4.0.zip",
         "PKHeX-NX (0.9.5 beta)": "https://github.com/cbreezy210/PKHeX-NX/releases/download/v0.9.5-beta/PKHeX-NX-Beta-v0.9.5.zip",
         "sLaunch (nuevo menú HOME)": "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro",
-        "noua nx (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/noua-nx.zip"
+        "noua nx (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/noua-nx.zip",
+        "Chrysalis NX (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Chrysalis-NX.zip"
     },
     "apps_sysmodules": {
         "SaltyNX": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
@@ -991,7 +993,8 @@
         "HBmenu (acceso en el menú HOME)": "Pone en el menú HOME un acceso al menú de homebrew (hbmenu.nro), para abrirlo en modo completo sin entrar por el Álbum. Necesita el hbmenu.nro del pack en la raíz de la SD.",
         "Reset Parental Controls (quitar el control parental)": "Quita el control parental cuando olvidaste el PIN. Ábrela en la consola donde está puesto.",
         "Ultrahand OQB": "El menú de overlays con nuestro diseño: ves el juego abierto con su CPU, GPU y RAM, y cambias brillo, volumen o apagas la consola sin salir del juego. Trae 10 temas de color. Necesita tener Ultrahand instalado (viene en el pack); no borra tus ajustes. Basado en Ultrahand Overlay de ppkantorski.",
-        "Perfiles OQB Horizon OC": "Elige la velocidad de cada juego desde Ultrahand: Ahorro, Equilibrado, Rendimiento o Normal. Se guarda para ese juego y se aplica al momento. Necesita Horizon-OC 2.6.1 o más nuevo y se ve mejor con Ultrahand OQB. No toca el voltaje. Rendimiento calienta más y gasta más batería."
+        "Perfiles OQB Horizon OC": "Elige la velocidad de cada juego desde Ultrahand: Ahorro, Equilibrado, Rendimiento o Normal. Se guarda para ese juego y se aplica al momento. Necesita Horizon-OC 2.6.1 o más nuevo y se ve mejor con Ultrahand OQB. No toca el voltaje. Rendimiento calienta más y gasta más batería.",
+        "Chrysalis NX (nuevo menú HOME)": "Reemplaza el menú HOME por uno con carátulas grandes, varios estilos (uno al estilo PlayStation), música de YouTube Music, visor del Álbum y botón para abrir Chromium NX. Se activa y se quita con su app Chrysalis Manager, que guarda tu menú anterior para volver; si falla al iniciar 3 veces, vuelve solo al menú normal. No se puede usar junto a Switch U, CardsNX, sLaunch, noua nx ni TheLauncherNX. Está en inglés."
     },
     "bacan_sugeridas": [
         "JKSV BACAN",
@@ -1063,6 +1066,7 @@
                     "NXToggle (CardsNX)",
                     "sLaunch (nuevo menú HOME)",
                     "noua nx (nuevo menú HOME)",
+                    "Chrysalis NX (nuevo menú HOME)",
                     "CardsNX (como app)",
                     "TheLauncherNX (nuevo menú HOME)",
                     "TheLauncherNX Installer",
@@ -1200,6 +1204,7 @@
             "Switch U",
             "CardsNX (nuevo menú HOME)",
             "noua nx (nuevo menú HOME)",
+            "Chrysalis NX (nuevo menú HOME)",
             "sLaunch (nuevo menú HOME)",
             "TheLauncherNX (nuevo menú HOME)"
         ]
@@ -1208,6 +1213,7 @@
         "Switch U",
         "CardsNX (nuevo menú HOME)",
         "noua nx (nuevo menú HOME)",
+        "Chrysalis NX (nuevo menú HOME)",
         "TheLauncherNX (nuevo menú HOME)"
     ],
     "firmwares_etiquetas": {
@@ -10079,6 +10085,7 @@
                 "HeliumNX (menú de juegos)",
                 "2on1 UI (estilo Switch 2)",
                 "noua nx (nuevo menú HOME)",
+                "Chrysalis NX (nuevo menú HOME)",
                 "sLaunch (nuevo menú HOME)",
                 "Switch U",
                 "Nexvyn OS (escritorio, como app)",
