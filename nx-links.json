@@ -531,10 +531,10 @@
         "Mario Tennis Fever (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/TN7.zip",
         "Mario Tennis Fever (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/TN7.nsp",
         "Prince of Persia: Las Arenas del Tiempo": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip",
-        "Left 4 Dead 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip",
-        "Left 4 Dead 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip",
-        "Left 4 Dead 2 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip",
-        "Left 4 Dead 2 (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip",
+        "Left 4 Dead 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/L4N-1.zip",
+        "Left 4 Dead 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/L4N-2.zip",
+        "Left 4 Dead 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/L4N-3.zip",
+        "Left 4 Dead 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/L4N-4.zip",
         "RollerCoaster Tycoon 2 (OpenRCT2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip",
         "Fallout 3 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip",
         "Fallout 3 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-2.zip",
@@ -6393,24 +6393,16 @@
         },
         "Left 4 Dead 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip"
+                "https://github.com/erobles546/apps/releases/download/new/L4N-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/L4N-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/L4N-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/L4N-4.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
-            "actualizado": "2026-12-06",
+            "actualizado": "2026-12-27",
             "destacado": true,
-            "parches": {
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": {
-                    "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-1.zip"
-                    ],
-                    "archivos": [
-                        "switch/left4dead2/wine-nx-runtime.nro"
-                    ]
-                }
-            }
+            "creditos": "alexyt2021es (l4d2-nx)",
+            "version": "1.0"
         },
         "Prince of Persia: Las Arenas del Tiempo": {
             "partes": [
@@ -10512,10 +10504,6 @@
         "https://github.com/erobles546/apps/releases/download/new/TN7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TN7.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-sands-of-time-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/LK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/openrct2-portada-v2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AY-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-3-portada.jpg",
@@ -10913,7 +10901,11 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/L4N-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/L4N-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/L4N-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/L4N-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/left-4-dead-2-portada-v2.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -12909,23 +12901,15 @@
         },
         "Left 4 Dead 2": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-4.zip"
+                "https://github.com/erobles546/apps/releases/download/new/L4N-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/L4N-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/L4N-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/L4N-4.zip"
             ],
             "destacado": true,
-            "actualizado": "2026-12-06",
-            "parches": {
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NE-1.zip": {
-                    "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KK-1.zip"
-                    ],
-                    "archivos": [
-                        "switch/left4dead2/wine-nx-runtime.nro"
-                    ]
-                }
-            }
+            "actualizado": "2026-12-27",
+            "creditos": "alexyt2021es (l4d2-nx)",
+            "version": "1.0"
         },
         "RollerCoaster Tycoon 2 (OpenRCT2)": {
             "partes": [
