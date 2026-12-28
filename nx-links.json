@@ -897,7 +897,12 @@
         "Star Fox (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/SFX.nsp",
         "Def Jam: Fight For NY Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-1.zip",
         "Def Jam: Fight For NY Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-2.zip",
-        "Drill Dozer": "https://github.com/erobles546/apps/releases/download/new/DDZ.zip"
+        "Drill Dozer": "https://github.com/erobles546/apps/releases/download/new/DDZ.zip",
+        "Grand Theft Auto V (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
+        "Grand Theft Auto V (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
+        "Grand Theft Auto V (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
+        "Grand Theft Auto V (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
+        "Grand Theft Auto V (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
     },
     "apps_oqb": {
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
@@ -8251,6 +8256,19 @@
             "creditos": "lemasterxa5",
             "version": "1.0.0",
             "actualizado": "2026-12-28"
+        },
+        "Grand Theft Auto V": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+            "creditos": "JJ (João) (lossantos-nx)",
+            "version": "2.0.0",
+            "actualizado": "2026-12-28"
         }
     },
     "ports_cambios": {
@@ -9989,6 +10007,10 @@
             },
             "Drill Dozer": {
                 "genero": "Plataformas"
+            },
+            "Grand Theft Auto V": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
             }
         }
     },
@@ -10970,7 +10992,12 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -16982,6 +17009,18 @@
             ],
             "creditos": "lemasterxa5",
             "version": "1.0.0",
+            "actualizado": "2026-12-28"
+        },
+        "Grand Theft Auto V": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
+            ],
+            "creditos": "JJ (João) (lossantos-nx)",
+            "version": "2.0.0",
             "actualizado": "2026-12-28"
         }
     }
