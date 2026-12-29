@@ -637,9 +637,9 @@
         "revisado": 6
     },
     "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro": {
-        "fecha": "2026-12-28T19:36:41Z",
-        "version": "v0.9.25",
-        "nro_version": "0.9.25",
+        "fecha": "2026-12-29T05:38:27Z",
+        "version": "v0.9.28",
+        "nro_version": "0.9.28",
         "icono": "2e5e682b275a.jpg",
         "revisado": 6
     },
@@ -768,12 +768,12 @@
         "revisado": 6
     },
     "https://github.com/Imp3r1us/TrophyNX/releases/latest/download/TrophyNX-sd.zip": {
-        "fecha": "2026-12-27T01:23:24Z",
-        "version": "v0.58.2",
+        "fecha": "2026-12-29T00:14:06Z",
+        "version": "v0.59.0",
         "nros": [
             {
                 "ruta": "/switch/TrophyNX.nro",
-                "version": "0.58.2"
+                "version": "0.59.0"
             }
         ],
         "icono": "2c6e66a194f5.jpg",
