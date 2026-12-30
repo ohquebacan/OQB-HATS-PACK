@@ -637,9 +637,9 @@
         "revisado": 6
     },
     "https://github.com/HolyJoey/HeliumNX/releases/latest/download/HeliumNX.nro": {
-        "fecha": "2026-12-29T09:12:08Z",
-        "version": "v0.9.30",
-        "nro_version": "0.9.30",
+        "fecha": "2026-12-30T21:44:05Z",
+        "version": "v0.9.31",
+        "nro_version": "0.9.31",
         "icono": "2e5e682b275a.jpg",
         "revisado": 6
     },
@@ -12319,6 +12319,26 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c84bb6ed823e.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KIRBYAIRRIDERS.nsp": {
+        "fecha": "2026-12-30T22:52:50Z",
+        "version": "",
+        "bytes": 22039183064,
+        "icono": "418d3cdf8f01.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3d21a02d511.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": {
+        "fecha": "2026-12-30T22:39:45Z",
+        "version": "new",
+        "bytes": 2621656,
+        "icono": "418d3cdf8f01.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a3d21a02d511.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
