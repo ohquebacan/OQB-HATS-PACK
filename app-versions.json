@@ -844,6 +844,74 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/SFR.zip": {
+        "fecha": "2026-12-30T23:34:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sonic-free-riders-nx/SonicFreeRidersNX.nro",
+            "/switch/sonic-free-riders-nx/deko3d_prepare.txt",
+            "/switch/sonic-free-riders-nx/deko3d_shaders_f1470.bin"
+        ],
+        "bytes": 1791512763,
+        "descomprimido": 1897966058,
+        "icono": "7d501487d7de.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a45a5a0d49b7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SFR.nsp": {
+        "fecha": "2026-12-30T23:34:08Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "7d501487d7de.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a45a5a0d49b7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/R3-1.zip": {
+        "fecha": "2026-12-30T23:38:34Z",
+        "version": "new",
+        "marcas": [
+            "/switch/r3hd/r3hd.nro",
+            "/switch/r3hd/READ ME FIRST.txt",
+            "/switch/r3hd/button_pictures.bin"
+        ],
+        "bytes": 719569220,
+        "descomprimido": 1073847617,
+        "icono": "13b788998df9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a7d3eaae2455.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/R3-2.zip": {
+        "fecha": "2026-12-30T23:41:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/r3hd/content/ACH_02.png",
+            "/switch/r3hd/content/ACH_04.png",
+            "/switch/r3hd/content/ACH_05.png"
+        ],
+        "bytes": 757342768,
+        "descomprimido": 1073847593,
+        "icono": "13b788998df9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a7d3eaae2455.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/R3.nsp": {
+        "fecha": "2026-12-30T23:41:30Z",
+        "version": "new",
+        "bytes": 743640,
+        "icono": "13b788998df9.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a7d3eaae2455.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/MGZ.zip": {
         "fecha": "2026-12-27T09:15:34Z",
         "version": "new",
