@@ -5335,6 +5335,70 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip": {
+        "fecha": "2026-12-30T06:52:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gta4nx/gta4nx.nro",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/driversettings.xml",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/sounds.dat15"
+        ],
+        "bytes": 1605793513,
+        "descomprimido": 1778553992,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip": {
+        "fecha": "2026-12-30T06:55:46Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/categories.dat15",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/curves.dat12",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/game.dat16"
+        ],
+        "bytes": 1572531033,
+        "descomprimido": 1778526502,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip": {
+        "fecha": "2026-12-30T06:58:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gta4nx/LibertyRecomp/game/.install-manifest",
+            "/switch/gta4nx/LibertyRecomp/game/audio.rpf",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/enginesettings.xml"
+        ],
+        "bytes": 1703763537,
+        "descomprimido": 1778526491,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip": {
+        "fecha": "2026-12-30T07:01:49Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gta4nx/LibertyRecomp/game/aes_key.bin",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/effects.dat11",
+            "/switch/gta4nx/LibertyRecomp/game/audio/config/speech.dat"
+        ],
+        "bytes": 1686790776,
+        "descomprimido": 1778526507,
+        "icono": "64dabeeddc8f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/efc0144b78fd.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/G4-N.zip": {
         "fecha": "2026-12-09T00:01:40Z",
         "version": "new",
@@ -11885,6 +11949,101 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-wars-rogue-squadron-iii-rebel-strike-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/cee0e645c412.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/THU.zip": {
+        "fecha": "2026-12-30T07:04:07Z",
+        "version": "new",
+        "marcas": [
+            "/switch/thug-nx/thug-nx.nro",
+            "/switch/thug-nx/Tony Hawk's Underground (USA).rvz"
+        ],
+        "bytes": 1311339326,
+        "descomprimido": 1351391160,
+        "icono": "43b5f6536d48.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/39f406948a52.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PCS-1.zip": {
+        "fecha": "2026-12-30T07:09:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/colorsplash-nx/colorsplash-nx.nro",
+            "/switch/colorsplash-nx/game/content/Effect/Color/O/Common.bfres.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Color/T/Common.bfres.lz"
+        ],
+        "bytes": 1459012199,
+        "descomprimido": 1679183047,
+        "icono": "310e7f16d524.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/320fd6150de0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PCS-2.zip": {
+        "fecha": "2026-12-30T07:12:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/colorsplash-nx/game/code/main.rpx",
+            "/switch/colorsplash-nx/game/content/Effect/Color/Y/Common.ptcl.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Common.bfres.lz"
+        ],
+        "bytes": 1459342304,
+        "descomprimido": 1679183718,
+        "icono": "310e7f16d524.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/320fd6150de0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PCS-3.zip": {
+        "fecha": "2026-12-30T07:17:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/colorsplash-nx/game/content/Effect/Color/B/Common.bfres.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Color/JK/Common.ptcl.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Color/KP/Common.ptcl.lz"
+        ],
+        "bytes": 1491601253,
+        "descomprimido": 1679183759,
+        "icono": "310e7f16d524.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/320fd6150de0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PCS-4.zip": {
+        "fecha": "2026-12-30T07:20:30Z",
+        "version": "new",
+        "marcas": [
+            "/switch/colorsplash-nx/game/code/app.xml",
+            "/switch/colorsplash-nx/game/code/cos.xml",
+            "/switch/colorsplash-nx/game/content/Effect/Color/B/Common.ptcl.lz"
+        ],
+        "bytes": 1480552068,
+        "descomprimido": 1679183717,
+        "icono": "310e7f16d524.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/320fd6150de0.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PCS-5.zip": {
+        "fecha": "2026-12-30T07:23:39Z",
+        "version": "new",
+        "marcas": [
+            "/switch/colorsplash-nx/game/content/Effect/Color/G/Common.bfres.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Color/G/Common.ptcl.lz",
+            "/switch/colorsplash-nx/game/content/Effect/Color/KP/Common.bfres.lz"
+        ],
+        "bytes": 1482763847,
+        "descomprimido": 1679183730,
+        "icono": "310e7f16d524.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/320fd6150de0.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": {
