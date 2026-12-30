@@ -502,8 +502,6 @@
         "Psi-Ops: The Mindgate Conspiracy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PX.zip",
         "Mario Strikers Charged": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MH.zip",
         "Adventure Time: Card Wars Kingdom": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CK.zip",
-        "Grand Theft Auto IV (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
-        "Grand Theft Auto IV (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
         "Grand Theft Auto IV [Normal (540-720p)] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/G4-N.zip",
         "Grand Theft Auto IV [720p fijo (con OC 1224/614/1600)] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip",
         "Kane & Lynch: Dead Men": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/KL.zip",
@@ -924,7 +922,19 @@
         "Crimson Skies: High Road to Revenge (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip",
         "Prince of Persia: The Two Thrones (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PTT-1.zip",
         "Prince of Persia: The Two Thrones (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PTT-2.zip",
-        "Star Wars: Rogue Squadron III - Rebel Strike": "https://github.com/erobles546/apps/releases/download/new/RSB.zip"
+        "Star Wars: Rogue Squadron III - Rebel Strike": "https://github.com/erobles546/apps/releases/download/new/RSB.zip",
+        "Grand Theft Auto IV [Theft4-NX (Aibex)] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
+        "Grand Theft Auto IV [Theft4-NX (Aibex)] (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
+        "Grand Theft Auto IV [LibertyRecomp NX (nuevo)] (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip",
+        "Grand Theft Auto IV [LibertyRecomp NX (nuevo)] (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip",
+        "Grand Theft Auto IV [LibertyRecomp NX (nuevo)] (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip",
+        "Grand Theft Auto IV [LibertyRecomp NX (nuevo)] (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip",
+        "Tony Hawk's Underground": "https://github.com/erobles546/apps/releases/download/new/THU.zip",
+        "Paper Mario: Color Splash (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PCS-1.zip",
+        "Paper Mario: Color Splash (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PCS-2.zip",
+        "Paper Mario: Color Splash (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/PCS-3.zip",
+        "Paper Mario: Color Splash (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/PCS-4.zip",
+        "Paper Mario: Color Splash (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PCS-5.zip"
     },
     "apps_oqb": {
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
@@ -6684,34 +6694,50 @@
         "Grand Theft Auto IV": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
             "secciones": [
                 {
-                    "nombre": "Juego base",
+                    "nombre": "Theft4-NX (Aibex)",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
-                    ]
+                    ],
+                    "grupo": "Versión"
+                },
+                {
+                    "nombre": "LibertyRecomp NX (nuevo)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip"
+                    ],
+                    "grupo": "Versión"
                 },
                 {
                     "nombre": "Normal (540-720p)",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
                     ],
-                    "grupo": "Rendimiento"
+                    "grupo": "Rendimiento (solo Theft4-NX)"
                 },
                 {
                     "nombre": "720p fijo (con OC 1224/614/1600)",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip"
                     ],
-                    "grupo": "Rendimiento"
+                    "grupo": "Rendimiento (solo Theft4-NX)"
                 }
             ],
-            "creditos": "TheGabr0-AI · parche de Aibex",
-            "version": "0.9.0-beta2"
+            "creditos": "TheGabr0-AI · parche de Aibex / LibertyRecomp NX",
+            "version": "0.9.0-beta2",
+            "actualizado": "2026-12-30"
         },
         "Mario Strikers Charged": {
             "partes": [
@@ -8425,6 +8451,28 @@
             "creditos": "Red Three, RogueLeaderNX",
             "version": "0.1.0",
             "actualizado": "2026-12-29"
+        },
+        "Tony Hawk's Underground": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/THU.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-portada.jpg",
+            "creditos": "THUG-Switch",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
+        },
+        "Paper Mario: Color Splash": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PCS-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-5.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+            "creditos": "BlackDes1 (Color-Splash-NX)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
         }
     },
     "ports_cambios": {
@@ -10230,6 +10278,14 @@
             "Splatoon Raiders": {
                 "genero": "Acción",
                 "saga": "Splatoon"
+            },
+            "Tony Hawk's Underground": {
+                "genero": "Deportes",
+                "saga": "Tony Hawk's"
+            },
+            "Paper Mario: Color Splash": {
+                "genero": "Rol",
+                "saga": "Mario"
             }
         }
     },
@@ -11239,7 +11295,17 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPLATOONRAIDERS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPLATOONRAIDERS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/gta-iv-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/THU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-underground-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PCS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PCS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PCS-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PCS-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PCS-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/paper-mario-color-splash-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -12983,33 +13049,49 @@
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip",
-                "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
+                "https://github.com/erobles546/apps/releases/download/new/G4-N.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip"
             ],
             "secciones": [
                 {
-                    "nombre": "Juego base",
+                    "nombre": "Theft4-NX (Aibex)",
                     "partes": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/G4-2.zip"
-                    ]
+                    ],
+                    "grupo": "Versión"
+                },
+                {
+                    "nombre": "LibertyRecomp NX (nuevo)",
+                    "partes": [
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/GLR-4.zip"
+                    ],
+                    "grupo": "Versión"
                 },
                 {
                     "nombre": "Normal (540-720p)",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/G4-N.zip"
                     ],
-                    "grupo": "Rendimiento"
+                    "grupo": "Rendimiento (solo Theft4-NX)"
                 },
                 {
                     "nombre": "720p fijo (con OC 1224/614/1600)",
                     "partes": [
                         "https://github.com/erobles546/apps/releases/download/new/G4-OC.zip"
                     ],
-                    "grupo": "Rendimiento"
+                    "grupo": "Rendimiento (solo Theft4-NX)"
                 }
             ],
-            "creditos": "TheGabr0-AI · parche de Aibex",
-            "version": "0.9.0-beta2"
+            "creditos": "TheGabr0-AI · parche de Aibex / LibertyRecomp NX",
+            "version": "0.9.0-beta2",
+            "actualizado": "2026-12-30"
         },
         "Kane & Lynch: Dead Men": {
             "partes": [
@@ -17384,6 +17466,26 @@
             "creditos": "Red Three, RogueLeaderNX",
             "version": "0.1.0",
             "actualizado": "2026-12-29"
+        },
+        "Tony Hawk's Underground": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/THU.zip"
+            ],
+            "creditos": "THUG-Switch",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
+        },
+        "Paper Mario: Color Splash": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PCS-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PCS-5.zip"
+            ],
+            "creditos": "BlackDes1 (Color-Splash-NX)",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
         }
     }
 }
