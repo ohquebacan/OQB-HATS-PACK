@@ -12107,6 +12107,16 @@
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/727fdfc95f8f.jpg"
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPLATOONRAIDERS.nsp": {
+        "fecha": "2026-12-30T05:17:12Z",
+        "version": "",
+        "bytes": 13878118616,
+        "icono": "16130a828fe6.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c84bb6ed823e.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/HS-1.zip": {
         "fecha": "2026-12-07T01:57:35Z",
         "version": "",
