@@ -844,6 +844,102 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip": {
+        "fecha": "2026-12-30T23:32:52Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/pes18.nro",
+            "/switch/pes18-nx/.pes18-mod-options.ini",
+            "/switch/pes18-nx/game_root/dt12_x36.cpk"
+        ],
+        "bytes": 3450295540,
+        "descomprimido": 3862330313,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip": {
+        "fecha": "2026-12-30T23:36:47Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/game_root/dt20_nld_x36.cpk",
+            "/switch/pes18-nx/game_root/dt32_x36.cpk",
+            "/switch/pes18-nx/game_root/dt41_fra_all.cpk"
+        ],
+        "bytes": 3715563547,
+        "descomprimido": 3862339107,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-3.zip": {
+        "fecha": "2026-12-30T23:40:29Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/cache/vfs_index_game_root.bin",
+            "/switch/pes18-nx/game_root/default.xex",
+            "/switch/pes18-nx/game_root/dt18_x36.cpk"
+        ],
+        "bytes": 3234365413,
+        "descomprimido": 3862330482,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-4.zip": {
+        "fecha": "2026-12-30T23:43:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/deko3d_shaders.bin",
+            "/switch/pes18-nx/game_root/dt19_x36.cpk",
+            "/switch/pes18-nx/game_root/dt20_ger_x36.cpk"
+        ],
+        "bytes": 3624766316,
+        "descomprimido": 3862332168,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-5.zip": {
+        "fecha": "2026-12-30T23:47:58Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/game_root/dt13_x36.cpk",
+            "/switch/pes18-nx/game_root/dt20_fra_x36.cpk",
+            "/switch/pes18-nx/game_root/dt20_rus_x36.cpk"
+        ],
+        "bytes": 3643912439,
+        "descomprimido": 3862340069,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-6.zip": {
+        "fecha": "2026-12-30T23:51:37Z",
+        "version": "",
+        "marcas": [
+            "/switch/pes18-nx/.pes18-dpfilelist-master.bin",
+            "/switch/pes18-nx/deko3d_glsl.bin",
+            "/switch/pes18-nx/deko3d_shaders.bin.idx"
+        ],
+        "bytes": 3402022634,
+        "descomprimido": 3862330333,
+        "icono": "fcc680dbb0f1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a889367c5756.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/SFR.zip": {
         "fecha": "2026-12-30T23:34:03Z",
         "version": "new",
