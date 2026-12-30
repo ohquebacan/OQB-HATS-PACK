@@ -212,6 +212,12 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Pro Evolution Soccer 2018 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip",
+        "Pro Evolution Soccer 2018 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip",
+        "Pro Evolution Soccer 2018 (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-3.zip",
+        "Pro Evolution Soccer 2018 (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-4.zip",
+        "Pro Evolution Soccer 2018 (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-5.zip",
+        "Pro Evolution Soccer 2018 (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-6.zip",
         "Sonic Free Riders (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SFR.zip",
         "Sonic Free Riders (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SFR.nsp",
         "Rayman 3 HD (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/R3-1.zip",
@@ -8550,6 +8556,20 @@
             "version": "2.0.0",
             "actualizado": "2026-12-30",
             "nota": "Vista previa experimental. El primer arranque prepara los shaders y puede quedarse quieto un rato. Ábrelo desde el acceso del HOME, no desde el álbum."
+        },
+        "Pro Evolution Soccer 2018": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-6.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+            "creditos": "PES18-NX",
+            "actualizado": "2026-12-30",
+            "nota": "Trae el parche PES18VN y una configuración de rendimiento. Menú del port: − y clic del stick derecho."
         }
     },
     "ports_cambios": {
@@ -10389,6 +10409,10 @@
             "Rayman 3 HD": {
                 "genero": "Plataformas",
                 "saga": "Rayman"
+            },
+            "Pro Evolution Soccer 2018": {
+                "genero": "Deportes",
+                "saga": "Pro Evolution Soccer"
             }
         }
     },
@@ -10641,6 +10665,12 @@
         }
     ],
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SFR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SFR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/R3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
@@ -11421,6 +11451,19 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Pro Evolution Soccer 2018": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-5.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-6.zip"
+            ],
+            "creditos": "PES18-NX",
+            "actualizado": "2026-12-30",
+            "nota": "Trae el parche PES18VN y una configuración de rendimiento. Menú del port: − y clic del stick derecho."
+        },
         "Sonic Free Riders": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/SFR.zip",
