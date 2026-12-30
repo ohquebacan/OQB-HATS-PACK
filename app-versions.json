@@ -369,9 +369,9 @@
         "revisado": 6
     },
     "https://github.com/NaGaa95/DrasticDS_nx/releases/latest/download/DrasticDS.nro": {
-        "fecha": "2026-12-17T22:22:09Z",
-        "version": "1.3.2",
-        "nro_version": "1.3.2",
+        "fecha": "2026-12-29T20:20:08Z",
+        "version": "1.3.3",
+        "nro_version": "1.3.3",
         "icono": "b1a4f8b5290a.jpg",
         "revisado": 6
     },
@@ -11615,6 +11615,228 @@
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/metroid-prime-trilogy-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c50d26b23ecb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/RCT1.zip": {
+        "fecha": "2026-12-29T23:54:12Z",
+        "version": "new",
+        "marcas": [
+            "/switch/rct1sw/rct1sw.nro",
+            "/switch/rct1sw/Cursors/Cursor2.cur",
+            "/switch/rct1sw/Cursors/cursor1.cur"
+        ],
+        "bytes": 169785907,
+        "descomprimido": 254836290,
+        "icono": "4b15ce806113.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rollercoaster-tycoon-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/1a07707ebdbd.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SRL.zip": {
+        "fecha": "2026-12-29T23:54:35Z",
+        "version": "new",
+        "marcas": [
+            "/switch/starroll/starroll.nro",
+            "/switch/starroll/README.txt",
+            "/switch/starroll/assets/ChiaroBold.otf"
+        ],
+        "bytes": 41741378,
+        "descomprimido": 83773208,
+        "icono": "5c3acd641c59.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-roll-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/be9189e04d8a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SPK.zip": {
+        "fecha": "2026-12-29T23:54:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/spiked/spiked.nro",
+            "/switch/spiked/android/fonts/font-mappings.json",
+            "/switch/spiked/android/shared_compression_dictionaries/a2efd5754a08f408724fb4ddddc139a9ece835ccb7fd620517255ab955187eee.dict"
+        ],
+        "bytes": 110446814,
+        "descomprimido": 234406356,
+        "icono": "cc6820858161.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e85b4a800b17.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SAN.zip": {
+        "fecha": "2026-12-29T23:56:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/sonicanth-nx/sonicanth-nx.nro",
+            "/switch/sonicanth-nx/origins.bin",
+            "/switch/sonicanth-nx/origins_ufo.bin"
+        ],
+        "bytes": 494476192,
+        "descomprimido": 665624185,
+        "icono": "e86c68f17a0f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-anthology-nx-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/17a6019526ba.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SDC.zip": {
+        "fecha": "2026-12-29T23:57:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/SpidermanDC-nx/spiderman.nro",
+            "/switch/SpidermanDC-nx/COPYING.txt",
+            "/switch/SpidermanDC-nx/README.txt"
+        ],
+        "bytes": 558375517,
+        "descomprimido": 626515197,
+        "icono": "b5055a7070f5.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-dreamcast-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/2d0458c215c2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MJH.zip": {
+        "fecha": "2026-12-29T23:58:55Z",
+        "version": "new",
+        "marcas": [
+            "/switch/majesty_hd/majesty_hd.nro",
+            "/switch/majesty_hd/game/Data/DataSets.xml",
+            "/switch/majesty_hd/game/Data/GPLDebuggerUI.cam"
+        ],
+        "bytes": 587528594,
+        "descomprimido": 778079011,
+        "icono": "7ea9164c6202.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majesty-hd-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3bada96d11d4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FLF.zip": {
+        "fecha": "2026-12-30T00:04:58Z",
+        "version": "new",
+        "marcas": [
+            "/switch/acnl/FallenLeaf.nro",
+            "/switch/acnl/game.cci",
+            "/switch/acnl/update.cia"
+        ],
+        "bytes": 765577643,
+        "descomprimido": 1663668398,
+        "icono": "fb93fc90a8a8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-new-leaf-fallenleaf-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b4e5b5c3e074.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FZ2-1.zip": {
+        "fecha": "2026-12-30T00:08:05Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh2/fh2.nro",
+            "/switch/fh2/THIRD_PARTY_NOTICES.md",
+            "/switch/fh2/game_root/HeadPosition.xmplr"
+        ],
+        "bytes": 1443380032,
+        "descomprimido": 1541109316,
+        "icono": "00c7faf57d0f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a76160713308.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FZ2-2.zip": {
+        "fecha": "2026-12-30T00:10:11Z",
+        "version": "",
+        "marcas": [
+            "/switch/fh2/game_root/media/tracks/Anthem/bin.zip"
+        ],
+        "bytes": 3176120343,
+        "descomprimido": 3176120033,
+        "icono": "00c7faf57d0f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a76160713308.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FZ2-3.zip": {
+        "fecha": "2026-12-30T00:13:41Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh2/game_root/NuiIdentity.bin.be",
+            "/switch/fh2/game_root/SpeechFacade_default.xex",
+            "/switch/fh2/game_root/media/audio/GlobalRolloffs.xml"
+        ],
+        "bytes": 1451311893,
+        "descomprimido": 1541104627,
+        "icono": "00c7faf57d0f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a76160713308.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip": {
+        "fecha": "2026-12-30T00:15:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/fh2/LICENSE.txt",
+            "/switch/fh2/deko3d_glsl.bin",
+            "/switch/fh2/fh2.toml"
+        ],
+        "bytes": 1496763644,
+        "descomprimido": 1541104629,
+        "icono": "00c7faf57d0f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/a76160713308.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip": {
+        "fecha": "2026-12-30T00:01:36Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crimsonskies/crimsonskies.nro",
+            "/switch/crimsonskies/game/AX_dialog_sound_DE.zip",
+            "/switch/crimsonskies/game/CH_Scouting02.bin"
+        ],
+        "bytes": 1343051965,
+        "descomprimido": 1465404010,
+        "icono": "52b501e5ac3f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fb89ef3ec4ec.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip": {
+        "fecha": "2026-12-30T00:05:19Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crimsonskies/game/AX_Boss.bin",
+            "/switch/crimsonskies/game/AX_Navajo.bin",
+            "/switch/crimsonskies/game/AX_Scouting2.bin"
+        ],
+        "bytes": 1281176491,
+        "descomprimido": 1465371069,
+        "icono": "52b501e5ac3f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fb89ef3ec4ec.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip": {
+        "fecha": "2026-12-30T00:07:52Z",
+        "version": "new",
+        "marcas": [
+            "/switch/crimsonskies/game/AX_Maria.bin",
+            "/switch/crimsonskies/game/AX_Scouting.bin",
+            "/switch/crimsonskies/game/AX_dialog_sound_FR.zip"
+        ],
+        "bytes": 1293367968,
+        "descomprimido": 1465371055,
+        "icono": "52b501e5ac3f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/fb89ef3ec4ec.jpg",
         "revisado": 6
     },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SFXTEKKEN.nsp": {
