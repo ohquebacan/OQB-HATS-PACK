@@ -907,7 +907,21 @@
         "007: From Russia With Love (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip",
         "007: From Russia With Love (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip",
         "Metroid Prime Trilogy (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-1.zip",
-        "Metroid Prime Trilogy (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip"
+        "Metroid Prime Trilogy (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip",
+        "RollerCoaster Tycoon": "https://github.com/erobles546/apps/releases/download/new/RCT1.zip",
+        "Star Roll": "https://github.com/erobles546/apps/releases/download/new/SRL.zip",
+        "Spiked (Roblox)": "https://github.com/erobles546/apps/releases/download/new/SPK.zip",
+        "Sonic Anthology NX": "https://github.com/erobles546/apps/releases/download/new/SAN.zip",
+        "Spider-Man (Dreamcast)": "https://github.com/erobles546/apps/releases/download/new/SDC.zip",
+        "Majesty HD": "https://github.com/erobles546/apps/releases/download/new/MJH.zip",
+        "Animal Crossing: New Leaf (FallenLeaf)": "https://github.com/erobles546/apps/releases/download/new/FLF.zip",
+        "Forza Horizon 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FZ2-1.zip",
+        "Forza Horizon 2 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FZ2-2.zip",
+        "Forza Horizon 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FZ2-3.zip",
+        "Forza Horizon 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip",
+        "Crimson Skies: High Road to Revenge (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip",
+        "Crimson Skies: High Road to Revenge (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip",
+        "Crimson Skies: High Road to Revenge (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip"
     },
     "apps_oqb": {
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
@@ -8303,6 +8317,92 @@
             "creditos": "Metroid Prime Trilogy (port nativo)",
             "version": "0.2",
             "actualizado": "2026-12-28"
+        },
+        "RollerCoaster Tycoon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RCT1.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rollercoaster-tycoon-portada.jpg",
+            "creditos": "rct1-sw",
+            "version": "0.8.0",
+            "actualizado": "2026-12-29"
+        },
+        "Star Roll": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SRL.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-roll-portada.jpg",
+            "creditos": "Yirr777 (recomp de n64hub)",
+            "version": "0.2.119",
+            "actualizado": "2026-12-29"
+        },
+        "Spiked (Roblox)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
+            "creditos": "Cristian",
+            "version": "1.0.0",
+            "actualizado": "2026-12-29"
+        },
+        "Sonic Anthology NX": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SAN.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-anthology-nx-portada.jpg",
+            "creditos": "Niecks90",
+            "version": "0.1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Spider-Man (Dreamcast)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SDC.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-dreamcast-portada.jpg",
+            "creditos": "SpidermanDC-nx",
+            "version": "1.0.0",
+            "actualizado": "2026-12-29"
+        },
+        "Majesty HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MJH.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majesty-hd-portada.jpg",
+            "creditos": "Homebrew",
+            "version": "1.0.2",
+            "actualizado": "2026-12-29"
+        },
+        "Animal Crossing: New Leaf (FallenLeaf)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FLF.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-new-leaf-fallenleaf-portada.jpg",
+            "creditos": "defaultdotcfg",
+            "version": "0.1",
+            "actualizado": "2026-12-29"
+        },
+        "Forza Horizon 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FZ2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+            "creditos": "FH2 Recompiled contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Crimson Skies: High Road to Revenge": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+            "creditos": "Crimson Skies recomp",
+            "version": "0.1",
+            "actualizado": "2026-12-29"
         }
     },
     "ports_cambios": {
@@ -10055,6 +10155,36 @@
             "Metroid Prime Trilogy": {
                 "genero": "Acción",
                 "saga": "Metroid"
+            },
+            "RollerCoaster Tycoon": {
+                "genero": "Estrategia"
+            },
+            "Star Roll": {
+                "genero": "Plataformas"
+            },
+            "Spiked (Roblox)": {
+                "genero": "Puzles y casuales"
+            },
+            "Sonic Anthology NX": {
+                "genero": "Plataformas",
+                "saga": "Sonic"
+            },
+            "Spider-Man (Dreamcast)": {
+                "genero": "Acción",
+                "saga": "Spider-Man"
+            },
+            "Majesty HD": {
+                "genero": "Estrategia"
+            },
+            "Animal Crossing: New Leaf (FallenLeaf)": {
+                "genero": "Puzles y casuales",
+                "saga": "Animal Crossing"
+            },
+            "Forza Horizon 2": {
+                "genero": "Carreras"
+            },
+            "Crimson Skies: High Road to Revenge": {
+                "genero": "Acción"
             }
         }
     },
@@ -11046,7 +11176,21 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/RCT1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rollercoaster-tycoon-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SRL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-roll-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SPK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SAN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-anthology-nx-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SDC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-dreamcast-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MJH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majesty-hd-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FLF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/animal-crossing-new-leaf-fallenleaf-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FZ2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FZ2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FZ2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/forza-horizon-2-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/crimson-skies-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -17097,6 +17241,83 @@
             "creditos": "Metroid Prime Trilogy (port nativo)",
             "version": "0.2",
             "actualizado": "2026-12-28"
+        },
+        "RollerCoaster Tycoon": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RCT1.zip"
+            ],
+            "creditos": "rct1-sw",
+            "version": "0.8.0",
+            "actualizado": "2026-12-29"
+        },
+        "Star Roll": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SRL.zip"
+            ],
+            "creditos": "Yirr777 (recomp de n64hub)",
+            "version": "0.2.119",
+            "actualizado": "2026-12-29"
+        },
+        "Spiked (Roblox)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+            ],
+            "creditos": "Cristian",
+            "version": "1.0.0",
+            "actualizado": "2026-12-29"
+        },
+        "Sonic Anthology NX": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SAN.zip"
+            ],
+            "creditos": "Niecks90",
+            "version": "0.1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Spider-Man (Dreamcast)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SDC.zip"
+            ],
+            "creditos": "SpidermanDC-nx",
+            "version": "1.0.0",
+            "actualizado": "2026-12-29"
+        },
+        "Majesty HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/MJH.zip"
+            ],
+            "creditos": "Homebrew",
+            "version": "1.0.2",
+            "actualizado": "2026-12-29"
+        },
+        "Animal Crossing: New Leaf (FallenLeaf)": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FLF.zip"
+            ],
+            "creditos": "defaultdotcfg",
+            "version": "0.1",
+            "actualizado": "2026-12-29"
+        },
+        "Forza Horizon 2": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FZ2-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip"
+            ],
+            "creditos": "FH2 Recompiled contributors",
+            "version": "0.1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Crimson Skies: High Road to Revenge": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip"
+            ],
+            "creditos": "Crimson Skies recomp",
+            "version": "0.1",
+            "actualizado": "2026-12-29"
         }
     }
 }
