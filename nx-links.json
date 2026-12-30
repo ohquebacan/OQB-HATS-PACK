@@ -8737,6 +8737,19 @@
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
             "actualizado": "2026-12-14"
+        },
+        "Splatoon Raiders": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPLATOONRAIDERS.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg",
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.7",
+            "actualizado": "2026-12-30",
+            "nota": "Hecho con Ounce2NX 0.1.7. Port en desarrollo: puede ir lento o cerrarse en algunas zonas.",
+            "requisitos": {
+                "firmware": "23.5.0"
+            }
         }
     },
     "ports_desactivados": {
@@ -10213,6 +10226,10 @@
             },
             "Star Wars: Rogue Squadron III - Rebel Strike": {
                 "genero": "Disparos"
+            },
+            "Splatoon Raiders": {
+                "genero": "Acción",
+                "saga": "Splatoon"
             }
         }
     },
@@ -11221,7 +11238,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SPLATOONRAIDERS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splatoon-raiders-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
