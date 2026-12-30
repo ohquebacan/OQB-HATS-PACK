@@ -212,6 +212,11 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Sonic Free Riders (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SFR.zip",
+        "Sonic Free Riders (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SFR.nsp",
+        "Rayman 3 HD (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/R3-1.zip",
+        "Rayman 3 HD (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/R3-2.zip",
+        "Rayman 3 HD (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/R3.nsp",
         "Metal Gear Solid V: Ground Zeroes": "https://github.com/erobles546/apps/releases/download/new/MGZ.zip",
         "The Last of Us Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
         "The Last of Us Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
@@ -8523,6 +8528,28 @@
             "creditos": "BlackDes1 (Color-Splash-NX)",
             "version": "1.0.0",
             "actualizado": "2026-12-30"
+        },
+        "Sonic Free Riders": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SFR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SFR.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
+            "creditos": "BESK Entertainment",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
+        },
+        "Rayman 3 HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/R3-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/R3-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/R3.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+            "creditos": "Rayman 3 HD Recompiled",
+            "version": "2.0.0",
+            "actualizado": "2026-12-30",
+            "nota": "Vista previa experimental. El primer arranque prepara los shaders y puede quedarse quieto un rato. Ábrelo desde el acceso del HOME, no desde el álbum."
         }
     },
     "ports_cambios": {
@@ -10354,6 +10381,14 @@
             "Kirby Air Riders": {
                 "genero": "Carreras",
                 "saga": "Kirby"
+            },
+            "Sonic Free Riders": {
+                "genero": "Carreras",
+                "saga": "Sonic"
+            },
+            "Rayman 3 HD": {
+                "genero": "Plataformas",
+                "saga": "Rayman"
             }
         }
     },
@@ -10606,6 +10641,11 @@
         }
     ],
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/SFR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SFR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-free-riders-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/R3-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/R3-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/R3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rayman-3-hd-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MGZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgsv-ground-zeroes.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
@@ -11381,6 +11421,26 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Sonic Free Riders": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/SFR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SFR.nsp"
+            ],
+            "creditos": "BESK Entertainment",
+            "version": "1.0.0",
+            "actualizado": "2026-12-30"
+        },
+        "Rayman 3 HD": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/R3-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/R3-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/R3.nsp"
+            ],
+            "creditos": "Rayman 3 HD Recompiled",
+            "version": "2.0.0",
+            "actualizado": "2026-12-30",
+            "nota": "Vista previa experimental. El primer arranque prepara los shaders y puede quedarse quieto un rato. Ábrelo desde el acceso del HOME, no desde el álbum."
+        },
         "Metal Gear Solid V: Ground Zeroes": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/MGZ.zip"
