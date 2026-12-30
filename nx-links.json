@@ -220,6 +220,9 @@
         "The Last of Us Remastered (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
         "The Last of Us Remastered (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
         "The Last of Us Remastered (PARTE 7)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
+        "The Last of Us Remastered (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip",
+        "The Last of Us Remastered (PARTE 9)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip",
+        "The Last of Us Remastered (PARTE 10)": "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip",
         "The Amazing Spider-Man 2 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip",
         "The Amazing Spider-Man 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip",
         "The Amazing Spider-Man 2 (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip",
@@ -8261,12 +8264,57 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip"
+                    ]
+                },
+                {
+                    "nombre": "Doblaje y textos en español latino",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip"
+                    ],
+                    "opcional": true
+                }
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
             "creditos": "LoLrD",
-            "version": "0.1.0",
-            "actualizado": "2026-12-27"
+            "version": "0.1.2",
+            "actualizado": "2026-12-30",
+            "nota": "Con el doblaje latino el juego queda en español latino (voces y textos). Al instalarlo se reinician los ajustes del port.",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+                    ],
+                    "archivos": [
+                        "switch/tlou-nx/tlou-nx.nro",
+                        "switch/tlou-nx/tlou-nx-shaders.bin"
+                    ],
+                    "bytes": 264627543
+                }
+            }
         },
         "Star Fox": {
             "partes": [
@@ -10546,6 +10594,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TS2-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-amazing-spider-man-2-portada.jpg",
@@ -11324,11 +11375,54 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip"
+            ],
+            "secciones": [
+                {
+                    "nombre": "Juego base",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip"
+                    ]
+                },
+                {
+                    "nombre": "Doblaje y textos en español latino",
+                    "partes": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip"
+                    ],
+                    "opcional": true
+                }
             ],
             "creditos": "LoLrD",
-            "version": "0.1.0",
-            "actualizado": "2026-12-27"
+            "version": "0.1.2",
+            "actualizado": "2026-12-30",
+            "nota": "Con el doblaje latino el juego queda en español latino (voces y textos). Al instalarlo se reinician los ajustes del port.",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip": {
+                    "de": [
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-1.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-2.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-3.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-4.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-5.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-6.zip",
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLU-7.zip"
+                    ],
+                    "archivos": [
+                        "switch/tlou-nx/tlou-nx.nro",
+                        "switch/tlou-nx/tlou-nx-shaders.bin"
+                    ],
+                    "bytes": 264627543
+                }
+            }
         },
         "The Amazing Spider-Man 2": {
             "partes": [
