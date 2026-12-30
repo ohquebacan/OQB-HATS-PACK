@@ -972,6 +972,51 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08fb7a7a14e2.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/TLU-8.zip": {
+        "fecha": "2026-12-30T12:02:32Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tlou-nx/tlou-nx.nro",
+            "/switch/tlou-nx/tlou-nx-shaders.bin"
+        ],
+        "bytes": 264627543,
+        "descomprimido": 264626845,
+        "icono": "a85c5c02604e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08fb7a7a14e2.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TLL-1.zip": {
+        "fecha": "2026-12-30T12:05:34Z",
+        "version": "",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/core.psarc.lz4b",
+            "/switch/tlou-nx/game/patch.psarc.lz4b"
+        ],
+        "bytes": 3640968467,
+        "descomprimido": 3640968017,
+        "icono": "a85c5c02604e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08fb7a7a14e2.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TLL-2.zip": {
+        "fecha": "2026-12-30T12:03:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tlou-nx/game/build/ps4/main/sound1/streams/speech/russian-sp.psarc.lz4b",
+            "/switch/tlou-nx/tlou-nx.toml"
+        ],
+        "bytes": 1321329595,
+        "descomprimido": 1321328425,
+        "icono": "a85c5c02604e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-last-of-us-remastered-portada2.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/08fb7a7a14e2.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/TS2-1.zip": {
         "fecha": "2026-12-27T05:17:15Z",
         "version": "new",
