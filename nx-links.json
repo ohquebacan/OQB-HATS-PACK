@@ -921,7 +921,10 @@
         "Forza Horizon 2 (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FZ2-4.zip",
         "Crimson Skies: High Road to Revenge (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/CSK-1.zip",
         "Crimson Skies: High Road to Revenge (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/CSK-2.zip",
-        "Crimson Skies: High Road to Revenge (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip"
+        "Crimson Skies: High Road to Revenge (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/CSK-3.zip",
+        "Prince of Persia: The Two Thrones (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/PTT-1.zip",
+        "Prince of Persia: The Two Thrones (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PTT-2.zip",
+        "Star Wars: Rogue Squadron III - Rebel Strike": "https://github.com/erobles546/apps/releases/download/new/RSB.zip"
     },
     "apps_oqb": {
         "Bacán Shop": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Bacan-Shop.nro",
@@ -8403,6 +8406,25 @@
             "creditos": "Crimson Skies recomp",
             "version": "0.1",
             "actualizado": "2026-12-29"
+        },
+        "Prince of Persia: The Two Thrones": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PTT-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PTT-2.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-the-two-thrones-portada.jpg",
+            "creditos": "Barely A Gamer (basado en reSOT y reWW de FulGerNet)",
+            "version": "1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Star Wars: Rogue Squadron III - Rebel Strike": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RSB.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-wars-rogue-squadron-iii-rebel-strike-portada.jpg",
+            "creditos": "Red Three, RogueLeaderNX",
+            "version": "0.1.0",
+            "actualizado": "2026-12-29"
         }
     },
     "ports_cambios": {
@@ -10185,6 +10207,12 @@
             },
             "Crimson Skies: High Road to Revenge": {
                 "genero": "Acción"
+            },
+            "Prince of Persia: The Two Thrones": {
+                "genero": "Acción"
+            },
+            "Star Wars: Rogue Squadron III - Rebel Strike": {
+                "genero": "Disparos"
             }
         }
     },
@@ -11190,7 +11218,10 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/NW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-most-wanted-2012-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TF.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/zelda-tri-force-heroes-cuadrada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg"
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/D4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/devil-may-cry-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PTT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-the-two-thrones-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PTT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/prince-of-persia-the-two-thrones-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/RSB.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-wars-rogue-squadron-iii-rebel-strike-portada.jpg"
     },
     "ports": {
         "Metal Gear Solid V: Ground Zeroes": {
@@ -17317,6 +17348,23 @@
             ],
             "creditos": "Crimson Skies recomp",
             "version": "0.1",
+            "actualizado": "2026-12-29"
+        },
+        "Prince of Persia: The Two Thrones": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/PTT-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PTT-2.zip"
+            ],
+            "creditos": "Barely A Gamer (basado en reSOT y reWW de FulGerNet)",
+            "version": "1.0",
+            "actualizado": "2026-12-29"
+        },
+        "Star Wars: Rogue Squadron III - Rebel Strike": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/RSB.zip"
+            ],
+            "creditos": "Red Three, RogueLeaderNX",
+            "version": "0.1.0",
             "actualizado": "2026-12-29"
         }
     }
