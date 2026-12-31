@@ -2046,6 +2046,20 @@
    "licencia": "CC BY-NC-ND 4.0"
   },
   {
+   "id": "0400486024DEC000",
+   "juego": "The Legend of Zelda: Ocarina of Time (Switch 2)",
+   "titulo": "100%",
+   "descripcion": "Juego terminado con todo lo básico completado. Trae seis ranuras: carga la más reciente.",
+   "raiz": "",
+   "conservar": [
+    "option.sav"
+   ],
+   "url": "https://gamebanana.com/dl/1884117",
+   "fuente": "https://gamebanana.com/mods/738822",
+   "autor": "HugAMuffin (GameBanana)",
+   "licencia": "CC BY-NC-ND 4.0"
+  },
+  {
    "id": "0100A9400C9C2000",
    "juego": "Tokyo Mirage Sessions #FE Encore",
    "titulo": "Lista para nueva partida+",
