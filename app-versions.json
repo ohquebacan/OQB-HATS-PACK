@@ -875,6 +875,113 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip": {
+        "fecha": "2027-01-02T10:00:13Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/updates/131072/romfs/PJ045/Content/Paks/PJ045-Sage.ucas.o2n-parts/0"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip": {
+        "fecha": "2027-01-02T10:01:44Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/updates/131072/romfs/PJ045/Content/Paks/PJ045-Sage.ucas.o2n-parts/1"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip": {
+        "fecha": "2027-01-02T10:03:22Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/updates/131072/romfs/PJ045/Content/Paks/PJ045-Sage.ucas.o2n-parts/2"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip": {
+        "fecha": "2027-01-02T10:04:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/updates/131072/romfs/PJ045/Content/Paks/PJ045-Sage.ucas.o2n-parts/3"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip": {
+        "fecha": "2027-01-02T10:06:00Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/updates/131072/romfs/PJ045/Content/Paks/PJ045-Sage.ucas.o2n-parts/4"
+        ],
+        "bytes": 2733855684,
+        "descomprimido": 2733855344,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/YS-6.zip": {
+        "fecha": "2027-01-02T10:07:11Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/yoshi/direct/reglages.tsv",
+            "/switch/ounce2nx/games/yoshi/shaders.pack",
+            "/switch/ounce2nx/games/yoshi/updates/131072/exefs/subsdk1"
+        ],
+        "bytes": 622548686,
+        "descomprimido": 682791413,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/O18.zip": {
+        "fecha": "2027-01-02T08:30:39Z",
+        "version": "new",
+        "bytes": 2789600,
+        "descomprimido": 5390636,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/YS.nsp": {
+        "fecha": "2027-01-02T10:07:15Z",
+        "version": "new",
+        "bytes": 2217688,
+        "icono": "4b465d41c73f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/9243e6acf899.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/TP4.zip": {
         "fecha": "2027-01-02T09:46:23Z",
         "version": "new",
@@ -1190,17 +1297,6 @@
         ],
         "bytes": 4294902100,
         "descomprimido": 4294901760,
-        "icono": "ea118c67a82d.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/O18.zip": {
-        "fecha": "2027-01-02T08:30:39Z",
-        "version": "new",
-        "bytes": 2789600,
-        "descomprimido": 5390636,
         "icono": "ea118c67a82d.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
