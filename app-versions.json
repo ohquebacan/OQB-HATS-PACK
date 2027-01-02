@@ -875,6 +875,32 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/TP4.zip": {
+        "fecha": "2027-01-02T09:46:23Z",
+        "version": "new",
+        "marcas": [
+            "/switch/thps4-nx/THPS4.nro",
+            "/switch/thps4-nx/game/data/customparks/custom1.prk",
+            "/switch/thps4-nx/game/data/customparks/custom10.prk"
+        ],
+        "bytes": 1547452668,
+        "descomprimido": 1631667987,
+        "icono": "afdf0dd465a1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e6b5c31bc3f7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TP4.nsp": {
+        "fecha": "2027-01-02T09:46:28Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "afdf0dd465a1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e6b5c31bc3f7.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": {
         "fecha": "2027-01-02T08:07:53Z",
         "version": "",
@@ -6139,101 +6165,10 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/af17efeda48f.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip": {
-        "fecha": "2026-12-13T06:04:18Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp": {
+        "fecha": "2027-01-02T09:47:39Z",
         "version": "",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/game.ini",
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x38f972af.fdata",
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x79c5b922.fdata"
-        ],
-        "bytes": 2952798733,
-        "descomprimido": 2952795555,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip": {
-        "fecha": "2026-12-13T06:06:55Z",
-        "version": "",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata"
-        ],
-        "bytes": 2949952391,
-        "descomprimido": 2949950123,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip": {
-        "fecha": "2026-12-13T06:10:43Z",
-        "version": "",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x25768c1b.file",
-            "/switch/ounce2nx/games/pokopia/shaders.1.pack",
-            "/switch/ounce2nx/games/pokopia/updates/655360/romfs/movie_asset/ounce/MV01.webm"
-        ],
-        "bytes": 2765778537,
-        "descomprimido": 2765769415,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip": {
-        "fecha": "2026-12-13T06:12:12Z",
-        "version": "",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/shaders.pack"
-        ],
-        "bytes": 3757141270,
-        "descomprimido": 3757141088,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/PK7.zip": {
-        "fecha": "2026-12-26T04:15:35Z",
-        "version": "new",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/game.ini",
-            "/switch/ounce2nx/games/pokopia/pictures.pack"
-        ],
-        "bytes": 69548323,
-        "descomprimido": 72970941,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/PK8.zip": {
-        "fecha": "2027-01-02T08:37:40Z",
-        "version": "new",
-        "marcas": [
-            "/switch/ounce2nx/games/pokopia/game.ini"
-        ],
-        "bytes": 2813832,
-        "descomprimido": 5487905,
-        "icono": "ea5f21757db8.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": {
-        "fecha": "2027-01-02T08:37:44Z",
-        "version": "new",
-        "bytes": 1874648,
+        "bytes": 7272110808,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -6687,32 +6622,42 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/b0fea4fdf2c0.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": {
-        "fecha": "2026-12-07T02:04:40Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-1.zip": {
+        "fecha": "2027-01-02T09:48:30Z",
         "version": "",
         "marcas": [
-            "/switch/MCLA-NX/MCLA-NX.nro",
-            "/switch/MCLA-NX/game/attract576_4x3.bik",
-            "/switch/MCLA-NX/game/intro576_4x3.bik"
+            "/switch/mclarework-nx/mclarework-nx.nro",
+            "/switch/mclarework-nx/game_root/attract576_4x3.bik",
+            "/switch/mclarework-nx/game_root/attract720.bik"
         ],
-        "bytes": 2955453218,
-        "descomprimido": 3304746649,
+        "bytes": 3382266512,
+        "descomprimido": 3382265284,
         "icono": "da4b21f6f215.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0287766e0e20.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": {
-        "fecha": "2026-12-07T02:07:19Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-2.zip": {
+        "fecha": "2027-01-02T09:49:48Z",
         "version": "",
         "marcas": [
-            "/switch/MCLA-NX/game/attract576_16x9.bik",
-            "/switch/MCLA-NX/game/attract720.bik",
-            "/switch/MCLA-NX/game/default.xex"
+            "/switch/mclarework-nx/LICENSES.txt",
+            "/switch/mclarework-nx/deko3d_glsl.bin",
+            "/switch/mclarework-nx/deko3d_shaders.bin"
         ],
-        "bytes": 3194317798,
-        "descomprimido": 3305663232,
+        "bytes": 3373503538,
+        "descomprimido": 3373749607,
+        "icono": "da4b21f6f215.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0287766e0e20.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MCL.nsp": {
+        "fecha": "2027-01-02T09:46:32Z",
+        "version": "new",
+        "bytes": 285400,
         "icono": "da4b21f6f215.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
@@ -9491,16 +9436,26 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/af9e6488b9f3.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/f.zip": {
-        "fecha": "2026-12-05T02:55:12Z",
+    "https://github.com/erobles546/apps/releases/download/new/FT3.zip": {
+        "fecha": "2027-01-02T09:44:08Z",
         "version": "new",
         "marcas": [
-            "/switch/futurama_nx/futurama_nx.nro",
-            "/switch/futurama_nx/game/video/4-2-01-PAL.xmv",
-            "/switch/futurama_nx/game/video/DVDTrailerFrench-PAL.xmv"
+            "/switch/Futurama/Futurama.nro",
+            "/switch/Futurama/game/FutNTSC00.img",
+            "/switch/Futurama/game/FutNTSC01.img"
         ],
-        "bytes": 1883931398,
-        "descomprimido": 1883921088,
+        "bytes": 895912041,
+        "descomprimido": 1284766416,
+        "icono": "f362da796053.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/7a9b0a1c0281.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FT3.nsp": {
+        "fecha": "2027-01-02T09:44:12Z",
+        "version": "new",
+        "bytes": 285400,
         "icono": "f362da796053.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
@@ -12333,6 +12288,20 @@
         ],
         "bytes": 110446814,
         "descomprimido": 234406356,
+        "icono": "cc6820858161.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e85b4a800b17.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/SPK2.zip": {
+        "fecha": "2027-01-02T09:46:45Z",
+        "version": "new",
+        "marcas": [
+            "/switch/spiked/spiked.nro"
+        ],
+        "bytes": 3926863,
+        "descomprimido": 16653791,
         "icono": "cc6820858161.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
