@@ -4226,10 +4226,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/BZ7.nsp": {
-        "fecha": "2026-12-26T04:15:11Z",
+    "https://github.com/erobles546/apps/releases/download/new/BZ8.zip": {
+        "fecha": "2027-01-02T08:36:57Z",
         "version": "new",
-        "bytes": 3011800,
+        "marcas": [
+            "/switch/ounce2nx/games/bananza/game.ini"
+        ],
+        "bytes": 2796434,
+        "descomprimido": 5414985,
+        "icono": "693def17836f.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/96d74d55dff5.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/BZ8.nsp": {
+        "fecha": "2027-01-02T08:37:01Z",
+        "version": "new",
+        "bytes": 1874648,
         "icono": "693def17836f.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/donkey-kong-bananza-portada.jpg",
@@ -5134,10 +5148,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/WO7.nsp": {
-        "fecha": "2026-12-26T04:16:33Z",
+    "https://github.com/erobles546/apps/releases/download/new/WO8.zip": {
+        "fecha": "2027-01-02T08:37:29Z",
         "version": "new",
-        "bytes": 2356440,
+        "marcas": [
+            "/switch/ounce2nx/games/mewgenics/game.ini"
+        ],
+        "bytes": 2792624,
+        "descomprimido": 5398121,
+        "icono": "db038a4d55bc.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/4425be1374b4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/WO8.nsp": {
+        "fecha": "2027-01-02T08:37:35Z",
+        "version": "new",
+        "bytes": 1841880,
         "icono": "db038a4d55bc.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mewgenics-portada.jpg",
@@ -6157,10 +6185,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/PK7.nsp": {
-        "fecha": "2026-12-26T04:15:39Z",
+    "https://github.com/erobles546/apps/releases/download/new/PK8.zip": {
+        "fecha": "2027-01-02T08:37:40Z",
         "version": "new",
-        "bytes": 3011800,
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/game.ini"
+        ],
+        "bytes": 2813832,
+        "descomprimido": 5487905,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": {
+        "fecha": "2027-01-02T08:37:44Z",
+        "version": "new",
+        "bytes": 1874648,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
@@ -6224,10 +6266,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/FF7.nsp": {
-        "fecha": "2026-12-26T04:15:20Z",
+    "https://github.com/erobles546/apps/releases/download/new/FF8.zip": {
+        "fecha": "2027-01-02T08:37:06Z",
         "version": "new",
-        "bytes": 2520280,
+        "marcas": [
+            "/switch/ounce2nx/games/fast-fusion/game.ini"
+        ],
+        "bytes": 2794994,
+        "descomprimido": 5406320,
+        "icono": "0eb0b25aa8e0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/849f2fe92932.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/FF8.nsp": {
+        "fecha": "2027-01-02T08:37:10Z",
+        "version": "new",
+        "bytes": 1858264,
         "icono": "0eb0b25aa8e0.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -6293,10 +6349,24 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/TN7.nsp": {
-        "fecha": "2026-12-26T04:15:27Z",
+    "https://github.com/erobles546/apps/releases/download/new/TN8.zip": {
+        "fecha": "2027-01-02T08:37:19Z",
         "version": "new",
-        "bytes": 3110104,
+        "marcas": [
+            "/switch/ounce2nx/games/mariotennis/game.ini"
+        ],
+        "bytes": 2799739,
+        "descomprimido": 5427046,
+        "icono": "c11369183117.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3404023a3e69.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TN8.nsp": {
+        "fecha": "2027-01-02T08:37:24Z",
+        "version": "new",
+        "bytes": 1891032,
         "icono": "c11369183117.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-tennis-fever-portada.jpg",
