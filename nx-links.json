@@ -212,6 +212,8 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Midnight Club 3: DUB Edition Remix (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
+        "Midnight Club 3: DUB Edition Remix (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MCR.nsp",
         "Assassin's Creed (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip",
         "Assassin's Creed (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-2.zip",
         "Assassin's Creed (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/AC1.nsp",
@@ -850,8 +852,7 @@
         "Halo: Combat Evolved": "https://github.com/erobles546/apps/releases/download/new/HCE.zip",
         "FlatOut 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip",
         "FlatOut 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FO21.zip",
-        "Midnight Club 3: DUB Edition (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
-        "Midnight Club 3: DUB Edition (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MCR.nsp",
+        "Midnight Club 3: DUB Edition": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip",
         "Geometry Dash": "https://github.com/erobles546/apps/releases/download/new/GD.zip",
         "Hitman Go": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip",
         "Super Mario World Remastered": "https://github.com/erobles546/apps/releases/download/new/SWM.zip",
@@ -2566,16 +2567,14 @@
         },
         "Midnight Club 3: DUB Edition": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
-                "https://github.com/erobles546/apps/releases/download/new/MCR.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
             ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
             "reemplaza": [
                 "Midnight Club 3: DUB EDITION"
             ],
-            "creditos": "Laure Ladastra, EN07Z",
-            "version": "Remix 1.0.0",
-            "actualizado": "2027-01-02"
+            "creditos": "Laure Ladastra",
+            "version": "0.1.0"
         },
         "DmC: Devil May Cry": {
             "partes": [
@@ -8680,6 +8679,16 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.5",
             "actualizado": "2027-01-02"
+        },
+        "Midnight Club 3: DUB Edition Remix": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MCR.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+            "creditos": "Laure Ladastra, EN07Z",
+            "version": "Remix 1.0.0",
+            "actualizado": "2027-01-02"
         }
     },
     "ports_cambios": {
@@ -10553,6 +10562,10 @@
             },
             "Mouse: P.I. For Hire": {
                 "genero": "Disparos"
+            },
+            "Midnight Club 3: DUB Edition Remix": {
+                "genero": "Carreras",
+                "saga": "Midnight Club"
             }
         }
     },
@@ -10805,6 +10818,8 @@
         }
     ],
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/AC1.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
@@ -11443,8 +11458,7 @@
         "https://github.com/erobles546/apps/releases/download/new/HCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FO21.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hitman-go-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
@@ -11613,6 +11627,15 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Midnight Club 3: DUB Edition Remix": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MCR.nsp"
+            ],
+            "creditos": "Laure Ladastra, EN07Z",
+            "version": "Remix 1.0.0",
+            "actualizado": "2027-01-02"
+        },
         "Assassin's Creed": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip",
@@ -16819,12 +16842,10 @@
         },
         "Midnight Club 3: DUB Edition": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
-                "https://github.com/erobles546/apps/releases/download/new/MCR.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
             ],
-            "creditos": "Laure Ladastra, EN07Z",
-            "version": "Remix 1.0.0",
-            "actualizado": "2027-01-02"
+            "creditos": "Laure Ladastra",
+            "version": "0.1.0"
         },
         "Geometry Dash": {
             "partes": [
