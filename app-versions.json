@@ -727,6 +727,18 @@
         "icono": "f5d61510402f.jpg",
         "revisado": 6
     },
+    "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip": {
+        "fecha": "2027-01-02T07:40:30Z",
+        "version": "v0.3.21",
+        "nros": [
+            {
+                "ruta": "/switch/SwitchMusic/SwitchMusic.nro",
+                "version": "0.3.21"
+            }
+        ],
+        "icono": "d814746c08be.jpg",
+        "revisado": 6
+    },
     "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro": {
         "fecha": "2026-12-29T17:43:52Z",
         "version": "v2.6.1",
