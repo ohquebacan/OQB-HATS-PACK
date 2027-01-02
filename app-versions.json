@@ -844,6 +844,285 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip": {
+        "fecha": "2027-01-02T08:09:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/ac1-nx/ac1-nx.nro",
+            "/switch/ac1-nx/deko3d_shaders.bin",
+            "/switch/ac1-nx/game_root/Data360_Damascus.forge"
+        ],
+        "bytes": 3708863548,
+        "descomprimido": 3708860506,
+        "icono": "1ade5c898c07.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e56b588750c3.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-2.zip": {
+        "fecha": "2027-01-02T08:11:18Z",
+        "version": "",
+        "marcas": [
+            "/switch/ac1-nx/cache/vfs_index_game_root.bin",
+            "/switch/ac1-nx/deko3d_glsl.bin",
+            "/switch/ac1-nx/game_root/Data360.forge"
+        ],
+        "bytes": 3707001370,
+        "descomprimido": 3706986336,
+        "icono": "1ade5c898c07.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e56b588750c3.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/AC1.nsp": {
+        "fecha": "2027-01-02T08:11:17Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "1ade5c898c07.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e56b588750c3.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LAN.zip": {
+        "fecha": "2027-01-02T08:06:29Z",
+        "version": "new",
+        "marcas": [
+            "/switch/lanterna-hd2d/lanterna-hd2d.nro",
+            "/switch/lanterna-hd2d/Legend of Zelda, The - A Link to the Past (USA).sfc",
+            "/switch/lanterna-hd2d/licencas/SDL2.txt"
+        ],
+        "bytes": 16261752,
+        "descomprimido": 46478908,
+        "icono": "c693c421f037.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lanterna-hd2d-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/25bd700db21f.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/LAN.nsp": {
+        "fecha": "2027-01-02T08:06:32Z",
+        "version": "new",
+        "bytes": 252632,
+        "icono": "c693c421f037.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/lanterna-hd2d-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/25bd700db21f.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MGT.zip": {
+        "fecha": "2027-01-02T08:09:57Z",
+        "version": "",
+        "marcas": [
+            "/switch/MGSTTS-USA/MGSTTS-USA.nro",
+            "/switch/MGSTTS-USA/README.txt",
+            "/switch/MGSTTS-USA/cache/tev/dksh-f447-mgs6.lmp"
+        ],
+        "bytes": 2625050216,
+        "descomprimido": 2952484241,
+        "icono": "dea726bd1fa4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgs-twin-snakes-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e167b440a322.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MGT.nsp": {
+        "fecha": "2027-01-02T08:10:00Z",
+        "version": "new",
+        "bytes": 269016,
+        "icono": "dea726bd1fa4.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mgs-twin-snakes-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e167b440a322.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MDM.zip": {
+        "fecha": "2027-01-02T08:08:12Z",
+        "version": "new",
+        "marcas": [
+            "/switch/midge-mallet/midge-mallet.nro",
+            "/switch/midge-mallet/Secret of Mana (USA).sfc"
+        ],
+        "bytes": 6066090,
+        "descomprimido": 15108595,
+        "icono": "86a4eff53ffa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midge-mallet-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/72a148bce5c9.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MDM.nsp": {
+        "fecha": "2027-01-02T08:08:16Z",
+        "version": "new",
+        "bytes": 301784,
+        "icono": "86a4eff53ffa.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midge-mallet-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/72a148bce5c9.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NF4.zip": {
+        "fecha": "2027-01-02T08:11:10Z",
+        "version": "new",
+        "marcas": [
+            "/switch/nfs4hs/nfs4.nro",
+            "/switch/nfs4hs/LICENSE.txt",
+            "/switch/nfs4hs/README.md"
+        ],
+        "bytes": 606716154,
+        "descomprimido": 749394227,
+        "icono": "a37547122c99.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-high-stakes-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54a16729bbff.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NF4.nsp": {
+        "fecha": "2027-01-02T08:11:14Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "a37547122c99.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nfs-high-stakes-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/54a16729bbff.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NB2.zip": {
+        "fecha": "2027-01-02T08:08:03Z",
+        "version": "new",
+        "marcas": [
+            "/switch/nsmb2/nsmb2.nro",
+            "/switch/nsmb2/config/deko3d_aniso",
+            "/switch/nsmb2/config/deko3d_early_submit"
+        ],
+        "bytes": 289980203,
+        "descomprimido": 442704457,
+        "icono": "9995436ead2e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/new-super-mario-bros-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0566d19ca573.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NB2.nsp": {
+        "fecha": "2027-01-02T08:08:06Z",
+        "version": "new",
+        "bytes": 269016,
+        "icono": "9995436ead2e.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/new-super-mario-bros-2-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/0566d19ca573.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PBM.zip": {
+        "fecha": "2027-01-02T08:07:26Z",
+        "version": "new",
+        "marcas": [
+            "/switch/butterscotch/butterscotch.nro",
+            "/switch/butterscotch/README.txt",
+            "/switch/butterscotch/data.win"
+        ],
+        "bytes": 341332571,
+        "descomprimido": 386884275,
+        "icono": "d3c84049525d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/power-bomberman-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/df1766f1ab9a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PBM.nsp": {
+        "fecha": "2027-01-02T08:07:30Z",
+        "version": "new",
+        "bytes": 252632,
+        "icono": "d3c84049525d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/power-bomberman-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/df1766f1ab9a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MPI-1.zip": {
+        "fecha": "2027-01-02T08:11:47Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/mouse-pi/game.ini",
+            "/switch/ounce2nx/games/mouse-pi/settings.ini",
+            "/switch/ounce2nx/games/mouse-pi/shaders.gsfold"
+        ],
+        "bytes": 461085029,
+        "descomprimido": 461082473,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-2.zip": {
+        "fecha": "2027-01-02T08:13:21Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mouse-pi/updates/458752/romfs.o2n-image/0"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-3.zip": {
+        "fecha": "2027-01-02T08:14:49Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mouse-pi/updates/458752/romfs.o2n-image/1"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-4.zip": {
+        "fecha": "2027-01-02T08:16:15Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mouse-pi/updates/458752/romfs.o2n-image/2"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-5.zip": {
+        "fecha": "2027-01-02T08:17:54Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/mouse-pi/updates/458752/romfs.o2n-image/3"
+        ],
+        "bytes": 4294902100,
+        "descomprimido": 4294901760,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MPI.nsp": {
+        "fecha": "2027-01-02T08:18:10Z",
+        "version": "new",
+        "bytes": 2600664,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip": {
         "fecha": "2026-12-30T23:32:52Z",
         "version": "",
@@ -10377,20 +10656,30 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/935bf5e13494.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": {
-        "fecha": "2026-12-05T10:03:29Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": {
+        "fecha": "2027-01-02T08:07:53Z",
         "version": "",
         "marcas": [
-            "/switch/mcdub3-nx/mcdub3.nro",
-            "/switch/mcdub3-nx/game/assets_x.dat",
-            "/switch/mcdub3-nx/game/assets_x.dat_1"
+            "/switch/mc3remix-nx/mc3remix-nx.nro",
+            "/switch/mc3remix-nx/shaders/mc3dub.dkpk",
+            "/switch/mc3remix-nx/README.txt"
         ],
-        "bytes": 2585833741,
-        "descomprimido": 3655667426,
-        "icono": "976583944de6.jpg",
+        "bytes": 3595584047,
+        "descomprimido": 3595395387,
+        "icono": "a9d279164528.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/91f4296fb169.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": {
+        "fecha": "2027-01-02T08:11:20Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "a9d279164528.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/GD.zip": {
