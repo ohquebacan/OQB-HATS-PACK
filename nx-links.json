@@ -218,6 +218,19 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Ninja Gaiden Black (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip",
+        "Ninja Gaiden Black (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip",
+        "Ninja Gaiden Black (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip",
+        "Ninja Gaiden Black (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/NGB.nsp",
+        "Marvel Super War (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MSW.zip",
+        "Marvel Super War (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MSW.nsp",
+        "Uncharted: Golden Abyss (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/UGA-1.zip",
+        "Uncharted: Golden Abyss (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UGA-2.zip",
+        "Uncharted: Golden Abyss (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/UGA.nsp",
+        "Tatsunoko vs. Capcom (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TVC.zip",
+        "Tatsunoko vs. Capcom (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TVC.nsp",
+        "The 3rd Birthday (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/T3B.zip",
+        "The 3rd Birthday (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/T3B.nsp",
         "Yoshi and the Mysterious Book (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip",
         "Yoshi and the Mysterious Book (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip",
         "Yoshi and the Mysterious Book (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip",
@@ -962,11 +975,12 @@
         "Def Jam: Fight For NY Remastered (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-1.zip",
         "Def Jam: Fight For NY Remastered (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-2.zip",
         "Drill Dozer": "https://github.com/erobles546/apps/releases/download/new/DDZ.zip",
-        "Grand Theft Auto V (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
-        "Grand Theft Auto V (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
-        "Grand Theft Auto V (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
-        "Grand Theft Auto V (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
-        "Grand Theft Auto V (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-1.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-2.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-3.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-4.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-5.zip",
+        "Grand Theft Auto V (con multijugador) (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/GO5-mods.zip",
         "ICO": "https://github.com/erobles546/apps/releases/download/new/ICX.zip",
         "007: From Russia With Love (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip",
         "007: From Russia With Love (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip",
@@ -8417,19 +8431,6 @@
             "version": "1.0.0",
             "actualizado": "2026-12-28"
         },
-        "Grand Theft Auto V": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
-            "creditos": "JJ (João) (lossantos-nx)",
-            "version": "2.0.0",
-            "actualizado": "2026-12-28"
-        },
         "ICO": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/ICX.zip"
@@ -8760,6 +8761,78 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.8",
             "actualizado": "2027-01-02"
+        },
+        "Ninja Gaiden Black": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+            "creditos": "ngb-switch contributors",
+            "version": "0.9.0-rc16.3",
+            "actualizado": "2027-01-02"
+        },
+        "Marvel Super War": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MSW.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MSW.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-super-war-portada.jpg",
+            "creditos": "iqbalriz (msw_nx), NetEase Games (juego)",
+            "version": "0.1.0",
+            "actualizado": "2027-01-02",
+            "nota": "Versión sin conexión: partidas contra bots. La primera vez tarda en abrir."
+        },
+        "Uncharted: Golden Abyss": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/UGA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UGA-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UGA.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+            "creditos": "abyssport (uncharted-nx)",
+            "version": "0.13.0",
+            "actualizado": "2027-01-02"
+        },
+        "Tatsunoko vs. Capcom": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TVC.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TVC.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tatsunoko-vs-capcom-sg.jpg",
+            "creditos": "kensaiken (TvC Stars NX)",
+            "version": "1.0.0",
+            "actualizado": "2027-01-02"
+        },
+        "The 3rd Birthday": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/T3B.zip",
+                "https://github.com/erobles546/apps/releases/download/new/T3B.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-3rd-birthday-sg.jpg",
+            "creditos": "PPSSPP Team",
+            "version": "2.0.1",
+            "actualizado": "2027-01-02"
+        },
+        "Grand Theft Auto V (con multijugador)": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GO5-mods.zip"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+            "creditos": "LoLrD (gtav-nx)",
+            "version": "0.4.0",
+            "actualizado": "2027-01-02",
+            "reemplaza": [
+                "Grand Theft Auto V"
+            ],
+            "nota": "Multijugador con amigos por código de sala (experimental): las consolas se conectan entre sí, no a Rockstar. Trae mods Lua apagados; se activan con L + R + Menos, pestaña Mods."
         }
     },
     "ports_cambios": {
@@ -10526,10 +10599,6 @@
             "Drill Dozer": {
                 "genero": "Plataformas"
             },
-            "Grand Theft Auto V": {
-                "genero": "Acción",
-                "saga": "Grand Theft Auto"
-            },
             "ICO": {
                 "genero": "Aventura"
             },
@@ -10645,6 +10714,25 @@
             "Yoshi and the Mysterious Book": {
                 "genero": "Plataformas",
                 "saga": "Yoshi"
+            },
+            "Ninja Gaiden Black": {
+                "genero": "Acción"
+            },
+            "Marvel Super War": {
+                "genero": "Acción"
+            },
+            "Uncharted: Golden Abyss": {
+                "genero": "Aventura"
+            },
+            "Tatsunoko vs. Capcom": {
+                "genero": "Pelea"
+            },
+            "The 3rd Birthday": {
+                "genero": "Disparos"
+            },
+            "Grand Theft Auto V (con multijugador)": {
+                "genero": "Acción",
+                "saga": "Grand Theft Auto"
             }
         }
     },
@@ -11053,6 +11141,19 @@
         "ports": {}
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/NGB.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MSW.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-super-war-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MSW.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-super-war-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/UGA-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UGA-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/UGA.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TVC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tatsunoko-vs-capcom-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TVC.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tatsunoko-vs-capcom-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/T3B.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-3rd-birthday-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/T3B.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-3rd-birthday-sg.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
@@ -11793,11 +11894,12 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-remastered-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DJR-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/def-jam-fight-for-ny-remastered-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/DDZ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/drill-dozer-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/GO5-mods.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
         "https://github.com/erobles546/apps/releases/download/new/ICX.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ico-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FRL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FRL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/007-from-russia-with-love-portada.jpg",
@@ -11876,6 +11978,55 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Ninja Gaiden Black": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/NGB.nsp"
+            ],
+            "creditos": "ngb-switch contributors",
+            "version": "0.9.0-rc16.3",
+            "actualizado": "2027-01-02"
+        },
+        "Marvel Super War": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MSW.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MSW.nsp"
+            ],
+            "creditos": "iqbalriz (msw_nx), NetEase Games (juego)",
+            "version": "0.1.0",
+            "actualizado": "2027-01-02",
+            "nota": "Versión sin conexión: partidas contra bots. La primera vez tarda en abrir."
+        },
+        "Uncharted: Golden Abyss": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/UGA-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UGA-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/UGA.nsp"
+            ],
+            "creditos": "abyssport (uncharted-nx)",
+            "version": "0.13.0",
+            "actualizado": "2027-01-02"
+        },
+        "Tatsunoko vs. Capcom": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TVC.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TVC.nsp"
+            ],
+            "creditos": "kensaiken (TvC Stars NX)",
+            "version": "1.0.0",
+            "actualizado": "2027-01-02"
+        },
+        "The 3rd Birthday": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/T3B.zip",
+                "https://github.com/erobles546/apps/releases/download/new/T3B.nsp"
+            ],
+            "creditos": "PPSSPP Team",
+            "version": "2.0.1",
+            "actualizado": "2027-01-02"
+        },
         "Yoshi and the Mysterious Book": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip",
@@ -18036,17 +18187,19 @@
             "version": "1.0.0",
             "actualizado": "2026-12-28"
         },
-        "Grand Theft Auto V": {
+        "Grand Theft Auto V (con multijugador)": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/GO5-mods.zip"
             ],
-            "creditos": "JJ (João) (lossantos-nx)",
-            "version": "2.0.0",
-            "actualizado": "2026-12-28"
+            "creditos": "LoLrD (gtav-nx)",
+            "version": "0.4.0",
+            "actualizado": "2027-01-02",
+            "nota": "Multijugador con amigos por código de sala (experimental): las consolas se conectan entre sí, no a Rockstar. Trae mods Lua apagados; se activan con L + R + Menos, pestaña Mods."
         },
         "ICO": {
             "partes": [
