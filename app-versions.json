@@ -6261,10 +6261,54 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/af17efeda48f.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp": {
-        "fecha": "2027-01-02T09:47:39Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip": {
+        "fecha": "2027-01-02T11:02:26Z",
         "version": "",
-        "bytes": 7272110808,
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/updates/720896/romfs.o2n-pack/0"
+        ],
+        "bytes": 4294902096,
+        "descomprimido": 4294901760,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PP-2.zip": {
+        "fecha": "2027-01-02T11:04:33Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/dlc/0400a3a01ee4d001/files.sha256",
+            "/switch/ounce2nx/games/pokopia/dlc/0400a3a01ee4d001/romfs.o2n-pack/0",
+            "/switch/ounce2nx/games/pokopia/dlc/0400a3a01ee4d001/romfs.o2n-pack/index"
+        ],
+        "bytes": 1294076886,
+        "descomprimido": 1294073612,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PP-3.zip": {
+        "fecha": "2027-01-02T11:06:44Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/pokopia/shaders.pack"
+        ],
+        "bytes": 1666923846,
+        "descomprimido": 1666923644,
+        "icono": "ea5f21757db8.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/15a5240bdfeb.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": {
+        "fecha": "2027-01-02T08:37:44Z",
+        "version": "new",
+        "bytes": 1874648,
         "icono": "ea5f21757db8.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
