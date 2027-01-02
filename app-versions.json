@@ -10682,22 +10682,6 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/935bf5e13494.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": {
-        "fecha": "2026-12-05T10:03:29Z",
-        "version": "",
-        "marcas": [
-            "/switch/mcdub3-nx/mcdub3.nro",
-            "/switch/mcdub3-nx/game/assets_x.dat",
-            "/switch/mcdub3-nx/game/assets_x.dat_1"
-        ],
-        "bytes": 2585833741,
-        "descomprimido": 3655667426,
-        "icono": "976583944de6.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/91f4296fb169.jpg",
-        "revisado": 6
-    },
     "https://github.com/erobles546/apps/releases/download/new/GD.zip": {
         "fecha": "2026-12-06T18:19:05Z",
         "version": "new",
