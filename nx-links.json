@@ -218,6 +218,14 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Yoshi and the Mysterious Book (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip",
+        "Yoshi and the Mysterious Book (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip",
+        "Yoshi and the Mysterious Book (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip",
+        "Yoshi and the Mysterious Book (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip",
+        "Yoshi and the Mysterious Book (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip",
+        "Yoshi and the Mysterious Book (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/YS-6.zip",
+        "Yoshi and the Mysterious Book (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+        "Yoshi and the Mysterious Book (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/YS.nsp",
         "Tony Hawk's Pro Skater 4 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TP4.zip",
         "Tony Hawk's Pro Skater 4 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TP4.nsp",
         "Midnight Club 3: DUB Edition Remix (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
@@ -8729,6 +8737,22 @@
             "creditos": "THPS4 NX",
             "version": "0.1",
             "actualizado": "2027-01-02"
+        },
+        "Yoshi and the Mysterious Book": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/YS-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://github.com/erobles546/apps/releases/download/new/YS.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.8",
+            "actualizado": "2027-01-02"
         }
     },
     "ports_cambios": {
@@ -10606,6 +10630,10 @@
             "Tony Hawk's Pro Skater 4": {
                 "genero": "Deportes",
                 "saga": "Tony Hawk's"
+            },
+            "Yoshi and the Mysterious Book": {
+                "genero": "Plataformas",
+                "saga": "Yoshi"
             }
         }
     },
@@ -11012,6 +11040,14 @@
         "ports": {}
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/YS-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/O18.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/YS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TP4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TP4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
@@ -11036,7 +11072,6 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPI-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/O18.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MPI.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PES-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pes-2018-portada.jpg",
@@ -11825,6 +11860,21 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Yoshi and the Mysterious Book": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/YS-6.zip",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://github.com/erobles546/apps/releases/download/new/YS.nsp"
+            ],
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.8",
+            "actualizado": "2027-01-02"
+        },
         "Tony Hawk's Pro Skater 4": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/TP4.zip",
