@@ -417,8 +417,8 @@
         "TLOZ: Ocarina of Time Remake (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
         "TLOZ: Ocarina of Time Remake (PARTE 6)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
-        "TLOZ: Ocarina of Time Remake (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/OGD3.zip",
-        "TLOZ: Ocarina of Time Remake (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp",
+        "TLOZ: Ocarina of Time Remake (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/OGD4.zip",
+        "TLOZ: Ocarina of Time Remake (PARTE 8)": "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp",
         "Jak and Daxter: The Precursor Legacy": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip",
         "Jak II (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip",
         "Jak II (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip",
@@ -7811,17 +7811,17 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
                 "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
             "creditos": "sthifen y gonplop (Ounce2NX)",
-            "version": "Prueba 130",
-            "actualizado": "2026-12-30",
+            "version": "Prueba 202",
+            "actualizado": "2027-01-02",
             "destacado": true,
-            "nota": "Port en desarrollo: puede ir lento o cerrarse en algunas zonas. Pulsa + y − a la vez dentro de la partida para el menú (pergamino); en el dock elige la calidad Dock. Trae los shaders rápidos con el arreglo de la Caverna de los Dodongos. Sube sola la CPU a 1785 MHz y la GPU mientras juegas: gasta más batería.",
+            "nota": "Port en desarrollo: puede ir lento o cerrarse en algunas zonas. Pulsa + y − a la vez dentro de la partida para el menú y elige la calidad Aventura, la recomendada. Trae GonDog 1.4.2: ábrelo desde el menú homebrew, con Zelda cerrado e internet, y pulsa Preparar todo para los shaders nuevos. Sube sola la CPU y la GPU mientras juegas: gasta más batería.",
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
@@ -7832,14 +7832,22 @@
                         "https://github.com/erobles546/apps/releases/download/new/OGD.zip",
                         "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/OW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/OX.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/OX.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/OGD3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/games/oot-test/game.ini",
                         "switch/ounce2nx/games/oot-test/settings.ini",
-                        "switch/ounce2nx/games/oot-test/shaders.fix.pack"
+                        "switch/ounce2nx/games/oot-test/shaders.fix.pack",
+                        "switch/gondog/gondog.nro"
                     ],
-                    "bytes": 203027458
+                    "bytes": 240990238
+                },
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp"
+                    ]
                 }
             },
             "requisitos": {
@@ -11031,8 +11039,8 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/OGD3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/OGD4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-and-daxter-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/jak-ii-portada.jpg",
@@ -12532,19 +12540,19 @@
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-4.zip",
                 "https://github.com/erobles546/apps/releases/download/new/OZ-5.zip",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-6.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.zip",
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp"
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp"
             ],
             "destacado": true,
             "creditos": "sthifen y gonplop (Ounce2NX)",
-            "version": "Prueba 130",
-            "actualizado": "2026-12-30",
-            "nota": "Port en desarrollo: puede ir lento o cerrarse en algunas zonas. Pulsa + y − a la vez dentro de la partida para el menú (pergamino); en el dock elige la calidad Dock. Trae los shaders rápidos con el arreglo de la Caverna de los Dodongos. Sube sola la CPU a 1785 MHz y la GPU mientras juegas: gasta más batería.",
+            "version": "Prueba 202",
+            "actualizado": "2027-01-02",
+            "nota": "Port en desarrollo: puede ir lento o cerrarse en algunas zonas. Pulsa + y − a la vez dentro de la partida para el menú y elige la calidad Aventura, la recomendada. Trae GonDog 1.4.2: ábrelo desde el menú homebrew, con Zelda cerrado e internet, y pulsa Preparar todo para los shaders nuevos. Sube sola la CPU y la GPU mientras juegas: gasta más batería.",
             "requisitos": {
                 "firmware": "23.5.0"
             },
             "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/OGD3.zip": {
+                "https://github.com/erobles546/apps/releases/download/new/OGD4.zip": {
                     "de": [
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-1.zip",
                         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/OZ-2.zip",
@@ -12555,14 +12563,17 @@
                         "https://github.com/erobles546/apps/releases/download/new/OGD.zip",
                         "https://github.com/erobles546/apps/releases/download/new/OGD2.nsp",
                         "https://github.com/erobles546/apps/releases/download/new/OW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/OX.nsp"
+                        "https://github.com/erobles546/apps/releases/download/new/OX.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/OGD3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp"
                     ],
                     "archivos": [
                         "switch/ounce2nx/games/oot-test/game.ini",
                         "switch/ounce2nx/games/oot-test/settings.ini",
-                        "switch/ounce2nx/games/oot-test/shaders.fix.pack"
+                        "switch/ounce2nx/games/oot-test/shaders.fix.pack",
+                        "switch/gondog/gondog.nro"
                     ],
-                    "bytes": 203027458
+                    "bytes": 240990238
                 }
             }
         },
