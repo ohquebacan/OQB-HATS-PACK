@@ -8836,7 +8836,11 @@
     "openpak": {
         "revisiones": [
             "0fc0502e",
-            "28f5f87b"
+            "28f5f87b",
+            "c56a2acf",
+            "64c4dbc0",
+            "974f1fce",
+            "e8bdfe03"
         ]
     },
     "ports_nsp": {
