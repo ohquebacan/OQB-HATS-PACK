@@ -11012,6 +11012,11 @@
         "SwitchMusic (Apple Music)": "2027-01-02T09:10Z",
         "NXtify (Spotify)": "2027-01-02T09:21Z"
     },
+    "apps_mantenimiento": [
+        "CardsNX (nuevo menú HOME)",
+        "CardsNX (como app)",
+        "NXToggle (CardsNX)"
+    ],
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
@@ -18142,10 +18147,5 @@
             "version": "1.0.0",
             "actualizado": "2026-12-30"
         }
-    },
-    "apps_mantenimiento": [
-        "CardsNX (nuevo menú HOME)",
-        "CardsNX (como app)",
-        "NXToggle (CardsNX)"
-    ]
+    }
 }

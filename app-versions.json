@@ -736,7 +736,14 @@
                 "version": "0.3.21"
             }
         ],
-        "icono": "d814746c08be.jpg",
+        "icono": "c45f03b583d4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/noesio582/NXtify/releases/latest/download/NXtify.nro": {
+        "fecha": "2027-01-01T21:44:32Z",
+        "version": "v0.10.3",
+        "nro_version": "0.10.3",
+        "icono": "3f33b1531923.jpg",
         "revisado": 6
     },
     "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro": {
