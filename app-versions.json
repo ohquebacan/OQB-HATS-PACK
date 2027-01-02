@@ -432,6 +432,18 @@
         "icono": "1ae8461eca99.jpg",
         "revisado": 6
     },
+    "https://github.com/ohquebacan/SwitchMusic/releases/latest/download/OQB-Apple-Music.zip": {
+        "fecha": "2027-01-02T20:17:44Z",
+        "version": "v1.0.0",
+        "nros": [
+            {
+                "ruta": "/switch/SwitchMusic/SwitchMusic.nro",
+                "version": "1.0.0"
+            }
+        ],
+        "icono": "23ba7ff03dce.jpg",
+        "revisado": 6
+    },
     "https://github.com/autorunhq/autorun/releases/download/test-build-4/autorun-test-build-4.zip": {
         "fecha": "2026-09-24T10:59:43Z",
         "version": "test-build-4",
