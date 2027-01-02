@@ -107,6 +107,7 @@
         "YouTube (NSP + parches)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/YouTube-NSP-parches.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
         "SwitchMusic (Apple Music)": "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip",
+        "NXtify (Spotify)": "https://github.com/noesio582/NXtify/releases/latest/download/NXtify.nro",
         "sLaunch (nuevo menú HOME)": "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro",
         "noua nx (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/noua-nx.zip",
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
@@ -205,6 +206,7 @@
         "YouTube (NSP + parches)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/YouTube-NSP-parches.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
         "SwitchMusic (Apple Music)": "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip",
+        "NXtify (Spotify)": "https://github.com/noesio582/NXtify/releases/latest/download/NXtify.nro",
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
@@ -1047,13 +1049,13 @@
         "Switch Hero": "Juego de ritmo con guitarra, al estilo de Guitar Hero.",
         "SwitchStream (Stremio)": "Cliente de Stremio para ver películas y series en la Switch.",
         "XUPER TV SWITCH": "Televisión en vivo y contenido a la carta en la Switch.",
-        "CardsNX (nuevo menú HOME)": "Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a TheLauncherNX, Switch U, sLaunch ni noua nx.",
+        "CardsNX (nuevo menú HOME)": "En mantenimiento: su autor dice que volverá. Por ahora no se puede instalar ni actualizar. Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a TheLauncherNX, Switch U, sLaunch ni noua nx.",
         "PlayGuard (control parental)": "Control parental en la consola: límite de tiempo diario, PIN y restricciones, sin app del teléfono.",
         "Porpoise (GameCube/Wii)": "Otra versión de Dolphin, el emulador de GameCube y Wii.",
         "Switch Frame Tap (jugar en la PC) (0.7.26)": "Juega con tu Switch en la PC hasta en 1080p a 60 FPS y con sonido, por USB-C o por red, sin dock ni capturadora.",
         "NX-MCP (control con IA)": "Permite que un asistente de inteligencia artificial controle la consola.",
-        "NXToggle (CardsNX)": "Activa o desactiva CardsNX, elige su estilo y lo actualiza. Si CardsNX no está en la SD, lo instala.",
-        "CardsNX (como app)": "CardsNX como app normal, para probarlo sin cambiar el menú HOME. Misma versión que el CardsNX completo.",
+        "NXToggle (CardsNX)": "En mantenimiento: su autor dice que volverá. Por ahora no se puede instalar ni actualizar. Activa o desactiva CardsNX, elige su estilo y lo actualiza. Si CardsNX no está en la SD, lo instala.",
+        "CardsNX (como app)": "En mantenimiento: su autor dice que volverá. Por ahora no se puede instalar ni actualizar. CardsNX como app normal, para probarlo sin cambiar el menú HOME. Misma versión que el CardsNX completo.",
         "PipenSX": "Gestor de descargas por BitTorrent e instalador de paquetes, directo en la consola.",
         "TorrentShopNX": "Cliente de BitTorrent con instalador por streaming, directo en la consola.",
         "Bacán Shop": "Nuestra tienda de juegos por torrent, con instalación directa en la consola.",
@@ -1062,6 +1064,7 @@
         "YouTube (NSP + parches)": "YouTube para el menú HOME, con sus parches de Atmosphère. OQB Updater instala el NSP automáticamente en la SD y copia los parches necesarios.",
         "Switube (YouTube Music)": "Cliente de YouTube Music: busca, arma playlists y descarga canciones para escucharlas sin internet. Trae un overlay para seguir oyendo música mientras juegas.",
         "SwitchMusic (Apple Music)": "Cliente no oficial de Apple Music: tu biblioteca, letras sincronizadas, descargas para oír sin internet y música de fondo mientras juegas. También recibe música por AirPlay desde tu iPhone o Mac. Requiere suscripción a Apple Music (AirPlay no). Reinicia la consola después de instalarlo. Proyecto nuevo de noesio582.",
+        "NXtify (Spotify)": "Cliente no oficial de Spotify: tu biblioteca y playlists, letras sincronizadas, visualizador y temporizador para dormir. Se conecta desde Spotify en tu teléfono, en el mismo Wi-Fi. Requiere Premium. Esta descarga es solo la app: el módulo para oír música mientras juegas va aparte. Proyecto de noesio582.",
         "sLaunch (nuevo menú HOME)": "Reemplaza el menú HOME por uno rápido y muy personalizable: temas, fondos de video, widgets y música. Se instala y se quita desde su app sInstaller, que también lo actualiza. No se puede usar junto a Switch U, CardsNX ni noua nx.",
         "noua nx (nuevo menú HOME)": "Reemplaza el menú HOME por uno de vidrio: tarjetas esmeriladas, pantalla de bloqueo, panel rápido, tiempo de juego y temas. Se actualiza solo desde la consola y se quita en Ajustes › Acerca de la consola › Desactivar noua nx. No se puede usar junto a Switch U, CardsNX ni sLaunch.",
         "Brewser (apps y juegos web)": "Plataforma de apps y juegos hechos con tecnología web, con su propio catálogo (brewser.io). No es un navegador para cualquier página. Para que vaya mejor, ábrelo manteniendo R al abrir un juego.",
@@ -1253,6 +1256,7 @@
                     "SpotiBacán (Spotify, con descargas)",
                     "Switube (YouTube Music)",
                     "SwitchMusic (Apple Music)",
+                    "NXtify (Spotify)",
                     "RadioNX (radio por internet)",
                     "SwitchStream (Stremio)",
                     "XUPER TV SWITCH",
@@ -1981,7 +1985,9 @@
     },
     "iconos_acceso_directo": {
         "nextendo.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nextendo.jpg",
-        "Switube.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/switube.jpg"
+        "Switube.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/switube.jpg",
+        "SwitchMusic.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/switchmusic.jpg",
+        "NXtify.nro": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/nxtify.jpg"
     },
     "accesos_39bit": [
         "chromium-nx.nro",
@@ -10687,6 +10693,134 @@
                     "PlayGuard (control parental)"
                 ]
             }
+        ],
+        "familias": [
+            {
+                "nombre": "CardsNX",
+                "desc": {
+                    "es": "En mantenimiento: su autor dice que volverá. Por ahora no se puede instalar ni actualizar. Cambia el menú HOME por tarjetas con tus juegos.",
+                    "en": "Under maintenance: its author says it will be back. It can't be installed or updated for now. Turns the HOME menu into cards with your games.",
+                    "pt": "Em manutenção: o autor diz que ele vai voltar. Por enquanto não dá para instalar nem atualizar. Troca o menu HOME por cartões com seus jogos."
+                },
+                "opciones": [
+                    {
+                        "app": "CardsNX (nuevo menú HOME)",
+                        "titulo": {
+                            "es": "Como menú HOME",
+                            "en": "As HOME menu",
+                            "pt": "Como menu HOME"
+                        },
+                        "detalle": {
+                            "es": "Reemplaza el de la consola",
+                            "en": "Replaces the console's own",
+                            "pt": "Substitui o do console"
+                        }
+                    },
+                    {
+                        "app": "CardsNX (como app)",
+                        "titulo": {
+                            "es": "Como app",
+                            "en": "As an app",
+                            "pt": "Como app"
+                        },
+                        "detalle": {
+                            "es": "Para probarla sin cambiar nada",
+                            "en": "Try it without changing anything",
+                            "pt": "Para testar sem mudar nada"
+                        }
+                    },
+                    {
+                        "app": "NXToggle (CardsNX)",
+                        "titulo": "NXToggle",
+                        "detalle": {
+                            "es": "Para activarla o apagarla",
+                            "en": "Turns it on or off",
+                            "pt": "Para ativar ou desativar"
+                        }
+                    }
+                ]
+            },
+            {
+                "nombre": "TheLauncherNX",
+                "desc": {
+                    "es": "Reemplaza el menú HOME por uno con varios estilos, páginas de cada juego, música de fondo y Discord.",
+                    "en": "Replaces the HOME menu with one that has several styles, a page for each game, background music and Discord.",
+                    "pt": "Substitui o menu HOME por um com vários estilos, páginas de cada jogo, música de fundo e Discord."
+                },
+                "opciones": [
+                    {
+                        "app": "TheLauncherNX (nuevo menú HOME)",
+                        "titulo": {
+                            "es": "Como menú HOME",
+                            "en": "As HOME menu",
+                            "pt": "Como menu HOME"
+                        },
+                        "detalle": {
+                            "es": "Reemplaza el de la consola",
+                            "en": "Replaces the console's own",
+                            "pt": "Substitui o do console"
+                        }
+                    },
+                    {
+                        "app": "TheLauncherNX (como app)",
+                        "titulo": {
+                            "es": "Como app",
+                            "en": "As an app",
+                            "pt": "Como app"
+                        },
+                        "detalle": {
+                            "es": "Para probarla sin cambiar nada",
+                            "en": "Try it without changing anything",
+                            "pt": "Para testar sem mudar nada"
+                        }
+                    },
+                    {
+                        "app": "TheLauncherNX Installer",
+                        "titulo": "Installer",
+                        "detalle": {
+                            "es": "Para activarla o apagarla",
+                            "en": "Turns it on or off",
+                            "pt": "Para ativar ou desativar"
+                        }
+                    }
+                ]
+            },
+            {
+                "nombre": "Tico",
+                "desc": {
+                    "es": "Un menú para tus emuladores, pensado para el control, rápido y sencillo.",
+                    "en": "A menu for your emulators, made for the controller, fast and simple.",
+                    "pt": "Um menu para seus emuladores, pensado para o controle, rápido e simples."
+                },
+                "opciones": [
+                    {
+                        "app": "Tico installer",
+                        "titulo": {
+                            "es": "Instalador",
+                            "en": "Installer",
+                            "pt": "Instalador"
+                        },
+                        "detalle": {
+                            "es": "Instala Tico desde la consola",
+                            "en": "Installs Tico from the console",
+                            "pt": "Instala o Tico pelo console"
+                        }
+                    },
+                    {
+                        "app": "Tico + Cores/Bios",
+                        "titulo": {
+                            "es": "Con todo incluido",
+                            "en": "Everything included",
+                            "pt": "Com tudo incluído"
+                        },
+                        "detalle": {
+                            "es": "Trae los núcleos y las BIOS",
+                            "en": "Comes with cores and BIOS",
+                            "pt": "Traz os núcleos e as BIOS"
+                        }
+                    }
+                ]
+            }
         ]
     },
     "apps_categorias": [
@@ -10712,6 +10846,7 @@
                 "SpotiBacán (Spotify, con descargas)",
                 "Switube (YouTube Music)",
                 "SwitchMusic (Apple Music)",
+                "NXtify (Spotify)",
                 "RadioNX (radio por internet)"
             ]
         },
@@ -10867,10 +11002,15 @@
         "SwitchMusic (Apple Music)": {
             "autor": "noesio582",
             "base": "Songate, apple-music-rust"
+        },
+        "NXtify (Spotify)": {
+            "autor": "noesio582",
+            "base": "Songate, cspot"
         }
     },
     "apps_agregadas": {
-        "SwitchMusic (Apple Music)": "2027-01-02T09:10Z"
+        "SwitchMusic (Apple Music)": "2027-01-02T09:10Z",
+        "NXtify (Spotify)": "2027-01-02T09:21Z"
     },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
@@ -18002,5 +18142,10 @@
             "version": "1.0.0",
             "actualizado": "2026-12-30"
         }
-    }
+    },
+    "apps_mantenimiento": [
+        "CardsNX (nuevo menú HOME)",
+        "CardsNX (como app)",
+        "NXToggle (CardsNX)"
+    ]
 }
