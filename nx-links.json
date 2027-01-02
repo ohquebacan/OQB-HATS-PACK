@@ -218,6 +218,13 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "The Adventures of Elliot: The Millennium Tales (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-1.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-2.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-3.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-4.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/ELT-5.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+        "The Adventures of Elliot: The Millennium Tales (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/ELT.nsp",
         "Ninja Gaiden Black (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip",
         "Ninja Gaiden Black (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip",
         "Ninja Gaiden Black (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip",
@@ -8833,6 +8840,21 @@
                 "Grand Theft Auto V"
             ],
             "nota": "Multijugador con amigos por código de sala (experimental): las consolas se conectan entre sí, no a Rockstar. Trae mods Lua apagados; se activan con L + R + Menos, pestaña Mods."
+        },
+        "The Adventures of Elliot: The Millennium Tales": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ELT-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ELT.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.8",
+            "actualizado": "2027-01-02"
         }
     },
     "ports_cambios": {
@@ -10733,6 +10755,9 @@
             "Grand Theft Auto V (con multijugador)": {
                 "genero": "Acción",
                 "saga": "Grand Theft Auto"
+            },
+            "The Adventures of Elliot: The Millennium Tales": {
+                "genero": "Rol"
             }
         }
     },
@@ -11141,6 +11166,13 @@
         "ports": {}
     },
     "iconos_ports": {
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ELT-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/O18.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/ELT.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
@@ -11160,7 +11192,6 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-5.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/YS-6.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/O18.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/YS.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TP4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-sg.jpg",
         "https://github.com/erobles546/apps/releases/download/new/TP4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-sg.jpg",
@@ -11978,6 +12009,20 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "The Adventures of Elliot: The Millennium Tales": {
+            "partes": [
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-2.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-3.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ELT-5.zip",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://github.com/erobles546/apps/releases/download/new/ELT.nsp"
+            ],
+            "creditos": "Ounce2NX contributors",
+            "version": "0.1.8",
+            "actualizado": "2027-01-02"
+        },
         "Ninja Gaiden Black": {
             "partes": [
                 "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip",
