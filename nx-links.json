@@ -576,9 +576,11 @@
         "WWE 2K14 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip",
         "Colin McRae Rally 2.0": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
         "Steven Universe: Attack the Light": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
-        "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
-        "Pokémon Pokopia (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/O18.zip",
-        "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
+        "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip",
+        "Pokémon Pokopia (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/PP-2.zip",
+        "Pokémon Pokopia (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/PP-3.zip",
+        "Pokémon Pokopia (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/PK8.nsp",
+        "Pokémon Pokopia (PARTE 5)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
         "Fast Fusion (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FF7.zip",
@@ -6638,16 +6640,20 @@
         },
         "Pokémon Pokopia": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
-                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PP-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PP-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PK8.nsp",
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/O18.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PP-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PP-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
                     ]
                 },
                 {
@@ -6666,7 +6672,7 @@
             "requisitos": {
                 "firmware": "23.5.0"
             },
-            "nota": "Juego completo en un solo NSP con Ounce2NX 0.1.8 y sus shaders. Si tenías la versión anterior, desinstálala primero para liberar espacio en la SD."
+            "nota": "Juego 3.0.0 con Ounce2NX 0.1.8 y sus shaders nuevos. Si tenías una versión anterior, desinstálala primero para no dejar archivos viejos en la SD."
         },
         "WWE 2K14": {
             "partes": [
@@ -11395,7 +11401,10 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PP-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PP-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -13870,15 +13879,19 @@
         },
         "Pokémon Pokopia": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
-                "https://github.com/erobles546/apps/releases/download/new/O18.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PP-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PP-3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/O18.zip"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PP-1.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PP-2.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PP-3.zip",
+                        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
                     ]
                 },
                 {
@@ -13893,7 +13906,7 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.8",
             "actualizado": "2027-01-02",
-            "nota": "Juego completo en un solo NSP con Ounce2NX 0.1.8 y sus shaders. Si tenías la versión anterior, desinstálala primero para liberar espacio en la SD.",
+            "nota": "Juego 3.0.0 con Ounce2NX 0.1.8 y sus shaders nuevos. Si tenías una versión anterior, desinstálala primero para no dejar archivos viejos en la SD.",
             "requisitos": {
                 "firmware": "23.5.0"
             }
