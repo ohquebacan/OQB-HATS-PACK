@@ -433,12 +433,12 @@
         "revisado": 6
     },
     "https://github.com/ohquebacan/SwitchMusic/releases/latest/download/OQB-Apple-Music.zip": {
-        "fecha": "2027-01-02T20:17:44Z",
-        "version": "v1.0.0",
+        "fecha": "2027-01-02T20:34:48Z",
+        "version": "v1.0.1",
         "nros": [
             {
                 "ruta": "/switch/SwitchMusic/SwitchMusic.nro",
-                "version": "1.0.0"
+                "version": "1.0.1"
             }
         ],
         "icono": "23ba7ff03dce.jpg",
