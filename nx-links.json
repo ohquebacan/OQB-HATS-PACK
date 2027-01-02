@@ -852,7 +852,6 @@
         "Halo: Combat Evolved": "https://github.com/erobles546/apps/releases/download/new/HCE.zip",
         "FlatOut 2 (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip",
         "FlatOut 2 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FO21.zip",
-        "Midnight Club 3: DUB Edition": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip",
         "Geometry Dash": "https://github.com/erobles546/apps/releases/download/new/GD.zip",
         "Hitman Go": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip",
         "Super Mario World Remastered": "https://github.com/erobles546/apps/releases/download/new/SWM.zip",
@@ -2564,17 +2563,6 @@
                     "bytes": 91721768
                 }
             }
-        },
-        "Midnight Club 3: DUB Edition": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
-            ],
-            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
-            "reemplaza": [
-                "Midnight Club 3: DUB EDITION"
-            ],
-            "creditos": "Laure Ladastra",
-            "version": "0.1.0"
         },
         "DmC: Devil May Cry": {
             "partes": [
@@ -8688,7 +8676,11 @@
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
             "creditos": "Laure Ladastra, EN07Z",
             "version": "Remix 1.0.0",
-            "actualizado": "2027-01-02"
+            "actualizado": "2027-01-02",
+            "reemplaza": [
+                "Midnight Club 3: DUB Edition",
+                "Midnight Club 3: DUB EDITION"
+            ]
         }
     },
     "ports_cambios": {
@@ -10073,10 +10065,6 @@
             "FlatOut 2": {
                 "genero": "Carreras"
             },
-            "Midnight Club 3: DUB Edition": {
-                "genero": "Carreras",
-                "saga": "Midnight Club"
-            },
             "Geometry Dash": {
                 "genero": "Puzles y casuales",
                 "saga": "Geometry Dash"
@@ -11458,7 +11446,6 @@
         "https://github.com/erobles546/apps/releases/download/new/HCE.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/halo-ce.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FLATOUT2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FO21.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/flatout-2-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/GD.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/geometry-dash-portada.jpg",
         "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/hitman-go-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SWM.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/super-mario-world-remastered.jpg",
@@ -16839,13 +16826,6 @@
                     "bytes": 12929085
                 }
             }
-        },
-        "Midnight Club 3: DUB Edition": {
-            "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip"
-            ],
-            "creditos": "Laure Ladastra",
-            "version": "0.1.0"
         },
         "Geometry Dash": {
             "partes": [
