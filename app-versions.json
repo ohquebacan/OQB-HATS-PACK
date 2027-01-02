@@ -734,18 +734,6 @@
         "icono": "f5d61510402f.jpg",
         "revisado": 6
     },
-    "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip": {
-        "fecha": "2027-01-02T07:40:30Z",
-        "version": "v0.3.21",
-        "nros": [
-            {
-                "ruta": "/switch/SwitchMusic/SwitchMusic.nro",
-                "version": "0.3.21"
-            }
-        ],
-        "icono": "c45f03b583d4.jpg",
-        "revisado": 6
-    },
     "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/NXtify-0.10.3-OQB.zip": {
         "fecha": "2027-01-02T09:28:47Z",
         "version": "1.0",
