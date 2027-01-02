@@ -11019,11 +11019,14 @@
         "NXtify (Spotify)": "2027-01-02T09:21Z",
         "SwitchFlix (películas y series)": "2027-01-02T09:25Z"
     },
-    "apps_mantenimiento": [
-        "CardsNX (nuevo menú HOME)",
-        "CardsNX (como app)",
-        "NXToggle (CardsNX)"
-    ],
+    "bloqueadas": {
+        "apps": {
+            "CardsNX (nuevo menú HOME)": "mantenimiento",
+            "CardsNX (como app)": "mantenimiento",
+            "NXToggle (CardsNX)": "mantenimiento"
+        },
+        "ports": {}
+    },
     "iconos_ports": {
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
