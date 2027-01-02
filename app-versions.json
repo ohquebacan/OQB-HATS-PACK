@@ -3958,26 +3958,26 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/OGD3.zip": {
-        "fecha": "2026-12-30T12:22:12Z",
+    "https://github.com/erobles546/apps/releases/download/new/OGD4.zip": {
+        "fecha": "2027-01-02T08:33:56Z",
         "version": "new",
         "marcas": [
+            "/switch/gondog/gondog.nro",
             "/switch/ounce2nx/games/oot-test/settings.ini",
-            "/switch/ounce2nx/games/oot-test/shaders.fix.pack",
-            "/switch/ounce2nx/games/oot-test/game.ini"
+            "/switch/ounce2nx/games/oot-test/shaders.fix.pack"
         ],
-        "bytes": 199644458,
-        "descomprimido": 199643130,
+        "bytes": 240990238,
+        "descomprimido": 240988578,
         "icono": "03c2a60576f4.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/f240d5e8db38.jpg",
         "revisado": 6
     },
-    "https://github.com/erobles546/apps/releases/download/new/OGD3.nsp": {
-        "fecha": "2026-12-30T12:22:23Z",
+    "https://github.com/erobles546/apps/releases/download/new/OGD4.nsp": {
+        "fecha": "2027-01-02T08:34:00Z",
         "version": "new",
-        "bytes": 3383000,
+        "bytes": 2559192,
         "icono": "03c2a60576f4.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tloz-ocarina-of-time-remake-portada.jpg",
