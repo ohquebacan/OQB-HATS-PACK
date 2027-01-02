@@ -88,6 +88,7 @@
         "Tinfoil (20.0)": "https://github.com/erobles546/apps/releases/download/new/Tinfoil.nsp",
         "NXDock (1.0.0)": "https://github.com/DeLFuS77/NXDock/releases/download/1.0.0/NXDock-1.0.0-sd.zip",
         "SwitchStream (Stremio)": "https://github.com/senkuObito/switchStream/releases/latest/download/switchstream.nro",
+        "SwitchFlix (películas y series)": "https://github.com/zhtipu/switchflix/releases/latest/download/SwitchFlix.nro",
         "XUPER TV SWITCH": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OPEN-TV-SWITCH.zip",
         "CardsNX (nuevo menú HOME)": "https://github.com/ad3333m/CardsNX/releases/latest/download/CardsNX-full.zip",
         "NXToggle (CardsNX)": "https://github.com/ad3333m/CardsNX/releases/latest/download/NXToggle.nro",
@@ -200,6 +201,7 @@
         "LunarNX (Xbox y PlayStation a distancia)": "https://github.com/thinkzhou/LunarNX/releases/latest/download/LunarNX.nro",
         "SpotiBacán (Spotify, con descargas)": "https://github.com/ohquebacan/SpotiBacan-NX/releases/latest/download/SpotiBacan.zip",
         "SwitchStream (Stremio)": "https://github.com/senkuObito/switchStream/releases/latest/download/switchstream.nro",
+        "SwitchFlix (películas y series)": "https://github.com/zhtipu/switchflix/releases/latest/download/SwitchFlix.nro",
         "XUPER TV SWITCH": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/OPEN-TV-SWITCH.zip",
         "PlayGuard (control parental)": "https://github.com/JigSawFr/PlayGuard/releases/latest/download/playguard.nro",
         "Reset Parental Controls (quitar el control parental)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/reset_parental_controls.nro",
@@ -1048,6 +1050,7 @@
         "PKHeX-NX (0.9.5 beta)": "Edita tus partidas de Pokémon Escarlata y Púrpura en la consola, con respaldo antes de cada cambio. Beta.",
         "Switch Hero": "Juego de ritmo con guitarra, al estilo de Guitar Hero.",
         "SwitchStream (Stremio)": "Cliente de Stremio para ver películas y series en la Switch.",
+        "SwitchFlix (películas y series)": "Reproductor de películas, series y música desde tus propios servidores (Emby, Jellyfin, WebDAV, FTP), complementos de Stremio, la SD o un disco USB. Busca subtítulos y recuerda dónde te quedaste. Ábrelo manteniendo R al abrir un juego, no desde el Álbum. Aviso: incluye Google Analytics y puede enviar datos de uso; con torrents, otros pueden ver tu dirección de internet. Proyecto de zhtipu.",
         "XUPER TV SWITCH": "Televisión en vivo y contenido a la carta en la Switch.",
         "CardsNX (nuevo menú HOME)": "En mantenimiento: su autor dice que volverá. Por ahora no se puede instalar ni actualizar. Reemplaza el menú HOME por tarjetas con las carátulas de tus juegos, con logros, Discord, el Álbum y música. Es el que antes se llamaba HomeNX. No se puede usar junto a TheLauncherNX, Switch U, sLaunch ni noua nx.",
         "PlayGuard (control parental)": "Control parental en la consola: límite de tiempo diario, PIN y restricciones, sin app del teléfono.",
@@ -1259,6 +1262,7 @@
                     "NXtify (Spotify)",
                     "RadioNX (radio por internet)",
                     "SwitchStream (Stremio)",
+                    "SwitchFlix (películas y series)",
                     "XUPER TV SWITCH",
                     "YouTube (NSP + parches)"
                 ]
@@ -10834,6 +10838,7 @@
                 "Stremio NX (Stremio)",
                 "StremNX (Stremio, con descargas)",
                 "SwitchStream (Stremio)",
+                "SwitchFlix (películas y series)",
                 "ThugTV (películas y series)",
                 "AniPM (anime)"
             ]
@@ -11006,11 +11011,13 @@
         "NXtify (Spotify)": {
             "autor": "noesio582",
             "base": "Songate, cspot"
-        }
+        },
+        "SwitchFlix (películas y series)": "zhtipu"
     },
     "apps_agregadas": {
         "SwitchMusic (Apple Music)": "2027-01-02T09:10Z",
-        "NXtify (Spotify)": "2027-01-02T09:21Z"
+        "NXtify (Spotify)": "2027-01-02T09:21Z",
+        "SwitchFlix (películas y series)": "2027-01-02T09:25Z"
     },
     "apps_mantenimiento": [
         "CardsNX (nuevo menú HOME)",
