@@ -875,6 +875,182 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip": {
+        "fecha": "2027-01-02T20:27:15Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ngb-nx/ngb-switch.nro",
+            "/switch/ngb-nx/game/NinjaTomoe.xbe",
+            "/switch/ngb-nx/game/boff_01.afs"
+        ],
+        "bytes": 1793978657,
+        "descomprimido": 2127947779,
+        "icono": "9c294ce120d0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c76341741022.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NGB-2.zip": {
+        "fecha": "2027-01-02T20:32:09Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ngb-nx/INSTALL.txt",
+            "/switch/ngb-nx/game/Media/Fonts/kfont.xpr",
+            "/switch/ngb-nx/game/Media/Sound.xsb"
+        ],
+        "bytes": 1763234701,
+        "descomprimido": 2127943957,
+        "icono": "9c294ce120d0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c76341741022.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NGB-3.zip": {
+        "fecha": "2027-01-02T20:35:31Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ngb-nx/game/Media/ArialUni.Ttf",
+            "/switch/ngb-nx/game/Media/font.ttf",
+            "/switch/ngb-nx/game/NinjaTrilogy.xbe"
+        ],
+        "bytes": 1811767557,
+        "descomprimido": 2127946889,
+        "icono": "9c294ce120d0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c76341741022.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/NGB.nsp": {
+        "fecha": "2027-01-02T20:35:36Z",
+        "version": "new",
+        "bytes": 1874136,
+        "icono": "9c294ce120d0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ninja-gaiden-black-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/c76341741022.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MSW.zip": {
+        "fecha": "2027-01-02T20:37:35Z",
+        "version": "",
+        "marcas": [
+            "/switch/msw_nx/msw_nx.nro",
+            "/switch/msw_nx/LICENSE",
+            "/switch/msw_nx/MSW-v6.4.apk"
+        ],
+        "bytes": 4292079052,
+        "descomprimido": 4303340202,
+        "icono": "1e94162491b1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-super-war-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/26ce8850dae4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MSW.nsp": {
+        "fecha": "2027-01-02T20:37:42Z",
+        "version": "new",
+        "bytes": 1448152,
+        "icono": "1e94162491b1.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/marvel-super-war-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/26ce8850dae4.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/UGA-1.zip": {
+        "fecha": "2027-01-02T20:18:20Z",
+        "version": "new",
+        "marcas": [
+            "/switch/uncharted-nx/uncharted-nx.nro",
+            "/switch/uncharted-nx/fs/app0/eboot.bin",
+            "/switch/uncharted-nx/fs/app0/eboot.bin.elf"
+        ],
+        "bytes": 118999471,
+        "descomprimido": 185578985,
+        "icono": "1ac010a28d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/20b4f8d9be9a.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/UGA-2.zip": {
+        "fecha": "2027-01-02T20:19:39Z",
+        "version": "",
+        "marcas": [
+            "/switch/uncharted-nx/fs/app0/gamedata.bin"
+        ],
+        "bytes": 2307566116,
+        "descomprimido": 3041417680,
+        "icono": "1ac010a28d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/20b4f8d9be9a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/UGA.nsp": {
+        "fecha": "2027-01-02T20:19:43Z",
+        "version": "new",
+        "bytes": 1235160,
+        "icono": "1ac010a28d38.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/uncharted-golden-abyss-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/20b4f8d9be9a.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TVC.zip": {
+        "fecha": "2027-01-02T20:13:50Z",
+        "version": "new",
+        "marcas": [
+            "/switch/tvc-nx/tvc-nx.nro",
+            "/switch/tvc-nx/files/fpack/chr/alx/0000.fpk",
+            "/switch/tvc-nx/files/fpack/chr/alx/0100.fpk"
+        ],
+        "bytes": 1367421073,
+        "descomprimido": 1491836624,
+        "icono": "889fec0a7ef0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tatsunoko-vs-capcom-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/639bf5662402.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/TVC.nsp": {
+        "fecha": "2027-01-02T20:13:55Z",
+        "version": "new",
+        "bytes": 2250968,
+        "icono": "889fec0a7ef0.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tatsunoko-vs-capcom-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/639bf5662402.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/T3B.zip": {
+        "fecha": "2027-01-02T20:15:54Z",
+        "version": "new",
+        "marcas": [
+            "/switch/The3rdBirthdayNX/The3rdBirthdayNX.nro",
+            "/switch/The3rdBirthdayNX/assets/Inconsolata-Regular.ttf",
+            "/switch/The3rdBirthdayNX/assets/Roboto_Condensed-Bold.ttf"
+        ],
+        "bytes": 1493540099,
+        "descomprimido": 1517338606,
+        "icono": "3c5ecc7cf453.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-3rd-birthday-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/580334cc3646.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/T3B.nsp": {
+        "fecha": "2027-01-02T20:15:59Z",
+        "version": "new",
+        "bytes": 1202392,
+        "icono": "3c5ecc7cf453.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/the-3rd-birthday-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/580334cc3646.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/YS-1.zip": {
         "fecha": "2027-01-02T10:00:13Z",
         "version": "",
@@ -12232,30 +12408,30 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/308f14c77a12.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-1.zip": {
-        "fecha": "2026-12-28T08:03:05Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-1.zip": {
+        "fecha": "2027-01-02T20:27:40Z",
         "version": "",
         "marcas": [
-            "/switch/lossantos-nx/lossantos-nx.nro",
-            "/switch/lossantos-nx/data/game/xbox360b.rpf",
-            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000003/part3.rpf"
+            "/switch/gtav-nx/gtav-nx.nro",
+            "/switch/gtav-nx/data/game/common.rpf",
+            "/switch/gtav-nx/data/game/xbox360b.rpf"
         ],
-        "bytes": 3263473249,
-        "descomprimido": 3325371401,
+        "bytes": 3331353039,
+        "descomprimido": 3407884809,
         "icono": "ac1902a59d11.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/606d1e2bf63c.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-2.zip": {
-        "fecha": "2026-12-28T08:08:03Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-2.zip": {
+        "fecha": "2027-01-02T20:29:20Z",
         "version": "",
         "marcas": [
-            "/switch/lossantos-nx/data/game/sfx/audio_cs.rpf",
-            "/switch/lossantos-nx/data/game/sfx/audio_misc.rpf"
+            "/switch/gtav-nx/data/game/sfx/audio_cs.rpf",
+            "/switch/gtav-nx/data/game/sfx/audio_misc.rpf"
         ],
-        "bytes": 2933877586,
+        "bytes": 2933877566,
         "descomprimido": 3428472832,
         "icono": "ac1902a59d11.jpg",
         "icono_v": 3,
@@ -12263,46 +12439,63 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/606d1e2bf63c.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-3.zip": {
-        "fecha": "2026-12-28T08:10:07Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-3.zip": {
+        "fecha": "2027-01-02T20:31:03Z",
         "version": "",
         "marcas": [
-            "/switch/lossantos-nx/data/game/audio_rel.rpf",
-            "/switch/lossantos-nx/data/game/common.rpf",
-            "/switch/lossantos-nx/data/game/common/data/installpartitions.meta"
+            "/switch/gtav-nx/data/game/xbox360a.rpf",
+            "/switch/gtav-nx/data/user/0000000000000000/545408A7/00000002/545408A700000002/part2.rpf",
+            "/switch/gtav-nx/deko3d_shaders.bin"
         ],
-        "bytes": 2970491059,
-        "descomprimido": 3054679206,
+        "bytes": 3511058180,
+        "descomprimido": 3529977833,
         "icono": "ac1902a59d11.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/606d1e2bf63c.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-4.zip": {
-        "fecha": "2026-12-28T08:12:36Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-4.zip": {
+        "fecha": "2027-01-02T20:32:51Z",
         "version": "",
         "marcas": [
-            "/switch/lossantos-nx/data/game/sfx/audio_music.rpf",
-            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000002/part2.rpf"
+            "/switch/gtav-nx/data/game/audio_rel.rpf",
+            "/switch/gtav-nx/data/game/common/data/installpartitions.meta",
+            "/switch/gtav-nx/data/game/default.xex"
         ],
-        "bytes": 3173756675,
-        "descomprimido": 3276115968,
+        "bytes": 3297061902,
+        "descomprimido": 3406436868,
         "icono": "ac1902a59d11.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/606d1e2bf63c.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GV5-5.zip": {
-        "fecha": "2026-12-28T08:15:00Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GO5-5.zip": {
+        "fecha": "2027-01-02T20:34:22Z",
         "version": "",
         "marcas": [
-            "/switch/lossantos-nx/data/game/sfx/audio_radio.rpf",
-            "/switch/lossantos-nx/data/users/0000000000000000/545408A7/00000002/545408A700000000/part0.rpf"
+            "/switch/gtav-nx/data/game/sfx/audio_radio.rpf",
+            "/switch/gtav-nx/data/user/0000000000000000/545408A7/00000002/545408A700000000/part0.rpf"
         ],
-        "bytes": 3255469517,
-        "descomprimido": 3524286464,
+        "bytes": 3278036015,
+        "descomprimido": 3554725376,
+        "icono": "ac1902a59d11.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/606d1e2bf63c.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/GO5-mods.zip": {
+        "fecha": "2027-01-02T20:21:02Z",
+        "version": "new",
+        "marcas": [
+            "/switch/gtav-nx/scripts/speedo/main.lua",
+            "/switch/gtav-nx/scripts/speedo/mod.ini",
+            "/switch/gtav-nx/scripts/speedo/lib/speedo_shared.lua"
+        ],
+        "bytes": 87830,
+        "descomprimido": 241919,
         "icono": "ac1902a59d11.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/grand-theft-auto-v-portada-v3.jpg",
