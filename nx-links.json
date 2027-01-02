@@ -106,6 +106,7 @@
         "LunarNX (Xbox y PlayStation a distancia)": "https://github.com/thinkzhou/LunarNX/releases/latest/download/LunarNX.nro",
         "YouTube (NSP + parches)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/YouTube-NSP-parches.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
+        "SwitchMusic (Apple Music)": "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip",
         "sLaunch (nuevo menú HOME)": "https://github.com/etonedemid/slaunch/releases/latest/download/sInstaller.nro",
         "noua nx (nuevo menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/noua-nx.zip",
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
@@ -203,6 +204,7 @@
         "Reset Parental Controls (quitar el control parental)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/reset_parental_controls.nro",
         "YouTube (NSP + parches)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/YouTube-NSP-parches.zip",
         "Switube (YouTube Music)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/Switube.zip",
+        "SwitchMusic (Apple Music)": "https://github.com/noesio582/SwitchMusic/releases/download/v0.3.21/SwitchMusic-0.3.21-sd.zip",
         "Brewser (apps y juegos web)": "https://github.com/natureglass/Brewser/releases/latest/download/brewser.nro",
         "Chromium NX (navegador)": "https://github.com/shodowlo/chromium-nx/releases/latest/download/chromium-nx.nro",
         "RadioNX (radio por internet)": "https://github.com/Muveeer/RadioNX/releases/latest/download/RadioNX.nro",
@@ -1059,6 +1061,7 @@
         "LunarNX (Xbox y PlayStation a distancia)": "Juega desde la Switch con tu Xbox o tu PlayStation a distancia, o en la nube de Xbox (xCloud).",
         "YouTube (NSP + parches)": "YouTube para el menú HOME, con sus parches de Atmosphère. OQB Updater instala el NSP automáticamente en la SD y copia los parches necesarios.",
         "Switube (YouTube Music)": "Cliente de YouTube Music: busca, arma playlists y descarga canciones para escucharlas sin internet. Trae un overlay para seguir oyendo música mientras juegas.",
+        "SwitchMusic (Apple Music)": "Cliente no oficial de Apple Music: tu biblioteca, letras sincronizadas, descargas para oír sin internet y música de fondo mientras juegas. También recibe música por AirPlay desde tu iPhone o Mac. Requiere suscripción a Apple Music (AirPlay no). Reinicia la consola después de instalarlo. Proyecto nuevo de noesio582.",
         "sLaunch (nuevo menú HOME)": "Reemplaza el menú HOME por uno rápido y muy personalizable: temas, fondos de video, widgets y música. Se instala y se quita desde su app sInstaller, que también lo actualiza. No se puede usar junto a Switch U, CardsNX ni noua nx.",
         "noua nx (nuevo menú HOME)": "Reemplaza el menú HOME por uno de vidrio: tarjetas esmeriladas, pantalla de bloqueo, panel rápido, tiempo de juego y temas. Se actualiza solo desde la consola y se quita en Ajustes › Acerca de la consola › Desactivar noua nx. No se puede usar junto a Switch U, CardsNX ni sLaunch.",
         "Brewser (apps y juegos web)": "Plataforma de apps y juegos hechos con tecnología web, con su propio catálogo (brewser.io). No es un navegador para cualquier página. Para que vaya mejor, ábrelo manteniendo R al abrir un juego.",
@@ -1249,6 +1252,7 @@
                 "apps": [
                     "SpotiBacán (Spotify, con descargas)",
                     "Switube (YouTube Music)",
+                    "SwitchMusic (Apple Music)",
                     "RadioNX (radio por internet)",
                     "SwitchStream (Stremio)",
                     "XUPER TV SWITCH",
@@ -10707,6 +10711,7 @@
             "apps": [
                 "SpotiBacán (Spotify, con descargas)",
                 "Switube (YouTube Music)",
+                "SwitchMusic (Apple Music)",
                 "RadioNX (radio por internet)"
             ]
         },
@@ -17988,5 +17993,14 @@
             "version": "1.0.0",
             "actualizado": "2026-12-30"
         }
+    },
+    "apps_autores": {
+        "SwitchMusic (Apple Music)": {
+            "autor": "noesio582",
+            "base": "Songate, apple-music-rust"
+        }
+    },
+    "apps_agregadas": {
+        "SwitchMusic (Apple Music)": "2027-01-02T09:10Z"
     }
 }
