@@ -844,6 +844,32 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": {
+        "fecha": "2027-01-02T08:07:53Z",
+        "version": "",
+        "marcas": [
+            "/switch/mc3remix-nx/mc3remix-nx.nro",
+            "/switch/mc3remix-nx/shaders/mc3dub.dkpk",
+            "/switch/mc3remix-nx/README.txt"
+        ],
+        "bytes": 3595584047,
+        "descomprimido": 3595395387,
+        "icono": "a9d279164528.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": {
+        "fecha": "2027-01-02T08:11:20Z",
+        "version": "new",
+        "bytes": 285400,
+        "icono": "a9d279164528.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
+        "revisado": 6
+    },
     "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip": {
         "fecha": "2027-01-02T08:09:57Z",
         "version": "",
@@ -10656,30 +10682,20 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/935bf5e13494.jpg",
         "revisado": 6
     },
-    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": {
-        "fecha": "2027-01-02T08:07:53Z",
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MC3.zip": {
+        "fecha": "2026-12-05T10:03:29Z",
         "version": "",
         "marcas": [
-            "/switch/mc3remix-nx/mc3remix-nx.nro",
-            "/switch/mc3remix-nx/shaders/mc3dub.dkpk",
-            "/switch/mc3remix-nx/README.txt"
+            "/switch/mcdub3-nx/mcdub3.nro",
+            "/switch/mcdub3-nx/game/assets_x.dat",
+            "/switch/mcdub3-nx/game/assets_x.dat_1"
         ],
-        "bytes": 3595584047,
-        "descomprimido": 3595395387,
-        "icono": "a9d279164528.jpg",
+        "bytes": 2585833741,
+        "descomprimido": 3655667426,
+        "icono": "976583944de6.jpg",
         "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": {
-        "fecha": "2027-01-02T08:11:20Z",
-        "version": "new",
-        "bytes": 285400,
-        "icono": "a9d279164528.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/6a96020531e7.jpg",
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/91f4296fb169.jpg",
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/GD.zip": {
