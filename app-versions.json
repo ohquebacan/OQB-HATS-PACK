@@ -875,6 +875,99 @@
         "icono": "778bd67fc10a.jpg",
         "revisado": 6
     },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-1.zip": {
+        "fecha": "2027-01-02T20:51:56Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/elliot/updates/196608/romfs/Elliot/Content/Paks/Elliot-Switch2.ucas.o2n-parts/0"
+        ],
+        "bytes": 4168692813,
+        "descomprimido": 4294901760,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-2.zip": {
+        "fecha": "2027-01-02T20:53:41Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/elliot/updates/196608/romfs/Elliot/Content/Paks/Elliot-Switch2.ucas.o2n-parts/1"
+        ],
+        "bytes": 4264617346,
+        "descomprimido": 4294901760,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-3.zip": {
+        "fecha": "2027-01-02T20:55:15Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/elliot/updates/196608/romfs/Elliot/Content/Paks/Elliot-Switch2.pak"
+        ],
+        "bytes": 3588395061,
+        "descomprimido": 3613329403,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/ELT-4.zip": {
+        "fecha": "2027-01-02T20:56:27Z",
+        "version": "",
+        "marcas": [
+            "/switch/ounce2nx/games/elliot/updates/196608/romfs/Elliot/Content/Paks/Elliot-Switch2.ucas.o2n-parts/2"
+        ],
+        "bytes": 3085137143,
+        "descomprimido": 3106798048,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ELT-5.zip": {
+        "fecha": "2027-01-02T20:57:05Z",
+        "version": "new",
+        "marcas": [
+            "/switch/ounce2nx/games/elliot/dlc/0400b6302227f001/files.sha256",
+            "/switch/ounce2nx/games/elliot/dlc/0400b6302227f001/romfs/Aoemt.txt",
+            "/switch/ounce2nx/games/elliot/dlc/0400b6302227f002/files.sha256"
+        ],
+        "bytes": 370123607,
+        "descomprimido": 560670817,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/O18.zip": {
+        "fecha": "2027-01-02T08:30:39Z",
+        "version": "new",
+        "bytes": 2789600,
+        "descomprimido": 5390636,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
+    "https://github.com/erobles546/apps/releases/download/new/ELT.nsp": {
+        "fecha": "2027-01-02T20:57:09Z",
+        "version": "new",
+        "bytes": 4113112,
+        "icono": "54717175213a.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/adventures-of-elliot-sg.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/e19b2b6216dc.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/NGB-1.zip": {
         "fecha": "2027-01-02T20:27:15Z",
         "version": "new",
@@ -1131,17 +1224,6 @@
         ],
         "bytes": 622548686,
         "descomprimido": 682791413,
-        "icono": "fa89f6bab3da.jpg",
-        "icono_v": 3,
-        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
-        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/693e2f9c333e.jpg",
-        "revisado": 6
-    },
-    "https://github.com/erobles546/apps/releases/download/new/O18.zip": {
-        "fecha": "2027-01-02T08:30:39Z",
-        "version": "new",
-        "bytes": 2789600,
-        "descomprimido": 5390636,
         "icono": "fa89f6bab3da.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/yoshi-mysterious-book-sg.jpg",
