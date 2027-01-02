@@ -1139,6 +1139,17 @@
         "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
         "revisado": 6
     },
+    "https://github.com/erobles546/apps/releases/download/new/O18.zip": {
+        "fecha": "2027-01-02T08:30:39Z",
+        "version": "new",
+        "bytes": 2789600,
+        "descomprimido": 5390636,
+        "icono": "ea118c67a82d.jpg",
+        "icono_v": 3,
+        "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mouse-pi-for-hire-portada.jpg",
+        "icono_acceso": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ports/3518bb8c94dc.jpg",
+        "revisado": 6
+    },
     "https://github.com/erobles546/apps/releases/download/new/MPI.nsp": {
         "fecha": "2027-01-02T08:18:10Z",
         "version": "new",
@@ -4336,13 +4347,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/KE.zip": {
-        "fecha": "2026-12-22T06:30:58Z",
+        "fecha": "2027-01-02T08:31:17Z",
         "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/mario-kart-world/game.ini"
         ],
-        "bytes": 1154055,
-        "descomprimido": 2845369,
+        "bytes": 4416,
+        "descomprimido": 11225,
         "icono": "4c9262f36969.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
@@ -4350,13 +4361,13 @@
         "revisado": 6
     },
     "https://github.com/erobles546/apps/releases/download/new/KI.zip": {
-        "fecha": "2026-12-22T06:31:01Z",
+        "fecha": "2027-01-02T08:31:20Z",
         "version": "new",
         "marcas": [
             "/switch/ounce2nx/games/mario-kart-world/game.ini"
         ],
-        "bytes": 1154056,
-        "descomprimido": 2845368,
+        "bytes": 4417,
+        "descomprimido": 11224,
         "icono": "4c9262f36969.jpg",
         "icono_v": 3,
         "icono_fuente": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-world-portada.jpg",
