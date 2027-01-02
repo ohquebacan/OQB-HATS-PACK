@@ -746,10 +746,15 @@
         "icono": "c45f03b583d4.jpg",
         "revisado": 6
     },
-    "https://github.com/noesio582/NXtify/releases/latest/download/NXtify.nro": {
-        "fecha": "2027-01-01T21:44:32Z",
-        "version": "v0.10.3",
-        "nro_version": "0.10.3",
+    "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/NXtify-0.10.3-OQB.zip": {
+        "fecha": "2027-01-02T09:28:47Z",
+        "version": "1.0",
+        "nros": [
+            {
+                "ruta": "/switch/NXtify/NXtify.nro",
+                "version": "0.10.3"
+            }
+        ],
         "icono": "3f33b1531923.jpg",
         "revisado": 6
     },
