@@ -218,6 +218,8 @@
         "HBmenu (acceso en el menú HOME)": "https://github.com/ohquebacan/Aplicaciones/releases/latest/download/HBmenu.nsp"
     },
     "apps_ports": {
+        "Tony Hawk's Pro Skater 4 (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/TP4.zip",
+        "Tony Hawk's Pro Skater 4 (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/TP4.nsp",
         "Midnight Club 3: DUB Edition Remix (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
         "Midnight Club 3: DUB Edition Remix (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/MCR.nsp",
         "Assassin's Creed (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip",
@@ -566,14 +568,9 @@
         "WWE 2K14 (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip",
         "Colin McRae Rally 2.0": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip",
         "Steven Universe: Attack the Light": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip",
-        "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-        "Pokémon Pokopia (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-        "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-        "Pokémon Pokopia (PARTE 4)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-        "Pokémon Pokopia (PARTE 5)": "https://github.com/erobles546/apps/releases/download/new/PK7.zip",
-        "Pokémon Pokopia (PARTE 6)": "https://github.com/erobles546/apps/releases/download/new/PK8.zip",
-        "Pokémon Pokopia (PARTE 7)": "https://github.com/erobles546/apps/releases/download/new/PK8.nsp",
-        "Pokémon Pokopia [DLC] (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
+        "Pokémon Pokopia (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
+        "Pokémon Pokopia (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+        "Pokémon Pokopia (PARTE 3)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp",
         "Infinity Blade": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip",
         "Fast Fusion (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip",
         "Fast Fusion (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FF7.zip",
@@ -603,8 +600,9 @@
         "Splinter Cell: Double Agent": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip",
         "Smash Remix": "https://github.com/erobles546/apps/releases/download/new/FC.zip",
         "Afro Samurai": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip",
-        "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
-        "Midnight Club: Los Angeles (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip",
+        "Midnight Club: Los Angeles (PARTE 1)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-1.zip",
+        "Midnight Club: Los Angeles (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-2.zip",
+        "Midnight Club: Los Angeles (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/MCL.nsp",
         "Ridge Racer 6": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XV.zip",
         "Dragon Ball: Budokai Tenkaichi 3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip",
         "Dragon Ball Z: Budokai Tenkaichi 4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip",
@@ -783,7 +781,8 @@
         "Fallout: New Vegas (PARTE 3)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip",
         "Fallout: New Vegas (PARTE 4)": "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip",
         "Ben 10: Protector of Earth": "https://github.com/erobles546/apps/releases/download/new/BEN.zip",
-        "Futurama": "https://github.com/erobles546/apps/releases/download/new/f.zip",
+        "Futurama (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/FT3.zip",
+        "Futurama (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/FT3.nsp",
         "Minecraft Java (Horizon)": "https://github.com/erobles546/apps/releases/download/new/MN.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip",
         "Mario Kart Wii (KartPadNX) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip",
@@ -965,7 +964,8 @@
         "Metroid Prime Trilogy (PARTE 2)": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MPT-2.zip",
         "RollerCoaster Tycoon": "https://github.com/erobles546/apps/releases/download/new/RCT1.zip",
         "Star Roll": "https://github.com/erobles546/apps/releases/download/new/SRL.zip",
-        "Spiked (Roblox)": "https://github.com/erobles546/apps/releases/download/new/SPK.zip",
+        "Spiked (Roblox) (PARTE 1)": "https://github.com/erobles546/apps/releases/download/new/SPK.zip",
+        "Spiked (Roblox) (PARTE 2)": "https://github.com/erobles546/apps/releases/download/new/SPK2.zip",
         "Sonic Anthology NX": "https://github.com/erobles546/apps/releases/download/new/SAN.zip",
         "Spider-Man (Dreamcast)": "https://github.com/erobles546/apps/releases/download/new/SDC.zip",
         "Majesty HD": "https://github.com/erobles546/apps/releases/download/new/MJH.zip",
@@ -3477,11 +3477,14 @@
         },
         "Futurama": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/f.zip"
+                "https://github.com/erobles546/apps/releases/download/new/FT3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FT3.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
             "destacado": true,
-            "version": "0.1.0"
+            "version": "0.3.30-dev",
+            "creditos": "Futurama Switch Port",
+            "actualizado": "2027-01-02"
         },
         "Sheep, Dog 'n' Wolf": {
             "partes": [
@@ -6331,13 +6334,14 @@
         },
         "Midnight Club: Los Angeles": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MCL.nsp"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
-            "creditos": "Wivi2013",
-            "version": "0.3.0-c095",
-            "actualizado": "2026-12-06"
+            "creditos": "StevensND (mclarework-nx)",
+            "version": "1.0.0",
+            "actualizado": "2027-01-02"
         },
         "Afro Samurai": {
             "partes": [
@@ -6626,25 +6630,16 @@
         },
         "Pokémon Pokopia": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK7.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK8.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK7.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK8.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/O18.zip"
                     ]
                 },
                 {
@@ -6660,46 +6655,10 @@
             "version": "0.1.8",
             "actualizado": "2027-01-02",
             "destacado": true,
-            "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PK7.zip": {
-                    "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PV.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PV.nsp",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
-                    ],
-                    "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
-                        "switch/ounce2nx/games/pokopia/game.ini",
-                        "switch/ounce2nx/games/pokopia/pictures.pack"
-                    ],
-                    "bytes": 69548323
-                },
-                "https://github.com/erobles546/apps/releases/download/new/PK7.nsp": {
-                    "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
-                    ],
-                    "archivos": []
-                },
-                "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": {
-                    "de": [
-                        "https://github.com/erobles546/apps/releases/download/new/PK7.nsp"
-                    ]
-                }
-            },
             "requisitos": {
                 "firmware": "23.5.0"
             },
-            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente."
+            "nota": "Juego completo en un solo NSP con Ounce2NX 0.1.8 y sus shaders. Si tenías la versión anterior, desinstálala primero para liberar espacio en la SD."
         },
         "WWE 2K14": {
             "partes": [
@@ -8505,12 +8464,24 @@
         },
         "Spiked (Roblox)": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+                "https://github.com/erobles546/apps/releases/download/new/SPK.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SPK2.zip"
             ],
             "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
             "creditos": "Cristian",
-            "version": "1.0.0",
-            "actualizado": "2026-12-29"
+            "version": "1.5.1",
+            "actualizado": "2027-01-02",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/SPK2.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+                    ],
+                    "archivos": [
+                        "switch/spiked/spiked.nro"
+                    ],
+                    "bytes": 3926863
+                }
+            }
         },
         "Sonic Anthology NX": {
             "partes": [
@@ -8748,6 +8719,16 @@
                 "Midnight Club 3: DUB Edition",
                 "Midnight Club 3: DUB EDITION"
             ]
+        },
+        "Tony Hawk's Pro Skater 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TP4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TP4.nsp"
+            ],
+            "icono": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
+            "creditos": "THPS4 NX",
+            "version": "0.1",
+            "actualizado": "2027-01-02"
         }
     },
     "ports_cambios": {
@@ -10621,6 +10602,10 @@
             "Midnight Club 3: DUB Edition Remix": {
                 "genero": "Carreras",
                 "saga": "Midnight Club"
+            },
+            "Tony Hawk's Pro Skater 4": {
+                "genero": "Deportes",
+                "saga": "Tony Hawk's"
             }
         }
     },
@@ -11027,6 +11012,8 @@
         "ports": {}
     },
     "iconos_ports": {
+        "https://github.com/erobles546/apps/releases/download/new/TP4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/TP4.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/tony-hawks-pro-skater-4-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MCR.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-3-remix-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/AC1-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/assassins-creed-portada.jpg",
@@ -11373,13 +11360,7 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WK-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/wwe-2k14-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/CR.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/colin-mcrae-rally-2-portada-b.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/steven-universe-attack-the-light-portada-b.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PK7.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PK8.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PE.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/pokopia-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IQ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/infinity-blade-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/FU.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fast-fusion-portada.jpg",
@@ -11410,8 +11391,9 @@
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/BH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/splinter-cell-double-agent-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/smash-remix-portada-v3.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/afro-samurai-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
-        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/MCL.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/midnight-club-los-angeles-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/XV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ridge-racer-6-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/IJ.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-budokai-tenkaichi-3-portada.jpg",
         "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JV.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/dragon-ball-z-budokai-tenkaichi-4-portada.jpg",
@@ -11590,7 +11572,8 @@
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/FNV-PARTE-4.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/fallout-new-vegas-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/BEN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/ben10-protector-portada.jpg",
-        "https://github.com/erobles546/apps/releases/download/new/f.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FT3.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/FT3.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/futurama.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/minecraft-java.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KQ-1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
         "https://github.com/erobles546/apps/releases/download/new/KQ-2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/mario-kart-wii.jpg",
@@ -11772,6 +11755,7 @@
         "https://github.com/erobles546/apps/releases/download/new/RCT1.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/rollercoaster-tycoon-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SRL.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/star-roll-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SPK.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
+        "https://github.com/erobles546/apps/releases/download/new/SPK2.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spiked-roblox-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SAN.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/sonic-anthology-nx-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/SDC.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/spider-man-dreamcast-portada.jpg",
         "https://github.com/erobles546/apps/releases/download/new/MJH.zip": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/majesty-hd-portada.jpg",
@@ -11841,6 +11825,15 @@
         "https://github.com/erobles546/apps/releases/download/new/KAU.nsp": "https://raw.githubusercontent.com/ohquebacan/OQB-HATS-PACK/main/iconos-acceso-directo/kirby-air-riders-portada.jpg"
     },
     "ports": {
+        "Tony Hawk's Pro Skater 4": {
+            "partes": [
+                "https://github.com/erobles546/apps/releases/download/new/TP4.zip",
+                "https://github.com/erobles546/apps/releases/download/new/TP4.nsp"
+            ],
+            "creditos": "THPS4 NX",
+            "version": "0.1",
+            "actualizado": "2027-01-02"
+        },
         "Midnight Club 3: DUB Edition Remix": {
             "partes": [
                 "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCR.zip",
@@ -13827,25 +13820,15 @@
         },
         "Pokémon Pokopia": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK7.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK8.zip",
-                "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
+                "https://github.com/erobles546/apps/releases/download/new/O18.zip"
             ],
             "secciones": [
                 {
                     "nombre": "Juego base",
                     "partes": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK7.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK8.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK8.nsp"
+                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PKN.nsp",
+                        "https://github.com/erobles546/apps/releases/download/new/O18.zip"
                     ]
                 },
                 {
@@ -13860,34 +13843,9 @@
             "creditos": "Ounce2NX contributors",
             "version": "0.1.8",
             "actualizado": "2027-01-02",
-            "nota": "Hecho con Ounce2NX 0.1.7.1, la versión más reciente.",
+            "nota": "Juego completo en un solo NSP con Ounce2NX 0.1.8 y sus shaders. Si tenías la versión anterior, desinstálala primero para liberar espacio en la SD.",
             "requisitos": {
                 "firmware": "23.5.0"
-            },
-            "parches": {
-                "https://github.com/erobles546/apps/releases/download/new/PK7.zip": {
-                    "de": [
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-1.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-2.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-3.zip",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PQ-4.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PK.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PG.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PV.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PV.nsp",
-                        "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PR.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.zip",
-                        "https://github.com/erobles546/apps/releases/download/new/PW.nsp",
-                        "https://github.com/erobles546/apps/releases/download/new/PK.nsp"
-                    ],
-                    "archivos": [
-                        "switch/ounce2nx/Ounce2NX.nro",
-                        "switch/ounce2nx/games/pokopia/game.ini",
-                        "switch/ounce2nx/games/pokopia/pictures.pack"
-                    ],
-                    "bytes": 69548323
-                }
             }
         },
         "Infinity Blade": {
@@ -14122,12 +14080,13 @@
         },
         "Midnight Club: Los Angeles": {
             "partes": [
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-1.zip",
-                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/JJ-2.zip"
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-1.zip",
+                "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/MCL-2.zip",
+                "https://github.com/erobles546/apps/releases/download/new/MCL.nsp"
             ],
-            "creditos": "Wivi2013",
-            "version": "0.3.0-c095",
-            "actualizado": "2026-12-06"
+            "creditos": "StevensND (mclarework-nx)",
+            "version": "1.0.0",
+            "actualizado": "2027-01-02"
         },
         "Ridge Racer 6": {
             "partes": [
@@ -15691,10 +15650,13 @@
         },
         "Futurama": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/f.zip"
+                "https://github.com/erobles546/apps/releases/download/new/FT3.zip",
+                "https://github.com/erobles546/apps/releases/download/new/FT3.nsp"
             ],
             "destacado": true,
-            "version": "0.1.0"
+            "creditos": "Futurama Switch Port",
+            "version": "0.3.30-dev",
+            "actualizado": "2027-01-02"
         },
         "Minecraft Java (Horizon)": {
             "partes": [
@@ -18060,11 +18022,23 @@
         },
         "Spiked (Roblox)": {
             "partes": [
-                "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+                "https://github.com/erobles546/apps/releases/download/new/SPK.zip",
+                "https://github.com/erobles546/apps/releases/download/new/SPK2.zip"
             ],
             "creditos": "Cristian",
-            "version": "1.0.0",
-            "actualizado": "2026-12-29"
+            "version": "1.5.1",
+            "actualizado": "2027-01-02",
+            "parches": {
+                "https://github.com/erobles546/apps/releases/download/new/SPK2.zip": {
+                    "de": [
+                        "https://github.com/erobles546/apps/releases/download/new/SPK.zip"
+                    ],
+                    "archivos": [
+                        "switch/spiked/spiked.nro"
+                    ],
+                    "bytes": 3926863
+                }
+            }
         },
         "Sonic Anthology NX": {
             "partes": [
